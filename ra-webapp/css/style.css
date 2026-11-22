@@ -369,16 +369,32 @@ dialog.modal h3 { margin: 0 0 14px; }
 
 .dialog-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 10px; }
 
+.library-controls {
+  display: grid; grid-template-columns: minmax(150px, .8fr) minmax(200px, 1.4fr) auto;
+  align-items: end; gap: 10px;
+}
+.library-controls > input[type="text"] { width: 100%; min-width: 0; }
 .library-search-option {
   display: flex; align-items: center; gap: 6px;
-  margin-top: 8px; font-size: 12px; color: var(--muted); cursor: pointer;
+  margin: 0 0 8px; white-space: nowrap; font-size: 12px; color: var(--muted); cursor: pointer;
 }
+.library-department {
+  display: flex; flex-direction: column; gap: 4px; margin: 0;
+  font-size: 12px; color: var(--muted);
+}
+.library-department select { width: 100%; max-width: 320px; }
 .library-list { max-height: 50vh; overflow: auto; margin: 12px 0; border: 1px solid var(--border); border-radius: 8px; }
 .library-category { padding: 8px 12px; background: var(--surface-2); font-weight: 700; font-size: 13px; }
 .library-item { display: flex; gap: 10px; padding: 8px 14px; border-top: 1px solid var(--border); align-items: flex-start; font-size: 13px; cursor: pointer; transition: background-color .12s ease; }
 .library-item:hover { background: var(--hover); }
 .library-item .item-text { display: flex; flex-direction: column; gap: 1px; }
 .library-item .item-text .ar { color: var(--muted); font-family: 'Noto Naskh Arabic', Arial, sans-serif; }
+
+@media (max-width: 680px) {
+  .library-controls { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .library-controls > input[type="text"] { grid-column: 1 / -1; grid-row: 1; }
+  .library-search-option { align-self: center; margin-bottom: 0; white-space: normal; }
+}
 
 /* Modern card-style radio choice - used for the export-language and
    auto-translate-mode dialogs (any future similar "pick one of a few

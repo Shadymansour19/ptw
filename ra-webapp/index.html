@@ -274,11 +274,16 @@
 <!-- ===== Library picker dialog ===== -->
 <dialog id="library-dialog" class="modal modal-wide">
   <h3>Add from General RA Library</h3>
-  <input type="text" id="library-search" placeholder="Search hazard / effect...">
-  <label class="library-search-option">
-    <input type="checkbox" id="library-search-content" checked>
-    Search item content too
-  </label>
+  <div class="library-controls">
+    <label class="library-department">Department
+      <select id="library-department"></select>
+    </label>
+    <input type="text" id="library-search" placeholder="Search hazard / effect...">
+    <label class="library-search-option">
+      <input type="checkbox" id="library-search-content" checked>
+      Search item content too
+    </label>
+  </div>
   <div id="library-list" class="library-list"></div>
   <div class="dialog-actions">
     <button type="button" class="btn" id="btn-library-close">Close</button>

@@ -17,6 +17,7 @@ function blankProject() {
     location: { en: '' }, // Arabic location is not used - removed per explicit instruction
     ptwNumber: '',
     date: new Date().toISOString().slice(0, 10),
+    department: 'General',
     items: [],
   };
 }
@@ -48,6 +49,7 @@ const Store = {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
       this.project = raw ? JSON.parse(raw) : blankProject();
+      this.project.department ||= 'General';
     } catch (e) {
       console.warn('Failed to load saved project, starting fresh.', e);
       this.project = blankProject();
@@ -130,6 +132,7 @@ const Store = {
     if (!parsed || !Array.isArray(parsed.items)) {
       throw new Error('Invalid project file: missing items array.');
     }
+    parsed.department ||= 'General';
     this.project = parsed;
     this.save();
   },

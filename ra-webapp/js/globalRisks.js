@@ -21,6 +21,7 @@
 const GLOBAL_RA_LIBRARY = [
   {
     category: { en: "General Site Precautions (Emergency Muster & Housekeeping)", ar: "احتياطات الموقع العامة (التجمع في الطوارئ والتنظيم والنظافة)" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Site alarm / emergency.\nAll personnel to muster.", ar: "إنذار / حالة طوارئ بالموقع.\nتوجه جميع الأفراد إلى نقطة التجمع." },
@@ -40,6 +41,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Use of Electrical Power Hand Tools", ar: "استخدام العدد الكهربائية اليدوية" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Use of Electric Hand Power Tools.", ar: "استخدام العدد الكهربائية اليدوية (Power Tools)." },
@@ -108,6 +110,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Use of Pneumatic Power Tools", ar: "استخدام العدد الهوائية" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Use of Pneumatic Power Tools.", ar: "استخدام العدد الهوائية (Pneumatic Power Tools)." },
@@ -162,6 +165,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Use of Hand Tools", ar: "استخدام العدد اليدوية" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Hand tools not fit for purpose.", ar: "العدد اليدوية غير صالحة للغرض." },
@@ -195,6 +199,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Use of Hand Tools at Height", ar: "استخدام العدد اليدوية على ارتفاعات" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Use of hand tools at height.", ar: "استخدام العدد اليدوية على ارتفاعات." },
@@ -207,6 +212,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Working at Heights", ar: "العمل على ارتفاعات" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Scaffolding / structure does not meet requirements.", ar: "السقالة / الهيكل لا يستوفي المتطلبات." },
@@ -261,6 +267,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Entry into Turbine Enclosure", ar: "الدخول إلى حاوية التوربين" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Fire suppressant disabled for entry into enclosure.", ar: "تعطيل نظام الإطفاء للدخول إلى الحاوية (Enclosure)." },
@@ -322,6 +329,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Use of Non-IS Test Equipment", ar: "استخدام أجهزة الاختبار غير الآمنة ذاتياً (Non-IS)" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Use of Non-IS Test Equipment.", ar: "استخدام أجهزة الاختبار غير الآمنة ذاتياً (Non-IS Test Equipment)." },
@@ -341,6 +349,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Confined Space Entry Operation", ar: "الدخول إلى الأماكن المحصورة" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Inadequate preparation.", ar: "تحضير غير كافٍ." },
@@ -402,6 +411,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Digital Camera, Video Camera, Thermal Camera + Laser & Laptop Usage on Site", ar: "استخدام الكاميرات والليزر والحاسب المحمول في الموقع" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Ignition source from digital camera, video camera and / or laptop usage.", ar: "مصدر اشتعال من استخدام الكاميرا الرقمية أو كاميرا الفيديو و/أو الحاسب المحمول." },
@@ -428,6 +438,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Scissor Lift Operations", ar: "عمليات الرافعة المقصية" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Incorrect destination of scissor lift vehicle.", ar: "توجه مركبة الرافعة المقصية (Scissor Lift) إلى وجهة خاطئة." },
@@ -503,6 +514,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Water Wash for Gas-Turbine MC", ar: "الغسيل بالمياه لماكينة التوربين الغازي" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Fire suppressant disabled for entry into enclosure.", ar: "تعطيل نظام الإطفاء للدخول إلى الحاوية (Enclosure)." },
@@ -564,6 +576,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Borescope Operation inside Turbine Enclosure", ar: "عملية الفحص بالبوروسكوب داخل حاوية التوربين" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Fire suppressant disabled for entry into enclosure.", ar: "تعطيل نظام الإطفاء للدخول إلى الحاوية (Enclosure)." },
@@ -660,6 +673,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Wash Cleaning by Using Diesel Fuel", ar: "الغسيل والتنظيف باستخدام السولار" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Static discharge.", ar: "التفريغ الكهروستاتيكي (Static Discharge)." },
@@ -728,6 +742,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Crane Operations", ar: "عمليات الأوناش" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Vehicle access to site.", ar: "دخول المركبات إلى الموقع." },
@@ -782,6 +797,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Fork Lift Truck Operations", ar: "عمليات الرافعة الشوكية" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Incorrect destination of forklift.\nVehicle arrives in hazardous area of plant.", ar: "توجه الرافعة الشوكية (Forklift) إلى وجهة خاطئة.\nوصول المركبة إلى منطقة خطرة بالمحطة." },
@@ -850,6 +866,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Diving Operations (Splash Zone / Underwater Inspection)", ar: "عمليات الغوص (منطقة الرذاذ / الفحص تحت الماء)" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Equipment not fit for purpose.", ar: "المعدات غير صالحة للغرض." },
@@ -925,6 +942,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Use of Temporary Portable Equipment", ar: "استخدام المعدات المؤقتة المتنقلة" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Engine driven generators / portable welding equipment / air compressors / pressure wash equipment / electrical hand tools / pneumatic power tools / hydraulic equipment / lighting / hoses etc.", ar: "المولدات التي تعمل بالمحركات / معدات اللحام المتنقلة / ضواغط الهواء / معدات الغسيل بالضغط / العدد الكهربائية اليدوية / العدد الهوائية / المعدات الهيدروليكية / الإضاءة / الخراطيم ... إلخ." },
@@ -1021,6 +1039,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Chain Block Operations", ar: "عمليات البلوك الجنزيري (Chain Block)" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Lifting equipment not fit for purpose.", ar: "معدات الرفع غير صالحة للغرض." },
@@ -1075,6 +1094,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Confined Space Entry for Inspection of Feed Water Tank TK-9180 at M-9000 (20\" manhole)", ar: "الدخول إلى مكان محصور لفحص خزان مياه التغذية TK-9180 في M-9000" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Isolation and preparation for confined space entry.", ar: "العزل والتحضير للدخول إلى المكان المحصور." },
@@ -1129,6 +1149,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Erection & Dismantle Scaffolding", ar: "تركيب وفك السقالات" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Scaffolding operations.", ar: "أعمال السقالات." },
@@ -1218,6 +1239,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Excavations Confined Space Entry", ar: "الدخول إلى الحفر كأماكن محصورة" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Inadequate access or egress to excavation.", ar: "عدم كفاية وسائل الدخول أو الخروج من الحفرة." },
@@ -1293,6 +1315,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Garnet Blasting Operations", ar: "عمليات السفع بالجارنت" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Use of garnet blasting equipment.", ar: "استخدام معدات السفع بالجارنت (Garnet Blasting)." },
@@ -1375,6 +1398,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Hand Painting Pipework / Steel Structures & Equipment", ar: "الدهان اليدوي للمواسير والهياكل المعدنية والمعدات" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Painting operations.", ar: "أعمال الدهان." },
@@ -1429,6 +1453,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Leak-Testing Operations", ar: "عمليات اختبار التسريب" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Use of hand operated pneumatic pressure.", ar: "استخدام الضغط الهوائي المُشغَّل يدوياً." },
@@ -1483,6 +1508,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Loading and Unloading Operation", ar: "عمليات التحميل والتفريغ" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Move and direct trucks into position ready for unloading.\nObstructed vision of truck driver.\nPersonnel struck by moving vehicle.", ar: "تحريك وتوجيه الشاحنات إلى مكانها استعداداً للتفريغ.\nإعاقة رؤية سائق الشاحنة.\nاصطدام مركبة متحركة بالأفراد." },
@@ -1516,6 +1542,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Pre-heating, Welding & Grinding Operations", ar: "عمليات التسخين المسبق واللحام والتجليخ" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Use of flame torch for pre-heating pipe work.", ar: "استخدام شعلة اللهب للتسخين المسبق للمواسير." },
@@ -1570,6 +1597,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Pressure Safety Valve Removal & Reinstallation", ar: "فك وإعادة تركيب صمام الأمان (PSV)" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Isolate PSV for removal.", ar: "عزل الـ PSV تمهيداً لفكه." },
@@ -1631,6 +1659,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Radiography Operations", ar: "عمليات التصوير الإشعاعي" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Transporting radioactive materials.", ar: "نقل المواد المشعة." },
@@ -1713,6 +1742,7 @@ const GLOBAL_RA_LIBRARY = [
   },
   {
     category: { en: "Spray Painting Operations", ar: "عمليات الدهان بالرش" },
+    department: "Turbo",
     items: [
       {
         hazard: { en: "Spray painting equipment.", ar: "معدات الدهان بالرش." },

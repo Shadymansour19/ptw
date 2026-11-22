@@ -15,6 +15,7 @@ let selectedItemIds = new Set();
 const ICON_EDIT = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 2.5l4 4L7 17l-5 1 1-5L13.5 2.5z"/><path d="M12 4l4 4"/></svg>';
 const ICON_DELETE = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h12"/><path d="M8 6V4h4v2"/><path d="M5.5 6l1 10a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1l1-10"/><path d="M8.5 9v5"/><path d="M11.5 9v5"/></svg>';
 const ICON_DRAG = '<svg viewBox="0 0 20 20" fill="currentColor"><circle cx="7" cy="4" r="1.3"/><circle cx="13" cy="4" r="1.3"/><circle cx="7" cy="10" r="1.3"/><circle cx="13" cy="10" r="1.3"/><circle cx="7" cy="16" r="1.3"/><circle cx="13" cy="16" r="1.3"/></svg>';
+const ALL_DEPARTMENTS = '__all__';
 
 function $(sel) { return document.querySelector(sel); }
 function $all(sel) { return Array.from(document.querySelectorAll(sel)); }
@@ -448,6 +449,26 @@ function wireBulkSelection() {
 // unchecked checkboxes and silently drops the selection.
 let selectedLibraryCats = new Set();
 
+GLOBAL_RA_LIBRARY.forEach((cat) => {
+  cat.department ||= 'General';
+});
+
+function populateLibraryDepartments() {
+  const select = $('#library-department');
+  const departments = [...new Set(GLOBAL_RA_LIBRARY.map((cat) => cat.department || 'General'))]
+    .sort((a, b) => a.localeCompare(b));
+  select.innerHTML = [
+    `<option value="${ALL_DEPARTMENTS}">All departments</option>`,
+    ...departments.map((department) => `<option value="${escapeHtml(department)}">${escapeHtml(department)}</option>`),
+  ].join('');
+
+  const savedDepartment = Store.project.department || 'General';
+  select.value = savedDepartment === ALL_DEPARTMENTS || departments.includes(savedDepartment)
+    ? savedDepartment
+    : 'General';
+  if (select.value !== savedDepartment) Store.updateMeta({ department: select.value });
+}
+
 function renderLibraryList(filterText = '') {
   // A generic RA is a complete named assessment (e.g. "Use of Hand Tools"),
   // not a pick-list of individual hazards - so this only ever shows RA
@@ -457,8 +478,10 @@ function renderLibraryList(filterText = '') {
   const ft = filterText.trim().toLowerCase();
 
   const searchContentToo = $('#library-search-content').checked;
+  const selectedDepartment = $('#library-department').value;
 
   GLOBAL_RA_LIBRARY.forEach((cat, catIdx) => {
+    if (selectedDepartment !== ALL_DEPARTMENTS && (cat.department || 'General') !== selectedDepartment) return;
     if (ft) {
       const haystackParts = [cat.category.en, cat.category.ar];
       if (searchContentToo) {
@@ -475,6 +498,7 @@ function renderLibraryList(filterText = '') {
       <input type="checkbox" data-cat="${catIdx}" ${checked}>
       <span class="item-text">
         <span class="en"><strong>${escapeHtml(cat.category.en)}</strong> (${cat.items.length} item${cat.items.length === 1 ? '' : 's'})</span>
+        <span class="ar">${escapeHtml(cat.department || 'General')}</span>
       </span>`;
     host.appendChild(row);
   });
@@ -487,12 +511,17 @@ function renderLibraryList(filterText = '') {
 function wireLibraryDialog() {
   $('#btn-add-library').addEventListener('click', () => {
     selectedLibraryCats = new Set();
+    populateLibraryDepartments();
     renderLibraryList('');
     $('#library-search').value = '';
     $('#library-dialog').showModal();
   });
   $('#btn-library-close').addEventListener('click', () => $('#library-dialog').close());
   $('#library-search').addEventListener('input', (e) => renderLibraryList(e.target.value));
+  $('#library-department').addEventListener('change', (e) => {
+    Store.updateMeta({ department: e.target.value });
+    renderLibraryList($('#library-search').value);
+  });
   $('#library-search-content').addEventListener('change', () => renderLibraryList($('#library-search').value));
   $('#library-list').addEventListener('change', (e) => {
     const cb = e.target.closest('input[type="checkbox"][data-cat]');
@@ -672,6 +701,7 @@ const LIB_FILE_HEADER = `/*
  * Plain data - nothing else in the app needs to change when you edit it.
  *
  * Item shape (same as a manually-entered risk item):
+ *   department - owning department (defaults to General for older entries)
  *   hazard, effect, ctrl -> { en, ar }   (multiple lines separated by \\n)
  *   severityBefore (1-5), likelihoodBefore (A-E)  - Free Analysis
  *   severityAfter (1-5), likelihoodAfter (A-E)    - Controlled Analysis
@@ -733,6 +763,7 @@ function serializeLibrary(lib) {
   lib.forEach((cat) => {
     out.push('  {');
     out.push(`    category: ${bi(cat.category)},`);
+    out.push(`    department: ${q(cat.department || 'General')},`);
     out.push('    items: [');
     (cat.items || []).forEach((it) => {
       out.push('      {');
@@ -820,6 +851,7 @@ function wireLibraryExport() {
 
     const newCat = {
       category: { en: nameEn, ar: '' },
+      department: Store.project.department === ALL_DEPARTMENTS ? 'General' : Store.project.department || 'General',
       items: Store.project.items.map(libItemFromRiskItem),
     };
 

@@ -84,6 +84,11 @@ category. Add, remove or edit entries directly — copy an existing item object
 to add a new one, or copy a `{ category, items: [...] }` block to add a new
 category.
 
+Each category can include a `department` field (for example,
+`department: "General"`). Existing categories without the field are treated as
+General. The library picker filters by department, or can show **All departments**;
+the last picker selection is saved with the local project.
+
 Every library item ships with a static Arabic translation (no internet
 needed). Technical / HSE terms that read poorly in Arabic - PPE, PTW, Tool
 Box Talk, Performing / Issuing Authority, ATEX, SWL, ESD, etc. - are kept in
