@@ -193,7 +193,7 @@ i18n.apply_layout(app)
 # app.setPalette(load_palette('dark'))
 # app.setStyleSheet(load_stylesheet('dark'))
 app.setApplicationName("PTW")
-app.setDesktopFileName("ptw")
+app.setDesktopFileName("PTW")
 app.setWindowIcon(QIcon(resource_path('assets/ptw-logo-icon.png')))
 
 _pixmap = qta.icon('fa5s.check', color='white').pixmap(16, 16)
