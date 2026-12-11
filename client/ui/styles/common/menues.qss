@@ -20,6 +20,10 @@ QMenu::right-arrow {
 QMenu::indicator {
     width: 14px;
     height: 14px;
+    border: none;
+    border-radius: 7px;
+    margin-left 6px;
+    margin-right 6px;
 }
 
 QMenu::separator {
@@ -49,14 +53,17 @@ QMenu[class="top-bar"]::item {
 QMenu[class="settings"] {
     padding: 6px;
     min-width: 190px;
+    border-radius: 20px;
 }
 
 QMenu[class="settings"]::item {
-    padding: 10px 12px 10px 12px;
+    padding: 12px 12px 12px 12px;
     min-height: 22px;
-    icon-size: 32px;
+    border-radius: 12px;
 }
 
-
+QMenu[class="settings"]::icon {
+    padding-left: 12px;
+}
 
 

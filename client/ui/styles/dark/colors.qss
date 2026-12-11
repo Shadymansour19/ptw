@@ -627,7 +627,5 @@ QMenu::separator {
 }
 
 QMenu::indicator:checked {
-    background-color: '#89b4fa';
-    border: 1px solid '#89b4fa';
-    border-radius: 7px;
+    background-color: '#47ca42';
 }

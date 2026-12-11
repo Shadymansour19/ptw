@@ -36,6 +36,7 @@ from ui.dialogs.DialogEquipmentStatus import DialogEquipmentStatus
 from ui.dialogs.DialogTagConflictWarning import DialogTagConflictWarning
 from ui.dialogs.DialogCompleteIsolation import DialogCompleteIsolation
 from ui.dialogs.DialogDefinePsicTerms import DialogDefinePsicTerms
+from ui.widgets.SettingsMenu import SettingsMenu
 from models.Isolation import IC
 from ui.widgets.TabServerLogs import TabServerLogs
 from ui.tables.TableBackups import TableBackups
@@ -406,7 +407,12 @@ class MainWindow(QMainWindow):
                 btn.clicked.connect(partial(self.stack.setCurrentWidget, self._sideBarBtnMap[btn]))
         
         self.btnRefresh.clicked.connect(lambda: self.refreshGUI(refreshArchivedPTWs=True))
-        self.menuSettings = self.build_settings_menu(self.btnSettings)
+        self.menuSettings = SettingsMenu(self.btnSettings)
+
+        self.menuSettings.profileSettingsRequest.connect(self.dlgProfileSettings)
+        self.menuSettings.themeChangeRequest.connect(self.updateTheme)
+        self.menuSettings.languageChangeRequest.connect(self.updateLanguage)
+        self.menuSettings.logoutRequest.connect(self.logout)
 
         self.setCentralWidget(self.stack)
 
@@ -491,102 +497,6 @@ class MainWindow(QMainWindow):
         self._ptwAlarmTimer.timeout.connect(self._checkPtwAlarms)
         self._ptwAlarmTimer.start()
 
-
-
-    def build_settings_menu(self, btn: QPushButton):
-        # btn.setPopupMode(QToolButton.ToolButtonPopupMode.InstantPopup)
-        menu = QMenu(btn)
-        menu.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
-        menu.setProperty('class', 'settings')
-
-        profile = QAction(qta.icon('fa6s.user'), "My Profile", self)
-        profile.triggered.connect(self.dlgProfileSettings)
-        menu.addAction(profile)
-
-        menu.addSeparator()
-
-        appearance = menu.addMenu(qta.icon('fa6s.palette'), "Appearance")
-        appearance.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
-
-        dark = QAction(qta.icon('fa6s.moon'), "Dark Theme", self)
-        light = QAction(qta.icon('fa6s.sun'), "Light Theme", self)
-        system = QAction(qta.icon('fa6s.desktop'), "System Default", self)
-
-        dark.setCheckable(True)
-        light.setCheckable(True)
-        system.setCheckable(True)
-
-        if self.themeManager.current_theme  == ThemeManager.Types.DARK:
-            dark.setChecked(True)
-        elif self.themeManager.current_theme  == ThemeManager.Types.LIGHT:
-            light.setChecked(True)
-        else:
-            system.setChecked(True)
-
-        appearanceGroup = QActionGroup(self)
-        appearanceGroup.setExclusive(True)
-        appearanceGroup.addAction(dark)
-        appearanceGroup.addAction(light)
-        appearanceGroup.addAction(system)
-
-        def changeTheme(theme):
-            self.themeManager.load_theme(theme)
-            self.themeManager.save_as_default_theme()
-
-        dark.triggered.connect(lambda: changeTheme(ThemeManager.Types.DARK))
-        light.triggered.connect(lambda: changeTheme(ThemeManager.Types.LIGHT))
-        system.triggered.connect(lambda: changeTheme(ThemeManager.Types.SYSTEM))
-
-        appearance.addAction(dark)
-        appearance.addAction(light)
-        appearance.addAction(system)
-
-        language = menu.addMenu(qta.icon('fa5s.language'), "Language")
-        language.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
-
-        english = QAction("English", self)
-        arabic = QAction("العربية", self)
-
-        english.setCheckable(True)
-        arabic.setCheckable(True)
-        english.setChecked(True)
-
-        languageGroup = QActionGroup(self)
-        languageGroup.setExclusive(True)
-        languageGroup.addAction(english)
-        languageGroup.addAction(arabic)
-
-        english.triggered.connect(lambda: self.chgLanguage())
-        arabic.triggered.connect(lambda: self.chgLanguage())
-
-        language.addAction(english)
-        language.addAction(arabic)
-
-        menu.addSeparator()
-
-        logout = QAction(qta.icon('fa6s.arrow-right-from-bracket'), "Logout", self)
-        logout.triggered.connect(self.logout)
-
-        menu.addAction(logout)
-
-        def showMenu():
-            # Popup above the sidebar button
-            menu.ensurePolished()
-            menu.adjustSize()
-
-            pos = btn.mapToGlobal(
-                QPoint(
-                    0,
-                    -menu.sizeHint().height() - 8
-                )
-            )
-
-            menu.popup(pos)
-
-
-        btn.clicked.connect(showMenu)
-
-        return menu
 
 
     def _on_request_done_generic(self, err, _):
@@ -1466,14 +1376,13 @@ class MainWindow(QMainWindow):
     def viewIssuing(self, row: int, ptw: PTW):
         """View `ptw`'s current Issuing Authority via `viewUser`."""
         self.viewUser(ptw.getIssuing(), 'IA')
-    
-    def chgLanguage(self):
-        """Handle a click of the language button: flip between English and Arabic via
-        `_applyLanguageChange`."""
-        new_language = 'en' if self.language == 'ar' else 'ar'
-        self._applyLanguageChange(new_language)
 
-    def _applyLanguageChange(self, new_language: str | None):
+    def updateTheme(self, newTheme):
+        self.menuSettings.setTheme(newTheme)
+        self.themeManager.load_theme(newTheme)
+        self.themeManager.save_as_default_theme()
+    
+    def updateLanguage(self, new_language: str | None):
         """Apply a pending switch to `new_language` ('en'/'ar', or None for the OS-locale
         default): ask the user via a modal to restart now, defer, or cancel the change;
         save the new language preference to the server; and, if the user chose to restart
@@ -1481,6 +1390,8 @@ class MainWindow(QMainWindow):
         direction (translated strings are baked into widgets at construction time, so -
         exactly like a theme change - this can't be applied live to an already-built
         window)."""
+        self.menuSettings.setLanguage(new_language)
+        
         effective = new_language or i18n.current_lang()
         label = {"en": t("English"), "ar": t("Arabic"), None: t("Default (System)")}.get(new_language, new_language)
         msg = QMessageBox(self)
