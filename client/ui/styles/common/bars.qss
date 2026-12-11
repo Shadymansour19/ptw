@@ -1,0 +1,39 @@
+QToolBar[class='sidebar'] {
+    spacing: 2px;
+    padding: 4px 2px;
+}
+
+QToolBar[class='sidebar']::separator:vertical {
+    height: 2px;
+    margin: 2px 4px;
+}
+
+QToolBar[class='sidebar']::separator:horizontal {
+    width: 2px;
+    margin: 4px 2px;
+}
+
+QStatusBar { 
+    padding: 0 8px; 
+    font-size: 14px; 
+    border-top-width: 2px; 
+    border-top-style: solid; 
+}
+
+
+
+
+
+
+QToolBar[class='top-bar'] {
+    spacing: 4px;
+    padding: 2px 4px;
+}
+
+
+QMenu::separator { 
+    height: 2px; 
+    margin: 4px 4px; 
+}
+
+

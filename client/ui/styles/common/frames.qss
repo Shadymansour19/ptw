@@ -1,0 +1,95 @@
+QFrame[class='log-entry'] { 
+    border-width: 2px; 
+    border-style: solid;
+    border-radius: 6px; 
+}
+
+
+QFrame[class='timeline-header-dot'] {
+    min-width:     14px;
+    max-width:     14px;
+    min-height:    14px;
+    max-height:    14px;
+    border-radius: 7px;
+}
+
+QFrame[class='timeline-dot'] {
+    min-width:     14px;
+    max-width:     14px;
+    min-height:    14px;
+    max-height:    14px;
+    border-radius: 7px;
+}
+
+
+QFrame[class='timeline-line'] {
+    min-width: 3px;
+    max-width: 3px;
+}
+
+
+
+QWidget[class='timeline-card'] {
+    border-radius: 14px;
+    border: none;
+}
+
+
+QWidget[class='expandable-widget'] {
+    border-radius: 14px;
+    border: none;
+}
+
+
+QWidget[class='login-card'] {
+    border-radius: 14px;
+}
+
+QWidget[class='dialog-tab-container'] {
+    padding: 8px 8px 8px 8px;
+    border-bottom-right-radius: 20px;
+    border-bottom-width: 4px; 
+    border-bottom-style: solid;
+    border-right-width: 4px; 
+    border-right-style: solid;
+}
+
+
+*[class='icon-only'] {
+    background: transparent;
+    background-color: transparent; 
+    border: none;
+}
+
+
+*[textSize='extra-small'] {
+    font-size: 12px;
+    font-family: "Helvetica";
+}
+
+*[textSize='small'] {
+    font-size: 14px;
+    font-family: "Helvetica";
+}
+
+*[textSize='normal'] {
+    font-size: 16px;
+    font-family: "Helvetica";
+}
+
+*[textSize='large'] {
+    font-size: 20px;
+    font-family: "Helvetica";
+}
+
+*[textSize='extra-large'] {
+    font-size: 30px;
+    font-weight: bold; 
+    font-family: "Helvetica";
+}
+
+*[textSize='super-large'] {
+    font-size: 40px;
+    font-weight: bold; 
+    font-family: "Helvetica";
+}

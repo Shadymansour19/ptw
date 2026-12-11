@@ -1,0 +1,39 @@
+QLabel[class='timeline-title'] {
+    font-size: 18px;
+    font-family: Helvetica;
+    font-weight: bold; 
+    border: none;
+}
+
+QLabel[class='timeline-header'] {
+    font-size: 16px;
+    font-family: Helvetica;
+    font-weight: bold; 
+    border: none;
+}
+
+QLabel[class='timeline-entry'] {
+    font-size: 14px;
+    font-family: Helvetica;
+    border: none;
+}
+
+
+
+QLabel[class='caption'] {
+    font-size: 15px; 
+    font-weight: bold;
+    letter-spacing: 4px; 
+    text-align: center;
+}
+
+
+QLabel[class='logo'] {
+    text-align: center center;
+}
+
+
+/* QTableWidget { 
+    background-color: transparent; 
+    border: none; 
+} */

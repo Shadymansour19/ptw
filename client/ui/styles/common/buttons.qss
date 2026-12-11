@@ -1,0 +1,168 @@
+QComboBox {
+    background-color: '#181825';
+    color: '#cdd6f4';
+
+    border: 1px solid '#45475a';
+    border-radius: 7px;
+
+    padding: 8px 12px;
+    min-height: 22px;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 30px;
+}
+
+QComboBox QAbstractItemView::item {
+    padding: 8px;
+    min-height: 25px;
+}
+
+QComboBox QAbstractItemView {
+    border-width: 1px;
+    border-style: solid;
+    outline: 0px;
+    padding: 4px;
+}
+
+
+QPushButton, QTextEdit, QLineEdit {
+    padding: 6px 12px;
+    border-width: 1px; 
+    border-style: solid;
+    border-radius: 10px;
+}
+
+
+QRadioButton::indicator {
+    width: 20px; height: 20px; 
+    border-width: 2px; 
+    border-style: solid;
+    border-radius: 6px;
+}
+
+QCheckBox::indicator {
+    width: 20px; height: 20px; 
+    border-width: 2px; 
+    border-style: solid;
+    border-radius: 6px;
+}
+
+
+
+QPushButton[class="floating"] {
+    border-radius: 30px;
+    border: none;
+    icon-size: 32px 32px;
+}
+
+
+
+
+QPushButton[class='chart-legend'] { 
+    text-align: left; 
+    border: none; 
+    padding: 3px 6px; 
+    border-radius: 4px; 
+}
+
+
+
+
+
+
+QToolButton[class='password-show-hide'] {
+    border: none;
+    padding: 0;
+    border-radius: 4px; 
+}
+
+
+
+QPushButton[class='hyperlink'] { 
+    border: none; 
+    font-style: italic;
+}
+
+
+QPushButton[class='hyperlink']:hover { 
+    text-decoration: underline; 
+}
+
+
+
+
+
+QComboBox[window='login'] QAbstractItemView {
+    outline: 0;
+}
+
+QPushButton[window='login'] {
+    border-width: 1px; 
+    border-style: solid;
+    border-radius: 5px;
+}
+
+
+QPushButton[class='sidebar'] {
+    border: none;
+    padding: 6px;
+    border-radius: 6px;
+    icon-size: 32px 32px;
+    text-align: left; 
+    padding-left: 8px; 
+}
+
+
+
+QToolButton[class='top-bar'] {
+    border: none;
+    border-radius: 4px; 
+    /* border-radius: 6px; */
+    padding: 5px 14px;
+    /* padding: 4px 8px; */
+    font-size: 16px; 
+    font-weight: bold;
+}
+
+QToolButton[class='top-bar']::menu-indicator { 
+    image: none; 
+    width: 0px; 
+}
+
+
+
+
+
+QToolButton[class='dialog-tab-btn'] {
+    border: none;
+    border-radius: 12px;
+    padding: 10px 20px;
+    font-family: "Helvetica";
+    font-size: 12px;
+}
+
+QToolButton[class='dialog-tab-btn'][selected="true"] {
+    font-weight: bold;
+}
+
+
+QPushButton[class='table-filter'] { 
+    border: none; padding: 6px; border-radius: 6px; 
+}
+
+
+
+QToolButton[class='show-hide-section'] { 
+    border: none; 
+    font-family: "Helvetica"; 
+    font-size: 16;
+    font-weight: bold; 
+}
+
+
+
+
+
+

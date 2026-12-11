@@ -1637,22 +1637,22 @@ class PTW:
             color = _colors.get(self.action, '#333333')
 
             widget = QWidget()
-            widget.setStyleSheet(
-                f'QWidget {{ border-left: 4px solid {color}; padding-left: 6px; }}'
-            )
+            # widget.setStyleSheet(
+            #     f'QWidget {{ border-left: 4px solid {color}; padding-left: 6px; }}'
+            # )
             lyt = QVBoxLayout()
             lyt.setContentsMargins(4, 4, 4, 4)
             widget.setLayout(lyt)
 
             lbl = QLabel(str(self))
-            lbl.setFont(QFont("Helvetica", 14))
-            lbl.setStyleSheet(f'color: {color}; border: none;')
+            lbl.setProperty('class', 'history-entry')
+            lbl.setProperty('state', self.action.lower())
             lyt.addWidget(lbl)
 
             if self.comment:
                 comment_lbl = QLabel(f"Comment: {self.comment}")
-                comment_lbl.setFont(QFont("Helvetica", 14, QFont.Weight.Bold))
-                comment_lbl.setStyleSheet(f'color: {color}; border: none;')
+                comment_lbl.setProperty('class', 'history-entry')
+                comment_lbl.setProperty('state', 'late' if self.isLate() else 'on-time')
                 comment_lbl.setWordWrap(True)
                 lyt.addWidget(comment_lbl)
 
@@ -1822,23 +1822,23 @@ class PTW:
             color = QColor('orange').name() if self.isLate() else QColor('green').name()
 
             widget = QWidget()
-            widget.setStyleSheet(
-                f'QWidget {{ border-left: 4px solid {color}; padding-left: 6px; }}'
-            )
+            # widget.setStyleSheet(
+            #     f'QWidget {{ border-left: 4px solid {color}; padding-left: 6px; }}'
+            # )
             lyt = QVBoxLayout()
             lyt.setContentsMargins(4, 4, 4, 4)
             widget.setLayout(lyt)
 
             lbl = QLabel(str(self) + (' — Late' if self.isLate() else ''))
-            lbl.setFont(QFont("Helvetica", 14))
-            lbl.setStyleSheet(f'color: {color}; border: none;')
+            lbl.setProperty('class', 'history-entry')
+            lbl.setProperty('state', 'late' if self.isLate() else 'on-time')
             lbl.setWordWrap(True)
             lyt.addWidget(lbl)
 
             if self.comment:
                 comment_lbl = QLabel(f"Comment: {self.comment}")
-                comment_lbl.setFont(QFont("Helvetica", 14, QFont.Weight.Bold))
-                comment_lbl.setStyleSheet(f'color: {color}; border: none;')
+                comment_lbl.setProperty('class', 'history-entry')
+                comment_lbl.setProperty('state', 'late' if self.isLate() else 'on-time')
                 comment_lbl.setWordWrap(True)
                 lyt.addWidget(comment_lbl)
 
@@ -1846,21 +1846,21 @@ class PTW:
 
 
     __backgroundColors = {
-        Types.CW:   QColor( 30,  90, 160, 200),  # blue
-        Types.SP:   QColor(200, 165,   0, 200),  # near-yellow
-        Types.HT:   QColor(200,  30,  30, 200),  # red
-        Types.HC:   QColor( 20,  20,  20, 200),  # near-black (higher alpha for visibility)
-        Types.EX:   QColor(100, 100, 100, 200),  # gray
-        Types.CS:   QColor( 30, 160, 100, 200),  # green
+        Types.CW:   'blue', 
+        Types.SP:   'yellow', 
+        Types.HT:   'red', 
+        Types.HC:   'black', 
+        Types.EX:   'gray', 
+        Types.CS:   'green', 
     }
 
     __foregroundColors = {
-        Types.CW:   QColor('black'),
-        Types.SP:   QColor('black'),
-        Types.HT:   QColor('black'),
-        Types.HC:   QColor('white'),
-        Types.EX:   QColor('black'),
-        Types.CS:   QColor('black'),
+        Types.CW:   'black',
+        Types.SP:   'black',
+        Types.HT:   'black',
+        Types.HC:   'white',
+        Types.EX:   'black',
+        Types.CS:   'black',
     }
 
     def __init__(self, data: dict = {}):

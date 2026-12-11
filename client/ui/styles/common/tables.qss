@@ -1,0 +1,32 @@
+QTableWidget {
+    gridline-color: transparent;
+    font-size: 16px;
+}
+
+/* Individual Cells */
+QTableWidget::item {
+    border: none;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+}
+
+QTableWidget::item:focus {
+    outline: none;
+}
+
+QHeaderView::section {
+    padding: 6px 2px;
+    border: none;
+    font-weight: bold;
+}
+
+
+QHeaderView::section {
+    font-weight: bold;
+}
+
+
+
+
+
+

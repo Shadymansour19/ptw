@@ -1,0 +1,61 @@
+QMenu {
+    border: 1px solid;
+    padding: 4px;
+    border-radius: 12px;
+    background-clip: border;
+}
+
+QMenu::item {
+    padding: 8px 8px 8px 8px;
+    border-radius: 8px;
+    min-height: 20px;
+}
+
+QMenu::right-arrow {
+    width: 12px;
+    height: 12px;
+    /* image: url(resources/icons/chevron-right.svg); */
+}
+
+QMenu::indicator {
+    width: 14px;
+    height: 14px;
+}
+
+QMenu::separator {
+    height: 1px;
+    margin: 2px 2px;
+    border: none;
+}
+
+QMenu::item:disabled {
+    background: transparent;
+}
+
+QMenu::icon {
+    padding-left: 8px;
+}
+
+QMenu[class="top-bar"] {
+    padding: 5px;
+    min-width: 150px;
+}
+
+QMenu[class="top-bar"]::item {
+    padding: 7px 30px 7px 12px;
+    min-height: 19px;
+}
+
+QMenu[class="settings"] {
+    padding: 6px;
+    min-width: 190px;
+}
+
+QMenu[class="settings"]::item {
+    padding: 9px 30px 9px 12px;
+    min-height: 22px;
+}
+
+
+
+

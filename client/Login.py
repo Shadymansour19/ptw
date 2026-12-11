@@ -15,9 +15,9 @@ import keyring
 from keyring.errors import KeyringError
 import qtawesome as qta
 
-from widgets.SearchableComboBox import SearchableComboBox
-from widgets.RefreshOverlay import RefreshOverlay
-from widgets.LoginBackground import LoginBackground
+from ui.widgets.SearchableComboBox import SearchableComboBox
+from ui.widgets.RefreshOverlay import RefreshOverlay
+from ui.widgets.LoginBackground import LoginBackground
 from helper.utils import resource_path
 import helper.i18n as i18n
 from helper.i18n import t
@@ -76,15 +76,7 @@ class PasswordLineEdit(QLineEdit):
 
         btn_size = 28
         self._btn.setFixedSize(btn_size, btn_size)
-        self._btn.setStyleSheet(
-            "QToolButton {"
-            "  border: none;"
-            "  background: transparent;"
-            "  padding: 0;"
-            "}"
-            "QToolButton:hover { background: rgba(0,0,0,0.06); border-radius: 4px; }"
-            "QToolButton:pressed { background: rgba(0,0,0,0.12); border-radius: 4px; }"
-        )
+        self._btn.setProperty('class', 'password-show-hide')
 
         self.setEchoMode(QLineEdit.EchoMode.Password)
         self._update_icon()
@@ -328,45 +320,10 @@ class LoginWindow(QMainWindow):
         # light is what produced unreadable white-on-white text.
         card = QWidget()
         card.setObjectName("loginCard")
-        card.setStyleSheet('''
-            QWidget#loginCard {
-                background-color: rgba(255, 255, 255, 150);
-                border-radius: 14px;
-            }
-            QWidget#loginCard QLabel,
-            QWidget#loginCard QCheckBox {
-                color: #202124;
-                background: transparent;
-            }
-            QWidget#loginCard QLineEdit,
-            QWidget#loginCard QComboBox {
-                background-color: rgba(255, 255, 255, 210);
-                color: #202124;
-                border: 1px solid rgba(0, 0, 0, 60);
-                border-radius: 5px;
-                padding: 3px 4px;
-            }
-            QWidget#loginCard QComboBox QAbstractItemView {
-                background-color: #ffffff;
-                color: #202124;
-                selection-background-color: #2f7d52;
-                selection-color: #ffffff;
-                outline: 0;
-            }
-            QWidget#loginCard QPushButton#loginActionButton {
-                background-color: rgba(255, 255, 255, 210);
-                color: #202124;
-                border: 1px solid rgba(0, 0, 0, 60);
-                border-radius: 5px;
-                padding: 5px 10px;
-            }
-            QWidget#loginCard QPushButton#loginActionButton:hover {
-                background-color: rgba(255, 255, 255, 245);
-            }
-        ''')
+        card.setProperty('class', 'login-card')
         card.setMinimumWidth(380)
 
-        # Bespoke ambigram logo (assets/ptw-logo.png, regenerable via
+        # Bespoke ambigram logo (ui/assets/logos/ptw-logo.png, regenerable via
         # dev-scripts/generate_ptw_logo_assets.py), designed from Shady's sketch:
         # left-to-right it reads "ptw"; right-to-left the same strokes read "شادي" -
         # the W's teeth+cups are س with the green dashes above as ش's dots, the t's
@@ -376,19 +333,16 @@ class LoginWindow(QMainWindow):
         # here rather than part of the image, so it stays crisp and translatable.
         brand = QWidget()
         brandLayout = QVBoxLayout(brand)
-        brandLayout.setSpacing(16)
+        brandLayout.setSpacing(10)
 
         logoLabel = QLabel()
-        logoLabel.setPixmap(QPixmap(resource_path('assets/ptw-logo.png')).scaled(
+        logoLabel.setPixmap(QPixmap(resource_path('ui/assets/logos/ptw-logo.png')).scaled(
             360, 250, Qt.AspectRatioMode.KeepAspectRatio, Qt.TransformationMode.SmoothTransformation))
-        logoLabel.setAlignment(Qt.AlignmentFlag.AlignCenter)
-        logoLabel.setStyleSheet("background: transparent;")
+        logoLabel.setProperty('class', 'logo')
+        logoLabel.setProperty('transparent', True)
 
         captionLabel = QLabel("RASHPETCO  ·  PERMIT TO WORK")
-        captionLabel.setAlignment(Qt.AlignmentFlag.AlignCenter)
-        captionLabel.setStyleSheet(
-            "color: rgba(255, 255, 255, 215); font-size: 13px; font-weight: bold;"
-            "letter-spacing: 4px; background: transparent;")
+        captionLabel.setProperty('class', 'caption')
 
         brandLayout.addWidget(logoLabel)
         brandLayout.addWidget(captionLabel)
@@ -404,15 +358,13 @@ class LoginWindow(QMainWindow):
         self.boxPassword = PasswordLineEdit()
         self.btnRememberMe = QCheckBox(t('Remember me'))
         self.btnForgotPassword = QPushButton(t('Forgot Password?'))
+        lblUsername = QLabel(t("Username"))
+        lblPassword = QLabel(t("Password"))
 
         self.btnRememberMe.setChecked(True)
         self.boxUsername.setPlaceholderText(t("Enter username"))
         self.boxPassword.setPlaceholderText(t("Enter password"))
-        self.btnForgotPassword.setStyleSheet('''
-            QPushButton { border: none; background: transparent; color: #0b5fae; }
-            QPushButton:hover { text-decoration: underline; }
-            QPushButton:pressed { color: #08417a; }
-        ''')
+        self.btnForgotPassword.setProperty('class', 'hyperlink')
         self.btnForgotPassword.setCursor(Qt.CursorShape.PointingHandCursor)
         self.btnForgotPassword.setSizePolicy(QSizePolicy.Policy.Maximum, QSizePolicy.Policy.Fixed)
 
@@ -424,8 +376,9 @@ class LoginWindow(QMainWindow):
         self.btnCancel = QPushButton(qta.icon('fa5s.times', color=_ICON_COLOR), t("&Cancel"))
         self.btnLogin = QPushButton(qta.icon('fa6s.arrow-right-to-bracket', color=_ICON_COLOR), t("&Login"))
         self.btnGuest = QPushButton(qta.icon('fa5s.user', color=_ICON_COLOR), t("Login as a &Guest"))
-        for btn in (self.btnCancel, self.btnLogin, self.btnGuest):
-            btn.setObjectName("loginActionButton")
+        
+        for btn in (lblUsername, lblPassword, self.boxUsername, self.btnRememberMe, self.boxPassword, self.btnCancel, self.btnLogin, self.btnGuest):
+            btn.setProperty('window', 'login')
 
         self.btnCancel.clicked.connect(self.close)
         self.btnLogin.clicked.connect(self.login)
@@ -435,6 +388,7 @@ class LoginWindow(QMainWindow):
         btnLayout.addWidget(self.btnCancel)
         btnLayout.addWidget(self.btnLogin)
         btnLayout.addWidget(self.btnGuest)
+        btnLayout.setSpacing(6)
 
         mainLayout = QFormLayout()
         mainLayout.setLabelAlignment(Qt.AlignmentFlag.AlignRight)
@@ -442,8 +396,8 @@ class LoginWindow(QMainWindow):
         mainLayout.setVerticalSpacing(14)
         card.setLayout(mainLayout)
 
-        mainLayout.addRow(t("Username"), self.boxUsername)
-        mainLayout.addRow(t("Password"), self.boxPassword)
+        mainLayout.addRow(lblUsername, self.boxUsername)
+        mainLayout.addRow(lblPassword, self.boxPassword)
         mainLayout.addRow(self.btnForgotPassword)
         mainLayout.addRow(self.btnRememberMe)
 
@@ -461,6 +415,13 @@ class LoginWindow(QMainWindow):
 
         self._refreshOverlay = RefreshOverlay(self)
 
+    def refresh_all_styles(self):
+        for widget in self.findChildren(QWidget):
+            widget.style().unpolish(widget)
+            widget.style().polish(widget)
+            widget.update()
+    
+    
     def _rememberedUsernames(self) -> list[str]:
         """Return the list of previously remembered usernames stored in QSettings."""
         value = QSettings("PTW", "PTW").value(SETTINGS_REMEMBERED_USERS_KEY, [], type=list)
@@ -583,11 +544,11 @@ class LoginWindow(QMainWindow):
                 except KeyringError as e:
                     QMessageBox.warning(self, t("Error"), str(e))
 
-            theme = user.getTheme()
-            if theme == 'dark':
-                QApplication.styleHints().setColorScheme(Qt.ColorScheme.Dark)
-            elif theme == 'light':
-                QApplication.styleHints().setColorScheme(Qt.ColorScheme.Light)
+            # theme = user.getTheme()
+            # if theme == 'dark':
+            #     QApplication.styleHints().setColorScheme(Qt.ColorScheme.Dark)
+            # elif theme == 'light':
+            #     QApplication.styleHints().setColorScheme(Qt.ColorScheme.Light)
 
             # Always resolve and re-apply *some* language, even with no saved preference
             # (falls back to the OS locale, same default main.py starts with) - the

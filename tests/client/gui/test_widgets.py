@@ -8,7 +8,7 @@ import os
 
 import pytest
 from PyQt6.QtCore import Qt, QPoint, QPointF, QEvent, QSizeF
-from PyQt6.QtGui import QColor, QKeyEvent, QImage
+from PyQt6.QtGui import QColor, QKeyEvent, QImage, QPalette
 from PyQt6.QtWidgets import QWidget, QLabel, QLineEdit, QFrame, QToolButton
 
 from models.PTW import RiskItem, RiskAssessment
@@ -67,6 +67,12 @@ class TestDonutChart:
         assert ring._cumulativeAngles() == ([], 0)
         assert ring._segmentAt(QPointF(150, 35)) is None
         assert not ring.grab().isNull()                              # paintEvent's "No Data" path runs
+
+    def test_center_text_color_comes_from_stylesheet(self, qtbot):
+        ring = _Ring()
+        qtbot.addWidget(ring)
+        ring.setStyleSheet("QWidget[class='donut-chart-ring'] { color: #123456; }")
+        assert ring.palette().color(QPalette.ColorRole.WindowText).name() == '#123456'
 
     def test_hit_testing_only_inside_the_ring_band(self, qtbot):
         ring = _Ring()

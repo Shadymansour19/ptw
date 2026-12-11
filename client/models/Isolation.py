@@ -521,23 +521,23 @@ class IC:
         return self.getApprovalStatus()
 
     __backgroundColors = {
-        Types.MECHANICAL: QColor( 20,  20,  20, 200),  # near-black
-        Types.ELECTRICAL: QColor(200, 165,   0, 200),  # yellow
-        Types.SELF:       QColor( 30, 160, 100, 200),  # green
-        Types.OTHER:      QColor(150, 150, 150, 150),  # neutral gray
+        Types.MECHANICAL: 'black', 
+        Types.ELECTRICAL: 'yellow', 
+        Types.SELF:       'green', 
+        Types.OTHER:      'gray', 
     }
 
     __foregroundColors = {
-        Types.MECHANICAL: QColor('white'),
-        Types.ELECTRICAL: QColor('black'),
-        Types.SELF:       QColor('black'),
-        Types.OTHER:      QColor('black'),
+        Types.MECHANICAL: 'white',
+        Types.ELECTRICAL: 'black',
+        Types.SELF:       'black',
+        Types.OTHER:      'black',
     }
 
     # PSIC overrides the type-based color while checked - same red the old
     # `Protective System` type used before it was replaced by is_psic.
-    __PSIC_BACKGROUND_COLOR = QColor(200, 30, 30, 200)
-    __PSIC_FOREGROUND_COLOR = QColor('black')
+    __PSIC_BACKGROUND_COLOR = 'red'
+    __PSIC_FOREGROUND_COLOR = 'black'
 
     @staticmethod
     def backgroundColorForType(certType: Types, isPsic: bool = False):

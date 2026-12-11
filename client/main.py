@@ -15,22 +15,25 @@ from PyQt6.QtWidgets import QApplication, QDialog, QMessageBox
 from PyQt6.QtCore import QLocale
 from PyQt6.QtGui import QIcon
 from Login import LoginWindow
-from windows.MainWindow import MainWindow
-from windows.GuestMainWindow import GuestMainWindow
-from windows.UserMainWindow import UserMainWindow
-from windows.CoordinatorMainWindow import CoordinatorMainWindow
-from windows.IssuingMainWindow import IssuingMainWindow
-from windows.HSEMainWindow import HSEMainWindow
-from windows.GasTesterMainWindow import GasTesterMainWindow
-from windows.ManagerMainWindow import ManagerMainWindow
-from windows.AdminMainWindow import AdminMainWindow
-from windows.IsolatorMainWindow import IsolatorMainWindow
+from ui.windows.MainWindow import MainWindow
+from ui.windows.GuestMainWindow import GuestMainWindow
+from ui.windows.UserMainWindow import UserMainWindow
+from ui.windows.CoordinatorMainWindow import CoordinatorMainWindow
+from ui.windows.IssuingMainWindow import IssuingMainWindow
+from ui.windows.HSEMainWindow import HSEMainWindow
+from ui.windows.GasTesterMainWindow import GasTesterMainWindow
+from ui.windows.ManagerMainWindow import ManagerMainWindow
+from ui.windows.AdminMainWindow import AdminMainWindow
+from ui.windows.IsolatorMainWindow import IsolatorMainWindow
 from models.User import UserRoles
 from helper.utils import resource_path
 from qdarktheme import load_palette, load_stylesheet
 from helper.OcrConfig import configureTesseract
 import helper.i18n as i18n
 from helper.i18n import t
+from pathlib import Path
+from ui.ThemeManager import ThemeManager
+
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("client")
@@ -58,6 +61,7 @@ def on_login_success(user):
     the role-appropriate main window is only opened once that's resolved
     (or immediately, if the flag isn't set).
     """
+    themeManager.setUsername(user.getUsername())
     if user.getMustChangePassword():
         _forcePasswordChange(user)
     else:
@@ -74,7 +78,7 @@ def _forcePasswordChange(user):
     same loggedUser-for-auth/deep-copy-for-payload pattern as
     MainWindow.dlgSettings), and only opens the main window on success.
     """
-    from dialogs.DialogChangePassword import DialogChangePassword
+    from ui.dialogs.DialogChangePassword import DialogChangePassword
     from network.clientRequests import ClientRequests
 
     dlg = DialogChangePassword(None, user.getUsername())
@@ -121,31 +125,31 @@ def _showMainWindow(user):
         # hidden itself, so there's nothing left running to visibly desync.
         mainWindow = None
         if user.getRole() == UserRoles.GUEST:
-            mainWindow = GuestMainWindow(user)
+            mainWindow = GuestMainWindow(user, themeManager)
         elif user.getRole() == UserRoles.USER:
-            mainWindow = UserMainWindow(user)
+            mainWindow = UserMainWindow(user, themeManager)
         elif user.getRole() == UserRoles.COORDINATOR:
-            mainWindow = CoordinatorMainWindow(user)
+            mainWindow = CoordinatorMainWindow(user, themeManager)
         elif user.getRole() == UserRoles.ISSUING:
-            mainWindow = IssuingMainWindow(user)
+            mainWindow = IssuingMainWindow(user, themeManager)
         elif user.getRole() == UserRoles.HSE_ENGINEER:
-            mainWindow = HSEMainWindow(user)
+            mainWindow = HSEMainWindow(user, themeManager)
         elif user.getRole() == UserRoles.GAS_TESTER:
-            mainWindow = GasTesterMainWindow(user)
+            mainWindow = GasTesterMainWindow(user, themeManager)
         elif user.getRole() == UserRoles.PGM:
-            mainWindow = ManagerMainWindow(user, "PGM")
+            mainWindow = ManagerMainWindow(user, themeManager, "PGM")
         elif user.getRole() == UserRoles.PDH:
-            mainWindow = ManagerMainWindow(user, "PDH")
+            mainWindow = ManagerMainWindow(user, themeManager, "PDH")
         elif user.getRole() == UserRoles.SOD:
-            mainWindow = ManagerMainWindow(user, "SOD")
+            mainWindow = ManagerMainWindow(user, themeManager, "SOD")
         elif user.getRole() == UserRoles.DFGM:
-            mainWindow = ManagerMainWindow(user, "DFGM")
+            mainWindow = ManagerMainWindow(user, themeManager, "DFGM")
         elif user.getRole() == UserRoles.ADMIN:
-            mainWindow = AdminMainWindow(user)
+            mainWindow = AdminMainWindow(user, themeManager)
         elif user.getRole() == UserRoles.ISOLATOR:
-            mainWindow = IsolatorMainWindow(user)
+            mainWindow = IsolatorMainWindow(user, themeManager)
         else:
-            mainWindow = MainWindow(user)
+            mainWindow = MainWindow(user, themeManager)
 
         if not mainWindow:
             QMessageBox.warning("Error", "Your user role is not recognized. Please contact the administrator.")
@@ -184,6 +188,8 @@ def on_logout():
 app = QApplication([])
 app.setQuitOnLastWindowClosed(False)
 
+themeManager = ThemeManager(app)
+themeManager.load_saved_theme()
 configureTesseract()
 
 _lang = QLocale.system().name()[:2]   # e.g. 'ar', 'en', 'fr'
@@ -202,14 +208,6 @@ _tmp.close()
 _pixmap.save(_tmp.name, 'PNG')
 _checkmark_path = _tmp.name.replace('\\', '/')
 
-app.setStyleSheet(f"""
-    QRadioButton::indicator {{width: 20px; height: 20px; border: 2px solid gray; border-radius: 6px;}}
-    QRadioButton::indicator:disabled  {{background-color: palette(mid);}}
-    QRadioButton::indicator:checked {{background-color: palette(highlight); border-color: palette(highlight); image: url({_checkmark_path});}}
-    QCheckBox::indicator {{width: 20px; height: 20px; border: 2px solid gray; border-radius: 6px;}}
-    QCheckBox::indicator:disabled  {{background-color: palette(mid);}}
-    QCheckBox::indicator:checked {{background-color: palette(highlight); border-color: palette(highlight); image: url({_checkmark_path});}}
-""")
 loginWindow = LoginWindow()
 loginWindow.on_login_success.connect(on_login_success)
 loginWindow.show()

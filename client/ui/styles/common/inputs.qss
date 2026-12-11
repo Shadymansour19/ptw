@@ -1,0 +1,22 @@
+QLineEdit[error='true'] { 
+    border-width: 1px; 
+    border-style: solid;
+    border-radius: 2px; 
+}
+
+
+QLineEdit[window='login'], QComboBox[window='login'] {
+    border-width: 1px; 
+    border-style: solid;
+    border-radius: 5px;
+    padding: 3px 4px;
+}
+
+QTextEdit[class='logsEditor'] { 
+    font-size: 12px;
+    font-family: "Courier New";
+    border: none; 
+    border-top-width: 2px;
+    border-top-style: solid;
+    border-radius: 0px; 
+}
