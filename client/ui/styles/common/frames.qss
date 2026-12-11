@@ -41,6 +41,12 @@ QWidget[class='expandable-widget'] {
 }
 
 
+QWidget[class='chart-card'] {
+    border-radius: 20px;
+    border: none;
+}
+
+
 QWidget[class='login-card'] {
     border-radius: 14px;
 }

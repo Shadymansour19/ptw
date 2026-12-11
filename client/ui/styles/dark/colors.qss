@@ -151,7 +151,7 @@ background: transparent;
 color: '#cdd6f4';
 }
 
-QPushButton[class='chart-legend']:hover {
+QPushButton[class='chart-legend']:hover, QPushButton[class='chart-legend'][hovered='true'] {
 background: '#26808080';
 }
 
@@ -198,6 +198,10 @@ background-color: '#96181825';
 
 QWidget[class='expandable-widget'] {
 background-color: '#96181825';
+}
+
+QWidget[class='chart-card'] {
+background-color: '#7d2a2a33';
 }
 
 QLabel[class='timeline-title'] {

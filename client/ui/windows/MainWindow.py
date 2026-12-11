@@ -17,7 +17,7 @@ from PyQt6.QtWidgets import (QMainWindow, QWidget, QStackedWidget, QVBoxLayout, 
                               QLabel, QPushButton, QToolButton,
                               QToolBar, QDialog, QMenu, QSizePolicy, QSystemTrayIcon, QCheckBox,
                               QMessageBox, QApplication, QGraphicsOpacityEffect, QInputDialog)
-from PyQt6.QtGui import QFont, QIcon, QKeySequence, QAction, QActionGroup, QShortcut, QCursor
+from PyQt6.QtGui import QFont, QIcon, QKeySequence, QAction, QActionGroup, QShortcut, QCursor, QColor
 
 from models.PTW import PTW, RiskAssessment
 from ui.tables.TablePTWs import TablePTWs
@@ -37,7 +37,9 @@ from ui.dialogs.DialogTagConflictWarning import DialogTagConflictWarning
 from ui.dialogs.DialogCompleteIsolation import DialogCompleteIsolation
 from ui.dialogs.DialogDefinePsicTerms import DialogDefinePsicTerms
 from ui.widgets.SettingsMenu import SettingsMenu
+from ui.widgets.HomePageWidget import HomePageWidget
 from models.Isolation import IC
+from models.Statistics import Statistics
 from ui.widgets.TabServerLogs import TabServerLogs
 from ui.tables.TableBackups import TableBackups
 from ui.dialogs.DialogSettings import DialogSettings
@@ -49,7 +51,7 @@ from reports.ReportGenerator import ReportGenerator
 from network.SSEListener import SSEListener
 from models.SSE import SSEObject, SSEAction
 from models.User import User, UserRoles
-from ui.widgets.DonutChart import DonutChart, DonutSegment, APPROVAL_CYCLE_COLORS, LOCATION_COLORS
+from ui.widgets.DonutChart import DonutChart
 from functools import partial
 import qtawesome as qta
 from helper.utils import resource_path
@@ -70,6 +72,13 @@ _TAG_CONFLICT_STATUSES = {
     IC.Status.DEISOLATE_CONFIRMING, IC.Status.CLOSING, IC.Status.SANCTIONED,
 }
 
+APPROVAL_CYCLE_COLORS = {
+    'Requested':    QColor('#2a78d6'),
+    'Under Review': QColor('#eda100'),
+    'Returned':     QColor('#e34948'),
+    'Approved':     QColor('#008300'),
+}
+LOCATION_COLORS = [QColor('#2a78d6'), QColor('#1baf7a'), QColor('#eda100'), QColor('#008300')]
 
 class MainWindow(QMainWindow):
     """Base main-window class that every role-specific window subclasses.
@@ -111,7 +120,7 @@ class MainWindow(QMainWindow):
         self.loggedUser = loggedUser
         self.themeManager = themeManager
         self.setWindowTitle(t("PTW (Permit To Work)"))
-        self.setWindowIcon(QIcon(resource_path('assets/ptw-logo-icon.png')))
+        self.setWindowIcon(QIcon(resource_path('ui/assets/logos/ptw-logo-icon.png')))
         self.setMinimumSize(1200, 900)
 
         frame = self.frameGeometry()
@@ -190,7 +199,7 @@ class MainWindow(QMainWindow):
 
         self.stack = QStackedWidget()
         self.stack.setAutoFillBackground(False)
-        self.tabWelcome = QWidget()
+        self.tabWelcome = HomePageWidget(self.loggedUser.getName(), self.loggedUser.getRole())
         self.tabRegisteredPTWs = TablePTWs(self.stack, self.loggedUser, t("Template PTWs"))
         self.tabRequestedPTWs = TablePTWs(self.stack, self.loggedUser, t("Requested PTWs"))
         self.tabUnderReviewPTWs = TablePTWs(self.stack, self.loggedUser, t("Under Review PTWs"))
@@ -221,33 +230,17 @@ class MainWindow(QMainWindow):
         self.tabServerLogs = TabServerLogs(self.stack, self.loggedUser, t("Server Logs"))
         self.tabBackups = TableBackups(self.stack, self.loggedUser, t("Backups"))
 
-        self._homeApprovalChart: DonutChart | None = None
-        self._homeRunningChart: DonutChart | None = None
+        self._homeApprovalIdx: int | None = None
+        self._homeRunningIdx: int | None = None
+        self._homeApprovalBtns: list[QPushButton] = []
+        self._homeClickHandlers: dict = {}   # chartIdx -> fn(segmentIdx)
+
         self._availableNavButtons: set = set()
         self._availableTabs: set = set()
 
-        lytWelcome = QVBoxLayout()
-        self._homeContentLayout = QVBoxLayout()
-        self.tabWelcome.setLayout(lytWelcome)
+        self.tabWelcome.profileSettingsRequest.connect(self.dlgProfileSettings)
+        self.tabWelcome.chartSegmentClicked.connect(self._onHomeChartSegmentClicked)
 
-        welcomeHeaderLyt = QHBoxLayout()
-        welcomeHeaderLyt.addStretch()
-        lblWelcome = QLabel(t("Welcome back,"))
-        lblWelcome.setProperty('textSize', 'super-large')
-        welcomeHeaderLyt.addWidget(lblWelcome)
-        self.btnWelcomeName = QPushButton(t(self.loggedUser.getRole()) + ' ' + self.loggedUser.getName().upper() + '!')
-        self.btnWelcomeName.setProperty('class', 'hyperlink')
-        self.btnWelcomeName.setProperty('textSize', 'super-large')
-        self.btnWelcomeName.setCursor(Qt.CursorShape.PointingHandCursor)
-        self.btnWelcomeName.setSizePolicy(QSizePolicy.Policy.Maximum, QSizePolicy.Policy.Fixed)
-        welcomeHeaderLyt.addWidget(self.btnWelcomeName)
-        welcomeHeaderLyt.addStretch()
-
-        lytWelcome.addSpacing(10)
-        lytWelcome.addLayout(welcomeHeaderLyt)
-        lytWelcome.addLayout(self._homeContentLayout, 1)
-        self.btnWelcomeName.clicked.connect(self.dlgProfileSettings)
-        
         self.stack.addWidget(self.tabWelcome)
         self.stack.addWidget(self.tabRegisteredPTWs)
         self.stack.addWidget(self.tabRequestedPTWs)
@@ -1688,43 +1681,48 @@ class MainWindow(QMainWindow):
         ]
 
     def buildHomePage(self):
-        """Default home page: the shared PTW approval-cycle / running-by-location dashboard.
-        Subclasses without PTW tabs (e.g. AdminMainWindow) override this instead."""
-        charts = []
-        if any(btn in self._availableNavButtons for _, btn, _, _ in self._approvalCycleTabs()):
-            self._homeApprovalChart = DonutChart(t("PTWs in Approval Cycle"))
-            charts.append(self._homeApprovalChart)
-        if self.btnRunningPTWs in self._availableNavButtons:
-            self._homeRunningChart = DonutChart(t("Running PTWs"))
-            charts.append(self._homeRunningChart)
+        """Default home page: PTW approval-cycle / running-by-location charts."""
+        self.tabWelcome.clear()
+        self._homeApprovalIdx = self._homeRunningIdx = None
+        self._homeApprovalBtns = []
+        self._homeClickHandlers = {}
 
-        if charts:
-            row = QHBoxLayout()
-            for i, chart in enumerate(charts):
-                if i > 0:
-                    row.addSpacing(40)
-                row.addWidget(chart, 1)
-            self._homeContentLayout.addLayout(row, 1)
+        approval = [(lbl, btn, tab, color) for lbl, btn, tab, color in self._approvalCycleTabs()
+                    if btn in self._availableNavButtons]
+        if approval:
+            self._homeApprovalBtns = [btn for _, btn, _, _ in approval]
+            idx = self.tabWelcome.addChart(Statistics(t("PTWs in Approval Cycle")),
+                                        colors=[color for *_, color in approval])
+            self._homeApprovalIdx = idx
+            self._homeClickHandlers[idx] = lambda seg: self._homeApprovalBtns[seg].click()
+
+        if self.btnRunningPTWs in self._availableNavButtons:
+            idx = self.tabWelcome.addChart(Statistics(t("Running PTWs")), colors=LOCATION_COLORS)
+            self._homeRunningIdx = idx
+            self._homeClickHandlers[idx] = lambda seg: self._openRunningFilteredByLocation(list(PTW.Locations)[seg].value)
 
         self.updateHomeDashboard()
 
     def updateHomeDashboard(self):
         """Refresh the chart(s) built by buildHomePage() with current data."""
-        if self._homeApprovalChart:
-            self._homeApprovalChart.setSegments([
-                DonutSegment(label, len(tab.ptwsData), color, partial(btn.click))
-                for label, btn, tab, color in self._approvalCycleTabs()
-                if btn in self._availableNavButtons
-            ])
-        if self._homeRunningChart:
+        if self._homeApprovalIdx is not None:
+            stats = Statistics(t("PTWs in Approval Cycle"))
+            for label, btn, tab, _ in self._approvalCycleTabs():
+                if btn in self._availableNavButtons:
+                    stats.setItemCount(label, len(tab.ptwsData))
+            self.tabWelcome.setChartStatistics(self._homeApprovalIdx, stats)
+        if self._homeRunningIdx is not None:
             counts = Counter(ptw.location for ptw in self.tabRunningPTWs.ptwsData)
-            self._homeRunningChart.setSegments([
-                DonutSegment(
-                    t(loc.value), counts.get(loc.value, 0), LOCATION_COLORS[i % len(LOCATION_COLORS)],
-                    partial(self._openRunningFilteredByLocation, loc.value)
-                )
-                for i, loc in enumerate(PTW.Locations)
-            ])
+            stats = Statistics(t("Running PTWs"))
+            for loc in PTW.Locations:
+                stats.setItemCount(t(loc.value), counts.get(loc.value, 0))
+            self.tabWelcome.setChartStatistics(self._homeRunningIdx, stats)
+
+    def _onHomeChartSegmentClicked(self, chartIdx: int, segmentIdx: int):
+        handler = self._homeClickHandlers.get(chartIdx)
+        if handler:
+            handler(segmentIdx)
+
 
     def _openRunningFilteredByLocation(self, location: str):
         """Navigate to the Running PTWs tab and filter it down to `location`,
@@ -2025,7 +2023,8 @@ class MainWindow(QMainWindow):
             if err:
                 QMessageBox.warning(self, t("Error"), t("Failed to refresh data:") + f" {err}")
                 return
-            self.btnWelcomeName.setText(t(self.loggedUser.getRole()) + ' ' + self.loggedUser.getName().upper() + '!')
+            self.tabWelcome.setUserFullname(self.loggedUser.getName())
+            self.tabWelcome.setUserRole(self.loggedUser.getRole())
         self._refreshOverlay.showBusy()
         globalData.refresh(self.loggedUser, self.loggedUser.getDepartment() if self.loggedUser.getRole() in (UserRoles.USER, UserRoles.GUEST, UserRoles.ISOLATOR) else None, refreshUsers=True, callback=on_done)
 

@@ -10,7 +10,7 @@ import qtawesome as qta
 from ui.dialogs.DialogUser import DialogUser
 from GlobalData import globalData
 from models.User import User
-from ui.widgets.DonutChart import DonutChart, DonutSegment, DEPARTMENT_COLOR_CYCLE
+from models.Statistics import Statistics
 from ui.windows.MainWindow import MainWindow
 from helper.i18n import t
 
@@ -85,10 +85,12 @@ class AdminMainWindow(MainWindow):
 
     def buildHomePage(self):
         """Override the base PTW dashboard with a single Users-by-Department donut chart."""
-        self._homeUsersChart = DonutChart(t("Users"))
-        row = QHBoxLayout()
-        row.addWidget(self._homeUsersChart, 1)
-        self._homeContentLayout.addLayout(row, 1)
+        self.tabWelcome.clear()
+        self._homeClickHandlers = {}
+        self._homeUsersIdx = self.tabWelcome.addChart(Statistics(t("Users")))
+        self._homeClickHandlers[self._homeUsersIdx] = (
+            lambda seg: self._openUsersFilteredByDept(self._homeUsersDepts[seg])
+        )
         self.updateHomeDashboard()
 
     # Class-level default so updateHomeDashboard() can be called before buildHomePage()
@@ -96,20 +98,21 @@ class AdminMainWindow(MainWindow):
     # server callback calls updateHomeDashboard() - normally after this __init__ has
     # finished, but a reply that lands while the busy overlay pumps the event loop can
     # arrive earlier. buildHomePage() repeats the update once the chart exists.
-    _homeUsersChart: DonutChart | None = None
-
+    _homeUsersIdx: int | None = None
+    _homeUsersDepts: list[str] = []
+    
     def updateHomeDashboard(self):
-        """Recompute per-department user counts and refresh the home donut's segments,
-        each clickable to jump to the filtered Users tab. No-op until buildHomePage() has
-        created the chart (see the class attribute above)."""
-        if self._homeUsersChart is None:
+        """Recompute per-department user counts and refresh the home donut.
+        No-op until buildHomePage() has created the chart."""
+        if self._homeUsersIdx is None:
             return
         counts = Counter(u.getDepartment() for u in globalData.allUsers.values() if u.getDepartment())
-        self._homeUsersChart.setSegments([
-            DonutSegment(t(dept), counts[dept], DEPARTMENT_COLOR_CYCLE[i % len(DEPARTMENT_COLOR_CYCLE)],
-                         partial(self._openUsersFilteredByDept, dept))
-            for i, dept in enumerate(sorted(counts))
-        ])
+        self._homeUsersDepts = sorted(counts)   # raw values; index matches the segment index
+        stats = Statistics(t("Users"))
+        for dept in self._homeUsersDepts:
+            stats.setItemCount(t(dept), counts[dept])
+        self.tabWelcome.setChartStatistics(self._homeUsersIdx, stats)
+    
 
     def _openUsersFilteredByDept(self, dept: str):
         """Navigate to the Users tab and filter it down to the given department.
