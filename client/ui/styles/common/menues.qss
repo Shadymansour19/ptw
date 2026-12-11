@@ -52,8 +52,9 @@ QMenu[class="settings"] {
 }
 
 QMenu[class="settings"]::item {
-    padding: 9px 30px 9px 12px;
+    padding: 10px 12px 10px 12px;
     min-height: 22px;
+    icon-size: 32px;
 }
 
 

@@ -497,6 +497,7 @@ class MainWindow(QMainWindow):
         # btn.setPopupMode(QToolButton.ToolButtonPopupMode.InstantPopup)
         menu = QMenu(btn)
         menu.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
+        menu.setProperty('class', 'settings')
 
         profile = QAction(qta.icon('fa6s.user'), "My Profile", self)
         profile.triggered.connect(self.dlgProfileSettings)
@@ -505,6 +506,7 @@ class MainWindow(QMainWindow):
         menu.addSeparator()
 
         appearance = menu.addMenu(qta.icon('fa6s.palette'), "Appearance")
+        appearance.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
 
         dark = QAction(qta.icon('fa6s.moon'), "Dark Theme", self)
         light = QAction(qta.icon('fa6s.sun'), "Light Theme", self)
@@ -514,9 +516,9 @@ class MainWindow(QMainWindow):
         light.setCheckable(True)
         system.setCheckable(True)
 
-        if self.themeManager.current_theme  == 'dark':
+        if self.themeManager.current_theme  == ThemeManager.Types.DARK:
             dark.setChecked(True)
-        elif self.themeManager.current_theme  == 'light':
+        elif self.themeManager.current_theme  == ThemeManager.Types.LIGHT:
             light.setChecked(True)
         else:
             system.setChecked(True)
@@ -540,6 +542,7 @@ class MainWindow(QMainWindow):
         appearance.addAction(system)
 
         language = menu.addMenu(qta.icon('fa5s.language'), "Language")
+        language.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
 
         english = QAction("English", self)
         arabic = QAction("العربية", self)
