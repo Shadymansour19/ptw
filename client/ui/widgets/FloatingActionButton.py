@@ -3,6 +3,7 @@ from PyQt6.QtCore import (Qt, QEvent, QTimer, QPropertyAnimation, QEasingCurve,
                           QParallelAnimationGroup, QSequentialAnimationGroup, pyqtSignal)
 from PyQt6.QtWidgets import QPushButton, QWidget, QGraphicsOpacityEffect, QApplication
 from PyQt6.QtGui import QCursor
+import qtawesome as qta
 
 
 class FloatingActionButton(QPushButton):
@@ -12,7 +13,7 @@ class FloatingActionButton(QPushButton):
     triggered = pyqtSignal()
 
     SOLID_RADIUS = 40
-    FADE_RADIUS = 200
+    FADE_RADIUS = 280
     MIN_OPACITY = 0.3
     SUB_SIZE = 44
     SUB_GAP = 12
@@ -65,6 +66,9 @@ class FloatingActionButton(QPushButton):
         self._effect.setOpacity(1.0)          # main button stays fully visible
         QApplication.instance().installEventFilter(self)
         self._animate(True)
+        self._icon = self.icon()
+        if self._icon:
+            self.setIcon(qta.icon('fa5s.times'))
 
     def collapse(self):
         if not self._expanded:
@@ -72,6 +76,9 @@ class FloatingActionButton(QPushButton):
         self._expanded = False
         QApplication.instance().removeEventFilter(self)
         self._animate(False)
+        if self._icon:
+            self.setIcon(self._icon)
+
 
     def reposition(self):
         p = self.parentWidget()
@@ -153,10 +160,9 @@ class FloatingActionButton(QPushButton):
             return
         
         cursor = self.mapFromGlobal(QCursor.pos())
-        rect = self.rect()
-        dx = max(rect.left() - cursor.x(), 0, cursor.x() - rect.right())
-        dy = max(rect.top() - cursor.y(), 0, cursor.y() - rect.bottom())
-        distance = (dx ** 2 + dy ** 2) ** 0.5
+        center = self.rect().center()
+        radius = self.width() / 2
+        distance = max(hypot(cursor.x() - center.x(), cursor.y() - center.y()) - radius, 0)
         if distance <= self.SOLID_RADIUS:
             opacity = 1.0
         elif distance >= self.FADE_RADIUS:
@@ -166,12 +172,3 @@ class FloatingActionButton(QPushButton):
             frac = (distance - self.SOLID_RADIUS) / span
             opacity = 1.0 - frac * (1.0 - self.MIN_OPACITY)
         self._effect.setOpacity(opacity)
-
-
-        # g = self.mapFromGlobal(QCursor.pos())
-        # r = self.rect()
-        # dx = max(r.left() - g.x(), 0, g.x() - r.right())
-        # dy = max(r.top() - g.y(), 0, g.y() - r.bottom())
-        # d = hypot(dx, dy)
-        # k = min(max((d - self.SOLID_RADIUS) / (self.FADE_RADIUS - self.SOLID_RADIUS), 0), 1)
-        # self._effect.setOpacity(1.0 - k * (1.0 - self.MIN_OPACITY))
