@@ -520,7 +520,7 @@ class MainWindow(QMainWindow):
 
 
     def addFloatingActionButton(self, icon=None):
-        self.btnFAB = FloatingActionButton(self.stack)
+        self.btnFAB = FloatingActionButton(self)
         if icon:
             self.btnFAB.setIcon(icon)
         self.btnFAB.setToolTip("")
@@ -2115,12 +2115,65 @@ class MainWindow(QMainWindow):
         finally:
             self._refreshOverlay.hideBusy()
 
-    def printPTWs(self):
-        """Print every PTW currently in the active tab, one report at a time."""
-        tab: TablePTWs = self.stack.currentWidget()
+
+    def _printActiveTab(self):
+        tab = self.stack.currentWidget()
+        if isinstance(tab, TablePTWs):
+            self.printCurrentTabPTWs()
+        elif isinstance(tab, TableICs):
+            self.printCurrentTabICs()
+
+    def printCurrentTabPTWs(self):
+        """Print every PTW currently in the active tab (or all PTWs), one report at a time."""
+        tab = self.stack.currentWidget()
         self._refreshOverlay.showBusy()
+        ptws = tab.ptwsData
         try:
-            for i,ptw in enumerate(tab.ptwsData):
+            for i,ptw in enumerate(ptws):
                 self.printPTW(i, ptw)
         finally:
             self._refreshOverlay.hideBusy()
+    
+    def printCurrentTabICs(self):
+        """Print every IC currently in the active tab (or all ICs), one report at a time."""
+        tab = self.stack.currentWidget()
+        self._refreshOverlay.showBusy()
+        ics = tab.icsData
+        try:
+            for i,ic in enumerate(ics):
+                self.printIC(i, ic)
+        finally:
+            self._refreshOverlay.hideBusy()
+
+
+    def _exportActiveTab(self):
+        tab = self.stack.currentWidget()
+        if isinstance(tab, TablePTWs):
+            self.exportCurrentTabPTWs()
+        elif isinstance(tab, TableICs):
+            self.exportCurrentTabICs()
+    
+    def exportCurrentTabPTWs(self):
+        """Export every PTW currently in the active tab (or all PTWs)."""
+        tab = self.stack.currentWidget()
+        self._refreshOverlay.showBusy()
+        ptws = tab.ptwsData
+        try:
+            err = ReportGenerator.exportPTWs(ptws)
+        finally:
+            self._refreshOverlay.hideBusy()
+        if err:
+            QMessageBox.warning(self, t("Export Failed"), err)
+
+    def exportCurrentTabICs(self):
+        """Export every IC currently in the active tab (or all ICs)."""
+        tab = self.stack.currentWidget()
+        self._refreshOverlay.showBusy()
+        ics = tab.icsData
+        try:
+            err = ReportGenerator.exportICs(ics)
+        finally:
+            self._refreshOverlay.hideBusy()
+        if err:
+            QMessageBox.warning(self, t("Export Failed"), err)
+

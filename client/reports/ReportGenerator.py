@@ -1009,8 +1009,8 @@ class ReportGenerator:
                 str(ptw.description or ''),
             ]
 
-            row_fill = PatternFill(fill_type='solid', fgColor=qcolor_to_hex(ptw.backgroundColor()))
-            row_font = Font(color=qcolor_to_hex(ptw.foregroundColor()))
+            row_fill = PatternFill(fill_type='solid', fgColor=qcolor_to_hex(ptw.backgroundQColor()))
+            row_font = Font(color=qcolor_to_hex(ptw.foregroundQColor()))
             for col_idx, value in enumerate(row_data, start=1):
                 cell = ws.cell(row=row_idx, column=col_idx, value=value)
                 cell.alignment = cell_align_rtl if isRtlBase(str(value)) else cell_align
@@ -1031,6 +1031,102 @@ class ReportGenerator:
             else:
                 subprocess.call(['xdg-open', f.name])
 
+        
+    def exportICs(ics: list[IC]):
+        """Export a list of ICs to an Excel workbook and open it.
+
+        Writes one worksheet 'ICs' with a styled header row (IC#, Type, Status, 
+        Date, Requestor, Requestor Department, Execution Department, Location, Equipment, 
+        Reason) and one data row per IC, each row
+        filled and colored using `ic.backgroundColor()`/`ic.foregroundColor()`.
+        Freezes the header row and enables auto-filter, then saves to a temp
+        .xlsx file and opens it with the OS's default handler.
+        """
+        import openpyxl
+        from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
+
+        wb = openpyxl.Workbook()
+        ws = wb.active
+        ws.title = 'ICs'
+        
+        
+        headers = ['IC#', 'Type', 'Status', 'L.T.', 'Request Time', 'Location', 'Requestor', 'Requestor Department', 'Execution Department', 'Equipment', 'Reason']
+        col_widths = [8, 15, 20, 10, 18, 18, 26, 20, 20, 20, 50]
+
+        header_font = Font(bold=True, color='FFFFFF')
+        header_fill = PatternFill(fill_type='solid', fgColor='2E4057')
+        header_align = Alignment(horizontal='center', vertical='center', wrap_text=True)
+        thin = Side(style='thin', color='AAAAAA')
+        border = Border(left=thin, right=thin, top=thin, bottom=thin)
+
+        for col_idx, (header, width) in enumerate(zip(headers, col_widths), start=1):
+            cell = ws.cell(row=1, column=col_idx, value=header)
+            cell.font = header_font
+            cell.fill = header_fill
+            cell.alignment = header_align
+            cell.border = border
+            ws.column_dimensions[cell.column_letter].width = width
+
+        ws.row_dimensions[1].height = 28
+
+        def qcolor_to_hex(qcolor):
+            """Convert a QColor to an RRGGBB hex string, blending its RGB channels
+            toward white using a fixed alpha of 240 (the QColor's own alpha is
+            ignored)."""
+            r, g, b, a = qcolor.red(), qcolor.green(), qcolor.blue(), 240
+            if a < 255:
+                r = (r * a + 255 * (255 - a)) // 255
+                g = (g * a + 255 * (255 - a)) // 255
+                b = (b * a + 255 * (255 - a)) // 255
+            return f'{r:02X}{g:02X}{b:02X}'
+
+        cell_align = Alignment(vertical='center', wrap_text=True)
+        # Arabic cell values (department/requestor/location/equipment/description, etc.)
+        # read right-to-left, so right-align just those cells rather than the whole
+        # column - openpyxl/Excel already renders Arabic glyphs natively, no font or
+        # bidi-reordering fix is needed here the way it is for the PDF reports.
+        cell_align_rtl = Alignment(horizontal='right', vertical='center', wrap_text=True)
+
+        headers = ['IC#', 'Type', 'Status', 'L.T.', 'Request Time', 'Location', 'Requestor', 'Requestor Department', 'Execution Department', 'Equipment', 'Reason']
+        for row_idx, ic in enumerate(ics, start=2):
+            status = ic.getStatus()
+            requestor = globalData.allUsers[ic.requestor].getName() if ic.requestor in globalData.allUsers else str(ic.requestor or '')
+
+            row_data = [
+                ic.id,
+                str(ic.type or ''),
+                status,
+                str(ic.long_term or ''),
+                str(ic.requestor_timestamp or ''),
+                str(ic.location or ''),
+                requestor,
+                str(ic.requestor_department or ''),
+                str(ic.execution_department or ''),
+                str(ic.equipment or ''),
+                str(ic.reason or ''),
+            ]
+
+            row_fill = PatternFill(fill_type='solid', fgColor=qcolor_to_hex(ic.backgroundQColor()))
+            row_font = Font(color=qcolor_to_hex(ic.foregroundQColor()))
+            for col_idx, value in enumerate(row_data, start=1):
+                cell = ws.cell(row=row_idx, column=col_idx, value=value)
+                cell.alignment = cell_align_rtl if isRtlBase(str(value)) else cell_align
+                cell.border = border
+                cell.fill = row_fill
+                cell.font = row_font
+
+        ws.freeze_panes = 'A2'
+        ws.auto_filter.ref = ws.dimensions
+
+        timestamp = datetime.now().strftime('%d-%m-%Y_%H-%M-%S')
+        with tempfile.NamedTemporaryFile(delete=False, prefix=f'ptws-export-{timestamp}-', suffix='.xlsx') as f:
+            wb.save(f.name)
+            if platform.system() == 'Windows':
+                os.startfile(f.name)
+            elif platform.system() == 'Darwin':
+                subprocess.call(['open', f.name])
+            else:
+                subprocess.call(['xdg-open', f.name])        
 
     def MOSReport(mos: str, ptwId: str, ptwTitle: str):
         """Build and open a standalone Method of Statement PDF for a PTW.

@@ -566,12 +566,21 @@ class IC:
         return QColor('gray')
 
     def backgroundColor(self):
-        """Return this IC's own row/tab background color, per its type and `is_psic` flag."""
+        """Return this IC's own row/tab background color name, per its type and `is_psic` flag."""
         return IC.backgroundColorForType(self.type, self.is_psic)
 
     def foregroundColor(self):
-        """Return this IC's own row/tab foreground color, per its type and `is_psic` flag."""
+        """Return this IC's own row/tab foreground color name, per its type and `is_psic` flag."""
         return IC.foregroundColorForType(self.type, self.is_psic)
+
+    def backgroundQColor(self):
+        """Return this IC's own row/tab background QColor, per its type and `is_psic` flag."""
+        return QColor(IC.backgroundColorForType(self.type, self.is_psic))
+
+    def foregroundQColor(self):
+        """Return this IC's own row/tab foreground QColor, per its type and `is_psic` flag."""
+        return QColor(IC.foregroundColorForType(self.type, self.is_psic))
+
 
     def isWindingDown(self) -> bool:
         """True once a sanction-for-test or de-isolate cycle is underway, or once closed —

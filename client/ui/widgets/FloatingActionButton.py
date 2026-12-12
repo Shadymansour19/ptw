@@ -79,6 +79,10 @@ class FloatingActionButton(QPushButton):
         if self._icon:
             self.setIcon(self._icon)
 
+    def raiseAll(self):
+        self.raise_()
+        for btn in self._subs:
+            btn.raise_()
 
     def reposition(self):
         p = self.parentWidget()
@@ -86,7 +90,7 @@ class FloatingActionButton(QPushButton):
         if self._expanded:
             for i, btn in enumerate(self._subs):
                 btn.move(self._targetPos(i))
-        self.raise_()
+        self.raiseAll()
 
     def _originPos(self, btn):
         from PyQt6.QtCore import QPoint
@@ -122,13 +126,14 @@ class FloatingActionButton(QPushButton):
 
         group.finished.connect(self._onAnimFinished)
         self._anim = group
-        self.raise_()
+        self.raiseAll()
         group.start()
 
     def _onAnimFinished(self):
         if not self._expanded:
             for btn in self._subs:
                 btn.hide()
+        self.raiseAll()
 
     def _onMainClicked(self):
         if not self._subs:
@@ -170,5 +175,6 @@ class FloatingActionButton(QPushButton):
         else:
             span = self.FADE_RADIUS - self.SOLID_RADIUS
             frac = (distance - self.SOLID_RADIUS) / span
+            frac = frac * frac * (3 - 2 * frac)
             opacity = 1.0 - frac * (1.0 - self.MIN_OPACITY)
         self._effect.setOpacity(opacity)

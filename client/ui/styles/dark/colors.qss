@@ -142,12 +142,8 @@ background-color: '#2e4569';
 color: '#c2c2c8';
 }
 
-QPushButton[class="floating"]:hover {
-background-color: '#5864af';
-}
-
 QPushButton[class="floating"]:pressed {
-background-color: '#3a718b';
+background-color: '#435a7e';
 }
 
 QPushButton[class="floating-sub"] {
