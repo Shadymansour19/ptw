@@ -48,8 +48,8 @@ class ReportGenerator:
         try:
             pdfmetrics.getFont(REGULAR_FONT_NAME)
         except KeyError:
-            pdfmetrics.registerFont(TTFont(REGULAR_FONT_NAME, resource_path('fonts/NotoNaskhArabic/NotoNaskhArabic-Regular.ttf')))
-            pdfmetrics.registerFont(TTFont(BOLD_FONT_NAME, resource_path('fonts/NotoNaskhArabic/NotoNaskhArabic-Bold.ttf')))
+            pdfmetrics.registerFont(TTFont(REGULAR_FONT_NAME, resource_path('ui/assets/fonts/NotoNaskhArabic/NotoNaskhArabic-Regular.ttf')))
+            pdfmetrics.registerFont(TTFont(BOLD_FONT_NAME, resource_path('ui/assets/fonts/NotoNaskhArabic/NotoNaskhArabic-Bold.ttf')))
 
     def arabicParagraph(text, style, forceAlignment=True):
         """Build a `Paragraph` from `text`, the Arabic-aware way: bidi-reorder/reshape
@@ -101,7 +101,7 @@ class ReportGenerator:
         qrImg = qr.make_image(fill_color="black", back_color="white").convert("RGB")
         qr_w, qr_h = qrImg.size
 
-        rawLogo = PILImage.open(resource_path("assets/qr-logo.png")).convert("RGB")
+        rawLogo = PILImage.open(resource_path("ui/assets/logos/qr-logo.png")).convert("RGB")
         module_size = qr.box_size
         logo = rawLogo.resize((int(15.5 * module_size), int(13.5 * module_size)), PILImage.LANCZOS)
 
@@ -322,7 +322,7 @@ class ReportGenerator:
         
 
         try:
-            pdfmetrics.registerFont(TTFont('Satisfy', resource_path('fonts/Satisfy/Satisfy-Regular.ttf')))
+            pdfmetrics.registerFont(TTFont('Satisfy', resource_path('ui/assets/fonts/Satisfy/Satisfy-Regular.ttf')))
             sig_font = 'Satisfy'
         except Exception:
             sig_font = 'Helvetica-Oblique'
@@ -452,8 +452,8 @@ class ReportGenerator:
             the ReportLab onFirstPage/onLaterPages callback."""
             canvas.saveState()
 
-            canvas.drawImage(resource_path("assets/rashpetco-logo.png"), 0.7 * MARGIN + (QR_CODE_WIDTH - LOGO_IMG_WIDTH) / 2, (pageHeight - LOGO_IMG_WIDTH) / 2.0 + pageHeight / 3.5, LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, mask='auto')
-            canvas.drawImage(resource_path("assets/burullus-logo.png"),  0.7 * MARGIN + (QR_CODE_WIDTH - LOGO_IMG_WIDTH) / 2, (pageHeight - LOGO_IMG_WIDTH) / 2.0 - pageHeight / 3.5, LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, mask='auto')
+            canvas.drawImage(resource_path("ui/assets/logos/rashpetco-logo.png"), 0.7 * MARGIN + (QR_CODE_WIDTH - LOGO_IMG_WIDTH) / 2, (pageHeight - LOGO_IMG_WIDTH) / 2.0 + pageHeight / 3.5, LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, mask='auto')
+            canvas.drawImage(resource_path("ui/assets/logos/burullus-logo.png"),  0.7 * MARGIN + (QR_CODE_WIDTH - LOGO_IMG_WIDTH) / 2, (pageHeight - LOGO_IMG_WIDTH) / 2.0 - pageHeight / 3.5, LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, mask='auto')
 
             canvas.setFont('Helvetica-Bold', 50)
             canvas.setFillColorRGB(0, 0, 0, 0.2)
@@ -734,7 +734,7 @@ class ReportGenerator:
             ])
 
         try:
-            pdfmetrics.registerFont(TTFont('Satisfy', resource_path('fonts/Satisfy/Satisfy-Regular.ttf')))
+            pdfmetrics.registerFont(TTFont('Satisfy', resource_path('ui/assets/fonts/Satisfy/Satisfy-Regular.ttf')))
             sig_font = 'Satisfy'
         except Exception:
             sig_font = 'Helvetica-Oblique'
@@ -889,8 +889,8 @@ class ReportGenerator:
             the ReportLab onFirstPage/onLaterPages callback."""
             canvas.saveState()
 
-            canvas.drawImage(resource_path("assets/rashpetco-logo.png"), 0.7 * MARGIN + (QR_CODE_WIDTH - LOGO_IMG_WIDTH) / 2, (pageHeight - LOGO_IMG_WIDTH) / 2.0 + pageHeight / 3.5, LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, mask='auto')
-            canvas.drawImage(resource_path("assets/burullus-logo.png"),  0.7 * MARGIN + (QR_CODE_WIDTH - LOGO_IMG_WIDTH) / 2, (pageHeight - LOGO_IMG_WIDTH) / 2.0 - pageHeight / 3.5, LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, mask='auto')
+            canvas.drawImage(resource_path("ui/assets/logos/rashpetco-logo.png"), 0.7 * MARGIN + (QR_CODE_WIDTH - LOGO_IMG_WIDTH) / 2, (pageHeight - LOGO_IMG_WIDTH) / 2.0 + pageHeight / 3.5, LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, mask='auto')
+            canvas.drawImage(resource_path("ui/assets/logos/burullus-logo.png"),  0.7 * MARGIN + (QR_CODE_WIDTH - LOGO_IMG_WIDTH) / 2, (pageHeight - LOGO_IMG_WIDTH) / 2.0 - pageHeight / 3.5, LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, mask='auto')
 
             canvas.setFont('Helvetica-Bold', 50)
             canvas.setFillColorRGB(0, 0, 0, 0.2)
@@ -1076,8 +1076,8 @@ class ReportGenerator:
             Used as the ReportLab onFirstPage/onLaterPages callback."""
             canvas.saveState()
 
-            logo1 = Image(resource_path("assets/rashpetco-logo.png"), LOGO_IMG_WIDTH, LOGO_IMG_WIDTH)
-            logo2 = Image(resource_path("assets/burullus-logo.png"),  LOGO_IMG_WIDTH, LOGO_IMG_WIDTH)
+            logo1 = Image(resource_path("ui/assets/logos/rashpetco-logo.png"), LOGO_IMG_WIDTH, LOGO_IMG_WIDTH)
+            logo2 = Image(resource_path("ui/assets/logos/burullus-logo.png"),  LOGO_IMG_WIDTH, LOGO_IMG_WIDTH)
             label = Paragraph(f'MOS for PTW# {ptwId} <br/>' + pdfMarkup(ptwTitle), styles['Title'])
 
             table = Table([[logo1, label, logo2]], colWidths=[1.1*LOGO_IMG_WIDTH, headerTableWidth - 2.2*LOGO_IMG_WIDTH, 1.1*LOGO_IMG_WIDTH])
@@ -1285,8 +1285,8 @@ class ReportGenerator:
             # canvas.drawImage("./rashpetco-logo.png", MARGIN + 2.0 * pageWidth / 3.0, pageHeight - MARGIN - LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, mask='auto')
             # canvas.drawImage("./burullus-logo.png",  MARGIN + 1.0 * pageWidth / 3.0, pageHeight - MARGIN - LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, mask='auto')
 
-            logo1 = Image(resource_path("assets/rashpetco-logo.png"), LOGO_IMG_WIDTH, LOGO_IMG_WIDTH)
-            logo2 = Image(resource_path("assets/burullus-logo.png"),  LOGO_IMG_WIDTH, LOGO_IMG_WIDTH)
+            logo1 = Image(resource_path("ui/assets/logos/rashpetco-logo.png"), LOGO_IMG_WIDTH, LOGO_IMG_WIDTH)
+            logo2 = Image(resource_path("ui/assets/logos/burullus-logo.png"),  LOGO_IMG_WIDTH, LOGO_IMG_WIDTH)
             label = Paragraph(
                 (f'PTW#{ptwId} - Specific Risk Assessment <br/>' if ptwId else '') + pdfMarkup(title),
                 styles['Title']
