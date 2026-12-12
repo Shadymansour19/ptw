@@ -10,11 +10,10 @@ from helper.i18n import t
 
 class IsolatorMainWindow(MainWindow):
     """Isolator role window: no PTW tabs at all, only IC tabs - Pending (with Complete
-    Isolation), Active (view-only), Closing (with Complete De-isolation), and Sanctioned.
-    The FAB is permanently hidden since this role has no create/print quick-action."""
+    Isolation), Active (view-only), Closing (with Complete De-isolation), and Sanctioned."""
 
     def __init__(self, loggedUser: User, themeManager):
-        """Build the Isolator window: wire IC tab options, sidebar/topbar, and hide the FAB."""
+        """Build the Isolator window: wire IC tab options, sidebar/topbar."""
         super().__init__(loggedUser, themeManager)
         self.setWindowTitle(t("PTW (Permit To Work) - Isolator Window"))
 
@@ -34,16 +33,6 @@ class IsolatorMainWindow(MainWindow):
             },
         )
 
-        self.btnFAB.setVisible(False)
-
-    def stackTabChanged(self):
-        """Keep the FAB hidden regardless of which tab becomes active."""
-        super().stackTabChanged()
-        self.btnFAB.setVisible(False)
-
-    def btnFABHandler(self):
-        """No-op - the FAB is never shown for this role."""
-        pass
 
     def refreshGUI(self, refreshArchivedPTWs: bool = False):
         """Reload user and IC data from the server and rebuild the IC tabs.

@@ -11,11 +11,11 @@ from helper.i18n import t
 class HSEMainWindow(MainWindow):
     """HSE Engineer role window: Under Review/Meeting/Running PTW tabs (with safety-specific
     accept/request-edits options) plus a Risks tab for managing risk assessments. No IC
-    tabs. The FAB (and Ctrl+N) opens the new-risk-assessment dialog instead of a PTW."""
+    tabs. The FAB opens the risk-assessment new-dialog."""
 
     def __init__(self, loggedUser, themeManager):
         """Build the HSE window: wire PTW tab options, sidebar/topbar, and the
-        new-risk-assessment FAB with its Ctrl+N shortcut."""
+        new-risk-assessment FAB."""
         super().__init__(loggedUser, themeManager)
         self.setWindowTitle(t("PTW (Permit To Work) - HSE Window"))
 
@@ -36,28 +36,12 @@ class HSEMainWindow(MainWindow):
             },
         )
 
-        self.btnFAB.setIcon(qta.icon('fa6s.plus', color='white'))
-        self.btnFAB.setToolTip(t("New Risk [Ctrl+N]"))
-
-        QShortcut(QKeySequence("Ctrl+N"), self).activated.connect(self.addNewRiskDialog)
+        self.addFloatingActionButton(qta.icon('fa6s.plus'))
+        self.btnFAB.setToolTip(t("Add New Risk"))
 
     def btnFABHandler(self):
-        """Open the new-risk-assessment dialog when the FAB is clicked (or Ctrl+N pressed)."""
-        self.addNewRiskDialog()
-
-
-    def addNewRiskDialog(self):
-        """Open the new-risk-assessment dialog on the Risks tab, if the FAB is visible."""
-        if not self.btnFAB.isVisible():
-            return
-
+        """Open the new-risk-assessment dialog when the FAB is clicked."""
         self.tabRisks.addNewRiskAssessmentDialog()
-
-    def stackTabChanged(self):
-        """Show the FAB only on the Risks tab."""
-        super().stackTabChanged()
-        tab = self.stack.currentWidget()
-        self.btnFAB.setVisible(tab in [self.tabRisks])
 
     def refreshGUI(self, refreshArchivedPTWs: bool = False):
         """Reload PTW/user data from the server and rebuild the PTW tabs.

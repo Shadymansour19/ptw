@@ -9,12 +9,12 @@ from helper.i18n import t
 
 class GuestMainWindow(MainWindow):
     """Guest role window: the only PTW tabs are Requested/Returned/Approved (each with
-    a view/request/print/export option set), no IC tabs at all. The FAB (and Ctrl+N)
-    opens the new-PTW dialog."""
+    a view/request/print/export option set), no IC tabs at all. The FAB 
+    opens the new-PTW/IC dialog."""
 
     def __init__(self, loggedUser, themeManager):
         """Build the Guest window: wire PTW tab options, sidebar/topbar, and the
-        new-PTW FAB with its Ctrl+N shortcut."""
+        new-PTW/IC FAB"""
         super().__init__(loggedUser, themeManager)
         self.setWindowTitle(t("PTW (Permit To Work) - Guest Window"))
 
@@ -33,23 +33,12 @@ class GuestMainWindow(MainWindow):
             },
         )
 
-        self.btnFAB.setToolTip(t("Request New PTW [Ctrl+N]"))
-        self.btnFAB.setIcon(qta.icon('fa6s.plus', color='white'))
+        self.addFloatingActionButton(qta.icon('fa6s.plus'))
+        self.btnFAB.setToolTip(t("Request New PTW/IC"))
 
-        shortcut = QShortcut(QKeySequence("Ctrl+N"), self)
-        shortcut.activated.connect(self.btnFABHandler)
+        self.addFloatingSubAction(icon=qta.icon('fa6s.paper-plane'), text=t("New PTW"), callback=self.addPTWDialog)
+        self.addFloatingSubAction(icon=qta.icon('fa6s.unlock-keyhole'), text=t("New IC"), callback=self.tabRequestedICs.addNewICDialog)
 
-    def stackTabChanged(self):
-        """Show the FAB only on the Welcome and Requested PTWs tabs."""
-        super().stackTabChanged()
-        tab = self.stack.currentWidget()
-        self.btnFAB.setVisible(tab in [self.tabRequestedPTWs, self.tabWelcome])
-
-    def btnFABHandler(self):
-        """Open the new-PTW dialog when the FAB is clicked (or Ctrl+N is pressed)."""
-        if self.btnFAB.isVisible():
-            self.addPTWDialog()
-    
     def refreshGUI(self, refreshArchivedPTWs: bool = False):
         """Reload PTW/user data from the server and rebuild the PTW tabs.
 

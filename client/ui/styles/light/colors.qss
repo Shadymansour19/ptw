@@ -151,6 +151,21 @@ background-color: '#23407a';
 color: white;
 }
 
+QPushButton[class="floating-sub"] {
+background-color: '#73afd0';
+color: black;
+}
+
+QPushButton[class="floating-sub"]:hover {
+background-color: '#4b98c2';
+}
+
+QPushButton[class="floating-sub"]:pressed {
+background-color: '#2c56a9';
+color: white;
+}
+
+
 QPushButton[class='chart-legend'] {
 background: transparent;
 color: '#31323c';

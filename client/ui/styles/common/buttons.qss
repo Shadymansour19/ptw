@@ -57,6 +57,14 @@ QPushButton[class="floating"] {
     icon-size: 32px 32px;
 }
 
+QPushButton[class="floating-sub"] {
+    border: none;
+    border-radius: 22px;
+    padding: 0 16px;
+    icon-size: 22px 22px;
+    text-align: left;
+}
+
 
 
 

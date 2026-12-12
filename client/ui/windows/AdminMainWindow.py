@@ -12,18 +12,18 @@ from GlobalData import globalData
 from models.User import User
 from models.Statistics import Statistics
 from ui.windows.MainWindow import MainWindow
+from ui.widgets.FloatingActionButton import FloatingActionButton
 from helper.i18n import t
 
 
 class AdminMainWindow(MainWindow):
     """Admin role window: full system access, but no PTW or IC tabs at all - just
     Users, Server Logs, and Backups. Overrides the home dashboard with a
-    Users-by-Department donut instead of the base PTW donuts. The FAB (and Ctrl+N)
+    Users-by-Department donut instead of the base PTW donuts. The FAB
     adds new user(s), manually or via Excel import."""
 
     def __init__(self, loggedUser: User, themeManager):
-        """Build the Admin window: wire up Users/Server Logs/Backups tabs and the
-        add-user FAB with its Ctrl+N shortcut."""
+        """Build the Admin window: wire up Users/Server Logs/Backups tabs and the add-user FAB."""
         super().__init__(loggedUser, themeManager)
         self.setWindowTitle(t("PTW (Permit To Work) - Admin Window"))
 
@@ -38,50 +38,23 @@ class AdminMainWindow(MainWindow):
             },
         )
 
-        self.btnFAB.setIcon(qta.icon('fa6s.plus', color='white'))
-        self.btnFAB.setToolTip(t("Add New User [Ctrl+N]"))
 
-        shortcut = QShortcut(QKeySequence("Ctrl+N"), self)
-        shortcut.activated.connect(self.addNewUserDialog)
+        self.addFloatingActionButton(qta.icon('fa6s.plus'))
+        self.btnFAB.setToolTip(t("Add New User"))
+
+        self.addFloatingSubAction(icon=qta.icon('fa6s.keyboard'), text=t("Type Manually"), callback=self._addUserManually)
+        self.addFloatingSubAction(icon=qta.icon('fa6s.file-excel'), text=t("Import from Excel"), callback=self._addUsersFromExcel)
+
+
+    def _addUserManually(self):
+        newUser = User()
+        dlg = DialogUser(self, False, True, self.loggedUser, newUser, t('New User'))
+        if dlg.exec() == QDialog.DialogCode.Accepted:
+            self.tabAllUsers.addUser(newUser)
     
-    def btnFABHandler(self):
-        """Open the add-user dialog when the FAB is clicked (or Ctrl+N pressed)."""
-        self.addNewUserDialog()
-    
-    def addNewUserDialog(self):
-        """Prompt to add user(s) manually or via Excel import, if the FAB is visible.
+    def _addUsersFromExcel(self):
+        self.tabAllUsers.importUsersFromExcel()
 
-        Shows a chooser QMessageBox; "Type Manually" opens `DialogUser` for a single
-        new user and adds it to the table on accept, "Import from Excel" delegates to
-        the users table's bulk-import flow.
-        """
-        if not self.btnFAB.isVisible():
-            return
-
-        msgBox = QMessageBox(self)
-        msgBox.setWindowTitle(t("Add Users"))
-        msgBox.setText(t("How would you like to add new user(s)?"))
-        btnManual = msgBox.addButton(t("&Type Manually"), QMessageBox.ButtonRole.AcceptRole)
-        btnImport = msgBox.addButton(t("Import from E&xcel"), QMessageBox.ButtonRole.ActionRole)
-        btnManual.setIcon(qta.icon('fa6s.keyboard'))
-        btnImport.setIcon(qta.icon('fa6s.file-excel'))
-        msgBox.addButton(QMessageBox.StandardButton.Cancel)
-        msgBox.exec()
-        clicked = msgBox.clickedButton()
-
-        if clicked == btnManual:
-            newUser = User()
-            dlg = DialogUser(self, False, True, self.loggedUser, newUser, t('New User'))
-            if dlg.exec() == QDialog.DialogCode.Accepted:
-                self.tabAllUsers.addUser(newUser)
-        elif clicked == btnImport:
-            self.tabAllUsers.importUsersFromExcel()
-
-    def stackTabChanged(self):
-        """Show the FAB only on the All Users tab."""
-        super().stackTabChanged()
-        tab = self.stack.currentWidget()
-        self.btnFAB.setVisible(tab in [self.tabAllUsers])
 
     def buildHomePage(self):
         """Override the base PTW dashboard with a single Users-by-Department donut chart."""

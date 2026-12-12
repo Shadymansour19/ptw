@@ -38,6 +38,7 @@ from ui.dialogs.DialogCompleteIsolation import DialogCompleteIsolation
 from ui.dialogs.DialogDefinePsicTerms import DialogDefinePsicTerms
 from ui.widgets.SettingsMenu import SettingsMenu
 from ui.widgets.HomePageWidget import HomePageWidget
+from ui.widgets.FloatingActionButton import FloatingActionButton
 from models.Isolation import IC
 from models.Statistics import Statistics
 from ui.widgets.TabServerLogs import TabServerLogs
@@ -102,14 +103,6 @@ class MainWindow(QMainWindow):
     # re-shown after _PTW_ALARM_REPEAT_MINUTES — the two are independent.
     _PTW_ALARM_CHECK_INTERVAL_MS = 60 * 1000
     _PTW_ALARM_REPEAT_MINUTES = 5
-
-    # See _updateFabProximity(): the FAB fades to _FAB_MIN_OPACITY once the cursor is
-    # _FAB_FADE_RADIUS px or further from it, and eases back to fully solid as the
-    # cursor comes within _FAB_SOLID_RADIUS.
-    _FAB_PROXIMITY_CHECK_INTERVAL_MS = 60
-    _FAB_SOLID_RADIUS = 40
-    _FAB_FADE_RADIUS = 80
-    _FAB_MIN_OPACITY = 0.3
 
     def __init__(self, loggedUser: User, themeManager: ThemeManager):
         """Build the base window for `loggedUser`: PTW/IC action menu options, the
@@ -432,24 +425,6 @@ class MainWindow(QMainWindow):
         self.toolbar.setProperty('class', 'top-bar')
         self.addToolBar(self.toolbar)
 
-        # Create Floating Action Button
-        self.btnFAB = QPushButton(self)
-        self.btnFAB.setFixedSize(60, 60)
-        # self.btnFAB.setIcon(QIcon.fromTheme("list-add"))
-        # self.btnFAB.setIconSize(QSize(32, 32))
-        self.btnFAB.setProperty('class', 'floating')
-        self.btnFAB.setToolTip("")
-        self.btnFAB.clicked.connect(self.btnFABHandler)
-        self.btnFABUpdatePosition()
-
-        self._fabOpacityEffect = QGraphicsOpacityEffect(self.btnFAB)
-        self.btnFAB.setGraphicsEffect(self._fabOpacityEffect)
-        self._fabOpacityEffect.setOpacity(self._FAB_MIN_OPACITY)
-        self._fabProximityTimer = QTimer(self)
-        self._fabProximityTimer.setInterval(self._FAB_PROXIMITY_CHECK_INTERVAL_MS)
-        self._fabProximityTimer.timeout.connect(self._updateFabProximity)
-        self._fabProximityTimer.start()
-
         self._refreshOverlay = RefreshOverlay(self)
 
         # Start the SSE listener before the initial fetch below (not after, as it used to
@@ -544,18 +519,30 @@ class MainWindow(QMainWindow):
             ClientRequests.updateTheme(self.loggedUser, new_theme, callback=on_done)
 
 
+    def addFloatingActionButton(self, icon=None):
+        self.btnFAB = FloatingActionButton(self)
+        if icon:
+            self.btnFAB.setIcon(icon)
+        self.btnFAB.setToolTip("")
+        self.btnFAB.clicked.connect(self.btnFABHandler)
+        return self.btnFAB
+
+    def addFloatingSubAction(self, icon = None, text: str = "", tooltip = "", callback = None):
+        return self.btnFAB.addSubButton(icon, text, tooltip, callback)
+
+    def btnFABHandler(self):
+        """Handle a click of the floating action button; base implementation is a
+        no-op, overridden by role-specific windows that need a FAB action (e.g.
+        creating a new PTW or IC)."""
+        return
+
+
     def _sideBarStretch(self):
         """Add an expanding spacer widget to the sidebar so buttons added after it are
         pushed to the opposite end of the toolbar."""
         spacer = QWidget()
         spacer.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Expanding)
         self.sideBarLayout.addWidget(spacer)
-
-    def resizeEvent(self, event):
-        """Qt resize event override: reposition the floating action button whenever
-        the window is resized."""
-        self.btnFABUpdatePosition()
-        super().resizeEvent(event)
 
     def _moveSidebar(self, area: Qt.ToolBarArea):
         """Dock the sidebar toolbar to `area` (left/right/bottom), first collapsing it
@@ -718,22 +705,16 @@ class MainWindow(QMainWindow):
             effect.setOpacity(1.0 if is_selected or tab is None else 0.2)
             btn.update()
 
-    def btnFABHandler(self):
-        """Handle a click of the floating action button; base implementation is a
-        no-op, overridden by role-specific windows that need a FAB action (e.g.
-        creating a new PTW or IC)."""
-        return
     
     def logout(self):
-        """Handle a logout request: stop the SSE listener and the PTW-alarm/FAB-proximity
-        timers (explicitly, not just via closeEvent's forceClose branch below - this must
+        """Handle a logout request: stop the SSE listener and the PTW-alarm
+        timer (explicitly, not just via closeEvent's forceClose branch below - this must
         not depend on that branch logic staying correct, since a stale alarm surviving
         logout would fire for whichever user/role logs in next), hide the tray icon, force
         a real close (bypassing the close-to-tray prompt), and emit `on_logout`."""
         self._sseListener.stop()
         self._sseListener.wait(1000)
         self._ptwAlarmTimer.stop()
-        self._fabProximityTimer.stop()
         self._trayIcon.hide()
         self._forceClose = True
         self.on_logout.emit()
@@ -746,12 +727,11 @@ class MainWindow(QMainWindow):
         running in the tray or exit completely, and act on the answer — Cancel just
         re-ignores the event.
 
-        The PTW-alarm/FAB-proximity timers are only ever stopped on a real exit (here,
+        The PTW-alarm timers are only ever stopped on a real exit (here,
         and in `_quitApp`) - not on Cancel or a tray-minimize, whose entire point is to
         keep background notifications (including these alarms) alive."""
         if self._forceClose:
             self._ptwAlarmTimer.stop()
-            self._fabProximityTimer.stop()
             event.accept()
             return
 
@@ -822,10 +802,9 @@ class MainWindow(QMainWindow):
 
     def _quitApp(self):
         """Fully quit the application (from the tray menu's 'Quit' action or a
-        close-behavior of 'exit'): stop the PTW-alarm/FAB-proximity timers and the SSE
+        close-behavior of 'exit'): stop the PTW-alarm timer and the SSE
         listener, hide the tray icon, and call `QApplication.quit()`."""
         self._ptwAlarmTimer.stop()
-        self._fabProximityTimer.stop()
         self._sseListener.stop()
         self._sseListener.wait(1000)
         self._trayIcon.hide()
@@ -1466,38 +1445,6 @@ class MainWindow(QMainWindow):
 
         ClientRequests.updateUser(self.loggedUser, user, callback=on_update_done)
         
-    def btnFABUpdatePosition(self):
-        """Reposition the floating action button to the bottom corner of the window,
-        above the status bar - the right corner for English, the left corner for
-        Arabic (mirrors the sidebar's own language-based default side, though unlike
-        the sidebar there's no menu to move the FAB back afterward)."""
-        margin = 40
-        x = margin if i18n.is_rtl() else self.width() - self.btnFAB.width() - margin
-        y = self.height() - self.btnFAB.height() - margin - self.statusBar().height()
-        self.btnFAB.move(x, y)
-
-    def _updateFabProximity(self):
-        """Polled by `_fabProximityTimer`: fade the floating action button toward
-        `_FAB_MIN_OPACITY` as the cursor moves away from it, and back to fully solid
-        as the cursor comes within `_FAB_SOLID_RADIUS` - proximity rather than just
-        direct hover, since QSS `:hover` alone only reacts once the cursor is already
-        over the button."""
-        if not self.isVisible():
-            return
-        cursor = self.mapFromGlobal(QCursor.pos())
-        rect = self.btnFAB.geometry()
-        dx = max(rect.left() - cursor.x(), 0, cursor.x() - rect.right())
-        dy = max(rect.top() - cursor.y(), 0, cursor.y() - rect.bottom())
-        distance = (dx ** 2 + dy ** 2) ** 0.5
-        if distance <= self._FAB_SOLID_RADIUS:
-            opacity = 1.0
-        elif distance >= self._FAB_FADE_RADIUS:
-            opacity = self._FAB_MIN_OPACITY
-        else:
-            span = self._FAB_FADE_RADIUS - self._FAB_SOLID_RADIUS
-            frac = (distance - self._FAB_SOLID_RADIUS) / span
-            opacity = 1.0 - frac * (1.0 - self._FAB_MIN_OPACITY)
-        self._fabOpacityEffect.setOpacity(opacity)
 
     def _footerButtons(self) -> list[QPushButton]:
         """Return the sidebar's footer button group (theme/language/settings, refresh,

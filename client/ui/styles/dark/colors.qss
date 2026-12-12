@@ -133,6 +133,10 @@ background-color: '#1a630a';
 color: '#d7d3d3';
 }
 
+QPushButton[class='in-group']:checked {
+background-color: '#1d5a13';
+}
+
 QPushButton[class="floating"] {
 background-color: '#2e4569';
 color: '#c2c2c8';
@@ -145,6 +149,21 @@ background-color: '#5864af';
 QPushButton[class="floating"]:pressed {
 background-color: '#3a718b';
 }
+
+QPushButton[class="floating-sub"] {
+background-color: '#25364f';
+color: '#c2c2c8';
+}
+
+QPushButton[class="floating-sub"]:hover {
+background-color: '#3f4f87';
+}
+
+QPushButton[class="floating-sub"]:pressed {
+background-color: '#3a718b';
+}
+
+
 
 QPushButton[class='chart-legend'] {
 background: transparent;

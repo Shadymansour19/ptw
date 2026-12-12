@@ -15,10 +15,10 @@ class IssuingMainWindow(MainWindow):
     Returned/Approved/Archived tabs) with run-accept/reject and hold/close take-action
     options. Also has the full IC lifecycle tabs except Requested - a non-PSIC IC never
     routes back to Requested once Issuing has acted on it, so that tab would stay empty
-    for this role. The FAB prints the PTWs in whichever tab is currently open."""
+    for this role. The FAB prints/exports the PTWs/ICs in whichever tab is currently open."""
 
     def __init__(self, loggedUser: User, themeManager):
-        """Build the Issuing window: wire PTW/IC tab options and the print-current-tab FAB."""
+        """Build the Issuing window: wire PTW/IC tab options and the current-tab print/export FAB."""
         super().__init__(loggedUser, themeManager)
         self.setWindowTitle(t("PTW (Permit To Work) - Issuing Window"))
 
@@ -78,16 +78,16 @@ class IssuingMainWindow(MainWindow):
             },
         )
 
-        # Create Floating Option Button
-        self.btnFAB.setIcon(qta.icon('fa6s.print', color='white'))
-        self.btnFAB.setToolTip(t("Print current widget PTWs"))
+        self.addFloatingActionButton(qta.icon('fa6s.plus'))
+        self.btnFAB.setToolTip(t("Export"))
+
+        self.addFloatingSubAction(icon=qta.icon('fa6s.file-excel'), text=t("Excel Export"), callback=None)
+        self.addFloatingSubAction(icon=qta.icon('fa6s.print'), text=t("Print"), callback=self.printPTWs)
 
     def stackTabChanged(self):
-        """Show the FAB except on the Welcome and any IC tab; lazily fetch archived
-        PTWs the first time that tab is opened."""
+        """lazily fetch archived PTWs the first time that tab is opened."""
         super().stackTabChanged()
         tab = self.stack.currentWidget()
-        self.btnFAB.setVisible(tab != self.tabWelcome and tab not in self._icTabsWidgets)
         if tab == self.tabArchivedPTWs and not globalData.archivedPTWs:
             self.refreshArchivedPTWs()
 
@@ -95,6 +95,3 @@ class IssuingMainWindow(MainWindow):
         """Reload PTW/user/IC data from the server and rebuild the PTW and IC tabs."""
         super().refreshPtwUserGUI(refreshArchivedPTWs=refreshArchivedPTWs)
 
-    def btnFABHandler(self):
-        """Print the PTWs listed in the currently active tab."""
-        self.printPTWs()

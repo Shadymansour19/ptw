@@ -14,12 +14,11 @@ class UserMainWindow(MainWindow):
     draft-only Registered tab and the full run/hold/close request lifecycle, plus a
     Requested-PTWs (tracking-only) and an Under Review (actionable) tab. Has the full
     IC lifecycle tabs except Under Review, which never gets populated for this role.
-    The FAB creates a new PTW everywhere except the Requested ICs tab, where it creates
-    a new IC instead."""
+    The FAB creates a new PTW/IC."""
 
     def __init__(self, loggedUser, themeManager):
         """Build the User window: wire PTW/IC tab options, sidebar/topbar, and the
-        new-PTW/new-IC FAB with its Ctrl+N shortcut."""
+        new-PTW/new-IC FAB"""
         super().__init__(loggedUser, themeManager)
         self.setWindowTitle(t("PTW (Permit To Work) - User Window"))
 
@@ -70,31 +69,18 @@ class UserMainWindow(MainWindow):
             },
         )
 
-        self.btnFAB.setToolTip(t("Request New PTW [Ctrl+N]"))
-        self.btnFAB.setIcon(qta.icon('fa6s.plus', color='white'))
+        self.addFloatingActionButton(qta.icon('fa6s.plus'))
+        self.btnFAB.setToolTip(t("Request New PTW/IC"))
 
-        shortcut = QShortcut(QKeySequence("Ctrl+N"), self)
-        shortcut.activated.connect(self.btnFABHandler)
-
+        self.addFloatingSubAction(icon=qta.icon('fa6s.paper-plane'), text=t("New PTW"), callback=self.addPTWDialog)
+        self.addFloatingSubAction(icon=qta.icon('fa6s.unlock-keyhole'), text=t("New IC"), callback=self.tabRequestedICs.addNewICDialog)
+        
     def stackTabChanged(self):
-        """Show the FAB on Welcome, Requested PTWs, and Requested ICs (with its tooltip
-        switched to "New IC" on the latter); lazily fetch archived PTWs the first time
-        that tab is opened."""
+        """lazily fetch archived PTWs the first time that tab is opened."""
         super().stackTabChanged()
         tab = self.stack.currentWidget()
-        self.btnFAB.setVisible(tab in [self.tabRequestedPTWs, self.tabWelcome, self.tabRequestedICs])
-        self.btnFAB.setToolTip(t("New IC") if tab == self.tabRequestedICs else t("Request New PTW [Ctrl+N]"))
         if tab == self.tabArchivedPTWs and not globalData.archivedPTWs:
             self.refreshArchivedPTWs()
-
-    def btnFABHandler(self):
-        """Open the new-IC dialog on the Requested ICs tab, otherwise the new-PTW dialog."""
-        if not self.btnFAB.isVisible():
-            return
-        if self.stack.currentWidget() == self.tabRequestedICs:
-            self.tabRequestedICs.addNewICDialog()
-        else:
-            self.addPTWDialog()
 
     def refreshGUI(self, refreshArchivedPTWs: bool = False):
         """Reload PTW/user/IC data from the server and rebuild the PTW and IC tabs."""
