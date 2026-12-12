@@ -520,7 +520,7 @@ class MainWindow(QMainWindow):
 
 
     def addFloatingActionButton(self, icon=None):
-        self.btnFAB = FloatingActionButton(self)
+        self.btnFAB = FloatingActionButton(self.stack)
         if icon:
             self.btnFAB.setIcon(icon)
         self.btnFAB.setToolTip("")
