@@ -7,9 +7,11 @@ from PyQt6.QtWidgets import (QWidget, QVBoxLayout, QTableWidget, QTableWidgetIte
                               QAbstractItemView, QHeaderView, QDialog, QMessageBox,
                               QMenu)
 from PyQt6.QtGui import QAction
+import qtawesome as qta
 
 from models.Isolation import Isolation
 from ui.dialogs.DialogIsolation import DialogIsolation
+from ui.widgets.FloatingActionButton import FloatingActionButton
 from helper.i18n import t
 
 
@@ -47,6 +49,13 @@ class TablePTWIsolations(QWidget):
             self.tbl.customContextMenuRequested.connect(self.showContextMenu)
         for isolation in self.isolations:
             self.__addIsolationToGUI(isolation)
+
+        if not readonly:
+            self.btnAddItemsFAB = FloatingActionButton(self)
+            self.btnAddItemsFAB.setIcon(qta.icon('fa6s.plus'))
+            self.btnAddItemsFAB.setToolTip(t('Add Isolation Items'))
+            self.btnAddItemsFAB.triggered.connect(self.newIsolationDialog)
+
 
     def clear(self):
         """Remove all rows and clear the underlying isolations list."""
@@ -113,7 +122,8 @@ class TablePTWIsolations(QWidget):
             return
         row = row.row()
         menu = QMenu(self.tbl)
-        actionDelete = QAction(t('Delete'), self.tbl)
+        menu.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
+        actionDelete = QAction(qta.icon('fa6s.trash-can'), t('Delete'), self.tbl)
         actionDelete.triggered.connect(self.deleteSelectedRows)
         menu.addAction(actionDelete)
         menu.exec(self.tbl.mapToGlobal(pos))

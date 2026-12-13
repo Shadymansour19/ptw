@@ -20,6 +20,7 @@ import qtawesome as qta
 
 from GlobalData import globalData
 from models.PTW import RiskItem, RiskAssessment, riskItemKey
+from ui.widgets.FloatingActionButton import FloatingActionButton
 from helper.utils import parseTabularFile
 from helper.i18n import t
 
@@ -162,6 +163,15 @@ class RiskItemsTable(QWidget):
         self.tbl.setAlternatingRowColors(True)
         lyt.addWidget(self.tbl)
 
+        if not readonly:
+            self.btnAddItemsFAB = FloatingActionButton(self)
+            self.btnAddItemsFAB.setIcon(qta.icon('fa6s.plus'))
+            self.btnAddItemsFAB.setToolTip(t('Add Risk Items'))
+            
+            self.btnAddItemsFAB.addSubButton(icon=qta.icon('fa6s.keyboard'), text=t("Type Manually"), callback=self.addRiskItemManual)
+            self.btnAddItemsFAB.addSubButton(icon=qta.icon('fa6s.bookmark'), text=t("Use Generic Risks"), callback=self.addRiskItemsFromGenericRisks)
+            self.btnAddItemsFAB.addSubButton(icon=qta.icon('fa6s.file-excel'), text=t("Import from Excel"), callback=self.importRiskItemsFromExcel)
+        
         for item in items:
             self._addRow(item)
         self._applyColumnWidths()
@@ -457,32 +467,30 @@ class _RiskPreviewDialog(QDialog):
 
         lyt = QVBoxLayout()
         self.setLayout(lyt)
+        self.setMinimumSize(800, 600)
 
         label = f'PTW#{riskAssessment.ptw_id} - Specific Risk Assessment' if riskAssessment.ptw_id else riskAssessment.title or t("Risk Assessment Preview")
         self.setWindowTitle(t("View mode" if readonly else "Edit mode") + " - " + t(label))
         lbl = QLabel(label)
         lbl.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
-        self.table = RiskItemsTable(self, riskAssessment.risks, readonly=readonly)
+        self.tbl = RiskItemsTable(self, riskAssessment.risks, readonly=readonly)
 
         btnLyt = QHBoxLayout()
         
-        self.btnAddItems = QPushButton(qta.icon('fa6s.plus'), '&' + t('Add Items'))
         self.btnDeleteItems = QPushButton(qta.icon('fa6s.trash-can'), '&' + t('Delete Selected Items'))
         self.btnPrint  = QPushButton(qta.icon('fa6s.print'), '&' + t('Print Preview'))
         
-        self.btnAddItems.clicked.connect(lambda: self.table.addRiskItemsDialog())
-        self.btnDeleteItems.clicked.connect(lambda: self.table.deleteSelectedRows())
+        self.btnDeleteItems.clicked.connect(lambda: self.tbl.deleteSelectedRows())
         self.btnPrint.clicked.connect(self.printPreview)
 
         if not readonly:
-            btnLyt.addWidget(self.btnAddItems)
             btnLyt.addWidget(self.btnDeleteItems)
         btnLyt.addWidget(self.btnPrint)
         btnLyt.addStretch()
 
         lyt.addWidget(lbl, stretch=0)
-        lyt.addWidget(self.table, stretch=1)
+        lyt.addWidget(self.tbl, stretch=1)
         lyt.addLayout(btnLyt)
 
         if not readonly:
@@ -497,7 +505,7 @@ class _RiskPreviewDialog(QDialog):
 
     def _onFinish(self):
         """Validate the table and accept the dialog, or show a warning and keep it open if invalid."""
-        err = self.table.validate()
+        err = self.tbl.validate()
         if err:
             QMessageBox.warning(self, t("Invalid Data"), err)
             return
@@ -505,7 +513,7 @@ class _RiskPreviewDialog(QDialog):
 
     def getRiskItems(self) -> list[RiskItem]:
         """Return the table's current risk items."""
-        return self.table.getRiskItems()
+        return self.tbl.getRiskItems()
     
     def printPreview(self):
         """Render this risk assessment via `ReportGenerator.riskAssessmentReport`."""
@@ -534,31 +542,27 @@ class _RiskPreviewWidget(QWidget):
         lbl = QLabel(t(label))
         lbl.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
-        self.table = RiskItemsTable(self, riskAssessment.risks, readonly=readonly)
+        self.tbl = RiskItemsTable(self, riskAssessment.risks, readonly=readonly)
 
         btnLyt = QHBoxLayout()
-        
-        self.btnAddItems = QPushButton(qta.icon('fa6s.plus'), '&' + t('Add Items'))
         self.btnDeleteItems = QPushButton(qta.icon('fa6s.trash-can'), '&' + t('Delete Selected Items'))
         self.btnPrint  = QPushButton(qta.icon('fa6s.print'), '&' + t('Print Preview'))
         
-        self.btnAddItems.clicked.connect(lambda: self.table.addRiskItemsDialog())
-        self.btnDeleteItems.clicked.connect(lambda: self.table.deleteSelectedRows())
+        self.btnDeleteItems.clicked.connect(lambda: self.tbl.deleteSelectedRows())
         self.btnPrint.clicked.connect(self.printPreview)
 
         if not readonly:
-            btnLyt.addWidget(self.btnAddItems)
             btnLyt.addWidget(self.btnDeleteItems)
         btnLyt.addWidget(self.btnPrint)
         btnLyt.addStretch()
 
         lyt.addWidget(lbl, stretch=0)
-        lyt.addWidget(self.table, stretch=1)
+        lyt.addWidget(self.tbl, stretch=1)
         lyt.addLayout(btnLyt)
 
     def getRiskItems(self) -> list[RiskItem]:
         """Return the table's current risk items."""
-        return self.table.getRiskItems()
+        return self.tbl.getRiskItems()
 
     def printPreview(self):
         """Render this risk assessment via `ReportGenerator.riskAssessmentReport`."""

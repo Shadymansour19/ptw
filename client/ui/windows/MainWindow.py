@@ -524,7 +524,7 @@ class MainWindow(QMainWindow):
         if icon:
             self.btnFAB.setIcon(icon)
         self.btnFAB.setToolTip("")
-        self.btnFAB.clicked.connect(self.btnFABHandler)
+        self.btnFAB.triggered.connect(self.btnFABHandler)
         return self.btnFAB
 
     def addFloatingSubAction(self, icon = None, text: str = "", tooltip = "", callback = None):
@@ -847,7 +847,7 @@ class MainWindow(QMainWindow):
             def on_risk_saved(err, _):
                 if err:
                     QMessageBox.warning(self, t("Warning"), t("PTW saved but failed to save risk assessment:") + f" {err}")
-            risk = RiskAssessment(title=ptw.description, date=datetime.now().strftime('%d %b %Y'), risks=editPTWDialog.riskAssessmentPreviewTable.getRiskItems(), ptw_id=ptw.id)
+            risk = RiskAssessment(title=ptw.description, date=datetime.now().strftime('%d %b %Y'), risks=editPTWDialog.tabRisks.getRiskItems(), ptw_id=ptw.id)
             self._savePTWRiskAssessment(ptw.id, risk, callback=on_risk_saved)
 
             def on_attachments_deleted(err, _):
@@ -855,7 +855,7 @@ class MainWindow(QMainWindow):
                     QMessageBox.warning(self, t("Error"), t("Failed to remove deleted attachments:") + f" {err}")
             # Anything the dialog still lists as uploaded is kept; anything removed in
             # the dialog (or already gone) is dropped server-side by not being in the list.
-            keepFilenames = [a.remoteName for a in editPTWDialog.tableAttachments.getAttachments() if a.uploaded]
+            keepFilenames = [a.remoteName for a in editPTWDialog.tabAttachments.getAttachments() if a.uploaded]
             ClientRequests.deleteAllPtwAttachments(self.loggedUser, ptw.id, keepFilenames=keepFilenames, callback=on_attachments_deleted)
 
             if editPTWDialog.attachsToBeUploaded:
@@ -902,7 +902,7 @@ class MainWindow(QMainWindow):
             def on_risk_saved(err, _):
                 if err:
                     QMessageBox.warning(self, t("Warning"), t("PTW saved but failed to save risk assessment:") + f" {err}")
-            risk = RiskAssessment(title=newPTW.description, date=datetime.now().strftime('%d %b %Y'), risks=dlg.riskAssessmentPreviewTable.getRiskItems(), ptw_id=ptwId)
+            risk = RiskAssessment(title=newPTW.description, date=datetime.now().strftime('%d %b %Y'), risks=dlg.tabRisks.getRiskItems(), ptw_id=ptwId)
             self._savePTWRiskAssessment(ptwId, risk, callback=on_risk_saved)
             # On re-request, the server also copies the original PTW's own risk rows onto
             # this new ptw_id (server/app.py copyPtwAttachments), additively — so any custom

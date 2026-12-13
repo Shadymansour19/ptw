@@ -21,7 +21,7 @@ from models.PTW import PTW
 from models.Isolation import IC, PSIC_REASONS, PSIC_REASON_GRID_COLS, PSIC_TAG_SAMPLES
 from ui.tables.TableIsolationItems import TableIsolationItems
 from ui.widgets.WidgetPidWiring import WidgetPidWiring
-from ui.widgets.UiUtils import Timeline, TimelineEntry
+from ui.widgets.Timeline import Timeline, TimelineEntry
 from GlobalData import globalData
 from network.clientRequests import ClientRequests
 from helper.i18n import t
@@ -82,16 +82,10 @@ class DialogIC(TabbedDialog):
         self.readonly = readOnly
         self._requestorUsername = self.loggedUser.getUsername() if new else ic.requestor
 
-        lyt = QVBoxLayout(self)
-        lyt.setContentsMargins(0, 0, 0, 0)
-
-        lyt.addWidget(self.tabsContainer)
-        lyt.addWidget(self.stack, stretch=1)
-
-        self.tabBasicInfo = QWidget(self.stack)
-        self.tabItems = QWidget(self.stack)
-        self.tabPidWiring = QWidget(self.stack)
-        self.tabPsic = QWidget(self.stack)
+        self.tabBasicInfo = QWidget(self._stack)
+        self.tabItems = QWidget(self._stack)
+        self.tabPidWiring = QWidget(self._stack)
+        self.tabPsic = QWidget(self._stack)
 
         formBasicInfo = QFormLayout(self.tabBasicInfo)
         formBasicInfo.setLabelAlignment(Qt.AlignmentFlag.AlignRight)
@@ -110,11 +104,11 @@ class DialogIC(TabbedDialog):
         # neither approvals nor any linked PTW yet).
         lytLinkage = None
         if readOnly:
-            self.tabHistory = QWidget(self.stack)
+            self.tabHistory = QWidget(self._stack)
             lytHistoryPanes = QHBoxLayout(self.tabHistory)
             self.btnHistory = self.addTab(t("History"), "fa6s.clock-rotate-left", self.tabHistory)
 
-            self.tabLinkage = QWidget(self.stack)
+            self.tabLinkage = QWidget(self._stack)
             lytLinkage = QVBoxLayout(self.tabLinkage)
             lytLinkage.addWidget(QLabel(f"<b>{t('Linked PTWs')}</b>", font=QFont("Helvetica", 14)))
             self.btnLinkage = self.addTab(t("PTW Linkage"), "mdi.link-variant", self.tabLinkage)
@@ -272,9 +266,6 @@ class DialogIC(TabbedDialog):
         self._populate()
         self._applyReadOnly()
 
-        lyt.addLayout(self.bottomButtonsLayout())
-
-        self.stack.currentChanged.connect(self.stackTabChanged)
         self.stackTabChanged()
         self._certTypeChanged()
 

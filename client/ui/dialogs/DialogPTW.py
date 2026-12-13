@@ -29,7 +29,9 @@ from reports.ReportGenerator import ReportGenerator
 from network.clientRequests import ClientRequests
 from ui.tables.TableIsolations import TablePTWIsolations
 from ui.widgets.RiskPreview import RiskAssessmentPreview
-from ui.widgets.UiUtils import Timeline, TimelineEntry
+from ui.widgets.Timeline import Timeline, TimelineEntry
+from ui.dialogs.DialogSaveAs import DialogSaveAs
+from ui.tables.TableLinkedICs import TableLinkedICs
 from ui.widgets.RefreshOverlay import RefreshOverlay
 from ui.widgets.SearchableComboBox import SearchableComboBox
 from ui.dialogs.TabbedDialog import TabbedDialog
@@ -150,41 +152,42 @@ class DialogPTW(TabbedDialog):
             else:
                 attachs.extend([Attachment(remoteName=name, uploaded=True) for name in refAttachNames])
 
-        lyt = QVBoxLayout()
-        lyt.setContentsMargins(0, 0, 0, 0)
+        riskTitle = t("PTW") + (f"#{self.ptw.id}" if self.ptw.id else "") + t(" - Specific Risk Assessment")
+        self.riskAssessment: RiskAssessment = RiskAssessment(title=riskTitle)
+        if new and referencePTW:
+            err, risk = ClientRequests.getPTWSpecificRiskAssessment(self.loggedUser, referencePTW.id)
+            if err:
+                QMessageBox.warning(parent, t("Error"), t("Failed to fetch risk assessment for PTW") + f"# {referencePTW.id}. {err}")
+            elif risk:
+                self.riskAssessment = risk
+        elif self.ptw.id:
+            err, ptwSpecificRisk = ClientRequests.getPTWSpecificRiskAssessment(self.loggedUser, self.ptw.id)
+            if err:
+                QMessageBox.warning(self, t("Warning"), t("Failed to load PTW-specific risk assessment") + f"\n{err}")
+            elif ptwSpecificRisk:
+                self.riskAssessment = ptwSpecificRisk
 
-        self.setLayout(lyt)
-        lyt.addWidget(self.tabsContainer)
-        lyt.addWidget(self.stack)
-        lyt.addLayout(self.bottomButtonsLayout())
-
-        self.tabBasicInfo = QWidget(self.stack)
-        self.tabTools     = QWidget(self.stack)
-        self.tabHazards   = QWidget(self.stack)
-        self.tabControls  = QWidget(self.stack)
-        self.tabRisks     = QWidget(self.stack)
-        self.tabIsolation = QWidget(self.stack)
-        self.tabMiwiMos   = QWidget(self.stack)
-        self.tabAttachments = QWidget(self.stack)
+        self.tabBasicInfo = QWidget(self._stack)
+        self.tabTools     = QWidget(self._stack)
+        self.tabHazards   = QWidget(self._stack)
+        self.tabControls  = QWidget(self._stack)
+        self.tabRisks     = RiskAssessmentPreview(self._stack, self.riskAssessment, readonly=readOnly)
+        self.tabIsolation = TablePTWIsolations(self._stack, self.ptw.isolations, readonly=readOnly)
+        self.tabMiwiMos   = QWidget(self._stack)
+        self.tabAttachments = TableAttachments(self._stack, loggedUser, self.ptw.id, referencePTW.id if referencePTW else None, attachs, readOnly)
 
         lytBasicInfo = QFormLayout()
         lytBasicInfo.setLabelAlignment(Qt.AlignmentFlag.AlignRight)
         lytTools = QGridLayout()
         lytHazards = QGridLayout()
         lytControls = QGridLayout()
-        lytRisks = QVBoxLayout()
-        lytIsolation = QVBoxLayout()
         lytMiwiMos = QGridLayout()
-        lytAttachments = QVBoxLayout()
 
         self.tabBasicInfo.setLayout(lytBasicInfo)
         self.tabTools.setLayout(lytTools)
         self.tabHazards.setLayout(lytHazards)
         self.tabControls.setLayout(lytControls)
-        self.tabRisks.setLayout(lytRisks)
-        self.tabIsolation.setLayout(lytIsolation)
         self.tabMiwiMos.setLayout(lytMiwiMos)
-        self.tabAttachments.setLayout(lytAttachments)
 
         self.btnBasicInfo   = self.addTab(t("Basic Info"), "mdi6.file-document-outline", self.tabBasicInfo)
         self.btnTools       = self.addTab(t("Tools"), "fa6s.wrench", self.tabTools)
@@ -199,16 +202,23 @@ class DialogPTW(TabbedDialog):
         # so both are only offered in readonly mode (a brand-new PTW has neither
         # approvals nor any linked IC yet).
         lytHistoryPanes = None
-        lytLinkage = None
         if readOnly:
-            self.tabHistory = QWidget(self.stack)
+            self.tabHistory = QWidget(self._stack)
             lytHistoryPanes = QHBoxLayout(self.tabHistory)
             lytHistoryPanes.setSpacing(12)
             self.btnHistory = self.addTab(t("History"), "fa6s.clock-rotate-left", self.tabHistory)
 
-            self.tabLinkage = QWidget(self.stack)
-            lytLinkage = QVBoxLayout(self.tabLinkage)
-            lytLinkage.addWidget(QLabel(f"<b>{t('Linked ICs')}</b>", font=QFont("Helvetica", 14)))
+            self.tabLinkage = TableLinkedICs(
+                parent=self._stack, icsId=ptw.linked_ics, 
+                canLink=(self.ptw.canLinkIC() and self.loggedUser.getRole() in (UserRoles.USER, UserRoles.ISSUING, UserRoles.COORDINATOR)), 
+                canIsolateRequest=(self.loggedUser.getRole() == UserRoles.USER), 
+                canUnlink=(self.loggedUser.getRole() in (UserRoles.USER, UserRoles.ISSUING, UserRoles.COORDINATOR)), 
+            )
+
+            self.tabLinkage.viewTriggered.connect(self._viewLinkedIC)
+            self.tabLinkage.unlinkTriggered.connect(self._unlinkIC)
+            self.tabLinkage.newLinkTriggered.connect(self._linkNewIC)
+            self.tabLinkage.isolateRequestTriggered.connect(self._requestIsolateIC)
             self.btnLinkage = self.addTab(t("IC Linkage"), "mdi.link-variant", self.tabLinkage)
 
         self.boxPTWId = QLineEdit()
@@ -352,39 +362,6 @@ class DialogPTW(TabbedDialog):
             lytHazards.setColumnStretch(col, 1)
             lytControls.setColumnStretch(col, 1)
 
-        riskTitle = t("PTW") + (f"#{self.ptw.id}" if self.ptw.id else "") + t(" - Specific Risk Assessment")
-        self.riskAssessment: RiskAssessment = RiskAssessment(title=riskTitle)
-        if new and referencePTW:
-            err, risk = ClientRequests.getPTWSpecificRiskAssessment(self.loggedUser, referencePTW.id)
-            if err:
-                QMessageBox.warning(parent, t("Error"), t("Failed to fetch risk assessment for PTW") + f"# {referencePTW.id}. {err}")
-            elif risk:
-                self.riskAssessment = risk
-        elif self.ptw.id:
-            err, ptwSpecificRisk = ClientRequests.getPTWSpecificRiskAssessment(self.loggedUser, self.ptw.id)
-            if err:
-                QMessageBox.warning(self, t("Warning"), t("Failed to load PTW-specific risk assessment") + f"\n{err}")
-            elif ptwSpecificRisk:
-                self.riskAssessment = ptwSpecificRisk
-
-        self.riskAssessmentPreviewTable = RiskAssessmentPreview(self.tabRisks, self.riskAssessment, readonly=readOnly)
-        lytRisks.addWidget(self.riskAssessmentPreviewTable, stretch=1)
-        # Its own inline "Add Items" button is redundant now that the Risks tab has a FAB
-        # action for the same thing (see updateFabForTab) - Delete/Print stay inline since
-        # the FAB only ever stands in for a tab's single "add new" action.
-        if not readOnly:
-            self.riskAssessmentPreviewTable.btnAddItems.hide()
-        # if not readOnly:
-            # TableRisks(self.tabRisks, self.loggedUser, readonly=True, selectable=True)
-
-            # self.tabRisks.setRiskAssessmentsInGUI(dict(globalData.allRiskAssessments))
-            # for riskTitle in ptw.risks:
-            #     self.tabRisks.checkRisk(riskTitle)
-
-
-        self.tableIsolation = TablePTWIsolations(self.tabIsolation, self.ptw.isolations, readOnly)
-        lytIsolation.addWidget(self.tableIsolation, stretch=1)
-
         self.btnMiwi = QRadioButton("MIWI")
         self.btnMos  = QRadioButton("MOS")
 
@@ -436,54 +413,20 @@ class DialogPTW(TabbedDialog):
         lytMiwiMos.addWidget(self.boxMOS, 0, 1)
         lytMiwiMos.addWidget(self.btnMiwi, 1, 0, Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignVCenter)
         lytMiwiMos.addLayout(miwiLyt, 1, 1)
-
-        self.tableAttachments = TableAttachments(self.tabAttachments, loggedUser, self.ptw.id, referencePTW.id if referencePTW else None, attachs, readOnly)
-        # "New Attachment" itself is exposed via the FAB (see updateFabForTab) rather
-        # than an inline button here.
-        lytAttachments.addWidget(self.tableAttachments, stretch=1)
-
+        
         if readOnly:
             lytHistoryPanes.addWidget(self._buildApprovalTimelinePane(), stretch=1)
             lytHistoryPanes.addWidget(self._buildRunningTimelinePane(), stretch=1)
             if self.ptw.requiresInitialGasTest() or self.ptw.gas_tests:
                 lytHistoryPanes.addWidget(self._buildGasTestTimelinePane(), stretch=1)
 
-            self._addICLinkRows(lytLinkage, self.ptw.linked_ics)
-            # "Link New IC" itself is exposed via the FAB when eligible (see
-            # updateFabForTab) rather than an inline button here.
-            lytLinkage.addStretch(1)
-
-        for tabIdx in range(self.stack.count()):
-            QShortcut(QKeySequence(f"Alt+{tabIdx + 1}"), self).activated.connect(partial(self.stack.setCurrentIndex, tabIdx))
-
-        self.stack.currentChanged.connect(self.stackTabChanged)
         self.btnType.selectionChanged.connect(self.ptwTypeChanged)
-        # self.boxPTWType.currentIndexChanged.connect(self.ptwTypeChanged)
         self.stackTabChanged()
         self.miwiMosSwitch()
         self.ptwTypeChanged()
 
         self._refreshOverlay = RefreshOverlay(self)
 
-    def updateFabForTab(self, tab: QWidget):
-        """TabbedDialog hook: show the floating action button for whichever "add new"
-        action `tab` supports, mirroring each one's own existing gating - Attachments/
-        Risks/Isolation only while editable, and IC Linkage only in readonly mode with
-        the same canLinkIC()/role check "Link New IC" used to have. MIWI/MOS keeps its
-        own inline "New MIWI" button instead of a FAB action (New MIWI only applies
-        while MIWI itself is selected, not just while that tab is showing - see
-        miwiMosSwitch). Every other tab (Basic Info, Tools/Hazards/Controls, History)
-        has no single "add new" action, so the FAB just stays hidden there."""
-        if tab is self.tabAttachments and not self.readonly:
-            self._setFabAction('fa6s.plus', t('New Attachment'), self.newAttachment)
-        elif tab is self.tabRisks and not self.readonly:
-            self._setFabAction('fa6s.plus', t('Add Risk Items'), self.riskAssessmentPreviewTable.table.addRiskItemsDialog)
-        elif tab is self.tabIsolation and not self.readonly:
-            self._setFabAction('fa6s.plus', t('New Isolation'), self.tableIsolation.newIsolationDialog)
-        elif self.readonly and tab is self.tabLinkage and self.ptw.canLinkIC() and self.loggedUser.getRole() in (UserRoles.USER, UserRoles.ISSUING, UserRoles.COORDINATOR):
-            self._setFabAction('mdi.link-variant', t('Link New IC'), self._linkNewIC)
-        else:
-            self._hideFab()
 
     def _makeReadOnlyField(self, text: str) -> QLineEdit:
         """Build a read-only QLineEdit showing `text`, cursor reset to the start."""
@@ -507,12 +450,38 @@ class DialogPTW(TabbedDialog):
         dlg = DialogIC(self, self.loggedUser, ic, False, True, f"IC — {ic.type}")
         dlg.exec()
 
+    
+    def _linkNewIC(self, icId):
+        """Link the provided IC number to this PTW.
+
+        Slot for the "Link New IC" button click. 
+        on success, closes this dialog (the caller must reopen
+        it to see the updated linkage).
+        """
+        def on_done(err, _):
+            """Handle the link-request result: warn on failure, else confirm and close."""
+            self._refreshOverlay.hideBusy()
+            if err:
+                QMessageBox.warning(self, t("Link Failed"), err)
+                return
+            QMessageBox.information(self, t("Linked"), t("IC #{0} has been linked. Reopen this PTW to see the updated linkage.").format(icId))
+            self.reject()
+        self._refreshOverlay.showBusy()
+        ClientRequests.linkPTWToIC(self.loggedUser, int(icId), self.ptw.id, callback=on_done)
+
+
     def _unlinkIC(self, icId):
         """Unlink the IC identified by icId from this PTW, after confirmation.
 
         Slot for an IC Linkage row's Unlink button click. On success, closes
         this dialog (the caller must reopen it to see the updated linkage).
         """
+        icsById = {str(ic.id): ic for ic in globalData.ics.values()}
+        ic = icsById.get(str(icId))
+        if ic is None or not ic.canUnlinkPTW(self.ptw):
+            QMessageBox.warning(self, t("Error"), t("IC #{0} can not be unlinked from this PTW.").format(icId))
+            return
+
         reply = QMessageBox.question(
             self, t("Unlink IC"), t("Unlink IC #{0} from this PTW?").format(icId),
             QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No, QMessageBox.StandardButton.No
@@ -538,6 +507,12 @@ class DialogPTW(TabbedDialog):
         only). On success, closes this dialog (the caller must reopen it to see
         the updated status).
         """
+        icsById = {str(ic.id): ic for ic in globalData.ics.values()}
+        ic = icsById.get(str(icId))
+        if ic is None or ic.getStatus() != IC.Status.APPROVED:
+            QMessageBox.warning(self, t("Error"), t("IC #{0} could not be found or not approved yet.").format(icId))
+            return
+        
         reply = QMessageBox.question(
             self, t('Request Isolate #{0}').format(icId), t("Request isolation for IC #{0}? This will notify Issuing to confirm.").format(icId),
             QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No, QMessageBox.StandardButton.No
@@ -556,70 +531,6 @@ class DialogPTW(TabbedDialog):
         self._refreshOverlay.showBusy()
         ClientRequests.requestIsolateIC(self.loggedUser, int(icId), callback=on_done)
 
-    def _linkNewIC(self):
-        """Prompt for an IC number and link it to this PTW.
-
-        Slot for the "Link New IC" button click. Rejects duplicates already in
-        ptw.linked_ics; on success, closes this dialog (the caller must reopen
-        it to see the updated linkage).
-        """
-        icId, ok = QInputDialog.getText(self, t('Link IC to PTW #{0}').format(self.ptw.id), t('IC #:'))
-        if not ok or not icId.strip():
-            return
-        icId = icId.strip()
-        if icId in self.ptw.linked_ics:
-            QMessageBox.warning(self, t("Already Linked"), t("IC #{0} is already linked to this PTW.").format(icId))
-            return
-
-        def on_done(err, _):
-            """Handle the link-request result: warn on failure, else confirm and close."""
-            self._refreshOverlay.hideBusy()
-            if err:
-                QMessageBox.warning(self, t("Link Failed"), err)
-                return
-            QMessageBox.information(self, t("Linked"), t("IC #{0} has been linked. Reopen this PTW to see the updated linkage.").format(icId))
-            self.reject()
-        self._refreshOverlay.showBusy()
-        ClientRequests.linkPTWToIC(self.loggedUser, icId, self.ptw.id, callback=on_done)
-
-    def _icLinkRow(self, icId) -> QWidget:
-        """Build one IC Linkage row: label plus View and (role-permitting)
-        Request Isolate/Unlink buttons for the IC identified by icId. Unlink is
-        enabled only while ic.canUnlinkPTW(self.ptw) allows it (that IC not yet
-        isolated/closed/requested to close, and this PTW approved-not-running or
-        fully held)."""
-        icsById = {str(ic.id): ic for ic in globalData.ics.values()}
-        ic = icsById.get(str(icId))
-        label = f"IC #{icId} — {ic.getStatus()}" if ic else f"IC #{icId}"
-
-        row = QWidget()
-        lyt = QHBoxLayout(row)
-        lyt.setContentsMargins(0, 0, 0, 0)
-        lyt.addWidget(self._makeReadOnlyField(label), stretch=1)
-        btnView = QPushButton(qta.icon("fa6.eye"), t("View"))
-        btnView.clicked.connect(partial(self._viewLinkedIC, icId))
-        lyt.addWidget(btnView)
-        if self.loggedUser.getRole() == UserRoles.USER:
-            btnRequestIsolate = QPushButton(qta.icon("fa6s.unlock-keyhole"), t("Request Isolate"))
-            btnRequestIsolate.setEnabled(bool(ic) and ic.getStatus() == IC.Status.APPROVED)
-            btnRequestIsolate.clicked.connect(partial(self._requestIsolateIC, icId))
-            lyt.addWidget(btnRequestIsolate)
-        if self.loggedUser.getRole() in (UserRoles.USER, UserRoles.ISSUING, UserRoles.COORDINATOR):
-            btnUnlink = QPushButton(qta.icon("mdi.link-variant-off"), t("Unlink"))
-            btnUnlink.setEnabled(bool(ic) and ic.canUnlinkPTW(self.ptw))
-            btnUnlink.clicked.connect(partial(self._unlinkIC, icId))
-            lyt.addWidget(btnUnlink)
-        return row
-
-    def _addICLinkRows(self, container: QVBoxLayout, icIds: list):
-        """Populate container with one _icLinkRow per non-empty id in icIds, or a
-        "No linked ICs." label if there are none."""
-        ids = [i for i in icIds if i]
-        if not ids:
-            container.addWidget(QLabel(t("No linked ICs.")))
-            return
-        for icId in ids:
-            container.addWidget(self._icLinkRow(icId))
 
     def _timelinePane(self, title: str, timeline: Timeline) -> QWidget:
         """Wrap timeline in a titled pane for side-by-side placement in the History tab."""
@@ -774,9 +685,7 @@ class DialogPTW(TabbedDialog):
         hazards/controls/attachments.
         """
         color = PTW.backgroundColorForType(self.btnType.getSelectedOption())
-        # color = PTW.backgroundColorForType(self.boxPTWType.currentData())
         self.setTabBarColor(color)
-        self.stackTabChanged()
 
         if not self.readonly:
             self.checkRequirement()
@@ -856,7 +765,7 @@ class DialogPTW(TabbedDialog):
         self.boxOtherControls.setText(', '.join(tool for tool in self.ptw.controls if tool not in PTW.ALL_CONTROLS))
 
         self.requiredAttachs = self.ptw.requiredAttachs()
-        self.tableAttachments.setRequiredAttachs(self.requiredAttachs)
+        self.tabAttachments.setRequiredAttachs(self.requiredAttachs)
 
         for btn in all_check_btns.values():
             btn.blockSignals(False)
@@ -869,16 +778,12 @@ class DialogPTW(TabbedDialog):
         MOS text box when MIWI is selected, or the reverse when MOS is selected
         (focusing the MOS box in that case).
         """
-        if self.btnMiwi.isChecked():
-            self.boxMiwi.setEnabled(not self.readonly)
-            self.boxMOS.setEnabled(False)
-            self.btnViewMiwi.setEnabled(True)
-            self.btnNewMiwi.setEnabled(not self.readonly)
-        elif self.btnMos.isChecked():
-            self.boxMiwi.setEnabled(False)
-            self.boxMOS.setEnabled(True)
-            self.btnViewMiwi.setEnabled(False)
-            self.btnNewMiwi.setEnabled(False)
+        isMiwiMode = self.btnMiwi.isChecked() 
+        self.boxMiwi.setEnabled(isMiwiMode and not self.readonly)
+        self.boxMOS.setEnabled(not isMiwiMode)
+        self.btnViewMiwi.setEnabled(isMiwiMode)
+        self.btnNewMiwi.setEnabled(isMiwiMode and not self.readonly)
+        if not isMiwiMode:
             self.boxMOS.setFocus()
 
     def openMIWI(self):
@@ -896,63 +801,11 @@ class DialogPTW(TabbedDialog):
             self._refreshOverlay.showBusy()
             ClientRequests.getMIWI(self.loggedUser, miwiName, department=department, callback=on_done)
 
-    class SaveAsDialog(QDialog):
-        """Small prompt for a save-on-server filename, validated against a list of names
-        already in use (e.g. existing MIWIs or attachments)."""
-
-        def __init__(self, parent, initName: str = '', invalidList: list[str] = [], title: str = "Save file as"):
-            """Build the filename field, pre-filled with initName, and Ok/Cancel buttons.
-
-            Args:
-                invalidList: names that are rejected (Ok stays disabled) as
-                    already in use.
-            """
-            super().__init__(parent)
-            self.setWindowTitle(t(title))
-            self.setWindowFlags(self.windowFlags() & ~Qt.WindowType.WindowMaximizeButtonHint & ~Qt.WindowType.WindowMinimizeButtonHint)
-            lyt = QFormLayout()
-            lyt.setLabelAlignment(Qt.AlignmentFlag.AlignRight)
-            self.setLayout(lyt)
-            self.invalidList = invalidList
-
-            self.boxFileName = QLineEdit()
-            self.boxFileName.setText(initName)
-            self.boxFileName.setMinimumWidth(self.parent().width() // 3)
-            self.btns = QDialogButtonBox(QDialogButtonBox.StandardButton.Ok | QDialogButtonBox.StandardButton.Cancel)
-            self.boxFileName.textChanged.connect(self.checkSaveName)
-
-            lyt.addRow(t("Save on Server as:"), self.boxFileName)
-            lyt.addRow(self.btns)
-
-            self.btns.accepted.connect(self.collectData)
-            self.btns.rejected.connect(self.reject)
-            self.checkSaveName()
-
-        def checkSaveName(self):
-            """Enable Ok only for a non-empty, not-already-used name; flag the field red otherwise.
-
-            Slot for the filename field's textChanged.
-            """
-            name = self.boxFileName.text().strip()
-            self.btns.button(QDialogButtonBox.StandardButton.Ok).setEnabled(bool(name) and name not in self.invalidList)
-            self.boxFileName.setProperty('error', str(not name or name in self.invalidList))
-            self.boxFileName.style().unpolish(self.boxFileName)
-            self.boxFileName.style().polish(self.boxFileName)
-
-        def collectData(self):
-            """Store the trimmed filename as self.savename and accept the dialog.
-
-            Slot for the Ok button (connected to btns.accepted).
-            """
-            self.savename = self.boxFileName.text().strip()
-            self.accept()
-
-
     def newMIWI(self):
         """Pick a local PDF, name it, and upload it as a new MIWI document.
 
         Slot for the "New MIWI" button click. Prompts for a file, then a
-        server-side save name (via SaveAsDialog, defaulting to the file's own
+        server-side save name (via DialogSaveAs, defaulting to the file's own
         name, rejecting names already in globalData.allMIWIs); on successful
         upload, adds the new name to globalData.allMIWIs and selects it in the
         MIWI combo.
@@ -962,7 +815,7 @@ class DialogPTW(TabbedDialog):
             return
 
         miwiName = QFileInfo(filepath).fileName()
-        saveDialog = self.SaveAsDialog(self, initName=miwiName, title="Save MIWI as", invalidList=globalData.allMIWIs)
+        saveDialog = DialogSaveAs(self, initName=miwiName, title="Save MIWI as", invalidList=globalData.allMIWIs)
         resp = saveDialog.exec()
         if resp == QDialog.DialogCode.Accepted:
             miwiName = saveDialog.savename
@@ -983,30 +836,6 @@ class DialogPTW(TabbedDialog):
         self._refreshOverlay.showBusy()
         ClientRequests.uploadMIWI(self.loggedUser, filepath, miwiName, callback=on_done)
     
-    def newAttachment(self):
-        """Pick a local PDF, name it, and add it to the Attachments table.
-
-        Slot for the "New Attachment" button click. Prompts for a file, then a
-        server-side save name (via SaveAsDialog, rejecting names already used
-        by this PTW's attachments); the file itself is only queued locally here
-        (added to the table as not-yet-uploaded) — collectData()/accept()
-        collects the not-yet-uploaded attachments into self.attachsToBeUploaded
-        for the caller to actually upload once the dialog is accepted.
-        """
-        filepath, _ = QFileDialog.getOpenFileName(self, t("Select File"), QDir.homePath(), "PDFs (*.pdf);;All Files (*)")
-        if not filepath:
-            return
-
-        filename = QFileInfo(filepath).fileName()
-        saveDialog = self.SaveAsDialog(self, initName=filename, title="Save Attachment as", invalidList=[a.remoteName for a in self.tableAttachments.getAttachments()])
-        resp = saveDialog.exec()
-        if resp == QDialog.DialogCode.Accepted:
-            filename = saveDialog.savename
-        elif resp == QDialog.DialogCode.Rejected:
-            return
-
-        self.tableAttachments.addAttachment(Attachment(filepath, filename, False))
-
     def collectData(self):
         """Write every editable form field back onto self.ptw. No-op if read-only.
 
@@ -1067,11 +896,11 @@ class DialogPTW(TabbedDialog):
 
 
         self.ptw.isolations = []
-        for isolation in self.tableIsolation.getIsolations():
+        for isolation in self.tabIsolation.getIsolations():
             self.ptw.addIsolation(isolation)
 
-        self.ptw.attachs = [a.remoteName for a in self.tableAttachments.getAttachments()]
-        self.attachsToBeUploaded = [a for a in self.tableAttachments.getAttachments() if not a.uploaded]
+        self.ptw.attachs = [a.remoteName for a in self.tabAttachments.getAttachments()]
+        self.attachsToBeUploaded = [a for a in self.tabAttachments.getAttachments() if not a.uploaded]
 
     def accept(self):
         """Validate and accept the dialog. Overrides QDialog.accept()/the Finish button's slot.

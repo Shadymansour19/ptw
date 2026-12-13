@@ -281,6 +281,7 @@ background-color: '#6c7086';
 
 QLineEdit[error='true'] {
 border-color: '#f38ba8';
+color: '#f38ba8';
 }
 
 QToolButton[class='password-show-hide'] {

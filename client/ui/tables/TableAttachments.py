@@ -6,14 +6,17 @@ when viewing one that hasn't been uploaded under the current PTW yet."""
 from PyQt6.QtCore import Qt, pyqtSignal, QDir, QFileInfo
 from PyQt6.QtWidgets import (QWidget, QHBoxLayout, QVBoxLayout, QPushButton, QLabel,
                               QListWidget, QListWidgetItem, QApplication, QStyle,
-                              QFileDialog, QMessageBox)
+                              QFileDialog, QMessageBox, QDialog)
 from PyQt6.QtGui import QFont
+import qtawesome as qta
 
 from network.clientRequests import ClientRequests
 from models.User import User
 from models.PTW import Attachment
 from helper.i18n import t
 from ui.widgets.ExpandableWidget import ExpandableWidget
+from ui.widgets.FloatingActionButton import FloatingActionButton
+from ui.dialogs.DialogSaveAs import DialogSaveAs
 
 
 class TableAttachments(QWidget):
@@ -123,6 +126,38 @@ class TableAttachments(QWidget):
         self.lyt.addWidget(self.expandableOptionalLst)
         self.lyt.addStretch(0)
         self.expansionChanged()
+
+        if not readonly:
+            self.btnAddItemsFAB = FloatingActionButton(self)
+            self.btnAddItemsFAB.setIcon(qta.icon('fa6s.plus'))
+            self.btnAddItemsFAB.setToolTip(t('Attach new file'))
+            self.btnAddItemsFAB.triggered.connect(self.newAttachment)
+
+
+    def newAttachment(self):
+        """Pick a local PDF, name it, and add it to the Attachments table.
+
+        Slot for the "New Attachment" button click. Prompts for a file, then a
+        server-side save name (via DialogSaveAs, rejecting names already used
+        by this PTW's attachments); the file itself is only queued locally here
+        (added to the table as not-yet-uploaded) — collectData()/accept()
+        collects the not-yet-uploaded attachments into self.attachsToBeUploaded
+        for the caller to actually upload once the dialog is accepted.
+        """
+        filepath, _ = QFileDialog.getOpenFileName(self, t("Select File"), QDir.homePath(), "PDFs (*.pdf);;All Files (*)")
+        if not filepath:
+            return
+
+        filename = QFileInfo(filepath).fileName()
+        saveDialog = DialogSaveAs(self, initName=filename, title="Save Attachment as", invalidList=[a.remoteName for a in self.attachments])
+        resp = saveDialog.exec()
+        if resp == QDialog.DialogCode.Accepted:
+            filename = saveDialog.savename
+        elif resp == QDialog.DialogCode.Rejected:
+            return
+
+        self.addAttachment(Attachment(filepath, filename, False))
+
 
     def expansionChanged(self):
         missingExpanded = self.expandableMissingLst.isExpanded()
