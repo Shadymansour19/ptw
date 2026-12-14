@@ -6,7 +6,7 @@ from PyQt6.QtCore import Qt, QSize, QPoint
 from PyQt6.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QTableWidget, QTableWidgetItem,
                               QLabel, QPushButton, QAbstractItemView, QHeaderView, QFrame,
                               QMenu, QMessageBox)
-from PyQt6.QtGui import QFont, QBrush, QAction
+from PyQt6.QtGui import QFont, QBrush, QAction, QColor
 from typing import Iterable
 from functools import partial
 import qtawesome as qta
@@ -14,6 +14,7 @@ import qtawesome as qta
 from network.clientRequests import ClientRequests
 from models.PTW import PTW
 from ui.widgets.CheckableComboBox import CheckableComboBox
+from ui.ThemeManager import ThemeManager
 from GlobalData import globalData
 from helper.i18n import t
 
@@ -73,16 +74,19 @@ class TablePTWs(QWidget):
             self.allAtOnce = allAtOnce
             self.visibleFor = visibleFor
 
-    def __init__(self, parent, loggedUser, label: str):
+    def __init__(self, parent, loggedUser, label: str, themeManager : ThemeManager):
         """Build the labeled table, filter bar, and header/context-menu wiring
         for one PTW status tab."""
         super().__init__(parent)
+
+        self.loggedUser = loggedUser
+        self.themeManager = themeManager
+
         lyt = QVBoxLayout()
         lyt.setContentsMargins(0, 0, 0, 0)
         lyt.setSpacing(4)
         self.tbl = QTableWidget()
         self.ptwsData = []
-        self.loggedUser = loggedUser
         self.options = []
 
         self.summeryLabels = [t('PTW#'), t('F.T.'), t('Type'), t('Request Time'), t('Department'), t('Requestor'), t('Location'), t('Equipment'), t('Description')]
@@ -323,8 +327,8 @@ class TablePTWs(QWidget):
         self.tbl.insertRow(row)
         for i, d in enumerate(data):
             cell = self._makeCell(i, d)
-            # cell.setBackground(QBrush(ptw.backgroundColor()))
-            # cell.setForeground(QBrush(ptw.foregroundColor()))
+            cell.setBackground(QColor(self.themeManager.getGeneralColorCode(ptw.backgroundColor())))
+            cell.setForeground(QColor(self.themeManager.getGeneralColorCode(ptw.foregroundColor())))
             self._applyFastTrackStyle(cell, ptw.fast_track)
             self.tbl.setItem(row, i, cell)
             if i == self._ftCol:
@@ -351,8 +355,8 @@ class TablePTWs(QWidget):
         self.tbl.setSortingEnabled(False)
         for i, d in enumerate(data):
             cell = self._makeCell(i, d)
-            # cell.setBackground(QBrush(ptw.backgroundColor()))
-            # cell.setForeground(QBrush(ptw.foregroundColor()))
+            cell.setBackground(QColor(self.themeManager.getGeneralColorCode(ptw.backgroundColor())))
+            cell.setForeground(QColor(self.themeManager.getGeneralColorCode(ptw.foregroundColor())))
             self._applyFastTrackStyle(cell, ptw.fast_track)
             self.tbl.setItem(row, i, cell)
             if i == self._ftCol:

@@ -1950,15 +1950,7 @@ class PTW:
     def foregroundColor(self):
         """Return the foreground color name for this PTW's own type."""
         return PTW.__foregroundColors.get(self.type) or PTW.__foregroundColors.get(PTW.Types.CW)
-    
-    def backgroundQColor(self):
-        """Return the background QColor for this PTW's own type."""
-        return QColor(PTW.__backgroundColors.get(self.type) or PTW.__backgroundColors.get(PTW.Types.CW))
-
-    def foregroundQColor(self):
-        """Return the foreground QColor for this PTW's own type."""
-        return QColor(PTW.__foregroundColors.get(self.type) or PTW.__foregroundColors.get(PTW.Types.CW))
-    
+        
     def setId(self, id: int):
         """Set the PTW's id."""
         self.id = id

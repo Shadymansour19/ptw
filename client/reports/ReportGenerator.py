@@ -25,6 +25,7 @@ from datetime import datetime
 from GlobalData import globalData
 from models.PTW import PTW, RiskAssessment
 from models.Isolation import IC
+from ui.ThemeManager import ThemeManager
 import io
 import tempfile
 import platform
@@ -971,16 +972,17 @@ class ReportGenerator:
 
         ws.row_dimensions[1].height = 28
 
-        def qcolor_to_hex(qcolor):
-            """Convert a QColor to an RRGGBB hex string, blending its RGB channels
-            toward white using a fixed alpha of 240 (the QColor's own alpha is
-            ignored)."""
-            r, g, b, a = qcolor.red(), qcolor.green(), qcolor.blue(), 240
-            if a < 255:
-                r = (r * a + 255 * (255 - a)) // 255
-                g = (g * a + 255 * (255 - a)) // 255
-                b = (b * a + 255 * (255 - a)) // 255
-            return f'{r:02X}{g:02X}{b:02X}'
+        def excelColor(color: str) -> str:
+            """Convert HEX color (#RRGGBB or RRGGBB) to Excel ARGB format."""
+            color = color.strip().lstrip('#').upper()
+
+            if len(color) == 6:
+                return f'FF{color}'
+
+            if len(color) == 8:
+                return color
+
+            raise ValueError(f'Invalid HEX color: {color}')
 
         cell_align = Alignment(vertical='center', wrap_text=True)
         # Arabic cell values (department/requestor/location/equipment/description, etc.)
@@ -1009,8 +1011,8 @@ class ReportGenerator:
                 str(ptw.description or ''),
             ]
 
-            row_fill = PatternFill(fill_type='solid', fgColor=qcolor_to_hex(ptw.backgroundQColor()))
-            row_font = Font(color=qcolor_to_hex(ptw.foregroundQColor()))
+            row_fill = PatternFill(fill_type='solid', fgColor=excelColor(ThemeManager().getGeneralColorCode(ptw.backgroundColor())))
+            row_font = Font(color=excelColor(ThemeManager().getGeneralColorCode(ptw.foregroundColor())))
             for col_idx, value in enumerate(row_data, start=1):
                 cell = ws.cell(row=row_idx, column=col_idx, value=value)
                 cell.alignment = cell_align_rtl if isRtlBase(str(value)) else cell_align
@@ -1069,16 +1071,18 @@ class ReportGenerator:
 
         ws.row_dimensions[1].height = 28
 
-        def qcolor_to_hex(qcolor):
-            """Convert a QColor to an RRGGBB hex string, blending its RGB channels
-            toward white using a fixed alpha of 240 (the QColor's own alpha is
-            ignored)."""
-            r, g, b, a = qcolor.red(), qcolor.green(), qcolor.blue(), 240
-            if a < 255:
-                r = (r * a + 255 * (255 - a)) // 255
-                g = (g * a + 255 * (255 - a)) // 255
-                b = (b * a + 255 * (255 - a)) // 255
-            return f'{r:02X}{g:02X}{b:02X}'
+        def excelColor(color: str) -> str:
+            """Convert HEX color (#RRGGBB or RRGGBB) to Excel ARGB format."""
+            color = color.strip().lstrip('#').upper()
+
+            if len(color) == 6:
+                return f'FF{color}'
+
+            if len(color) == 8:
+                return color
+
+            raise ValueError(f'Invalid HEX color: {color}')
+
 
         cell_align = Alignment(vertical='center', wrap_text=True)
         # Arabic cell values (department/requestor/location/equipment/description, etc.)
@@ -1106,8 +1110,8 @@ class ReportGenerator:
                 str(ic.reason or ''),
             ]
 
-            row_fill = PatternFill(fill_type='solid', fgColor=qcolor_to_hex(ic.backgroundQColor()))
-            row_font = Font(color=qcolor_to_hex(ic.foregroundQColor()))
+            row_fill = PatternFill(fill_type='solid', fgColor=excelColor(ThemeManager().getGeneralColorCode(ic.backgroundColor())))
+            row_font = Font(color=excelColor(ThemeManager().getGeneralColorCode(ic.foregroundColor())))
             for col_idx, value in enumerate(row_data, start=1):
                 cell = ws.cell(row=row_idx, column=col_idx, value=value)
                 cell.alignment = cell_align_rtl if isRtlBase(str(value)) else cell_align

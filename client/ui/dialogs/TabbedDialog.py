@@ -133,6 +133,12 @@ class TabbedDialog(QDialog):
         self.tabsContainer.setProperty('mainColor', bgColor)
         self.tabsContainer.style().unpolish(self.tabsContainer)
         self.tabsContainer.style().polish(self.tabsContainer)
+        
+        tabIdx = self._stack.currentIndex()
+        for i, btn in enumerate(self.tabsBtnsMap.keys()):
+            btn.setProperty("selected", i == tabIdx)
+            btn.style().unpolish(btn)
+            btn.style().polish(btn)
 
     
     def stackTabChanged(self):

@@ -6,7 +6,7 @@ from PyQt6.QtCore import Qt, QSize, QPoint
 from PyQt6.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QTableWidget, QTableWidgetItem,
                               QLabel, QPushButton, QAbstractItemView, QHeaderView, QFrame,
                               QMenu, QMessageBox, QDialog)
-from PyQt6.QtGui import QFont, QBrush, QAction
+from PyQt6.QtGui import QFont, QBrush, QAction, QColor
 from typing import Iterable
 from functools import partial
 import qtawesome as qta
@@ -15,6 +15,7 @@ from network.clientRequests import ClientRequests
 from models.Isolation import IC
 from ui.dialogs.DialogIC import DialogIC
 from ui.widgets.CheckableComboBox import CheckableComboBox
+from ui.ThemeManager import ThemeManager
 from GlobalData import globalData
 from helper.i18n import t
 
@@ -56,16 +57,19 @@ class _NumericItem(QTableWidgetItem):
 class TableICs(QWidget):
     """Reusable per-tab browsing widget for ICs, mirroring TablePTWs."""
 
-    def __init__(self, parent, loggedUser, label: str):
+    def __init__(self, parent, loggedUser, label: str, themeManager: ThemeManager):
         """Build the labeled table, filter bar, and header/context-menu wiring
         for one IC status tab."""
         super().__init__(parent)
+
+        self.loggedUser = loggedUser
+        self.themeManager = themeManager
+
         lyt = QVBoxLayout()
         lyt.setContentsMargins(0, 0, 0, 0)
         lyt.setSpacing(4)
         self.tbl = QTableWidget()
         self.icsData: list[IC] = []
-        self.loggedUser = loggedUser
         self.options = []
 
         self.summeryLabels = [t('IC#'), t('Status'), t('Type'), t('L.T.'), t('Requestor'), t('Request Time'), t('Requestor Dept.'), t('Execution Dept.'), t('Location'), t('Equipment'), t('Reason')]
@@ -290,8 +294,8 @@ class TableICs(QWidget):
             cell = self._makeCell(i, d)
             if i == 0:
                 cell.setData(Qt.ItemDataRole.UserRole, ic.id)
-            # cell.setBackground(QBrush(ic.backgroundColor()))
-            # cell.setForeground(QBrush(ic.foregroundColor()))
+            cell.setBackground(QColor(self.themeManager.getGeneralColorCode(ic.backgroundColor())))
+            cell.setForeground(QColor(self.themeManager.getGeneralColorCode(ic.foregroundColor())))
             self.tbl.setItem(row, i, cell)
             if i == self._ltCol:
                 self.tbl.setCellWidget(row, i, self._longTermIconWidget(ic.long_term))
@@ -311,8 +315,8 @@ class TableICs(QWidget):
             cell = self._makeCell(i, d)
             if i == 0:
                 cell.setData(Qt.ItemDataRole.UserRole, ic.id)
-            # cell.setBackground(QBrush(ic.backgroundColor()))
-            # cell.setForeground(QBrush(ic.foregroundColor()))
+            cell.setBackground(QColor(self.themeManager.getGeneralColorCode(ic.backgroundColor())))
+            cell.setForeground(QColor(self.themeManager.getGeneralColorCode(ic.foregroundColor())))
             self.tbl.setItem(row, i, cell)
             if i == self._ltCol:
                 self.tbl.setCellWidget(row, i, self._longTermIconWidget(ic.long_term))

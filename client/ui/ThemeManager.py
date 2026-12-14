@@ -21,7 +21,28 @@ class ThemeManager:
         Types.DARK:  dict(color='#cdd6f4', color_active='#cdd6f4', color_selected='#cdd6f4', color_disabled='#6c7086'),
     }
 
-    def __init__(self, app: QApplication, username: str = ''):
+    GENERAL_COLORS = {
+        Types.LIGHT: {
+            'blue': '#8cace8',
+            'yellow': '#ddda35', 
+            'black': '#070707', 
+            'red': '#ed5c5c', 
+            'green': '#58a057', 
+            'gray': '#838388', 
+            'white': "#BFBFC4", 
+        }, 
+        Types.DARK: {
+            'blue': '#8cace8',
+            'yellow': '#ddda35', 
+            'black': '#070707', 
+            'red': '#ed5c5c', 
+            'green': '#58a057', 
+            'gray': '#838388', 
+            'white': "#BFBFC4", 
+        }, 
+    }
+
+    def __init__(self, app: QApplication = None, username: str = ''):
         self.app = app
         self.username = username
         self.settings = QSettings("PTW", "PTW")
@@ -99,3 +120,9 @@ class ThemeManager:
 
         self._timer.timeout.connect(reload)
         self._watcher.fileChanged.connect(lambda _: self._timer.start())
+
+    def getGeneralColorCode(self, color: str):
+        theme = self.current_theme
+        if theme == ThemeManager.Types.SYSTEM:
+            theme = self.resolve_system_theme()
+        return ThemeManager.GENERAL_COLORS[theme][color]
