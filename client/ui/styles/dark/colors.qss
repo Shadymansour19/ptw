@@ -62,12 +62,6 @@ selection-background-color: '#0d6efd';
 selection-color: '#303bb6';
 }
 
-QTableWidget::item {
-background-color: '#1b1b1c';
-color: '#ffffff';
-border-bottom-color: '#100e0e';
-}
-
 QTableWidget::item:hover {
 background-color: '#0d6efd';
 }

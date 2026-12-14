@@ -3,13 +3,6 @@ QTableWidget {
     font-size: 16px;
 }
 
-/* Individual Cells */
-QTableWidget::item {
-    border: none;
-    border-bottom-width: 1px;
-    border-bottom-style: solid;
-}
-
 QTableWidget::item:focus {
     outline: none;
 }
