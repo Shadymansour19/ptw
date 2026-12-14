@@ -8,9 +8,11 @@ from PyQt6.QtWidgets import (QWidget, QVBoxLayout, QTableWidget, QTableWidgetIte
                               QAbstractItemView, QHeaderView, QDialog, QMessageBox,
                               QMenu)
 from PyQt6.QtGui import QAction
+import qtawesome as qta
 
 from models.Isolation import IC
 from ui.dialogs.DialogIsolationItem import DialogIsolationItem
+from ui.widgets.FloatingActionButton import FloatingActionButton
 from helper.i18n import t
 
 
@@ -52,6 +54,12 @@ class TableIsolationItems(QWidget):
             self.tbl.customContextMenuRequested.connect(self.showContextMenu)
         for item in self.items:
             self.__addItemToGUI(item)
+
+        if not readonly:
+            self.btnAddItemsFAB = FloatingActionButton(self)
+            self.btnAddItemsFAB.setIcon(qta.icon('fa6s.plus'))
+            self.btnAddItemsFAB.setToolTip(t('New Isolation Item'))
+            self.btnAddItemsFAB.triggered.connect(self.newItemDialog)
 
     def clear(self):
         """Remove all rows and clear the underlying items list."""

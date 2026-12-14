@@ -210,7 +210,7 @@ background-color: '#96181825';
 }
 
 QWidget[class='chart-card'] {
-background-color: '#7d2a2a33';
+background-color: '#96181825';
 }
 
 QLabel[class='timeline-title'] {
@@ -242,7 +242,7 @@ color: '#a6e3a1';
 
 QLabel[class='timeline-entry'][state='returned'],
 QLabel[class='timeline-entry'][state='late'] {
-color: '#f38ba8';
+color: '#efbd80';
 }
 
 QLabel[class='timeline-entry'][state='rejected'] {
@@ -262,7 +262,7 @@ background-color: '#a6e3a1';
 
 QFrame[class='timeline-dot'][state='returned'],
 QFrame[class='timeline-dot'][state='late'] {
-background-color: '#f38ba8';
+background-color: '#efbd80';
 }
 
 QFrame[class='timeline-dot'][state='rejected'] {

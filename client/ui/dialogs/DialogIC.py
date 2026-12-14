@@ -83,13 +83,14 @@ class DialogIC(TabbedDialog):
         self._requestorUsername = self.loggedUser.getUsername() if new else ic.requestor
 
         self.tabBasicInfo = QWidget(self._stack)
-        self.tabItems = QWidget(self._stack)
+        self.tabItems = TableIsolationItems(self._stack, ic.items, readOnly)
         self.tabPidWiring = QWidget(self._stack)
         self.tabPsic = QWidget(self._stack)
 
+        self.tabItems.setMinimumHeight(300)
+
         formBasicInfo = QFormLayout(self.tabBasicInfo)
         formBasicInfo.setLabelAlignment(Qt.AlignmentFlag.AlignRight)
-        lytItems = QVBoxLayout(self.tabItems)
         lytPidWiring = QVBoxLayout(self.tabPidWiring)
         lytPidWiring.setContentsMargins(0, 0, 0, 0)
         lytPsic = QVBoxLayout(self.tabPsic)
@@ -153,14 +154,10 @@ class DialogIC(TabbedDialog):
         formBasicInfo.addRow(t("Long Term Isolation:"), self.btnLongTerm)
         formBasicInfo.addRow(t("Long Term Reason:"), self.boxLongTermReason)
 
-        self.itemsTable = TableIsolationItems(self.tabItems, ic.items, readOnly)
-        self.itemsTable.setMinimumHeight(300)
-        lytItems.addWidget(self.itemsTable, stretch=1)
-
         self.pidWiringWidget = WidgetPidWiring(self.tabPidWiring, self.loggedUser, ic, readOnly)
         lytPidWiring.addWidget(self.pidWiringWidget, stretch=1)
         self.pidDocsToBeUploaded = self.pidWiringWidget.docsToBeUploaded
-        self.itemsTable.itemsChanged.connect(self.pidWiringWidget.onItemsChanged)
+        self.tabItems.itemsChanged.connect(self.onItemsChanged)
 
         # PSIC (Protective System IC) - any IC, regardless of type, can be flagged as one.
         # Nobody can set this at creation time any more (see the self.new branch below) - Issuing
@@ -250,7 +247,6 @@ class DialogIC(TabbedDialog):
         self.boxIsPsic.toggled.connect(self._psicToggled)
         self.boxIsPsic.toggled.connect(self._certTypeChanged)
 
-        self.itemsTable.itemsChanged.connect(self._refreshPsicTagChoices)
         self._refreshPsicTagChoices()
 
         if readOnly:
@@ -275,12 +271,14 @@ class DialogIC(TabbedDialog):
         mode with the same isWindingDown()/role check "Link to PTW" used to have. Every
         other tab (Basic Info, P&ID/Wiring, PSIC, History) has no single "add new"
         action, so the FAB just stays hidden there."""
-        if tab is self.tabItems and not self.readonly:
-            self._setFabAction('fa6s.plus', t('New Isolation Item'), self.itemsTable.newItemDialog)
-        elif self.readonly and tab is self.tabLinkage and not self.ic.isWindingDown() and self.loggedUser.getRole() in (UserRoles.USER, UserRoles.ISSUING, UserRoles.COORDINATOR):
+        if self.readonly and tab is self.tabLinkage and not self.ic.isWindingDown() and self.loggedUser.getRole() in (UserRoles.USER, UserRoles.ISSUING, UserRoles.COORDINATOR):
             self._setFabAction('mdi.link-variant', t('Link to PTW'), self._linkNewPTW)
         else:
             self._hideFab()
+
+    def onItemsChanged(self):
+        self.pidWiringWidget.onItemsChanged()
+        self._refreshPsicTagChoices()
 
     def _makeReadOnlyField(self, text: str) -> QLineEdit:
         """Build a read-only QLineEdit showing text, scrolled to its start."""
@@ -544,7 +542,7 @@ class DialogIC(TabbedDialog):
         current isolation items, keeping the previous selection if it still exists."""
         currentTag = self.psicTagCombo.currentText()
         self.psicTagCombo.clear()
-        self.psicTagCombo.addItems([item.tag for item in self.itemsTable.getItems()])
+        self.psicTagCombo.addItems([item.tag for item in self.tabItems.getItems()])
         idx = self.psicTagCombo.findText(currentTag)
         if idx >= 0:
             self.psicTagCombo.setCurrentIndex(idx)
@@ -597,7 +595,7 @@ class DialogIC(TabbedDialog):
         if self.btnLongTerm.getSelectedOption() == 'Yes' and not long_term_reason:
             QMessageBox.warning(self, "Invalid Input", "Please enter a reason to isolate for long term")
             return
-        if not self.itemsTable.getItems():
+        if not self.tabItems.getItems():
             QMessageBox.warning(self, "Invalid Input", "Please add at least one isolation item.")
             return
 
