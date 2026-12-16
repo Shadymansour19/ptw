@@ -155,6 +155,103 @@ background-color: '#3a718b';
 
 
 
+QPushButton#btnWelcome {
+qproperty-icon: url(:/icons/dark-home.svg);
+}
+
+QPushButton#btnRequestedPTWs {
+qproperty-icon: url(:/icons/dark-paper-plane.svg);
+}
+QPushButton#btnUnderReviewPTWs {
+qproperty-icon: url(:/icons/dark-magnifying-glass-chart.svg);
+}
+QPushButton#btnMeetingPTWs {
+qproperty-icon: url(:/icons/dark-people-group.svg);
+}
+QPushButton#btnGasTestPTWs {
+qproperty-icon: url(:/icons/dark-gas-pump.svg);
+}
+QPushButton#btnReturnedPTWs {
+qproperty-icon: url(:/icons/dark-undo.svg);
+}
+QPushButton#btnApprovedPTWs {
+qproperty-icon: url(:/icons/dark-check.svg);
+}
+QPushButton#btnWaitingRunConfirmationPTWs {
+qproperty-icon: url(:/icons/dark-clock.svg);
+}
+QPushButton#btnRunningPTWs {
+qproperty-icon: url(:/icons/dark-play.svg);
+}
+QPushButton#btnWaitingHldConfirmationPTWs {
+qproperty-icon: url(:/icons/dark-hourglass-half.svg);
+}
+QPushButton#btnHeldPTWs {
+qproperty-icon: url(:/icons/dark-pause.svg);
+}
+QPushButton#btnWaitingClsConfirmationPTWs {
+qproperty-icon: url(:/icons/dark-clock.svg);
+}
+QPushButton#btnClosedPTWs {
+qproperty-icon: url(:/icons/dark-stop.svg);
+}
+QPushButton#btnArchivedPTWs {
+qproperty-icon: url(:/icons/dark-box-archive.svg);
+}
+QPushButton#btnSettings {
+qproperty-icon: url(:/icons/dark-gear.svg);
+}
+QPushButton#btnRefresh {
+qproperty-icon: url(:/icons/dark-rotate-right.svg);
+}
+QPushButton#btnUsers {
+qproperty-icon: url(:/icons/dark-users-gear.svg);
+}
+QPushButton#btnRisks {
+qproperty-icon: url(:/icons/dark-shield-check-outline.svg);
+}
+QPushButton#btnCertRequested {
+qproperty-icon: url(:/icons/dark-paper-plane.svg);
+}
+QPushButton#btnCertUnderReview {
+qproperty-icon: url(:/icons/dark-magnifying-glass-chart.svg);
+}
+QPushButton#btnCertApproved {
+qproperty-icon: url(:/icons/dark-check.svg);
+}
+QPushButton#btnCertIsolateConfirming {
+qproperty-icon: url(:/icons/dark-clipboard-check.svg);
+}
+QPushButton#btnCertPending {
+qproperty-icon: url(:/icons/dark-hourglass.svg);
+}
+QPushButton#btnCertActive {
+qproperty-icon: url(:/icons/dark-lock.svg);
+}
+QPushButton#btnCertDeisolateConfirming {
+qproperty-icon: url(:/icons/dark-magnifying-glass.svg);
+}
+QPushButton#btnCertClosing {
+qproperty-icon: url(:/icons/dark-lock-open-variant-outline.svg);
+}
+QPushButton#btnCertSanctioned {
+qproperty-icon: url(:/icons/dark-flask.svg);
+}
+QPushButton#btnCertClosed {
+qproperty-icon: url(:/icons/dark-lock-open.svg);
+}
+QPushButton#btnEquipmentStatus {
+qproperty-icon: url(:/icons/dark-tags.svg);
+}
+QPushButton#btnServerLogs {
+qproperty-icon: url(:/icons/dark-file-lines.svg);
+}
+QPushButton#btnBackups {
+qproperty-icon: url(:/icons/dark-database.svg);
+}
+
+
+
 QPushButton[class='chart-legend'] {
 background: transparent;
 color: '#cdd6f4';
