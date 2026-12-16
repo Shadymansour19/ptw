@@ -10,18 +10,20 @@ from datetime import datetime
 from functools import partial
 
 from PyQt6.QtCore import Qt
-from PyQt6.QtGui import QColor, QFont
-from PyQt6.QtWidgets import (QVBoxLayout, QHBoxLayout, QFormLayout, QGridLayout, QComboBox, QLineEdit,
-                              QTextEdit, QCheckBox, QLabel, QMessageBox,
+from PyQt6.QtGui import QColor
+from PyQt6.QtWidgets import (QVBoxLayout, QHBoxLayout, QFormLayout, QComboBox, QLineEdit,
+                              QTextEdit, QLabel, QMessageBox,
                               QWidget, QPushButton, QInputDialog)
 import qtawesome as qta
 
 from models.User import UserRoles, UserDepartments
 from models.PTW import PTW
-from models.Isolation import IC, PSIC_REASONS, PSIC_REASON_GRID_COLS, PSIC_TAG_SAMPLES
+from models.Isolation import IC
 from ui.tables.TableIsolationItems import TableIsolationItems
+from ui.tables.TableLinkedPTWs import TableLinkedPTWs
 from ui.widgets.WidgetPidWiring import WidgetPidWiring
 from ui.widgets.Timeline import Timeline, TimelineEntry
+from ui.widgets.WidgetPSIC import WidgetPSIC
 from GlobalData import globalData
 from network.clientRequests import ClientRequests
 from helper.i18n import t
@@ -85,7 +87,7 @@ class DialogIC(TabbedDialog):
         self.tabBasicInfo = QWidget(self._stack)
         self.tabItems = TableIsolationItems(self._stack, ic.items, readOnly)
         self.tabPidWiring = QWidget(self._stack)
-        self.tabPsic = QWidget(self._stack)
+        self.tabPsic = WidgetPSIC(self._stack, readonly=readOnly, isNew=new)
 
         self.tabItems.setMinimumHeight(300)
 
@@ -93,7 +95,6 @@ class DialogIC(TabbedDialog):
         formBasicInfo.setLabelAlignment(Qt.AlignmentFlag.AlignRight)
         lytPidWiring = QVBoxLayout(self.tabPidWiring)
         lytPidWiring.setContentsMargins(0, 0, 0, 0)
-        lytPsic = QVBoxLayout(self.tabPsic)
 
         self.btnBasicInfo = self.addTab(t("Basic Info"), "mdi6.file-document-outline", self.tabBasicInfo)
         self.btnItems = self.addTab(t("Isolation Items"), "fa6s.unlock-keyhole", self.tabItems)
@@ -103,15 +104,20 @@ class DialogIC(TabbedDialog):
         # History and PTW Linkage are only meaningful once there's something to show,
         # so both are only offered in readonly mode (a brand-new IC has
         # neither approvals nor any linked PTW yet).
-        lytLinkage = None
         if readOnly:
             self.tabHistory = QWidget(self._stack)
             lytHistoryPanes = QHBoxLayout(self.tabHistory)
             self.btnHistory = self.addTab(t("History"), "fa6s.clock-rotate-left", self.tabHistory)
 
-            self.tabLinkage = QWidget(self._stack)
-            lytLinkage = QVBoxLayout(self.tabLinkage)
-            lytLinkage.addWidget(QLabel(f"<b>{t('Linked PTWs')}</b>", font=QFont("Helvetica", 14)))
+            self.tabLinkage = TableLinkedPTWs(
+                self._stack, ic.linked_ptws,
+                canUnlink=self.loggedUser.getRole() in (UserRoles.USER, UserRoles.ISSUING, UserRoles.COORDINATOR),
+                # unlinkEnabled=self.ic.canUnlinkPTW,
+                canLink=self.readonly and not self.ic.isWindingDown() and self.loggedUser.getRole() in (UserRoles.USER, UserRoles.ISSUING, UserRoles.COORDINATOR), 
+            )
+            self.tabLinkage.viewTriggered.connect(self._viewLinkedPTW)
+            self.tabLinkage.unlinkTriggered.connect(self._unlinkPTW)
+            self.tabLinkage.newLinkTriggered.connect(self._linkPTW)
             self.btnLinkage = self.addTab(t("PTW Linkage"), "mdi.link-variant", self.tabLinkage)
 
         self.boxId = QLineEdit()
@@ -159,104 +165,13 @@ class DialogIC(TabbedDialog):
         self.pidDocsToBeUploaded = self.pidWiringWidget.docsToBeUploaded
         self.tabItems.itemsChanged.connect(self.onItemsChanged)
 
-        # PSIC (Protective System IC) - any IC, regardless of type, can be flagged as one.
-        # Nobody can set this at creation time any more (see the self.new branch below) - Issuing
-        # is the one who flags is_psic, as part of approving their own stage, and Coordinator's own
-        # approval of the following stage is what supplies psic_reasons/moc/the three description
-        # fields (see MainWindow.acceptIC and DialogDefinePsicTerms). This block, and everything
-        # under it down to psicEditableContainer, is only ever shown/interactive in readonly mode
-        # (viewing an existing IC) - kept fully built (just hidden) rather than left out entirely in
-        # new mode, so accept()'s write-back below still always has real (empty) widgets to read '',
-        # never None, into the psic_* NOT NULL columns.
-        psicEditableContainer = QWidget()
-        lytPsicEditable = QVBoxLayout(psicEditableContainer)
-        lytPsicEditable.setContentsMargins(0, 0, 0, 0)
-
-        self.boxIsPsic = QCheckBox(t("Protective System IC (PSIC)"))
-        self.boxIsPsic.setFont(QFont("Helvetica", 13, QFont.Weight.Bold))
-        lytIsPsicRow = QHBoxLayout()
-        lytIsPsicRow.addStretch()
-        lytIsPsicRow.addWidget(self.boxIsPsic)
-        lytIsPsicRow.addStretch()
-        lytPsicEditable.addLayout(lytIsPsicRow)
-
-        formPsicOther = QFormLayout()
-        formPsicOther.setLabelAlignment(Qt.AlignmentFlag.AlignRight)
-        self.boxPsicMocNumber = QLineEdit()
-        self.boxPsicMocNumber.setPlaceholderText(t("MOC # (if applicable)"))
-        self.psicTagCombo = QComboBox()
-        self.btnPsicAutofill = QPushButton(qta.icon("mdi6.auto-fix"), t("Autofill from Tag"))
-        self.btnPsicAutofill.clicked.connect(self._autofillPsicFromTag)
-        lytPsicAutofill = QHBoxLayout()
-        lytPsicAutofill.addWidget(self.psicTagCombo, stretch=1)
-        lytPsicAutofill.addWidget(self.btnPsicAutofill)
-        formPsicOther.addRow(t("MOC Number:"), self.boxPsicMocNumber)
-        formPsicOther.addRow(t("Autofill from Tag:"), lytPsicAutofill)
-        lytPsicEditable.addLayout(formPsicOther)
-
-        lytPsicEditable.addSpacing(20)
-
-        lytPsicEditable.addWidget(QLabel(f"<b>{t('PSIC Reason(s)')}</b>"))
-        gridPsicReasons = QGridLayout()
-        self.psicReasonCheckboxes: dict[str, QCheckBox] = {}
-        for i, reason in enumerate(PSIC_REASONS):
-            btn = QCheckBox(t(reason))
-            self.psicReasonCheckboxes[reason] = btn
-            gridPsicReasons.addWidget(btn, i // PSIC_REASON_GRID_COLS, i % PSIC_REASON_GRID_COLS)
-        lytPsicEditable.addLayout(gridPsicReasons)
-
-        lytPsicEditable.addSpacing(20)
-
-        lytPsicFields = QHBoxLayout()
-
-        def addPsicFieldColumn(labelText: str) -> QTextEdit:
-            col = QVBoxLayout()
-            col.addWidget(QLabel(t(labelText)), 0, Qt.AlignmentFlag.AlignTop)
-            box = QTextEdit()
-            box.setMinimumHeight(box.fontMetrics().lineSpacing() * 6 + 10)
-            box.setTabChangesFocus(True)
-            col.addWidget(box, 1)
-            lytPsicFields.addLayout(col)
-            return box
-
-        self.boxPsicSystemDescription = addPsicFieldColumn("System to be Isolated:")
-        self.boxPsicIsolationMethod = addPsicFieldColumn("Method of Isolation:")
-        self.boxPsicControlMeasures = addPsicFieldColumn("Control Measure / Mitigation:")
-        lytPsicEditable.addLayout(lytPsicFields, stretch=1)
-
-        lytPsic.addWidget(psicEditableContainer, stretch=1)
-
-        psicNewModeNote = QLabel(t("PSIC is set by Issuing during approval; Coordinator then defines its terms as part of their own approval."))
-        psicNewModeNote.setWordWrap(True)
-        psicNewModeNote.setAlignment(Qt.AlignmentFlag.AlignCenter)
-        lytPsic.addWidget(psicNewModeNote)
-        if new:
-            psicEditableContainer.setVisible(False)
-        else:
-            psicNewModeNote.setVisible(False)
-
-        # Combo/button/checkbox controls have no "read-only" concept, so they're always
-        # disabled outright in readonly mode (matching typeCombo/boxLocation) to prevent
-        # interaction. Text fields instead rely on setReadOnly() for that (see
-        # _applyReadOnly) and stay visually enabled whenever checked, so a PSIC's own data
-        # reads normally in view mode (matching boxLongTermReason's convention).
-        self._psicComboWidgets = [self.psicTagCombo, self.btnPsicAutofill] + list(self.psicReasonCheckboxes.values())
-        self._psicTextWidgets = [
-            self.boxPsicMocNumber, self.boxPsicSystemDescription, self.boxPsicIsolationMethod, self.boxPsicControlMeasures,
-        ]
-        self.boxIsPsic.toggled.connect(self._psicToggled)
-        self.boxIsPsic.toggled.connect(self._certTypeChanged)
-
+        # PSIC tab: see WidgetPSIC. Toggling it recolors the tab bar (see _certTypeChanged).
+        self.tabPsic.toggledPSIC.connect(self._certTypeChanged)
         self._refreshPsicTagChoices()
 
         if readOnly:
             lytHistoryPanes.addWidget(self._buildApprovalTimelinePane(), stretch=1)
             lytHistoryPanes.addWidget(self._buildIsolationTimelinePane(), stretch=1)
-
-            self._addPTWLinkRows(lytLinkage, ic.linked_ptws)
-            # "Link to PTW" itself is exposed via the FAB when eligible (see
-            # updateFabForTab) rather than an inline button here.
-            lytLinkage.addStretch(1)
 
         self._refreshOverlay = RefreshOverlay(self)
         self._populate()
@@ -265,32 +180,15 @@ class DialogIC(TabbedDialog):
         self.stackTabChanged()
         self._certTypeChanged()
 
-    def updateFabForTab(self, tab: QWidget):
-        """TabbedDialog hook: show the floating action button for whichever "add new"
-        action `tab` supports - Isolation Items while editable, PTW Linkage in readonly
-        mode with the same isWindingDown()/role check "Link to PTW" used to have. Every
-        other tab (Basic Info, P&ID/Wiring, PSIC, History) has no single "add new"
-        action, so the FAB just stays hidden there."""
-        if self.readonly and tab is self.tabLinkage and not self.ic.isWindingDown() and self.loggedUser.getRole() in (UserRoles.USER, UserRoles.ISSUING, UserRoles.COORDINATOR):
-            self._setFabAction('mdi.link-variant', t('Link to PTW'), self._linkNewPTW)
-        else:
-            self._hideFab()
 
     def onItemsChanged(self):
         self.pidWiringWidget.onItemsChanged()
         self._refreshPsicTagChoices()
 
-    def _makeReadOnlyField(self, text: str) -> QLineEdit:
-        """Build a read-only QLineEdit showing text, scrolled to its start."""
-        box = QLineEdit(text)
-        box.setReadOnly(True)
-        box.setCursorPosition(0)
-        return box
-
-    def _viewLinkedPTW(self, ptwId):
-        """Handle a linked-PTW row's View button click: look up ptwId (active or
-        archived) and open it in a read-only DialogPTW, or warn if it can't be found."""
-        ptw = globalData.allPTWs.get(int(ptwId)) or globalData.archivedPTWs.get(int(ptwId))
+    def _viewLinkedPTW(self, ptwId: int):
+        """Handle TableLinkedPTWs.viewTriggered: look up ptwId (active or archived) and
+        open it in a read-only DialogPTW, or warn if it can't be found."""
+        ptw = globalData.allPTWs.get(ptwId) or globalData.archivedPTWs.get(ptwId)
         if ptw is None:
             QMessageBox.warning(self, t("PTW Not Found"), t("PTW #{0} could not be found (it may be archived).").format(ptwId))
             return
@@ -302,10 +200,10 @@ class DialogIC(TabbedDialog):
             self._refreshOverlay.hideBusy()
         dlg.exec()
 
-    def _unlinkPTW(self, ptwId):
-        """Handle a linked-PTW row's Unlink button click: after confirmation, request the
-        server unlink ptwId from this IC, then close this dialog so the caller can reopen
-        it with the updated linkage."""
+    def _unlinkPTW(self, ptwId: int):
+        """Handle TableLinkedPTWs.unlinkTriggered: after confirmation, request the server
+        unlink ptwId from this IC, then close this dialog so the caller can reopen it with
+        the updated linkage."""
         reply = QMessageBox.question(
             self, t("Unlink PTW"), t("Unlink PTW #{0} from this IC?").format(ptwId),
             QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No, QMessageBox.StandardButton.No
@@ -321,20 +219,11 @@ class DialogIC(TabbedDialog):
             QMessageBox.information(self, t("Unlinked"), t("PTW #{0} has been unlinked. Reopen this IC to see the updated linkage.").format(ptwId))
             self.reject()
         self._refreshOverlay.showBusy()
-        ClientRequests.unlinkPTWFromIC(self.loggedUser, self.ic.id, ptwId, callback=on_done)
+        ClientRequests.unlinkPTWFromIC(self.loggedUser, self.ic.id, str(ptwId), callback=on_done)
 
-    def _linkNewPTW(self):
-        """Handle the Link to PTW button click: prompt for a PTW id, reject it if already
-        linked, otherwise request the server link it to this IC and close this dialog so
-        the caller can reopen it with the updated linkage."""
-        ptwId, ok = QInputDialog.getText(self, t('Link PTW to IC #{0}').format(self.ic.id), t('PTW #:'))
-        if not ok or not ptwId.strip():
-            return
-        ptwId = ptwId.strip()
-        if ptwId in self.ic.linked_ptws:
-            QMessageBox.warning(self, t("Already Linked"), t("PTW #{0} is already linked to this IC.").format(ptwId))
-            return
-
+    def _linkPTW(self, ptwId: int):
+        """Handle TableLinkedPTWs.newLinkTriggered: request the server link ptwId to this IC,
+        then close this dialog so the caller can reopen it with the updated linkage."""
         def on_done(err, _):
             self._refreshOverlay.hideBusy()
             if err:
@@ -343,40 +232,7 @@ class DialogIC(TabbedDialog):
             QMessageBox.information(self, t("Linked"), t("PTW #{0} has been linked. Reopen this IC to see the updated linkage.").format(ptwId))
             self.reject()
         self._refreshOverlay.showBusy()
-        ClientRequests.linkPTWToIC(self.loggedUser, self.ic.id, ptwId, callback=on_done)
-
-    def _ptwLinkRow(self, ptwId) -> QWidget:
-        """Build one PTW Linkage tab row: a read-only label (PTW id plus running status,
-        if the PTW is found) with a View button, and an Unlink button for
-        User/Issuing/Coordinator roles - enabled only while self.ic.canUnlinkPTW(ptw)
-        allows it (this IC not yet isolated/closed/requested to close, and the PTW
-        approved-not-running or fully held)."""
-        ptw = globalData.allPTWs.get(int(ptwId)) or globalData.archivedPTWs.get(int(ptwId))
-        label = f"PTW #{ptwId} — {ptw.running_status}" if ptw else f"PTW #{ptwId}"
-
-        row = QWidget()
-        lyt = QHBoxLayout(row)
-        lyt.setContentsMargins(0, 0, 0, 0)
-        lyt.addWidget(self._makeReadOnlyField(label), stretch=1)
-        btnView = QPushButton(qta.icon("fa6.eye"), t("View"))
-        btnView.clicked.connect(partial(self._viewLinkedPTW, ptwId))
-        lyt.addWidget(btnView)
-        if self.loggedUser.getRole() in (UserRoles.USER, UserRoles.ISSUING, UserRoles.COORDINATOR):
-            btnUnlink = QPushButton(qta.icon("mdi.link-variant-off"), t("Unlink"))
-            btnUnlink.setEnabled(self.ic.canUnlinkPTW(ptw))
-            btnUnlink.clicked.connect(partial(self._unlinkPTW, ptwId))
-            lyt.addWidget(btnUnlink)
-        return row
-
-    def _addPTWLinkRows(self, container: QVBoxLayout, ptwIds: list):
-        """Populate container with a row per linked PTW id in ptwIds, or a placeholder
-        label if there are none."""
-        ids = [p for p in ptwIds if p]
-        if not ids:
-            container.addWidget(QLabel(t("No linked PTWs.")))
-            return
-        for ptwId in ids:
-            container.addWidget(self._ptwLinkRow(ptwId))
+        ClientRequests.linkPTWToIC(self.loggedUser, self.ic.id, str(ptwId), callback=on_done)
 
 
     def _buildApprovalTimelinePane(self) -> QWidget:
@@ -459,7 +315,7 @@ class DialogIC(TabbedDialog):
         toggled signal: recolor the tab bar for the current type/PSIC combination, and
         for a Self-type IC, force the execution department to match the requestor's own
         department and lock it (any other type leaves it editable, unless readonly)."""
-        isPsic = self.boxIsPsic.isChecked()
+        isPsic = self.tabPsic.isPSIC()
         icType = self.btnType.getSelectedOption()
         color = IC.backgroundColorForType(icType, isPsic)
         self.setTabBarColor(color)
@@ -495,20 +351,19 @@ class DialogIC(TabbedDialog):
         self.boxLongTermReason.setText(self.ic.long_term_reason or '')
         self.boxLongTermReason.setEnabled(self.btnLongTerm.getSelectedOption() == 'Yes')
 
-        self.boxIsPsic.setChecked(bool(self.ic.is_psic))
-        psicReasons = set(self.ic.psic_reasons or [])
-        for reason, btn in self.psicReasonCheckboxes.items():
-            btn.setChecked(reason in psicReasons)
-        self.boxPsicMocNumber.setText(self.ic.psic_moc_number or '')
-        self.boxPsicSystemDescription.setText(self.ic.psic_system_description or '')
-        self.boxPsicIsolationMethod.setText(self.ic.psic_isolation_method or '')
-        self.boxPsicControlMeasures.setText(self.ic.psic_control_measures or '')
-        self._psicToggled(self.boxIsPsic.isChecked())
+        self.tabPsic.updateData(
+            isPSIC=self.ic.is_psic,
+            reasons=self.ic.psic_reasons,
+            moc_number=self.ic.psic_moc_number,
+            system_description=self.ic.psic_system_description,
+            isolation_method=self.ic.psic_isolation_method,
+            control_measures=self.ic.psic_control_measures,
+        )
 
     def _applyReadOnly(self):
-        """Lock down every Basic Info and PSIC field for viewing an existing IC (combos,
-        buttons, and checkboxes disabled outright; text fields set read-only instead so
-        their content still renders normally)."""
+        """Lock down every Basic Info field for viewing an existing IC (buttons disabled
+        outright; text fields set read-only instead so their content still renders
+        normally). The PSIC tab locks itself (see WidgetPSIC)."""
         self.btnType.setEnabled(not self.readonly)
         self.btnLocation.setEnabled(not self.readonly)
         self.boxEquipment.setReadOnly(self.readonly)
@@ -519,54 +374,10 @@ class DialogIC(TabbedDialog):
         if self.readonly:
             self.boxLongTermReason.setEnabled(self.btnLongTerm.getSelectedOption() == 'Yes')
 
-        self.boxIsPsic.setEnabled(not self.readonly)
-        self.boxPsicMocNumber.setReadOnly(self.readonly)
-        self.boxPsicSystemDescription.setReadOnly(self.readonly)
-        self.boxPsicIsolationMethod.setReadOnly(self.readonly)
-        self.boxPsicControlMeasures.setReadOnly(self.readonly)
-        if self.readonly:
-            self._psicToggled(self.boxIsPsic.isChecked())
-
-    def _psicToggled(self, checked: bool):
-        """Handle the PSIC checkbox's toggled signal (and readonly re-application):
-        enable/disable the PSIC reason checkboxes, tag combo, and Autofill button
-        together with checked (never enabling them in readonly mode), while the PSIC text
-        fields just follow checked so their content still reads normally when viewing."""
-        for widget in self._psicComboWidgets:
-            widget.setEnabled(checked and not self.readonly)
-        for widget in self._psicTextWidgets:
-            widget.setEnabled(checked)
-
     def _refreshPsicTagChoices(self):
         """Handle TableIsolationItems.itemsChanged: repopulate the PSIC tag combo from the
-        current isolation items, keeping the previous selection if it still exists."""
-        currentTag = self.psicTagCombo.currentText()
-        self.psicTagCombo.clear()
-        self.psicTagCombo.addItems([item.tag for item in self.tabItems.getItems()])
-        idx = self.psicTagCombo.findText(currentTag)
-        if idx >= 0:
-            self.psicTagCombo.setCurrentIndex(idx)
-
-    def _autofillPsicFromTag(self):
-        """Handle the Autofill from Tag button click: look up the selected tag in the
-        client-side PSIC_TAG_SAMPLES placeholder data and, if found, check/uncheck the
-        PSIC reason checkboxes to match and fill the three PSIC description fields from
-        it (overwriting any text already there). Shows a message instead if no tag is
-        selected or no sample data exists for it."""
-        tag = self.psicTagCombo.currentText()
-        if not tag:
-            QMessageBox.information(self, t("No Tag Selected"), t("Add an isolation item first, then pick its tag to autofill from."))
-            return
-        sample = PSIC_TAG_SAMPLES.get(tag)
-        if not sample:
-            QMessageBox.information(self, t("No Sample Data"), t("No sample isolation data is defined yet for tag '{0}'. Please fill in the fields manually.").format(tag))
-            return
-        sampleReasons = set(sample.get('reasons', []))
-        for reason, btn in self.psicReasonCheckboxes.items():
-            btn.setChecked(reason in sampleReasons)
-        self.boxPsicSystemDescription.setText(sample['system_description'])
-        self.boxPsicIsolationMethod.setText(sample['isolation_method'])
-        self.boxPsicControlMeasures.setText(sample['control_measures'])
+        current isolation items."""
+        self.tabPsic.setTags([item.tag for item in self.tabItems.getItems()])
 
     def getIC(self):
         """Return the IC model this dialog is editing/viewing."""
@@ -575,10 +386,8 @@ class DialogIC(TabbedDialog):
     def accept(self):
         """Handle Finish/Ok being pressed: in readonly mode just close the dialog;
         otherwise validate required fields (equipment, reason, long-term reason if
-        checked, at least one isolation item, and - if PSIC is checked - at least one
-        PSIC reason plus all three PSIC description fields), write the form's values back
-        onto self.ic, stamp requestor/department fields when creating a new IC, and
-        close."""
+        checked, at least one isolation item), write the form's values back onto self.ic,
+        stamp requestor/department fields when creating a new IC, and close."""
         if self.readonly:
             super().accept()
             return
@@ -599,14 +408,10 @@ class DialogIC(TabbedDialog):
             QMessageBox.warning(self, "Invalid Input", "Please add at least one isolation item.")
             return
 
-        # No PSIC validation here: is_psic can never be checked in this dialog any more (see the
-        # psicEditableContainer/new-mode note above - accept()'s body only ever runs in new mode,
-        # readonly short-circuits above) - Issuing sets is_psic and Coordinator supplies its terms,
-        # both later, on the approval chain (MainWindow.acceptIC / DialogDefinePsicTerms).
-        psic_system_description = self.boxPsicSystemDescription.toPlainText().strip()
-        psic_isolation_method = self.boxPsicIsolationMethod.toPlainText().strip()
-        psic_control_measures = self.boxPsicControlMeasures.toPlainText().strip()
-
+        # No PSIC validation here: accept()'s body only ever runs in new mode (readonly
+        # short-circuits above), where PSIC can't be set - Issuing sets is_psic and
+        # Coordinator supplies its terms, both later, on the approval chain
+        # (MainWindow.acceptIC / DialogDefinePsicTerms).
         executionDept = self.boxExecutionDepartment.currentData()
         if not executionDept:
             QMessageBox.warning(self, "Invalid Input", "Please select an execution department.")
@@ -623,12 +428,13 @@ class DialogIC(TabbedDialog):
         self.ic.long_term = (self.btnLongTerm.getSelectedOption() == 'Yes')
         self.ic.long_term_reason = long_term_reason
 
-        self.ic.is_psic = self.boxIsPsic.isChecked()
-        self.ic.psic_reasons = [reason for reason, btn in self.psicReasonCheckboxes.items() if btn.isChecked()]
-        self.ic.psic_moc_number = self.boxPsicMocNumber.text().strip()
-        self.ic.psic_system_description = psic_system_description
-        self.ic.psic_isolation_method = psic_isolation_method
-        self.ic.psic_control_measures = psic_control_measures
+        psic = self.tabPsic.getData()
+        self.ic.is_psic = psic['is_psic']
+        self.ic.psic_reasons = psic['reasons']
+        self.ic.psic_moc_number = psic['moc_number']
+        self.ic.psic_system_description = psic['system_description']
+        self.ic.psic_isolation_method = psic['isolation_method']
+        self.ic.psic_control_measures = psic['control_measures']
 
         if self.new:
             self.ic.requestor_department = self.loggedUser.getDepartment()

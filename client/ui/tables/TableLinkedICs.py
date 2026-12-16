@@ -5,9 +5,7 @@ from PyQt6.QtWidgets import (QWidget, QHBoxLayout, QVBoxLayout, QPushButton, QLa
 from PyQt6.QtGui import QFont
 import qtawesome as qta
 
-from network.clientRequests import ClientRequests
 from helper.i18n import t
-from ui.widgets.ExpandableWidget import ExpandableWidget
 from ui.widgets.FloatingActionButton import FloatingActionButton
 from ui.dialogs.DialogSaveAs import DialogSaveAs
 from functools import partial
