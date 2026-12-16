@@ -94,7 +94,7 @@ background-color: '#ccd0da';
 QRadioButton::indicator:checked {
 background-color: '#1e66f5';
 border-color: '#1e66f5';
-/* image: url({_checkmark_path}); */
+image: url(:/icons/light-check.svg);
 }
 
 QCheckBox::indicator {
@@ -108,7 +108,7 @@ background-color: '#ccd0da';
 QCheckBox::indicator:checked {
 background-color: '#1e66f5';
 border-color: '#1e66f5';
-/* image: url({_checkmark_path}); */
+image: url(:/icons/light-check.svg);
 }
 
 

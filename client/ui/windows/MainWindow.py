@@ -45,6 +45,7 @@ from ui.widgets.TabServerLogs import TabServerLogs
 from ui.tables.TableBackups import TableBackups
 from ui.dialogs.DialogSettings import DialogSettings
 from ui.widgets.RefreshOverlay import RefreshOverlay
+from ui.assets import resources_rc
 from network.clientRequests import ClientRequests
 from network.requestConfig import SERVER_URL, VERIFY
 from GlobalData import globalData
