@@ -123,62 +123,62 @@ class MainWindow(QMainWindow):
 
         self.language = self.loggedUser.getLanguage() or i18n.current_lang()
 
-        self.optionEditPTW = TablePTWs.MenuOption(t('Edit'), self.editPTW, 'fa6s.pen')
-        self.optionViewPTW = TablePTWs.MenuOption(t('View'), self.viewPTW, 'fa6.eye')
-        self.optionRequestPTW = TablePTWs.MenuOption(t('Re-Request PTW'), self.addPTWDialog, 'fa6s.paper-plane')
-        self.optionDltPTW  = TablePTWs.MenuOption(t('Delete'), self.deletePTW, 'fa6s.trash-can')
-        self.optionArchivePTW  = TablePTWs.MenuOption(t('Archive'), self.archivePTWs, 'fa6s.box-archive', allAtOnce=True)
-        self.optionRunRequestPTW  = TablePTWs.MenuOption(t('Run'), self.requestToRunPTW, 'fa6s.play')
-        self.optionRunAcceptPTW  = TablePTWs.MenuOption(t('Run'), self.runAcceptTW, 'fa6s.play')
-        self.optionRunRejectPTW  = TablePTWs.MenuOption(t('Reject'), self.runRejectTW, 'fa5s.times')
-        self.optionClsRequestPTW  = TablePTWs.MenuOption(t('Close'), self.requestToClsPTW, 'fa6s.stop')
-        self.optionClsAcceptPTW  = TablePTWs.MenuOption(t('Close'), self.clsAcceptPTW, 'fa6s.stop')
-        self.optionClsRejectPTW  = TablePTWs.MenuOption(t('Reject'), self.clsRejectPTW, 'fa5s.times')
-        self.optionHldRequestPTW  = TablePTWs.MenuOption(t('Hold'), self.requestToHldPTW, 'fa6s.pause')
-        self.optionHldTakeActionPTW = TablePTWs.MenuOption(t('Take Action'), self.hldTakeAction, 'fa6s.pause')
-        self.optionTstRequestPTW  = TablePTWs.MenuOption(t('Suction for Test'), self.requestToSuctionTestPTW, 'fa6s.plug-circle-exclamation')
-        self.optionTstAcceptPTW  = TablePTWs.MenuOption(t('Approve Suction for Test'), self.suctionTestAcceptPTW, 'fa6s.plug-circle-exclamation')
-        self.optionTstRejectPTW  = TablePTWs.MenuOption(t('Reject Suction for Test'), self.suctionTestRejectPTW, 'fa5s.times')
-        self.optionRequestEditsPTW = TablePTWs.MenuOption(t('Request Edits'), self.requestEditsPTW, 'fa5s.undo')
-        self.optionAcceptPTW = TablePTWs.MenuOption(t('Accept'), self.acceptPTW, 'fa6s.check')
-        self.optionExportPTW = TablePTWs.MenuOption(t('Export'), self.exportPTWs, 'fa6s.file-excel', allAtOnce=True)
-        self.optionPrintPTW = TablePTWs.MenuOption(t('Print'), self.printPTW, 'fa6s.print')
-        self.optionRecordGasTestPTW = TablePTWs.MenuOption(t('Record Gas Test'), self.recordGasTestPTW, 'fa6s.gas-pump', allAtOnce=True)
-        self.viewHeldICsOption = TablePTWs.MenuOption(t('View Held ICs'), self.viewHeldICs, 'fa6s.unlock-keyhole')
-        self.optionViewRequestorPTW = TablePTWs.MenuOption(t('View Requestor'), self.viewRequestorPTW, 'fa6s.user')
-        self.optionViewPerformingPTW = TablePTWs.MenuOption(t('View PA'), self.viewPerformingPTW, 'mdi6.account-hard-hat')
-        self.viewIssuingOption = TablePTWs.MenuOption(t('View IA'), self.viewIssuing, 'fa6s.user-tie')
-        self.optionViewIC = TablePTWs.MenuOption(t('View'), self.viewIC, 'fa6.eye')
-        self.optionPrintIC = TablePTWs.MenuOption(t('Print'), self.printIC, 'fa6s.print')
-        self.optionAcceptIC = TablePTWs.MenuOption(t('Accept'), self.acceptIC, 'fa6s.check')
-        self.optionRequestEditsIC = TablePTWs.MenuOption(t('Request Edits'), self.requestEditsIC, 'fa5s.undo')
-        self.optionRequestIsolateIC = TablePTWs.MenuOption(t('Request Isolate'), self.requestIsolateIC, 'fa6s.unlock-keyhole')
+        self.optionEditPTW = TablePTWs.MenuOption(t('Edit'), self.editPTW, 'pen')
+        self.optionViewPTW = TablePTWs.MenuOption(t('View'), self.viewPTW, 'eye')
+        self.optionRequestPTW = TablePTWs.MenuOption(t('Re-Request PTW'), self.addPTWDialog, 'paper-plane')
+        self.optionDltPTW  = TablePTWs.MenuOption(t('Delete'), self.deletePTW, 'trash-can')
+        self.optionArchivePTW  = TablePTWs.MenuOption(t('Archive'), self.archivePTWs, 'box-archive', allAtOnce=True)
+        self.optionRunRequestPTW  = TablePTWs.MenuOption(t('Run'), self.requestToRunPTW, 'play')
+        self.optionRunAcceptPTW  = TablePTWs.MenuOption(t('Run'), self.runAcceptTW, 'play')
+        self.optionRunRejectPTW  = TablePTWs.MenuOption(t('Reject'), self.runRejectTW, 'times')
+        self.optionClsRequestPTW  = TablePTWs.MenuOption(t('Close'), self.requestToClsPTW, 'stop')
+        self.optionClsAcceptPTW  = TablePTWs.MenuOption(t('Close'), self.clsAcceptPTW, 'stop')
+        self.optionClsRejectPTW  = TablePTWs.MenuOption(t('Reject'), self.clsRejectPTW, 'times')
+        self.optionHldRequestPTW  = TablePTWs.MenuOption(t('Hold'), self.requestToHldPTW, 'pause')
+        self.optionHldTakeActionPTW = TablePTWs.MenuOption(t('Take Action'), self.hldTakeAction, 'pause')
+        self.optionTstRequestPTW  = TablePTWs.MenuOption(t('Suction for Test'), self.requestToSuctionTestPTW, 'plug-circle-exclamation')
+        self.optionTstAcceptPTW  = TablePTWs.MenuOption(t('Approve Suction for Test'), self.suctionTestAcceptPTW, 'plug-circle-exclamation')
+        self.optionTstRejectPTW  = TablePTWs.MenuOption(t('Reject Suction for Test'), self.suctionTestRejectPTW, 'times')
+        self.optionRequestEditsPTW = TablePTWs.MenuOption(t('Request Edits'), self.requestEditsPTW, 'undo')
+        self.optionAcceptPTW = TablePTWs.MenuOption(t('Accept'), self.acceptPTW, 'check')
+        self.optionExportPTW = TablePTWs.MenuOption(t('Export'), self.exportPTWs, 'file-excel', allAtOnce=True)
+        self.optionPrintPTW = TablePTWs.MenuOption(t('Print'), self.printPTW, 'print')
+        self.optionRecordGasTestPTW = TablePTWs.MenuOption(t('Record Gas Test'), self.recordGasTestPTW, 'gas-pump', allAtOnce=True)
+        self.viewHeldICsOption = TablePTWs.MenuOption(t('View Held ICs'), self.viewHeldICs, 'unlock-keyhole')
+        self.optionViewRequestorPTW = TablePTWs.MenuOption(t('View Requestor'), self.viewRequestorPTW, 'user')
+        self.optionViewPerformingPTW = TablePTWs.MenuOption(t('View PA'), self.viewPerformingPTW, 'account-hard-hat')
+        self.viewIssuingOption = TablePTWs.MenuOption(t('View IA'), self.viewIssuing, 'user-tie')
+        self.optionViewIC = TablePTWs.MenuOption(t('View'), self.viewIC, 'eye')
+        self.optionPrintIC = TablePTWs.MenuOption(t('Print'), self.printIC, 'print')
+        self.optionAcceptIC = TablePTWs.MenuOption(t('Accept'), self.acceptIC, 'check')
+        self.optionRequestEditsIC = TablePTWs.MenuOption(t('Request Edits'), self.requestEditsIC, 'undo')
+        self.optionRequestIsolateIC = TablePTWs.MenuOption(t('Request Isolate'), self.requestIsolateIC, 'unlock-keyhole')
         self.optionConfirmIsolateIC = TablePTWs.MenuOption(
-            t('Confirm Isolate'), self.confirmIsolateIC, 'fa6s.check',
+            t('Confirm Isolate'), self.confirmIsolateIC, 'check',
             visibleFor=lambda ic: ic.getStatus() == IC.Status.ISOLATE_CONFIRMING,
         )
         self.optionReturnIsolateIC = TablePTWs.MenuOption(
-            t('Return Isolate Request'), self.returnIsolateIC, 'fa5s.undo',
+            t('Return Isolate Request'), self.returnIsolateIC, 'undo',
             visibleFor=lambda ic: ic.getStatus() == IC.Status.ISOLATE_CONFIRMING,
         )
         self.optionExecuteIsolateIC = TablePTWs.MenuOption(
-            t('Complete Isolation'), self.executeIsolateIC, 'fa6s.lock',
+            t('Complete Isolation'), self.executeIsolateIC, 'lock',
             visibleFor=lambda ic: ic.getStatus() == IC.Status.PENDING,
         )
         self.optionRequestDeisolateIC = TablePTWs.MenuOption(
-            t('Request De-isolate'), self.requestDeisolateIC, 'fa6s.unlock',
+            t('Request De-isolate'), self.requestDeisolateIC, 'unlock',
             visibleFor=lambda ic: ic.getStatus() == IC.Status.ACTIVE,
         )
         self.optionConfirmDeisolateIC = TablePTWs.MenuOption(
-            t('Confirm De-isolate'), self.confirmDeisolateIC, 'fa6s.check',
+            t('Confirm De-isolate'), self.confirmDeisolateIC, 'check',
             visibleFor=lambda ic: ic.getStatus() == IC.Status.DEISOLATE_CONFIRMING,
         )
         self.optionReturnDeisolateIC = TablePTWs.MenuOption(
-            t('Return De-isolate Request'), self.returnDeisolateIC, 'fa5s.undo',
+            t('Return De-isolate Request'), self.returnDeisolateIC, 'undo',
             visibleFor=lambda ic: ic.getStatus() == IC.Status.DEISOLATE_CONFIRMING,
         )
         self.optionExecuteDeisolateIC = TablePTWs.MenuOption(
-            t('Complete De-isolation'), self.executeDeisolateIC, 'fa6s.lock-open',
+            t('Complete De-isolation'), self.executeDeisolateIC, 'lock-open',
             visibleFor=lambda ic: ic.getStatus() == IC.Status.CLOSING,
         )
         self.optionLinkPTWToIC = TablePTWs.MenuOption(
@@ -189,7 +189,7 @@ class MainWindow(QMainWindow):
             t('Link to IC'), self.linkICToPTW, 'mdi.link-variant',
             visibleFor=lambda ptw: ptw.canLinkIC(),
         )
-        self.optionViewEquipmentStatus = TablePTWs.MenuOption(t('View'), self.viewEquipmentStatus, 'fa6.eye')
+        self.optionViewEquipmentStatus = TablePTWs.MenuOption(t('View'), self.viewEquipmentStatus, 'eye')
 
         self.stack = QStackedWidget()
         self.stack.setAutoFillBackground(False)
