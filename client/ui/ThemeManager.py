@@ -1,7 +1,7 @@
 from pathlib import Path
 
 from PyQt6.QtWidgets import QApplication
-from PyQt6.QtGui import QGuiApplication
+from PyQt6.QtGui import QGuiApplication, QIcon
 from PyQt6.QtCore import Qt, QSettings
 import qtawesome as qta
 import sys
@@ -126,3 +126,9 @@ class ThemeManager:
         if theme == ThemeManager.Types.SYSTEM:
             theme = self.resolve_system_theme()
         return ThemeManager.GENERAL_COLORS[theme][color]
+    
+    def getThemedIcon(self, iconName: str):
+        theme = self.current_theme
+        if theme == ThemeManager.Types.SYSTEM:
+            theme = self.resolve_system_theme()
+        return QIcon(f":/icons/{theme}-{iconName}.svg")

@@ -65,7 +65,7 @@ class TablePTWs(QWidget):
         whether it acts on all selected rows at once, and an optional
         visibility predicate."""
 
-        def __init__(self, lbl, fun, icn, allAtOnce : bool = False, visibleFor = None):
+        def __init__(self, lbl, fun, icn: str, allAtOnce : bool = False, visibleFor = None):
             """Store the menu entry's label, handler, icon, batching mode, and
             visibility predicate for later use by showContextMenu()."""
             self.lbl = lbl
@@ -475,7 +475,7 @@ class TablePTWs(QWidget):
         for option in self.options:
             if option.visibleFor is not None and not option.visibleFor(ptw):
                 continue
-            action = QAction(option.icn, option.lbl, self.tbl)
+            action = QAction(self.themeManager.getThemedIcon(option.icn), option.lbl, self.tbl)
             menu.addAction(action)
             action.triggered.connect(partial(self.optionDoForAllSelected, option.fun, option.allAtOnce, option.visibleFor))
 
