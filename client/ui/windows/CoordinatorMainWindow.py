@@ -89,7 +89,7 @@ class CoordinatorMainWindow(MainWindow):
         self.addFloatingActionButton(self.themeManager.getThemedIcon('download'))
         self.btnFAB.setToolTip(t("Export"))
 
-        self.addFloatingSubAction(icon=self.themeManager.getThemedIcon('file-excel'), text=t("Excel Export"), callback=self._exportActiveTab)
+        self.addFloatingSubAction(icon=self.themeManager.getThemedIcon('excel'), text=t("Excel Export"), callback=self._exportActiveTab)
         self.addFloatingSubAction(icon=self.themeManager.getThemedIcon('print'), text=t("Print"), callback=self._printActiveTab)
 
     def stackTabChanged(self):

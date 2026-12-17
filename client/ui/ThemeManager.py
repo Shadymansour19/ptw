@@ -2,7 +2,7 @@ from pathlib import Path
 
 from PyQt6.QtWidgets import QApplication
 from PyQt6.QtGui import QGuiApplication, QIcon
-from PyQt6.QtCore import Qt, QSettings
+from PyQt6.QtCore import Qt, QSettings, QDir
 import qtawesome as qta
 import sys
 from PyQt6.QtCore import QFileSystemWatcher, QTimer
@@ -49,7 +49,8 @@ class ThemeManager:
         self.current_theme = ThemeManager.Types.SYSTEM
         self.enable_hot_reload()
 
-    def resolve_system_theme(self) -> ThemeManager.Types:
+    @staticmethod
+    def resolve_system_theme() -> ThemeManager.Types:
         scheme = QGuiApplication.styleHints().colorScheme()
         if scheme == Qt.ColorScheme.Dark:
             return ThemeManager.Types.DARK
@@ -67,7 +68,7 @@ class ThemeManager:
         self.current_theme = theme
         
         if theme == ThemeManager.Types.SYSTEM:
-            theme = self.resolve_system_theme()
+            theme = ThemeManager.resolve_system_theme()
         
         qta.set_defaults(**ThemeManager.ICON_COLORS[theme])
         
@@ -79,6 +80,21 @@ class ThemeManager:
             f.read_text(encoding="utf-8")
             for f in common_files + theme_files
         )
+
+        # list all icons under current_theme
+        prefix = f"{theme}-"
+        iconNames = sorted(
+            resource[len(prefix):-len(".svg")]
+            for resource in QDir(":/icons").entryList()
+            if resource.startswith(prefix) and resource.endswith(".svg")
+        )
+
+        styles += "\n" + "\n".join(
+            f"QPushButton[iconName='{name}'], QToolButton[iconName='{name}'] {{ qproperty-icon: url(:/icons/{theme}-{name}.svg); }}"
+            for name in iconNames
+        )
+
+        # styles = styles.replace("@theme", theme)
         self.app.setStyleSheet(styles)
     
     def save_as_default_theme(self):
@@ -87,7 +103,7 @@ class ThemeManager:
 
     def toggle_theme(self):
         if self.current_theme == ThemeManager.Types.SYSTEM:
-            new_theme = ThemeManager.Types.DARK if self.resolve_system_theme() == ThemeManager.Types.LIGHT else ThemeManager.Types.LIGHT
+            new_theme = ThemeManager.Types.DARK if ThemeManager.resolve_system_theme() == ThemeManager.Types.LIGHT else ThemeManager.Types.LIGHT
         else:
             new_theme = ThemeManager.Types.DARK if self.current_theme == ThemeManager.Types.LIGHT else ThemeManager.Types.LIGHT
         self.load_theme(new_theme)
@@ -124,11 +140,14 @@ class ThemeManager:
     def getGeneralColorCode(self, color: str):
         theme = self.current_theme
         if theme == ThemeManager.Types.SYSTEM:
-            theme = self.resolve_system_theme()
+            theme = ThemeManager.resolve_system_theme()
         return ThemeManager.GENERAL_COLORS[theme][color]
     
     def getThemedIcon(self, iconName: str):
-        theme = self.current_theme
+        return ThemeManager.getIcon(self.current_theme, iconName)
+
+    @staticmethod
+    def getIcon(theme: ThemeManager.Types, iconName: str):
         if theme == ThemeManager.Types.SYSTEM:
-            theme = self.resolve_system_theme()
-        return QIcon(f":/icons/{theme}-{iconName}.svg")
+            theme = ThemeManager.resolve_system_theme()
+        return QIcon(f":/icons/{str(theme)}-{iconName}.svg")

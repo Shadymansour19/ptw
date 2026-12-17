@@ -106,7 +106,7 @@ class TabbedDialog(QDialog):
         to the bar. `page` must already be built - this only registers it as a tab."""
 
         btn = QToolButton(parent=self._stack)
-        btn.setIcon(qta.icon(icon))
+        btn.setProperty('icon', icon)
         btn.setIconSize(QSize(32, 32))
         btn.setText(text)
         btn.setProperty('class', 'dialog-tab-btn')

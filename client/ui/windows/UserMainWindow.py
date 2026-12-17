@@ -72,7 +72,7 @@ class UserMainWindow(MainWindow):
         self.addFloatingActionButton(self.themeManager.getThemedIcon('plus'))
         self.btnFAB.setToolTip(t("Request New PTW/IC"))
 
-        self.addFloatingSubAction(icon=self.themeManager.getThemedIcon('paper-plane'), text=t("New PTW"), callback=self.addPTWDialog)
+        self.addFloatingSubAction(icon=self.themeManager.getThemedIcon('request'), text=t("New PTW"), callback=self.addPTWDialog)
         self.addFloatingSubAction(icon=self.themeManager.getThemedIcon('unlock-keyhole'), text=t("New IC"), callback=self.tabRequestedICs.addNewICDialog)
         
     def stackTabChanged(self):

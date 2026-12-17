@@ -54,6 +54,7 @@ QMenu[class="settings"] {
     padding: 6px;
     min-width: 190px;
     border-radius: 20px;
+    icon-size: 24px;
 }
 
 QMenu[class="settings"]::item {

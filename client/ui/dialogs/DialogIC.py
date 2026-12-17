@@ -96,10 +96,10 @@ class DialogIC(TabbedDialog):
         lytPidWiring = QVBoxLayout(self.tabPidWiring)
         lytPidWiring.setContentsMargins(0, 0, 0, 0)
 
-        self.btnBasicInfo = self.addTab(t("Basic Info"), "mdi6.file-document-outline", self.tabBasicInfo)
-        self.btnItems = self.addTab(t("Isolation Items"), "fa6s.unlock-keyhole", self.tabItems)
-        self.btnPidWiring = self.addTab(t("P&&ID / Wiring"), "mdi6.pipe", self.tabPidWiring)
-        self.btnPsic = self.addTab(t("PSIC"), "mdi6.shield-check", self.tabPsic)
+        self.btnBasicInfo = self.addTab(t("Basic Info"), "file-document-outline", self.tabBasicInfo)
+        self.btnItems = self.addTab(t("Isolation Items"), "unlock-keyhole", self.tabItems)
+        self.btnPidWiring = self.addTab(t("P&&ID / Wiring"), "pipe", self.tabPidWiring)
+        self.btnPsic = self.addTab(t("PSIC"), "shield-check", self.tabPsic)
 
         # History and PTW Linkage are only meaningful once there's something to show,
         # so both are only offered in readonly mode (a brand-new IC has

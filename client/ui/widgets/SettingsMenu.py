@@ -1,7 +1,6 @@
 from PyQt6.QtCore import Qt, pyqtSignal, QPoint
 from PyQt6.QtWidgets import (QPushButton, QMenu)
 from PyQt6.QtGui import QAction, QActionGroup
-import qtawesome as qta
 from helper.utils import resource_path
 from helper.i18n import t
 from ui.ThemeManager import ThemeManager
@@ -19,24 +18,28 @@ class SettingsMenu(QMenu):
         self.setProperty('class', 'settings')
 
         self.btn = btn
+        btn.clicked.connect(self.showMenu)
+        self.buildMenu(currentTheme, currentLanguage)
 
-        profile = QAction(qta.icon('fa6s.user'), t("My Profile"), self)
+
+    def buildMenu(self, currentTheme: ThemeManager.Types = ThemeManager.Types.SYSTEM, currentLanguage: str = 'en'):
+        profile = QAction(ThemeManager.getIcon(currentTheme, 'user'), t("My Profile"), self)
         profile.triggered.connect(lambda: self.profileSettingsRequest.emit())
         self.addAction(profile)
 
         self.addSeparator()
 
-        appearance = self.addMenu(qta.icon('fa6s.palette'), t("Appearance"))
+        appearance = self.addMenu(ThemeManager.getIcon(currentTheme, 'palette'), t("Appearance"))
         appearance.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
 
-        self.dark = QAction(qta.icon('fa6s.moon'), t("Dark Theme"), self)
-        self.light = QAction(qta.icon('fa6s.sun'), t("Light Theme"), self)
-        self.system = QAction(qta.icon('fa6s.desktop'), t("System Default"), self)
+        self.dark = QAction(ThemeManager.getIcon(currentTheme, 'moon'), t("Dark Theme"), self)
+        self.light = QAction(ThemeManager.getIcon(currentTheme, 'sun'), t("Light Theme"), self)
+        self.system = QAction(ThemeManager.getIcon(currentTheme, 'desktop'), t("System Default"), self)
 
         self.dark.setCheckable(True)
         self.light.setCheckable(True)
         self.system.setCheckable(True)
-        self.setTheme(currentTheme)
+        self._selectTheme(currentTheme)
 
         appearanceGroup = QActionGroup(self)
         appearanceGroup.setExclusive(True)
@@ -52,7 +55,7 @@ class SettingsMenu(QMenu):
         appearance.addAction(self.light)
         appearance.addAction(self.system)
 
-        language = self.addMenu(qta.icon('fa5s.language'), t("Language"))
+        language = self.addMenu(ThemeManager.getIcon(currentTheme, 'language'), t("Language"))
         language.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
 
         self.english = QAction(t("English"), self)
@@ -61,7 +64,7 @@ class SettingsMenu(QMenu):
         self.english.setCheckable(True)
         self.arabic.setCheckable(True)
 
-        self.setLanguage(currentLanguage)
+        self._selectLanguage(currentLanguage)
         
         languageGroup = QActionGroup(self)
         languageGroup.setExclusive(True)
@@ -76,15 +79,13 @@ class SettingsMenu(QMenu):
 
         self.addSeparator()
 
-        logout = QAction(qta.icon('fa6s.arrow-right-from-bracket'), "Logout", self)
+        logout = QAction(ThemeManager.getIcon(currentTheme, 'logout'), "Logout", self)
         logout.triggered.connect(lambda: self.logoutRequest.emit())
 
         self.addAction(logout)
-        btn.clicked.connect(self.showMenu)
 
 
     def showMenu(self):
-        # Popup above the sidebar button
         self.ensurePolished()
         self.adjustSize()
 
@@ -98,7 +99,7 @@ class SettingsMenu(QMenu):
         self.popup(pos)
 
 
-    def setTheme(self, theme: ThemeManager.Types):
+    def _selectTheme(self, theme: ThemeManager.Types):
         if theme  == ThemeManager.Types.DARK:
             self.dark.setChecked(True)
         elif theme  == ThemeManager.Types.LIGHT:
@@ -106,10 +107,20 @@ class SettingsMenu(QMenu):
         else:
             self.system.setChecked(True)
 
-    def setLanguage(self, language: str):
+        
+    def setTheme(self, theme: ThemeManager.Types):
+        currentLanguage = 'ar' if self.arabic.isChecked() else 'en'
+        self.clear()
+        self.buildMenu(theme, currentLanguage)
+        self._selectTheme(theme)
+
+
+    def _selectLanguage(self, language: str):
         if language == 'ar':
             self.arabic.setChecked(True)
         else:
             self.english.setChecked(True)
 
     
+    def setLanguage(self, language: str):
+        self._selectLanguage(language)

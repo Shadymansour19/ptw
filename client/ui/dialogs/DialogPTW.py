@@ -189,14 +189,14 @@ class DialogPTW(TabbedDialog):
         self.tabControls.setLayout(lytControls)
         self.tabMiwiMos.setLayout(lytMiwiMos)
 
-        self.btnBasicInfo   = self.addTab(t("Basic Info"), "mdi6.file-document-outline", self.tabBasicInfo)
-        self.btnTools       = self.addTab(t("Tools"), "fa6s.wrench", self.tabTools)
-        self.btnHazards     = self.addTab(t("Hazards"), "mdi.alert-octagon-outline", self.tabHazards)
-        self.btnControls    = self.addTab(t("Controls"), "fa6s.shield-halved", self.tabControls)
-        self.btnRisks       = self.addTab(t("Risks"), "fa5s.exclamation-triangle", self.tabRisks)
-        self.btnIsolation   = self.addTab(t("Isolation"), "fa6s.unlock-keyhole", self.tabIsolation)
-        self.btnMiwiMos     = self.addTab(t("MIWI/MOS"), "fa6.rectangle-list", self.tabMiwiMos)
-        self.btnAttachments = self.addTab(t("Attachments"), "fa6s.paperclip", self.tabAttachments)
+        self.btnBasicInfo   = self.addTab(t("Basic Info"), "file-document-outline", self.tabBasicInfo)
+        self.btnTools       = self.addTab(t("Tools"), "wrench", self.tabTools)
+        self.btnHazards     = self.addTab(t("Hazards"), "alert-octagon-outline", self.tabHazards)
+        self.btnControls    = self.addTab(t("Controls"), "shield-halved", self.tabControls)
+        self.btnRisks       = self.addTab(t("Risks"), "exclamation-triangle", self.tabRisks)
+        self.btnIsolation   = self.addTab(t("Isolation"), "unlock-keyhole", self.tabIsolation)
+        self.btnMiwiMos     = self.addTab(t("MIWI/MOS"), "rectangle-list", self.tabMiwiMos)
+        self.btnAttachments = self.addTab(t("Attachments"), "paperclip", self.tabAttachments)
 
         # History and IC Linkage are only meaningful once there's something to show,
         # so both are only offered in readonly mode (a brand-new PTW has neither
