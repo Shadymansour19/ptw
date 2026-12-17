@@ -78,11 +78,11 @@ class IssuingMainWindow(MainWindow):
             },
         )
 
-        self.addFloatingActionButton(qta.icon('fa6s.download'))
+        self.addFloatingActionButton(self.themeManager.getThemedIcon('download'))
         self.btnFAB.setToolTip(t("Export"))
 
-        self.addFloatingSubAction(icon=qta.icon('fa6s.file-excel'), text=t("Excel Export"), callback=self._exportActiveTab)
-        self.addFloatingSubAction(icon=qta.icon('fa6s.print'), text=t("Print"), callback=self._printActiveTab)
+        self.addFloatingSubAction(icon=self.themeManager.getThemedIcon('file-excel'), text=t("Excel Export"), callback=self._exportActiveTab)
+        self.addFloatingSubAction(icon=self.themeManager.getThemedIcon('print'), text=t("Print"), callback=self._printActiveTab)
 
     def stackTabChanged(self):
         """lazily fetch archived PTWs the first time that tab is opened."""

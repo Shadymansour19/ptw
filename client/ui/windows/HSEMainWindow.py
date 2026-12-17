@@ -36,7 +36,7 @@ class HSEMainWindow(MainWindow):
             },
         )
 
-        self.addFloatingActionButton(qta.icon('fa6s.plus'))
+        self.addFloatingActionButton(self.themeManager.getThemedIcon('plus'))
         self.btnFAB.setToolTip(t("Add New Risk"))
 
     def btnFABHandler(self):

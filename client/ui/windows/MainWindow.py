@@ -1636,9 +1636,9 @@ class MainWindow(QMainWindow):
         viewItems = group_widgets.pop("View", [])
         group_widgets["View"] = [sidebarToggle, *sidebarDockActions] + ([None] + viewItems if viewItems else [])
 
-        aboutAction = QAction(qta.icon('fa6s.circle-info'), t("About PTW"), self)
+        aboutAction = QAction(self.themeManager.getThemedIcon('circle-info'), t("About PTW"), self)
         aboutAction.triggered.connect(self._showAboutPTW)
-        aboutQtAction = QAction(qta.icon('fa6s.circle-question'), t("About Qt"), self)
+        aboutQtAction = QAction(self.themeManager.getThemedIcon('circle-question'), t("About Qt"), self)
         aboutQtAction.triggered.connect(lambda: QMessageBox.aboutQt(self, t("About Qt")))
 
         helpItems = group_widgets.pop("Help", [])

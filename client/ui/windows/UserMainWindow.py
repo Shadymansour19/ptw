@@ -69,11 +69,11 @@ class UserMainWindow(MainWindow):
             },
         )
 
-        self.addFloatingActionButton(qta.icon('fa6s.plus'))
+        self.addFloatingActionButton(self.themeManager.getThemedIcon('plus'))
         self.btnFAB.setToolTip(t("Request New PTW/IC"))
 
-        self.addFloatingSubAction(icon=qta.icon('fa6s.paper-plane'), text=t("New PTW"), callback=self.addPTWDialog)
-        self.addFloatingSubAction(icon=qta.icon('fa6s.unlock-keyhole'), text=t("New IC"), callback=self.tabRequestedICs.addNewICDialog)
+        self.addFloatingSubAction(icon=self.themeManager.getThemedIcon('paper-plane'), text=t("New PTW"), callback=self.addPTWDialog)
+        self.addFloatingSubAction(icon=self.themeManager.getThemedIcon('unlock-keyhole'), text=t("New IC"), callback=self.tabRequestedICs.addNewICDialog)
         
     def stackTabChanged(self):
         """lazily fetch archived PTWs the first time that tab is opened."""
