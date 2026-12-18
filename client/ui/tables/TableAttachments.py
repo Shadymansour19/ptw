@@ -223,7 +223,7 @@ class TableAttachments(QWidget):
         """Open `attachment` as a PDF: fetch it from the server (trying this
         PTW first, then `refPtwId` as a fallback) if already uploaded,
         otherwise open the local unuploaded copy directly."""
-        from reports.ReportGenerator import ReportGenerator
+        from reports.ReportHelpers import ReportHelpers
 
         def on_parent_fetch_attachs_done(err, filepath):
             """Callback for the reference-PTW fetch fallback: open the PDF on
@@ -232,7 +232,7 @@ class TableAttachments(QWidget):
             if err:
                 QMessageBox.warning(self, t('Error'), err)
             else:
-                ReportGenerator.openPDF(filepath)
+                ReportHelpers.openPDF(filepath)
 
         def on_ptw_fetch_attachs_done(err, filepath):
             """Callback for the primary PTW fetch: on failure, retry against
@@ -241,13 +241,13 @@ class TableAttachments(QWidget):
                 ClientRequests.getPtwAttachment(self.loggedUser, self.refPtwId, attachment.remoteName, callback=on_parent_fetch_attachs_done)
             else:
                 self.window()._refreshOverlay.hideBusy()
-                ReportGenerator.openPDF(filepath)
+                ReportHelpers.openPDF(filepath)
 
         if attachment.uploaded:
             self.window()._refreshOverlay.showBusy()
             ClientRequests.getPtwAttachment(self.loggedUser, self.ptwId, attachment.remoteName, callback=on_ptw_fetch_attachs_done)
         else:
-            ReportGenerator.openPDF(attachment.localPath)
+            ReportHelpers.openPDF(attachment.localPath)
 
     def deleteAttachment(self, savename: str):
         """Remove every attachment whose remote name matches `savename` from

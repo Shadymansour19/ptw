@@ -49,7 +49,10 @@ from ui.assets import resources_rc
 from network.clientRequests import ClientRequests
 from network.requestConfig import SERVER_URL, VERIFY
 from GlobalData import globalData
-from reports.ReportGenerator import ReportGenerator
+from reports.PdfReports import PdfReports
+from reports.ReportsPrinter import ReportsPrinter
+from reports.ExcelReports import ExcelReports
+from reports.ReportHelpers import ReportHelpers
 from network.SSEListener import SSEListener
 from models.SSE import SSEObject, SSEAction
 from models.User import User, UserRoles
@@ -1136,7 +1139,7 @@ class MainWindow(QMainWindow):
         while it's produced."""
         self._refreshOverlay.showBusy()
         try:
-            ReportGenerator.icReport(self.loggedUser, ic)
+            PdfReports.icReport(self.loggedUser, ic)
         finally:
             self._refreshOverlay.hideBusy()
 
@@ -2135,7 +2138,7 @@ class MainWindow(QMainWindow):
         if not ptws:
             QMessageBox.information(self, t("No PTWs Selected"), t("Please select at least one PTW to export."))
             return
-        err = ReportGenerator.exportPTWs(ptws)
+        err = ExcelReports.exportPTWs(ptws)
         if err:
             QMessageBox.warning(self, t("Export Failed"), err)
 
@@ -2144,7 +2147,7 @@ class MainWindow(QMainWindow):
         while it's produced."""
         self._refreshOverlay.showBusy()
         try:
-            ReportGenerator.ptwReport(self.loggedUser, ptw)
+            PdfReports.ptwReport(self.loggedUser, ptw)
         finally:
             self._refreshOverlay.hideBusy()
 
@@ -2192,7 +2195,7 @@ class MainWindow(QMainWindow):
         self._refreshOverlay.showBusy()
         ptws = tab.ptwsData
         try:
-            err = ReportGenerator.exportPTWs(ptws)
+            err = ExcelReports.exportPTWs(ptws)
         finally:
             self._refreshOverlay.hideBusy()
         if err:
@@ -2204,7 +2207,7 @@ class MainWindow(QMainWindow):
         self._refreshOverlay.showBusy()
         ics = tab.icsData
         try:
-            err = ReportGenerator.exportICs(ics)
+            err = ExcelReports.exportICs(ics)
         finally:
             self._refreshOverlay.hideBusy()
         if err:

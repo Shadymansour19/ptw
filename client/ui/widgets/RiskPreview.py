@@ -516,9 +516,9 @@ class _RiskPreviewDialog(QDialog):
         return self.tbl.getRiskItems()
     
     def printPreview(self):
-        """Render this risk assessment via `ReportGenerator.riskAssessmentReport`."""
-        from reports.ReportGenerator import ReportGenerator
-        ReportGenerator.riskAssessmentReport(riskAssessment=self.riskAssessment)
+        """Render this risk assessment via `PdfReports.riskAssessmentReport`."""
+        from reports.PdfReports import PdfReports
+        PdfReports.riskAssessmentReport(riskAssessment=self.riskAssessment)
 
 
 class _RiskPreviewWidget(QWidget):
@@ -565,9 +565,9 @@ class _RiskPreviewWidget(QWidget):
         return self.tbl.getRiskItems()
 
     def printPreview(self):
-        """Render this risk assessment via `ReportGenerator.riskAssessmentReport`."""
-        from reports.ReportGenerator import ReportGenerator
-        ReportGenerator.riskAssessmentReport(riskAssessment=self.riskAssessment)
+        """Render this risk assessment via `PdfReports.riskAssessmentReport`."""
+        from reports.PdfReports import PdfReports
+        PdfReports.riskAssessmentReport(riskAssessment=self.riskAssessment)
 
 
 def RiskAssessmentPreview(parent, riskAssessment: RiskAssessment, readonly: bool = False, popup: bool = False):

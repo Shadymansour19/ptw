@@ -1,9 +1,9 @@
-"""Generate printable reports for PTWs and ICs.
+"""Generate printable ReportLab PDF reports for PTWs and ICs.
 
-Builds ReportLab PDF permit/certificate reports (each with an embedded QR-code
-payload and a printed watermark), the Method of Statement and specific risk
-assessment PDF supplements, and an openpyxl Excel export of a PTW list — opening
-each generated file in the system's default viewer once built.
+Builds the PTW permit / IC certificate reports (each with an embedded QR-code
+payload and a printed watermark), plus the Method of Statement and specific risk
+assessment PDF supplements, opening each generated file in the system's default
+viewer once built.
 """
 
 import html as _html
@@ -16,31 +16,23 @@ from reportlab.platypus import *
 from reportlab.lib.units import mm, inch
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-import qrcode
-from pypdf import PdfWriter, PaperSize, Transformation
-from pypdf.generic import RectangleObject
-from PIL import Image as PILImage
-import webbrowser
 from datetime import datetime
 from GlobalData import globalData
 from models.PTW import PTW, RiskAssessment
 from models.Isolation import IC
-from ui.ThemeManager import ThemeManager
 import io
 import tempfile
-import platform
-import os
-import subprocess
-from network.clientRequests import ClientRequests
 from helper.utils import resource_path
+from network.clientRequests import ClientRequests
+from reports.ReportHelpers import ReportHelpers
 from reports.ArabicText import pdfMarkup, isRtlBase, REGULAR_FONT_NAME, BOLD_FONT_NAME
 
 
-class ReportGenerator:
-    """Namespace of report-building routines invoked directly on the class: PDF
-    PTW/IC reports, MOS and risk-assessment PDF supplements, and an Excel PTW
-    export."""
+class PdfReports:
+    """Namespace of PDF report-building routines invoked directly on the class:
+    PTW/IC reports, MOS and risk-assessment PDF supplements."""
 
+    @staticmethod
     def _registerArabicFonts():
         """Register the bundled Noto Naskh Arabic fonts with ReportLab, once - every
         report-building method calls this before building any Paragraph, since none
@@ -52,6 +44,7 @@ class ReportGenerator:
             pdfmetrics.registerFont(TTFont(REGULAR_FONT_NAME, resource_path('ui/assets/fonts/NotoNaskhArabic/NotoNaskhArabic-Regular.ttf')))
             pdfmetrics.registerFont(TTFont(BOLD_FONT_NAME, resource_path('ui/assets/fonts/NotoNaskhArabic/NotoNaskhArabic-Bold.ttf')))
 
+    @staticmethod
     def arabicParagraph(text, style, forceAlignment=True):
         """Build a `Paragraph` from `text`, the Arabic-aware way: bidi-reorder/reshape
         and Arabic-font-tag any Arabic-script runs (see reports/ArabicText.py), and -
@@ -68,95 +61,7 @@ class ReportGenerator:
             style = ParagraphStyle(f'{style.name}-RTL', parent=style, alignment=TA_RIGHT)
         return Paragraph(pdfMarkup(text), style)
 
-    def _qrWithLogoFromRows(basicInfo: list, filePrefix: str):
-        """Build a QR code encoding basicInfo, with the app logo composited over
-        its center in a white rectangular badge, and save it to a temporary PNG.
-
-        Args:
-            basicInfo: list of [label, value] pairs, joined into 'label: value'
-                lines to form the QR payload.
-            filePrefix: prefix used for the temp file name.
-
-        Returns:
-            str: path to the generated PNG file.
-        """
-        data = '\n'.join([': '.join(row) for row in basicInfo])
-        # ERROR_CORRECT_Q (more damage-resistant on a printed permit) is preferred, but a
-        # long location/equipment/description combination can overflow even the largest
-        # QR version at that level - fall back to the lower ERROR_CORRECT_L (more raw
-        # capacity) and, as a last resort, truncate the payload (by encoded bytes, since
-        # Arabic/other multi-byte text could otherwise still overflow even after a
-        # naive character-count truncation) rather than let the whole report fail.
-        for errorCorrection, payload in [
-            (qrcode.constants.ERROR_CORRECT_Q, data),
-            (qrcode.constants.ERROR_CORRECT_L, data),
-            (qrcode.constants.ERROR_CORRECT_L, data.encode('utf-8')[:1400].decode('utf-8', errors='ignore')),
-        ]:
-            qr = qrcode.QRCode(error_correction=errorCorrection, box_size=20, border=2)
-            qr.add_data(payload)
-            try:
-                qr.make(fit=True)
-                break
-            except qrcode.exceptions.DataOverflowError:
-                continue
-        qrImg = qr.make_image(fill_color="black", back_color="white").convert("RGB")
-        qr_w, qr_h = qrImg.size
-
-        rawLogo = PILImage.open(resource_path("ui/assets/logos/qr-logo.png")).convert("RGB")
-        module_size = qr.box_size
-        logo = rawLogo.resize((int(15.5 * module_size), int(13.5 * module_size)), PILImage.LANCZOS)
-
-        padding = module_size
-        total_w, total_h = logo.width + 2 * padding, logo.height + 2 * padding
-        bg = PILImage.new("RGB", (total_w, total_h), "white")
-        bg.paste(logo, (padding, padding))
-        qrImg.paste(bg, ((qr_w - total_w) // 2, (qr_h - total_h) // 2))
-        with tempfile.NamedTemporaryFile(delete=False, prefix=f'qr-{filePrefix}-', suffix='.png') as qrFile:
-            qrImg.save(qrFile.name)
-            return qrFile.name
-
-    def _makeQrWithLogo(ptw: PTW):
-        """Build the logo QR code encoding a PTW's basic info (id, type, status via
-        `runningStatusDisplay()`, department, requestor, PA, location, equipment,
-        description).
-
-        Returns:
-            str: path to the generated PNG file.
-        """
-        basicInfo = [
-            ['PTW#', str(ptw.id)],
-            ['Type', str(ptw.type)],
-            ['Status', ptw.runningStatusDisplay()],
-            ['Department', str(ptw.department)],
-            ['Requestor', str(globalData.allUsers[ptw.requestor].getName()) if ptw.requestor in globalData.allUsers else 'None'],
-            ['PA', str(globalData.allUsers[ptw.getPerforming()].getName()) if ptw.getPerforming() in globalData.allUsers else 'None'],
-            ['Location', str(ptw.location)],
-            ['Equipment', str(ptw.equipment)],
-            ['Description', str(ptw.description)],
-        ]
-        return ReportGenerator._qrWithLogoFromRows(basicInfo, str(ptw.id))
-
-    def _makeQrWithLogoIC(ic: IC):
-        """Build the logo QR code encoding an IC's basic info (id, type, status,
-        requestor/execution department, requestor, location, equipment, reason).
-
-        Returns:
-            str: path to the generated PNG file.
-        """
-        basicInfo = [
-            ['IC#', str(ic.id)],
-            ['Type', str(ic.type)],
-            ['Status', str(ic.getStatus())],
-            ['Requestor Dept', str(ic.requestor_department)],
-            ['Execution Dept', str(ic.execution_department)],
-            ['Requestor', str(globalData.allUsers[ic.requestor].getName()) if ic.requestor in globalData.allUsers else 'None'],
-            ['Location', str(ic.location)],
-            ['Equipment', str(ic.equipment)],
-            ['Reason', str(ic.reason)],
-        ]
-        return ReportGenerator._qrWithLogoFromRows(basicInfo, f'ic-{ic.id}')
-
-
+    @staticmethod
     def ptwReport(loggedUser, ptw: PTW):
         """Build and open the PTW permit PDF, then open its related documents.
 
@@ -168,11 +73,8 @@ class ReportGenerator:
         from the server rather than trusted from `ptw.attachs`), the Method of
         Statement as a bulleted list when present, and signature tables for the
         approval chain (`ptw.requiredApprovers()`) and the PA/IA running
-        confirmations. After writing and opening the PDF, it also fetches and opens
-        the PTW's MIWI document, the PTW-specific risk assessment report, and every
-        uploaded attachment, plus the PTW's bundled required documents
-        (`ptw.requiredDocsToPrint()`, resolved from reports/docs/) merged into a
-        single PDF.
+        confirmations. After writing and opening the PDF, it also opens the related
+        documents (see `ReportHelpers.openPtwRelatedDocuments`).
 
         Args:
             loggedUser: user requesting the report, used to authorize the server
@@ -182,7 +84,7 @@ class ReportGenerator:
         Returns:
             An error string if the MIWI document couldn't be fetched, else None.
         """
-        ReportGenerator._registerArabicFonts()
+        PdfReports._registerArabicFonts()
 
         QR_CODE_WIDTH = 60*mm
         LOGO_IMG_WIDTH = 40*mm
@@ -197,7 +99,7 @@ class ReportGenerator:
         dataTableWidth = pageWidth - 2*MARGIN - QR_CODE_WIDTH
 
         styles = getSampleStyleSheet()
-        
+
         styles['Title'].fontSize = 24
         styles['Title'].leading = 26
         styles["Title"].alignment = TA_LEFT
@@ -210,50 +112,37 @@ class ReportGenerator:
         styles['Heading3'].leading = 18
         styles['Heading3'].fontName = 'Helvetica-Bold'
 
-        def listTo2ColsBullets(data: list, style):
-            """Split data into two roughly equal halves and lay them out as a
-            two-column table of bulleted, Arabic-aware paragraphs (see
-            ReportGenerator.arabicParagraph)."""
-            mid = (len(data) + 1) // 2
-            col1Data = data[:mid]
-            col2Data = data[mid:]
-            tableData = [
-                [ReportGenerator.arabicParagraph('• ' + col1Data[i], style), (ReportGenerator.arabicParagraph('• ' + col2Data[i], style) if i < len(col2Data) else None)]
-                for i in range(len(col1Data))
-            ]
-            return Table(tableData)
-
         def listToBullets(data: list, style):
             """Render a list of strings as a bulleted ListFlowable of Arabic-aware
-            paragraphs (see ReportGenerator.arabicParagraph), or None if data is empty."""
+            paragraphs (see PdfReports.arabicParagraph), or None if data is empty."""
             if not data:
                 return None
 
-            bullets = [ListItem(ReportGenerator.arabicParagraph(element, style), bulletType='bullet', bulletFontSize=style.fontSize) for element in data]
+            bullets = [ListItem(PdfReports.arabicParagraph(element, style), bulletType='bullet', bulletFontSize=style.fontSize) for element in data]
             return ListFlowable(
-                bullets, 
-                bulletType='bullet', 
-                leftIndent=0.3*inch, 
-                bulletIndent=0.1*inch, 
-                spaceAfter=0.1*inch, 
+                bullets,
+                bulletType='bullet',
+                leftIndent=0.3*inch,
+                bulletIndent=0.1*inch,
+                spaceAfter=0.1*inch,
             )
 
         basicInfo = [
-            ['PTW#', str(ptw.id)], 
-            ['Type', str(ptw.type)], 
-            ['Print Time', timestamp], 
-            ['Status', ptw.runningStatusDisplay()], 
-            ['Request Date', str(ptw.request_date)], 
-            ['Department', str(ptw.department)], 
+            ['PTW#', str(ptw.id)],
+            ['Type', str(ptw.type)],
+            ['Print Time', timestamp],
+            ['Status', ptw.runningStatusDisplay()],
+            ['Request Date', str(ptw.request_date)],
+            ['Department', str(ptw.department)],
             ['Requestor', str(globalData.allUsers[ptw.requestor].getName()) if ptw.requestor in globalData.allUsers else 'None'],
             ['PA', str(globalData.allUsers[ptw.getPerforming()].getName()) if ptw.getPerforming() in globalData.allUsers else 'None'],
             ['Location', str(ptw.location)],
             ['Equipment', str(ptw.equipment)],
             ['Area Class', str(ptw.area_class)],
-            ['Description', str(ptw.description)], 
+            ['Description', str(ptw.description)],
         ]
 
-        qrPath = ReportGenerator._makeQrWithLogo(ptw)
+        qrPath = ReportHelpers.makeQrWithLogo(ptw)
 
         elements = []
 
@@ -263,7 +152,7 @@ class ReportGenerator:
             if tableData is empty."""
             if not tableData:
                 return
-            
+
             nonlocal elements
             table = Table(tableData, colWidths=[TABLE_LABELS_WIDTH, dataTableWidth - TABLE_LABELS_WIDTH], splitByRow=1)
             table.setStyle(TableStyle([
@@ -271,8 +160,8 @@ class ReportGenerator:
                 ('BACKGROUND', (0, 0), (0, -1), colors.Color(0, 0, 0, 0.2)),
 
                 # Alignment
-                ('ALIGN', (0, 0), (-1, -1), 'LEFT'), 
-                ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'), 
+                ('ALIGN', (0, 0), (-1, -1), 'LEFT'),
+                ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
 
                 # padding
                 ('BOTTOMPADDING', (0, 0), (-1, -1), 8),
@@ -283,16 +172,12 @@ class ReportGenerator:
             elements.extend([title, Spacer(1, 0.2 * inch), table, PageBreak()])
 
         insertTable(Paragraph('Summery:', styles["Title"]), [
-            [Paragraph(row[0], styles['Heading3']), ReportGenerator.arabicParagraph(row[1], styles['Normal'])]
+            [Paragraph(row[0], styles['Heading3']), PdfReports.arabicParagraph(row[1], styles['Normal'])]
             for row in basicInfo
         ])
 
-        err, ptwSpecificRisk = ClientRequests.getPTWSpecificRiskAssessment(loggedUser, ptw.id)
-        if err:
-            ptwSpecificRisk = None
-
         # Attachment filenames are never persisted on the PTW row itself, only the files
-        # on disk (ptw-{id}-attachments/) are authoritative — fetch the live listing rather
+        # on disk (ptw-{id}-attachments/) are authoritative - fetch the live listing rather
         # than trusting ptw.attachs (which reflects the local, not-yet-uploaded staging list).
         err, attachNames = ClientRequests.getPtwAttachmentNames(loggedUser, ptw.id)
         if err:
@@ -305,22 +190,16 @@ class ReportGenerator:
         ]
         if ptw.miwi:
             tableAdditionalInfoData.append([Paragraph('MIWI', styles['Heading3']), listToBullets([ptw.miwi], styles['Normal'])])
-        # elif ptw.mos:
-        #     tableAdditionalInfoData.append([Paragraph('MOS', styles['Heading3']), listToBullets(ptw.mos.split('\n'), styles['Normal'])])
         if attachNames:
             tableAdditionalInfoData.append([Paragraph('Attachments', styles['Heading3']), listToBullets(attachNames, styles['Normal'])])
-        # if ptw.isolations:
-        #     tableAdditionalInfoData.append([Paragraph('Isolations', styles['Heading3']), listToBullets([str(isolation) for isolation in ptw.isolations], styles['Normal'])])
 
         insertTable(Paragraph('Additional Info:', styles["Title"]), tableAdditionalInfoData)
-
 
         if ptw.mos:
             mosSteps = ptw.mos.split('\n')
             elements.extend([Paragraph('Method Of Statement:', styles["Title"]), Spacer(1, 0.2 * inch)])
             elements.append(listToBullets(mosSteps, styles['Normal']))
             elements.append(PageBreak())
-        
 
         try:
             pdfmetrics.registerFont(TTFont('Satisfy', resource_path('ui/assets/fonts/Satisfy/Satisfy-Regular.ttf')))
@@ -353,7 +232,7 @@ class ReportGenerator:
                     else:
                         label, sig, ts = '', '', ''
                     header_row.append(Paragraph(label or '\u00a0',        label_style))
-                    name_row.append(  ReportGenerator.arabicParagraph(sig or '\u00a0', sig_style, forceAlignment=False))
+                    name_row.append(  PdfReports.arabicParagraph(sig or '\u00a0', sig_style, forceAlignment=False))
                     date_row.append(  Paragraph(ts    or '\u00a0',        date_style))
                 table = Table(
                     [header_row, name_row, date_row],
@@ -414,12 +293,6 @@ class ReportGenerator:
             PageBreak(),
         ])
 
-        # insertTable(Paragraph('Approval Cycle:', styles["Title"]), [
-        #     [Paragraph(approval.action, styles['Heading3']), Paragraph(str(approval), styles['Normal'])]
-        #     for approval in ptw.approvals
-        # ])
-        
-
         class NumberedCanvas(canvas.Canvas):
             """ReportLab canvas that defers page-number drawing until save(), so
             each page can display "Page X of Y" with the final total page count."""
@@ -465,113 +338,16 @@ class ReportGenerator:
             canvas.restoreState()
             canvas.drawImage(qrPath, 0.7 * MARGIN, (pageHeight - QR_CODE_WIDTH) / 2.0, QR_CODE_WIDTH, QR_CODE_WIDTH)
 
-        # toolsTitle = Paragraph('Tools:', styles["Title"])
-        # toolsBullets = [ListItem(Paragraph(tool, styles['Normal']), bulletType='bullet', bulletFontSize=styles['Normal'].fontSize) for tool in ptw.tools]
-        # toolsBulletsList = ListFlowable(
-        #     toolsBullets, 
-        #     bulletType='bullet', 
-        #     leftIndent=0.3*inch, 
-        #     bulletIndent=0.1*inch, 
-        #     spaceAfter=0.1*inch, 
-        # )
-        
-        # hazardsTitle = Paragraph('Hazards:', styles["Title"])
-        # hazardsBullets = [ListItem(Paragraph(tool, styles['Normal']), bulletType='bullet', bulletFontSize=styles['Normal'].fontSize) for tool in ptw.hazards]
-        # hazardsBulletsList = ListFlowable(
-        #     hazardsBullets, 
-        #     bulletType='bullet', 
-        #     leftIndent=0.3*inch, 
-        #     bulletIndent=0.1*inch, 
-        #     spaceAfter=0.1*inch, 
-        # )
-
-        # controlsTitle = Paragraph('Controls:', styles["Title"])
-        # controlsBullets = [ListItem(Paragraph(tool, styles['Normal']), bulletType='bullet', bulletFontSize=styles['Normal'].fontSize) for tool in ptw.controls]
-        # controlsBulletsList = ListFlowable(
-        #     controlsBullets, 
-        #     bulletType='bullet', 
-        #     leftIndent=0.3*inch, 
-        #     bulletIndent=0.1*inch, 
-        #     spaceAfter=0.1*inch, 
-        # )
-
-        # risksTitle = Paragraph('Risks:', styles["Title"])
-        # risksBullets = [ListItem(Paragraph(tool, styles['Normal']), bulletType='bullet', bulletFontSize=styles['Normal'].fontSize) for tool in ptw.risks]
-        # risksBulletsList = ListFlowable(
-        #     risksBullets, 
-        #     bulletType='bullet', 
-        #     leftIndent=0.3*inch, 
-        #     bulletIndent=0.1*inch, 
-        #     spaceAfter=0.1*inch, 
-        # )
-
         doc.build(elements, onFirstPage=pageHeaderAndWatermark, onLaterPages=pageHeaderAndWatermark, canvasmaker=NumberedCanvas)
         buffer.seek(0)
         with tempfile.NamedTemporaryFile(delete=False, prefix=f'ptw-{ptw.id}-', suffix='.pdf') as ptwPdfFile:
             ptwPdfFile.write(buffer.read())
             ptwPdfFile.flush()
-            ReportGenerator.openPDF(ptwPdfFile.name)
-        # ReportGenerator.MOSReport(ptw.mos, ptw.id, ptw.description)
-        if ptw.miwi:
-            err, filepath = ClientRequests.getMIWI(loggedUser, ptw.miwi, department=ptw.department)
-            if err:
-                return err
-            else:
-                ReportGenerator.openPDF(filepath)
-        ReportGenerator.riskAssessmentReport(ptwSpecificRisk)
+            ReportHelpers.openPDF(ptwPdfFile.name)
 
-        err, attachs = ClientRequests.getPtwAttachmentNames(loggedUser, ptw.id)
-        if err:
-            attachs = []
+        return ReportHelpers.openPtwRelatedDocuments(loggedUser, ptw, PdfReports.riskAssessmentReport)
 
-        for attachment in attachs:
-            err, filepath = ClientRequests.getPtwAttachment(loggedUser, ptw.id, attachment)
-            if err:
-                print(f"Failed to fetch attachment '{attachment}': {err}")
-            else:
-                ReportGenerator.openPDF(filepath)
-
-        requiredDocs = PdfWriter()
-        for docKey in ptw.requiredDocsToPrint():
-            docPath = resource_path(os.path.join('reports', 'docs', f'{docKey}.pdf'))
-            if os.path.isfile(docPath):
-                requiredDocs.append(docPath)
-            else:
-                print(f"Missing bundled required doc '{docKey}': {docPath}")
-        if len(requiredDocs.pages):
-            # Normalize every page to one uniform size and orientation - portrait A4.
-            # Landscape pages (the audit and gas-test forms) are first rotated with
-            # /Rotate 270, putting their content's top at the portrait page's left
-            # edge (the binding convention where turning the sheet clockwise makes it
-            # readable), then each page is uniformly scaled to fit A4 and centered on
-            # an exact-A4 page: the A3 toolbox form shrinks 1:1 (same aspect ratio),
-            # while the letter-size audit form keeps its proportions and just gains
-            # small margins.
-            A4_WIDTH, A4_HEIGHT = float(PaperSize.A4.width), float(PaperSize.A4.height)
-            for page in requiredDocs.pages:
-                displayedWidth, displayedHeight = float(page.mediabox.width), float(page.mediabox.height)
-                if page.rotation % 180:
-                    displayedWidth, displayedHeight = displayedHeight, displayedWidth
-                if displayedWidth > displayedHeight:
-                    page.rotate(270)
-                if page.rotation:
-                    page.transfer_rotation_to_content()
-                pageWidth, pageHeight = float(page.mediabox.width), float(page.mediabox.height)
-                scale = min(A4_WIDTH / pageWidth, A4_HEIGHT / pageHeight)
-                page.scale_by(scale)
-                page.add_transformation(Transformation().translate(
-                    (A4_WIDTH - pageWidth * scale) / 2,
-                    (A4_HEIGHT - pageHeight * scale) / 2,
-                ))
-                page.mediabox = RectangleObject([0, 0, A4_WIDTH, A4_HEIGHT])
-                page.cropbox = RectangleObject([0, 0, A4_WIDTH, A4_HEIGHT])
-            with tempfile.NamedTemporaryFile(delete=False, prefix=f'ptw-{ptw.id}-required-docs-', suffix='.pdf') as requiredDocsFile:
-                requiredDocs.write(requiredDocsFile)
-            ReportGenerator.openPDF(requiredDocsFile.name)
-
-        return None
-
-
+    @staticmethod
     def icReport(loggedUser, ic: IC):
         """Build and open the IC (Isolation Certificate) PDF report.
 
@@ -591,7 +367,7 @@ class ReportGenerator:
         Returns:
             None.
         """
-        ReportGenerator._registerArabicFonts()
+        PdfReports._registerArabicFonts()
 
         QR_CODE_WIDTH = 60*mm
         LOGO_IMG_WIDTH = 40*mm
@@ -631,11 +407,11 @@ class ReportGenerator:
 
         def listToBullets(data: list, style):
             """Render a list of strings as a bulleted ListFlowable of Arabic-aware
-            paragraphs (see ReportGenerator.arabicParagraph), or None if data is empty."""
+            paragraphs (see PdfReports.arabicParagraph), or None if data is empty."""
             if not data:
                 return None
 
-            bullets = [ListItem(ReportGenerator.arabicParagraph(element, style), bulletType='bullet', bulletFontSize=style.fontSize) for element in data]
+            bullets = [ListItem(PdfReports.arabicParagraph(element, style), bulletType='bullet', bulletFontSize=style.fontSize) for element in data]
             return ListFlowable(
                 bullets,
                 bulletType='bullet',
@@ -659,7 +435,7 @@ class ReportGenerator:
             ['Long Term', (f'Yes - {ic.long_term_reason}' if ic.long_term_reason else 'Yes') if ic.long_term else 'No'],
         ]
 
-        qrPath = ReportGenerator._makeQrWithLogoIC(ic)
+        qrPath = ReportHelpers.makeQrWithLogoIC(ic)
 
         elements = []
 
@@ -689,7 +465,7 @@ class ReportGenerator:
             elements.extend([title, Spacer(1, 0.2 * inch), table, PageBreak()])
 
         insertTable(Paragraph('Summery:', styles["Title"]), [
-            [Paragraph(row[0], styles['Heading3']), ReportGenerator.arabicParagraph(row[1], styles['Normal'])]
+            [Paragraph(row[0], styles['Heading3']), PdfReports.arabicParagraph(row[1], styles['Normal'])]
             for row in basicInfo
         ])
 
@@ -707,11 +483,11 @@ class ReportGenerator:
             for i, item in enumerate(items, start=1):
                 rows.append([
                     Paragraph(str(i), styles['NormalCenter']),
-                    ReportGenerator.arabicParagraph(item.tag or '', styles['Normal']),
-                    ReportGenerator.arabicParagraph(item.description or '', styles['Normal']),
+                    PdfReports.arabicParagraph(item.tag or '', styles['Normal']),
+                    PdfReports.arabicParagraph(item.description or '', styles['Normal']),
                     Paragraph(_html.escape(item.state or ''), styles['NormalCenter']),
-                    ReportGenerator.arabicParagraph(item.lock_num or '', styles['NormalCenter'], forceAlignment=False),
-                    ReportGenerator.arabicParagraph(item.lock_box_num or '', styles['NormalCenter'], forceAlignment=False),
+                    PdfReports.arabicParagraph(item.lock_num or '', styles['NormalCenter'], forceAlignment=False),
+                    PdfReports.arabicParagraph(item.lock_box_num or '', styles['NormalCenter'], forceAlignment=False),
                 ])
             table = Table(rows, colWidths=[w * dataTableWidth / sum(weights) for w in weights], repeatRows=1)
             table.setStyle(TableStyle([
@@ -764,9 +540,9 @@ class ReportGenerator:
                         style_cmds.append(('LINEBELOW', (i, 1), (i, 1), 0.5, colors.black))
                     else:
                         label, sig, ts = '', '', ''
-                    header_row.append(Paragraph(label or ' ',        label_style))
-                    name_row.append(  ReportGenerator.arabicParagraph(sig or ' ', sig_style, forceAlignment=False))
-                    date_row.append(  Paragraph(ts    or ' ',        date_style))
+                    header_row.append(Paragraph(label or ' ',        label_style))
+                    name_row.append(  PdfReports.arabicParagraph(sig or ' ', sig_style, forceAlignment=False))
+                    date_row.append(  Paragraph(ts    or ' ',        date_style))
                 table = Table(
                     [header_row, name_row, date_row],
                     colWidths=[col_w] * len(chunk),
@@ -907,231 +683,11 @@ class ReportGenerator:
         with tempfile.NamedTemporaryFile(delete=False, prefix=f'ic-{ic.id}-', suffix='.pdf') as icPdfFile:
             icPdfFile.write(buffer.read())
             icPdfFile.flush()
-            ReportGenerator.openPDF(icPdfFile.name)
+            ReportHelpers.openPDF(icPdfFile.name)
 
         return None
 
-
-    def openPDF(filepath: str):
-        """Open the given file in a new browser tab."""
-        webbrowser.open_new_tab(filepath)
-        return
-
-        if platform.system() == "Windows":
-            os.startfile(filepath)
-        elif platform.system() == "Darwin":  # macOS
-            subprocess.call(["open", filepath])
-        else:  # Linux
-            subprocess.call(["xdg-open", filepath])
-
-        # webbrowser.open_new(filepath)
-        # absPath = os.path.abspath(filepath)
-        # url = 'file://' + absPath
-        # try:
-        #     from urllib.request import pathname2url
-        # except ImportError:
-        #     from urllib import pathname2url
-        # url = 'file:{}'.format(pathname2url(absPath))
-        # webbrowser.open_new_tab(url)
-
-
-    def exportPTWs(ptws: list[PTW]):
-        """Export a list of PTWs to an Excel workbook and open it.
-
-        Writes one worksheet 'PTWs' with a styled header row (PTW#, Type, Status
-        via `runningStatusDisplay()`, Date, Department, Requestor, PA, Location,
-        Area Class, Equipment, Description) and one data row per PTW, each row
-        filled and colored using `ptw.backgroundColor()`/`ptw.foregroundColor()`.
-        Freezes the header row and enables auto-filter, then saves to a temp
-        .xlsx file and opens it with the OS's default handler.
-        """
-        import openpyxl
-        from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
-
-        wb = openpyxl.Workbook()
-        ws = wb.active
-        ws.title = 'PTWs'
-
-        
-        headers = ['PTW#', 'Type', 'Status', 'Date', 'Department', 'Requestor', 'PA', 'Location', 'Area Class', 'Equipment', 'Description']
-        col_widths = [8, 20, 15, 14, 18, 22, 22, 20, 12, 25, 50]
-
-        header_font = Font(bold=True, color='FFFFFF')
-        header_fill = PatternFill(fill_type='solid', fgColor='2E4057')
-        header_align = Alignment(horizontal='center', vertical='center', wrap_text=True)
-        thin = Side(style='thin', color='AAAAAA')
-        border = Border(left=thin, right=thin, top=thin, bottom=thin)
-
-        for col_idx, (header, width) in enumerate(zip(headers, col_widths), start=1):
-            cell = ws.cell(row=1, column=col_idx, value=header)
-            cell.font = header_font
-            cell.fill = header_fill
-            cell.alignment = header_align
-            cell.border = border
-            ws.column_dimensions[cell.column_letter].width = width
-
-        ws.row_dimensions[1].height = 28
-
-        def excelColor(color: str) -> str:
-            """Convert HEX color (#RRGGBB or RRGGBB) to Excel ARGB format."""
-            color = color.strip().lstrip('#').upper()
-
-            if len(color) == 6:
-                return f'FF{color}'
-
-            if len(color) == 8:
-                return color
-
-            raise ValueError(f'Invalid HEX color: {color}')
-
-        cell_align = Alignment(vertical='center', wrap_text=True)
-        # Arabic cell values (department/requestor/location/equipment/description, etc.)
-        # read right-to-left, so right-align just those cells rather than the whole
-        # column - openpyxl/Excel already renders Arabic glyphs natively, no font or
-        # bidi-reordering fix is needed here the way it is for the PDF reports.
-        cell_align_rtl = Alignment(horizontal='right', vertical='center', wrap_text=True)
-
-        for row_idx, ptw in enumerate(ptws, start=2):
-            status = ptw.runningStatusDisplay()
-            requestor = globalData.allUsers[ptw.requestor].getName() if ptw.requestor in globalData.allUsers else str(ptw.requestor or '')
-            performing = ptw.getPerforming()
-            pa = globalData.allUsers[performing].getName() if performing in globalData.allUsers else str(performing or '')
-
-            row_data = [
-                ptw.id,
-                str(ptw.type or ''),
-                status,
-                str(ptw.request_date or ''),
-                str(ptw.department or ''),
-                requestor,
-                pa,
-                str(ptw.location or ''),
-                str(ptw.area_class or ''),
-                str(ptw.equipment or ''),
-                str(ptw.description or ''),
-            ]
-
-            row_fill = PatternFill(fill_type='solid', fgColor=excelColor(ThemeManager().getGeneralColorCode(ptw.backgroundColor())))
-            row_font = Font(color=excelColor(ThemeManager().getGeneralColorCode(ptw.foregroundColor())))
-            for col_idx, value in enumerate(row_data, start=1):
-                cell = ws.cell(row=row_idx, column=col_idx, value=value)
-                cell.alignment = cell_align_rtl if isRtlBase(str(value)) else cell_align
-                cell.border = border
-                cell.fill = row_fill
-                cell.font = row_font
-
-        ws.freeze_panes = 'A2'
-        ws.auto_filter.ref = ws.dimensions
-
-        timestamp = datetime.now().strftime('%d-%m-%Y_%H-%M-%S')
-        with tempfile.NamedTemporaryFile(delete=False, prefix=f'ptws-export-{timestamp}-', suffix='.xlsx') as f:
-            wb.save(f.name)
-            if platform.system() == 'Windows':
-                os.startfile(f.name)
-            elif platform.system() == 'Darwin':
-                subprocess.call(['open', f.name])
-            else:
-                subprocess.call(['xdg-open', f.name])
-
-        
-    def exportICs(ics: list[IC]):
-        """Export a list of ICs to an Excel workbook and open it.
-
-        Writes one worksheet 'ICs' with a styled header row (IC#, Type, Status, 
-        Date, Requestor, Requestor Department, Execution Department, Location, Equipment, 
-        Reason) and one data row per IC, each row
-        filled and colored using `ic.backgroundColor()`/`ic.foregroundColor()`.
-        Freezes the header row and enables auto-filter, then saves to a temp
-        .xlsx file and opens it with the OS's default handler.
-        """
-        import openpyxl
-        from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
-
-        wb = openpyxl.Workbook()
-        ws = wb.active
-        ws.title = 'ICs'
-        
-        
-        headers = ['IC#', 'Type', 'Status', 'L.T.', 'Request Time', 'Location', 'Requestor', 'Requestor Department', 'Execution Department', 'Equipment', 'Reason']
-        col_widths = [8, 15, 20, 10, 18, 18, 26, 20, 20, 20, 50]
-
-        header_font = Font(bold=True, color='FFFFFF')
-        header_fill = PatternFill(fill_type='solid', fgColor='2E4057')
-        header_align = Alignment(horizontal='center', vertical='center', wrap_text=True)
-        thin = Side(style='thin', color='AAAAAA')
-        border = Border(left=thin, right=thin, top=thin, bottom=thin)
-
-        for col_idx, (header, width) in enumerate(zip(headers, col_widths), start=1):
-            cell = ws.cell(row=1, column=col_idx, value=header)
-            cell.font = header_font
-            cell.fill = header_fill
-            cell.alignment = header_align
-            cell.border = border
-            ws.column_dimensions[cell.column_letter].width = width
-
-        ws.row_dimensions[1].height = 28
-
-        def excelColor(color: str) -> str:
-            """Convert HEX color (#RRGGBB or RRGGBB) to Excel ARGB format."""
-            color = color.strip().lstrip('#').upper()
-
-            if len(color) == 6:
-                return f'FF{color}'
-
-            if len(color) == 8:
-                return color
-
-            raise ValueError(f'Invalid HEX color: {color}')
-
-
-        cell_align = Alignment(vertical='center', wrap_text=True)
-        # Arabic cell values (department/requestor/location/equipment/description, etc.)
-        # read right-to-left, so right-align just those cells rather than the whole
-        # column - openpyxl/Excel already renders Arabic glyphs natively, no font or
-        # bidi-reordering fix is needed here the way it is for the PDF reports.
-        cell_align_rtl = Alignment(horizontal='right', vertical='center', wrap_text=True)
-
-        headers = ['IC#', 'Type', 'Status', 'L.T.', 'Request Time', 'Location', 'Requestor', 'Requestor Department', 'Execution Department', 'Equipment', 'Reason']
-        for row_idx, ic in enumerate(ics, start=2):
-            status = ic.getStatus()
-            requestor = globalData.allUsers[ic.requestor].getName() if ic.requestor in globalData.allUsers else str(ic.requestor or '')
-
-            row_data = [
-                ic.id,
-                str(ic.type or ''),
-                status,
-                str(ic.long_term or ''),
-                str(ic.requestor_timestamp or ''),
-                str(ic.location or ''),
-                requestor,
-                str(ic.requestor_department or ''),
-                str(ic.execution_department or ''),
-                str(ic.equipment or ''),
-                str(ic.reason or ''),
-            ]
-
-            row_fill = PatternFill(fill_type='solid', fgColor=excelColor(ThemeManager().getGeneralColorCode(ic.backgroundColor())))
-            row_font = Font(color=excelColor(ThemeManager().getGeneralColorCode(ic.foregroundColor())))
-            for col_idx, value in enumerate(row_data, start=1):
-                cell = ws.cell(row=row_idx, column=col_idx, value=value)
-                cell.alignment = cell_align_rtl if isRtlBase(str(value)) else cell_align
-                cell.border = border
-                cell.fill = row_fill
-                cell.font = row_font
-
-        ws.freeze_panes = 'A2'
-        ws.auto_filter.ref = ws.dimensions
-
-        timestamp = datetime.now().strftime('%d-%m-%Y_%H-%M-%S')
-        with tempfile.NamedTemporaryFile(delete=False, prefix=f'ptws-export-{timestamp}-', suffix='.xlsx') as f:
-            wb.save(f.name)
-            if platform.system() == 'Windows':
-                os.startfile(f.name)
-            elif platform.system() == 'Darwin':
-                subprocess.call(['open', f.name])
-            else:
-                subprocess.call(['xdg-open', f.name])        
-
+    @staticmethod
     def MOSReport(mos: str, ptwId: str, ptwTitle: str):
         """Build and open a standalone Method of Statement PDF for a PTW.
 
@@ -1140,7 +696,7 @@ class ReportGenerator:
         @ <timestamp>" watermark; the body is `mos` split on newlines and rendered
         as a bulleted list. No-op if `mos` is empty.
         """
-        ReportGenerator._registerArabicFonts()
+        PdfReports._registerArabicFonts()
 
         LOGO_IMG_WIDTH = 30*mm
         MARGIN = 0.8 * inch
@@ -1156,7 +712,7 @@ class ReportGenerator:
         headerTableWidth = pageWidth - 2*MARGIN
 
         styles = getSampleStyleSheet()
-        
+
         styles['Title'].fontSize = 20
         styles['Title'].leading = 20
         styles["Title"].alignment = TA_CENTER
@@ -1183,8 +739,8 @@ class ReportGenerator:
             table = Table([[logo1, label, logo2]], colWidths=[1.1*LOGO_IMG_WIDTH, headerTableWidth - 2.2*LOGO_IMG_WIDTH, 1.1*LOGO_IMG_WIDTH])
             table.setStyle(TableStyle([
                 # Alignment
-                ('ALIGN', (0, 0), (-1, -1), 'CENTER'), 
-                ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'), 
+                ('ALIGN', (0, 0), (-1, -1), 'CENTER'),
+                ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
 
                 # grid (optional)
                 ('GRID', (0, 0), (-1, -1), 1, colors.black),
@@ -1199,14 +755,14 @@ class ReportGenerator:
             canvas.drawCentredString(0, 0, f'Printed @ {timestamp}')
 
             canvas.restoreState()
-        
+
         def listToBullets(data: list, style):
             """Render a list of strings as a bulleted ListFlowable of Arabic-aware
-            paragraphs (see ReportGenerator.arabicParagraph), or None if data is empty."""
+            paragraphs (see PdfReports.arabicParagraph), or None if data is empty."""
             if not data:
                 return None
 
-            bullets = [ListItem(ReportGenerator.arabicParagraph(element, style), bulletType='bullet', bulletFontSize=style.fontSize) for element in data]
+            bullets = [ListItem(PdfReports.arabicParagraph(element, style), bulletType='bullet', bulletFontSize=style.fontSize) for element in data]
             return ListFlowable(
                 bullets,
                 bulletType='bullet',
@@ -1226,9 +782,9 @@ class ReportGenerator:
         with tempfile.NamedTemporaryFile(delete=False, prefix=f'mos-{ptwId}-', suffix='.pdf') as mosPdfFile:
             mosPdfFile.write(buffer.read())
             mosPdfFile.flush()
-            ReportGenerator.openPDF(mosPdfFile.name)
-        
+            ReportHelpers.openPDF(mosPdfFile.name)
 
+    @staticmethod
     def riskAssessmentReport(riskAssessment: RiskAssessment = None):
         """Build and open a risk assessment PDF, laid out as a landscape-A4 table.
 
@@ -1241,7 +797,7 @@ class ReportGenerator:
         assessment's title and a diagonal "Printed @ <timestamp>" watermark.
         No-op if riskAssessment is None or has no risks.
         """
-        ReportGenerator._registerArabicFonts()
+        PdfReports._registerArabicFonts()
 
         LOGO_IMG_WIDTH = 35*mm
         # Cols: No | Hazard | Effect | S | L | Risk(free) | Control | S | L | Risk(ctrl) | Evaluation
@@ -1254,7 +810,7 @@ class ReportGenerator:
 
         ptwId = riskAssessment.ptw_id
         title = riskAssessment.title
-        
+
         buffer = io.BytesIO()
         timestamp = datetime.now().strftime('%d-%m-%Y - %H:%M:%S')
         doc = SimpleDocTemplate(buffer, pagesize=landscape(A4), leftMargin=2*MARGIN, rightMargin=2*MARGIN, topMargin=1.5*MARGIN+LOGO_IMG_WIDTH, bottomMargin=MARGIN)
@@ -1263,7 +819,7 @@ class ReportGenerator:
         dataTableWidth = pageWidth - 4*MARGIN
 
         styles = getSampleStyleSheet()
-        
+
         styles['Title'].fontSize = 20
         styles['Title'].leading = 20
         styles["Title"].alignment = TA_CENTER
@@ -1293,38 +849,38 @@ class ReportGenerator:
         def bulleted(text):
             """Split text on newlines, dropping blank lines, and render each
             remaining line as a bulleted, Arabic-aware paragraph (see
-            ReportGenerator.arabicParagraph)."""
+            PdfReports.arabicParagraph)."""
             lines = [l for l in (text or '').split('\n') if l.strip()]
-            return [ReportGenerator.arabicParagraph('• ' + line, styles['BulletItem']) for line in lines] if lines else []
+            return [PdfReports.arabicParagraph('• ' + line, styles['BulletItem']) for line in lines] if lines else []
 
         data = [
-            # Row 0 — group headers (non-split cols span both rows via SPAN)
+            # Row 0 - group headers (non-split cols span both rows via SPAN)
             [
-                Paragraph('No.',                  styles['Heading3']), 
-                Paragraph('Hazard',               styles['Heading3']), 
+                Paragraph('No.',                  styles['Heading3']),
+                Paragraph('Hazard',               styles['Heading3']),
                 Paragraph('Effect',               styles['Heading3']),
-                Paragraph('Free Analysis',        styles['Heading3']), 
-                Paragraph('',                     styles['Heading3']), 
+                Paragraph('Free Analysis',        styles['Heading3']),
+                Paragraph('',                     styles['Heading3']),
                 Paragraph('',                     styles['Heading3']),
                 Paragraph('Control',              styles['Heading3']),
-                Paragraph('Controlled Analysis',  styles['Heading3']), 
-                Paragraph('',                     styles['Heading3']), 
+                Paragraph('Controlled Analysis',  styles['Heading3']),
                 Paragraph('',                     styles['Heading3']),
-                Paragraph('Evaluation',           styles['Heading3']), 
+                Paragraph('',                     styles['Heading3']),
+                Paragraph('Evaluation',           styles['Heading3']),
             ],
-            # Row 1 — sub-headers for split cols
+            # Row 1 - sub-headers for split cols
             [
-                Paragraph('',                     styles['Heading3']), 
-                Paragraph('',                     styles['Heading3']), 
                 Paragraph('',                     styles['Heading3']),
-                Paragraph('S',                    styles['Heading3']), 
-                Paragraph('L',                    styles['Heading3']), 
+                Paragraph('',                     styles['Heading3']),
+                Paragraph('',                     styles['Heading3']),
+                Paragraph('S',                    styles['Heading3']),
+                Paragraph('L',                    styles['Heading3']),
                 Paragraph('Risk',                 styles['Heading3']),
                 Paragraph('',                     styles['Heading3']),
-                Paragraph('S',                    styles['Heading3']), 
-                Paragraph('L',                    styles['Heading3']), 
+                Paragraph('S',                    styles['Heading3']),
+                Paragraph('L',                    styles['Heading3']),
                 Paragraph('Risk',                 styles['Heading3']),
-                Paragraph('',                     styles['Heading3']), 
+                Paragraph('',                     styles['Heading3']),
             ],
         ]
         for riskItem in riskAssessment.risks:
@@ -1341,7 +897,7 @@ class ReportGenerator:
                 Paragraph(sc,                           styles['NormalCenter']),
                 Paragraph(lc,                           styles['NormalCenter']),
                 Paragraph(rc,                           styles['NormalCenter']),
-                ReportGenerator.arabicParagraph(riskItem.eval, styles['NormalCenter'], forceAlignment=False),
+                PdfReports.arabicParagraph(riskItem.eval, styles['NormalCenter'], forceAlignment=False),
             ])
 
         table = Table(data, repeatRows=2, colWidths=[w * dataTableWidth / TABLE_WIDTH_WEIGHTS_SUM for w in TABLE_WIDTH_WEIGHTS])
@@ -1373,17 +929,14 @@ class ReportGenerator:
             # grid
             ('GRID', (0, 0), (-1, -1), 1, colors.black),
         ]))
-        
+
         elements = [table]
-            
+
         def pageHeaderAndWatermark(canvas: canvas.Canvas, doc):
             """Draw the header table (two company logos flanking the risk
             assessment's title) and a diagonal "Printed @ <timestamp>" watermark.
             Used as the ReportLab onFirstPage/onLaterPages callback."""
             canvas.saveState()
-
-            # canvas.drawImage("./rashpetco-logo.png", MARGIN + 2.0 * pageWidth / 3.0, pageHeight - MARGIN - LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, mask='auto')
-            # canvas.drawImage("./burullus-logo.png",  MARGIN + 1.0 * pageWidth / 3.0, pageHeight - MARGIN - LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, LOGO_IMG_WIDTH, mask='auto')
 
             logo1 = Image(resource_path("ui/assets/logos/rashpetco-logo.png"), LOGO_IMG_WIDTH, LOGO_IMG_WIDTH)
             logo2 = Image(resource_path("ui/assets/logos/burullus-logo.png"),  LOGO_IMG_WIDTH, LOGO_IMG_WIDTH)
@@ -1391,14 +944,12 @@ class ReportGenerator:
                 (f'PTW#{ptwId} - Specific Risk Assessment <br/>' if ptwId else '') + pdfMarkup(title),
                 styles['Title']
             )
-            print(ptwId)
-            print(title)
 
             table = Table([[logo1, label, logo2]], colWidths=[1.2*LOGO_IMG_WIDTH, dataTableWidth - 2.4*LOGO_IMG_WIDTH, 1.2*LOGO_IMG_WIDTH])
             table.setStyle(TableStyle([
                 # Alignment
-                ('ALIGN', (0, 0), (-1, -1), 'CENTER'), 
-                ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'), 
+                ('ALIGN', (0, 0), (-1, -1), 'CENTER'),
+                ('VALIGN', (0, 0), (-1, -1), 'MIDDLE'),
 
                 # grid (optional)
                 ('GRID', (0, 0), (-1, -1), 1, colors.black),
@@ -1413,11 +964,10 @@ class ReportGenerator:
             canvas.drawCentredString(0, 0, f'Printed @ {timestamp}')
 
             canvas.restoreState()
-        
+
         doc.build(elements, onFirstPage=pageHeaderAndWatermark, onLaterPages=pageHeaderAndWatermark)
         buffer.seek(0)
         with tempfile.NamedTemporaryFile(delete=False, prefix=f'risk-{ptwId}-', suffix='.pdf') as riskPdfFile:
             riskPdfFile.write(buffer.read())
             riskPdfFile.flush()
-            ReportGenerator.openPDF(riskPdfFile.name)
-        
+            ReportHelpers.openPDF(riskPdfFile.name)

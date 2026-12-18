@@ -25,7 +25,7 @@ from models.Isolation import IC
 from ui.tables.TableRisks import TableRisks
 from ui.tables.TableAttachments import TableAttachments
 from GlobalData import globalData
-from reports.ReportGenerator import ReportGenerator
+from reports.ReportHelpers import ReportHelpers
 from network.clientRequests import ClientRequests
 from ui.tables.TableIsolations import TablePTWIsolations
 from ui.widgets.RiskPreview import RiskAssessmentPreview
@@ -794,7 +794,7 @@ class DialogPTW(TabbedDialog):
             if err:
                 QMessageBox.warning(self, t("Error"), err)
             else:
-                ReportGenerator.openPDF(filepath)
+                ReportHelpers.openPDF(filepath)
         miwiName = self.boxMiwi.currentText()
         if miwiName:
             department = self.ptw.department or self.loggedUser.department

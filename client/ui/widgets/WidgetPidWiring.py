@@ -621,8 +621,8 @@ class WidgetPidWiring(QWidget):
         if not self._currentBurnedPath:
             QMessageBox.information(self, t("No Document"), t("Select a document first."))
             return
-        from reports.ReportGenerator import ReportGenerator
-        ReportGenerator.openPDF(self._currentBurnedPath)
+        from reports.ReportHelpers import ReportHelpers
+        ReportHelpers.openPDF(self._currentBurnedPath)
 
     # ------------------------------------------------------------------ upload / delete document
 
