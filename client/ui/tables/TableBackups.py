@@ -74,11 +74,13 @@ class TableBackups(QWidget):
         headerLabel = QLabel(title, font=QFont("Helvetica", 18, QFont.Weight.Bold))
         self._statusLabel = QLabel()
 
-        self._btnBackupNow = QPushButton(qta.icon('fa6s.floppy-disk'), t(" Backup Now"))
+        self._btnBackupNow = QPushButton(t(" Backup Now"))
+        self._btnBackupNow.setProperty('iconName', 'floppy-disk')
         self._btnBackupNow.setCursor(Qt.CursorShape.PointingHandCursor)
         self._btnBackupNow.clicked.connect(self._backupNow)
 
-        btnRefresh = QPushButton(qta.icon('fa6s.rotate-right'), t(" Refresh"))
+        btnRefresh = QPushButton(t(" Refresh"))
+        btnRefresh.setProperty('iconName', 'refresh')
         btnRefresh.setCursor(Qt.CursorShape.PointingHandCursor)
         btnRefresh.clicked.connect(self.refresh)
 

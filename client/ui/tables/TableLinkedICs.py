@@ -44,7 +44,7 @@ class TableLinkedICs(QWidget):
 
         if canLink:
             self.btnNewIcLinkFAB = FloatingActionButton(self)
-            self.btnNewIcLinkFAB.setIcon(qta.icon('mdi.link-variant'))
+            self.btnNewIcLinkFAB.setProperty('iconName', 'link')
             self.btnNewIcLinkFAB.setToolTip(t('Link New IC'))
             self.btnNewIcLinkFAB.triggered.connect(self._linkNewIC)
 
@@ -91,9 +91,13 @@ class TableLinkedICs(QWidget):
         lyt.setContentsMargins(0, 0, 0, 0)
         lyt.addWidget(lbl, stretch=1)
 
-        btnView = QPushButton(qta.icon("fa6.eye"), t("View"))
-        btnRequestIsolate = QPushButton(qta.icon("fa6s.unlock-keyhole"), t("Request Isolate"))
-        btnUnlink = QPushButton(qta.icon("mdi.link-variant-off"), t("Unlink"))
+        btnView = QPushButton(t("View"))
+        btnRequestIsolate = QPushButton(t("Request Isolate"))
+        btnUnlink = QPushButton(t("Unlink"))
+
+        btnView.setProperty('iconName', 'eye')
+        btnRequestIsolate.setProperty('iconName', 'unlock-keyhole')
+        btnUnlink.setProperty('iconName', 'unlink')
 
         btnRequestIsolate.setEnabled(self.canIsolateRequest)
         btnUnlink.setEnabled(self.canUnlink)

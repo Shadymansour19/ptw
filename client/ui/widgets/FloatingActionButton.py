@@ -43,10 +43,10 @@ class FloatingActionButton(QPushButton):
         super().clicked.connect(self._onMainClicked)
         self.reposition()
 
-    def addSubButton(self, icon = None, text: str = "", tooltip = "", callback = None):
+    def addSubButton(self, iconName: str = '', text: str = "", tooltip = "", callback = None):
         btn = QPushButton(text=text, parent=self.parentWidget())
-        if icon:
-            btn.setIcon(icon)
+        if iconName:
+            btn.setProperty('iconName', iconName)
         btn.setFixedHeight(self.SUB_SIZE)
         btn.setMinimumWidth(self.SUB_SIZE)
         btn.setProperty('class', 'floating-sub')
@@ -66,9 +66,6 @@ class FloatingActionButton(QPushButton):
         self._effect.setOpacity(1.0)          # main button stays fully visible
         QApplication.instance().installEventFilter(self)
         self._animate(True)
-        self._icon = self.icon()
-        if self._icon:
-            self.setIcon(qta.icon('fa5s.times'))
 
     def collapse(self):
         if not self._expanded:
@@ -76,8 +73,6 @@ class FloatingActionButton(QPushButton):
         self._expanded = False
         QApplication.instance().removeEventFilter(self)
         self._animate(False)
-        if self._icon:
-            self.setIcon(self._icon)
 
     def raiseAll(self):
         self.raise_()

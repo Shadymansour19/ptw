@@ -93,17 +93,11 @@ class TableEquipmentStatus(QWidget):
         lblLyt.addStretch()
         lblLyt.addWidget(lbl)
 
-        self._filterBtn = QPushButton(qta.icon('fa6s.filter'), "")
+        self._filterBtn = QPushButton("")
+        self._filterBtn.setProperty('class', 'table-filter')
+        self._filterBtn.setProperty('iconName', 'filter')
         self._filterBtn.setToolTip(t("Filter"))
-        self._filterBtn.setIconSize(QSize(32, 32))
         self._filterBtn.setCursor(Qt.CursorShape.PointingHandCursor)
-        self._filterBtn.setStyleSheet("""
-            QPushButton { background: transparent; border: none; padding: 6px; border-radius: 6px; }
-            QPushButton:hover { background: rgba(128, 128, 128, 0.15); }
-            QPushButton:pressed { background: rgba(128, 128, 128, 0.30); }
-            QPushButton:checked { background: palette(highlight); }
-            QPushButton:checked:hover { background: palette(link); }
-        """)
         self._filterBtn.setCheckable(True)
         self._filterBtn.toggled.connect(self._toggleFilters)
         lblLyt.addStretch()

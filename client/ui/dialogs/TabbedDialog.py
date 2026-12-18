@@ -69,11 +69,16 @@ class TabbedDialog(QDialog):
         # qtawesome icons are plain pixmaps - Qt only auto-mirrors its own QStyle-drawn
         # standard icons for RTL, so a directional icon like a chevron has to be picked
         # by hand here to still point the way "back"/"next" actually lie on screen.
-        backIcon, nextIcon = ('fa6s.chevron-right', 'fa6s.chevron-left') if is_rtl() else ('fa6s.chevron-left', 'fa6s.chevron-right')
-        self.btnBack = QPushButton(qta.icon(backIcon), t('Back'))
-        self.btnNext = QPushButton(qta.icon(nextIcon), t('Next'))
-        self.btnFinish = QPushButton(qta.icon('fa6s.check'), t('Finish'))
-        self.btnCancel = QPushButton(qta.icon('fa6s.xmark'), t('Cancel'))
+        self.btnBack = QPushButton(t('Back'))
+        self.btnNext = QPushButton(t('Next'))
+        self.btnFinish = QPushButton(t('Finish'))
+        self.btnCancel = QPushButton(t('Cancel'))
+
+        backIcon, nextIcon = ('arrow-right', 'arrow-left') if is_rtl() else ('arrow-left', 'arrow-right')
+        self.btnBack.setProperty('iconName', backIcon)
+        self.btnNext.setProperty('iconName', nextIcon)
+        self.btnFinish.setProperty('iconName', 'check')
+        self.btnCancel.setProperty('iconName', 'cancel')
         
         self.btnCancel.setProperty('class', 'danger')
         self.btnFinish.setProperty('class', 'primary')
@@ -106,7 +111,7 @@ class TabbedDialog(QDialog):
         to the bar. `page` must already be built - this only registers it as a tab."""
 
         btn = QToolButton(parent=self._stack)
-        btn.setProperty('icon', icon)
+        btn.setProperty('iconName', icon)
         btn.setIconSize(QSize(32, 32))
         btn.setText(text)
         btn.setProperty('class', 'dialog-tab-btn')

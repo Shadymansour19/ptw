@@ -107,7 +107,7 @@ class DialogIC(TabbedDialog):
         if readOnly:
             self.tabHistory = QWidget(self._stack)
             lytHistoryPanes = QHBoxLayout(self.tabHistory)
-            self.btnHistory = self.addTab(t("History"), "fa6s.clock-rotate-left", self.tabHistory)
+            self.btnHistory = self.addTab(t("History"), "history", self.tabHistory)
 
             self.tabLinkage = TableLinkedPTWs(
                 self._stack, ic.linked_ptws,
@@ -118,7 +118,7 @@ class DialogIC(TabbedDialog):
             self.tabLinkage.viewTriggered.connect(self._viewLinkedPTW)
             self.tabLinkage.unlinkTriggered.connect(self._unlinkPTW)
             self.tabLinkage.newLinkTriggered.connect(self._linkPTW)
-            self.btnLinkage = self.addTab(t("PTW Linkage"), "mdi.link-variant", self.tabLinkage)
+            self.btnLinkage = self.addTab(t("PTW Linkage"), "link", self.tabLinkage)
 
         self.boxId = QLineEdit()
         self.btnType = HBtnGroup(options=[type for type in IC.Types])

@@ -39,11 +39,11 @@ class AdminMainWindow(MainWindow):
         )
 
 
-        self.addFloatingActionButton(self.themeManager.getThemedIcon('plus'))
+        self.addFloatingActionButton(iconName='plus')
         self.btnFAB.setToolTip(t("Add New User"))
 
-        self.addFloatingSubAction(icon=self.themeManager.getThemedIcon('keyboard'), text=t("Type Manually"), callback=self._addUserManually)
-        self.addFloatingSubAction(icon=self.themeManager.getThemedIcon('excel'), text=t("Import from Excel"), callback=self._addUsersFromExcel)
+        self.addFloatingSubAction(iconName='keyboard', text=t("Type Manually"), callback=self._addUserManually)
+        self.addFloatingSubAction(iconName='excel', text=t("Import from Excel"), callback=self._addUsersFromExcel)
 
 
     def _addUserManually(self):

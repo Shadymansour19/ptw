@@ -206,7 +206,7 @@ class DialogPTW(TabbedDialog):
             self.tabHistory = QWidget(self._stack)
             lytHistoryPanes = QHBoxLayout(self.tabHistory)
             lytHistoryPanes.setSpacing(12)
-            self.btnHistory = self.addTab(t("History"), "fa6s.clock-rotate-left", self.tabHistory)
+            self.btnHistory = self.addTab(t("History"), "history", self.tabHistory)
 
             self.tabLinkage = TableLinkedICs(
                 parent=self._stack, icsId=ptw.linked_ics, 
@@ -219,7 +219,7 @@ class DialogPTW(TabbedDialog):
             self.tabLinkage.unlinkTriggered.connect(self._unlinkIC)
             self.tabLinkage.newLinkTriggered.connect(self._linkNewIC)
             self.tabLinkage.isolateRequestTriggered.connect(self._requestIsolateIC)
-            self.btnLinkage = self.addTab(t("IC Linkage"), "mdi.link-variant", self.tabLinkage)
+            self.btnLinkage = self.addTab(t("IC Linkage"), "link", self.tabLinkage)
 
         self.boxPTWId = QLineEdit()
         self.btnType = HBtnGroup(options=[type for type in PTW.Types])
@@ -396,10 +396,12 @@ class DialogPTW(TabbedDialog):
         if ptw.miwi:
             self.boxMiwi.setCurrentText(ptw.miwi)
 
-        self.btnViewMiwi = QPushButton(qta.icon("fa6.eye"), t('View MIWI'))
+        self.btnViewMiwi = QPushButton(t('View MIWI'))
+        self.btnViewMiwi.setProperty('iconName', 'eye')
         self.btnViewMiwi.clicked.connect(self.openMIWI)
 
-        self.btnNewMiwi = QPushButton(qta.icon("fa6s.plus"), t('New MIWI'))
+        self.btnNewMiwi = QPushButton(t('New MIWI'))
+        self.btnNewMiwi.setProperty('iconName', 'plus')
         self.btnNewMiwi.clicked.connect(self.newMIWI)
 
         miwiLyt = QHBoxLayout()

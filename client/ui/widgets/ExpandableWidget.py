@@ -40,7 +40,7 @@ class ExpandableWidget(QWidget):
         self.btnToggleSectionVisibility.setChecked(True)
         self.btnToggleSectionVisibility.setAutoRaise(True)
         self.btnToggleSectionVisibility.setToolButtonStyle(Qt.ToolButtonStyle.ToolButtonTextBesideIcon)
-        self.btnToggleSectionVisibility.setIcon(qta.icon('fa6s.chevron-down'))
+        self.btnToggleSectionVisibility.setProperty('iconName', 'arrow-down')
         self.btnToggleSectionVisibility.setText(title)
         self.btnToggleSectionVisibility.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Preferred)
         self.btnToggleSectionVisibility.setProperty('class', 'show-hide-section')
@@ -50,7 +50,7 @@ class ExpandableWidget(QWidget):
             content.setVisible(expanded)
             line.setVisible(expanded)
             self.expansionChanged.emit(expanded)
-            self.btnToggleSectionVisibility.setIcon(qta.icon('fa6s.chevron-down' if expanded else 'fa6s.chevron-right'))
+            self.btnToggleSectionVisibility.setProperty('iconName', 'arrow-down' if expanded else 'arrow-right')
         self.btnToggleSectionVisibility.toggled.connect(onToggled)
         self.btnToggleSectionVisibility.setCursor(Qt.CursorShape.PointingHandCursor)
 

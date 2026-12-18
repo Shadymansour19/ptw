@@ -52,11 +52,13 @@ class TableRisks(QWidget):
 
             self.riskTitle = riskTitle
             self.btnCheck = QCheckBox()
-            self.btnView = QPushButton(qta.icon('fa6s.eye'), t('View'))
-            self.btnEdit = QPushButton(qta.icon('fa6s.pen'), t('Edit'))
-            # self.btnDelete = QPushButton(qta.icon('fa6s.trash'), 'Delete')
+            self.btnView = QPushButton(t('View'))
+            self.btnEdit = QPushButton(t('Edit'))
+            # self.btnDelete = QPushButton('Delete')
 
-            self.btnCheck.setStyleSheet('QCheckBox::indicator { width: 20px; height: 20px }')
+            self.btnView.setProperty('iconName', 'eye')
+            self.btnEdit.setProperty('iconName', 'pen')
+            # self.btnDelete.setProperty('iconName', 'trash')
 
             self.btnCheck.clicked.connect(lambda: self.checkRiskChanged.emit(riskTitle))
             self.btnView.clicked.connect(lambda: self.viewRiskClicked.emit(riskTitle))

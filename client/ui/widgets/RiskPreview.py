@@ -165,12 +165,12 @@ class RiskItemsTable(QWidget):
 
         if not readonly:
             self.btnAddItemsFAB = FloatingActionButton(self)
-            self.btnAddItemsFAB.setIcon(qta.icon('fa6s.plus'))
+            self.btnAddItemsFAB.setProperty('iconName', 'plus')
             self.btnAddItemsFAB.setToolTip(t('Add Risk Items'))
             
-            self.btnAddItemsFAB.addSubButton(icon=qta.icon('fa6s.keyboard'), text=t("Type Manually"), callback=self.addRiskItemManual)
-            self.btnAddItemsFAB.addSubButton(icon=qta.icon('fa6s.bookmark'), text=t("Use Generic Risks"), callback=self.addRiskItemsFromGenericRisks)
-            self.btnAddItemsFAB.addSubButton(icon=qta.icon('fa6s.file-excel'), text=t("Import from Excel"), callback=self.importRiskItemsFromExcel)
+            self.btnAddItemsFAB.addSubButton(iconName='keyboard', text=t("Type Manually"), callback=self.addRiskItemManual)
+            self.btnAddItemsFAB.addSubButton(iconName='bookmark', text=t("Use Generic Risks"), callback=self.addRiskItemsFromGenericRisks)
+            self.btnAddItemsFAB.addSubButton(iconName='excel', text=t("Import from Excel"), callback=self.importRiskItemsFromExcel)
         
         for item in items:
             self._addRow(item)
@@ -267,27 +267,6 @@ class RiskItemsTable(QWidget):
         self._addRow(item)
         return True
 
-    def addRiskItemsDialog(self):
-        """Prompt the user to add items manually, from the generic library, or by Excel/CSV import."""
-        msgBox = QMessageBox(self)
-        msgBox.setWindowTitle("Add Risk Items")
-        msgBox.setText("How would you like to add new risk items?")
-        btnManual = msgBox.addButton("&Type Manually", QMessageBox.ButtonRole.AcceptRole)
-        btnGeneric = msgBox.addButton("Use &Generic Risks", QMessageBox.ButtonRole.ActionRole)
-        btnImport = msgBox.addButton("Import from E&xcel", QMessageBox.ButtonRole.ActionRole)
-        btnManual.setIcon(qta.icon('fa6s.keyboard'))
-        btnGeneric.setIcon(qta.icon('fa6s.bookmark'))
-        btnImport.setIcon(qta.icon('fa6s.file-excel'))
-        msgBox.addButton(QMessageBox.StandardButton.Cancel)
-        msgBox.exec()
-        clicked = msgBox.clickedButton()
-
-        if clicked == btnManual:
-            self.addRiskItemManual()
-        elif clicked == btnGeneric:
-            self.addRiskItemsFromGenericRisks()
-        elif clicked == btnImport:
-            self.importRiskItemsFromExcel()
 
     def addRiskItemManual(self):
         """Open a blank `DialogRiskItem` and add the resulting item, warning if it duplicates an existing row."""
@@ -478,11 +457,14 @@ class _RiskPreviewDialog(QDialog):
 
         btnLyt = QHBoxLayout()
         
-        self.btnDeleteItems = QPushButton(qta.icon('fa6s.trash-can'), '&' + t('Delete Selected Items'))
-        self.btnPrint  = QPushButton(qta.icon('fa6s.print'), '&' + t('Print Preview'))
+        self.btnDeleteItems = QPushButton('&' + t('Delete Selected Items'))
+        self.btnPrint  = QPushButton('&' + t('Print Preview'))
         
         self.btnDeleteItems.clicked.connect(lambda: self.tbl.deleteSelectedRows())
         self.btnPrint.clicked.connect(self.printPreview)
+
+        self.btnDeleteItems.setProperty('iconName', 'trash')
+        self.btnPrint.setProperty('iconName', 'print')
 
         if not readonly:
             btnLyt.addWidget(self.btnDeleteItems)
@@ -545,11 +527,14 @@ class _RiskPreviewWidget(QWidget):
         self.tbl = RiskItemsTable(self, riskAssessment.risks, readonly=readonly)
 
         btnLyt = QHBoxLayout()
-        self.btnDeleteItems = QPushButton(qta.icon('fa6s.trash-can'), '&' + t('Delete Selected Items'))
-        self.btnPrint  = QPushButton(qta.icon('fa6s.print'), '&' + t('Print Preview'))
+        self.btnDeleteItems = QPushButton('&' + t('Delete Selected Items'))
+        self.btnPrint  = QPushButton('&' + t('Print Preview'))
         
         self.btnDeleteItems.clicked.connect(lambda: self.tbl.deleteSelectedRows())
         self.btnPrint.clicked.connect(self.printPreview)
+        
+        self.btnDeleteItems.setProperty('iconName', 'trash')
+        self.btnPrint.setProperty('iconName', 'print')
 
         if not readonly:
             btnLyt.addWidget(self.btnDeleteItems)

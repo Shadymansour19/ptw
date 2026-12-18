@@ -333,7 +333,7 @@ class MainWindow(QMainWindow):
         self.btnClosedPTWs.setProperty('iconName', 'stop')
         self.btnArchivedPTWs.setProperty('iconName', 'archive')
         self.btnSettings.setProperty('iconName', 'settings')
-        self.btnRefresh.setProperty('iconName', 'rotate-right')
+        self.btnRefresh.setProperty('iconName', 'refresh')
         self.btnUsers.setProperty('iconName', 'users-gear')
         self.btnRisks.setProperty('iconName', 'shield-check-outline')
         self.btnCertRequested.setProperty('iconName', 'request')
@@ -555,16 +555,16 @@ class MainWindow(QMainWindow):
             ClientRequests.updateTheme(self.loggedUser, new_theme, callback=on_done)
 
 
-    def addFloatingActionButton(self, icon=None):
+    def addFloatingActionButton(self, iconName: str = ''):
         self.btnFAB = FloatingActionButton(self)
-        if icon:
-            self.btnFAB.setIcon(icon)
+        if iconName:
+            self.btnFAB.setProperty('iconName', iconName)
         self.btnFAB.setToolTip("")
         self.btnFAB.triggered.connect(self.btnFABHandler)
         return self.btnFAB
 
-    def addFloatingSubAction(self, icon = None, text: str = "", tooltip = "", callback = None):
-        return self.btnFAB.addSubButton(icon, text, tooltip, callback)
+    def addFloatingSubAction(self, iconName: str = '', text: str = "", tooltip = "", callback = None):
+        return self.btnFAB.addSubButton(iconName, text, tooltip, callback)
 
     def btnFABHandler(self):
         """Handle a click of the floating action button; base implementation is a

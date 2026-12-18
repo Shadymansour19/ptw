@@ -159,7 +159,11 @@ QToolButton[class='dialog-tab-btn'][selected="true"] {
 
 
 QPushButton[class='table-filter'] { 
-    border: none; padding: 6px; border-radius: 6px; 
+    border: none; 
+    padding: 6px; 
+    border-radius: 6px;
+    outline: none; 
+    icon-size: 32px 32px;
 }
 
 

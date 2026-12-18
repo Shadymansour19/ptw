@@ -48,7 +48,7 @@ class TableLinkedPTWs(QWidget):
 
         if canLink:
             self.btnNewPtwLinkFAB = FloatingActionButton(self)
-            self.btnNewPtwLinkFAB.setIcon(qta.icon('mdi.link-variant'))
+            self.btnNewPtwLinkFAB.setProperty('iconName', 'link')
             self.btnNewPtwLinkFAB.setToolTip(t('Link New PTW'))
             self.btnNewPtwLinkFAB.triggered.connect(self._linkNewPTW)
 
@@ -92,11 +92,13 @@ class TableLinkedPTWs(QWidget):
         lyt.addWidget(lbl, stretch=1)
 
         if self.canView:
-            btnView = QPushButton(qta.icon("fa6.eye"), t("View"))
+            btnView = QPushButton(t("View"))
+            btnView.setProperty('iconName', 'eye')
             btnView.clicked.connect(lambda _=False, i=int(ptwId): self.viewTriggered.emit(i))
             lyt.addWidget(btnView)
         if self.canUnlink:
-            btnUnlink = QPushButton(qta.icon("mdi.link-variant-off"), t("Unlink"))
+            btnUnlink = QPushButton(t("Unlink"))
+            btnUnlink.setProperty('iconName', 'unlink')
             btnUnlink.setEnabled(True)
             btnUnlink.clicked.connect(lambda _=False, i=int(ptwId): self.unlinkTriggered.emit(i))
             lyt.addWidget(btnUnlink)

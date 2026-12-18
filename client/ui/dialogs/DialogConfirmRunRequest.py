@@ -77,11 +77,13 @@ class DialogConfirmRunRequest(QDialog):
         box.setCursorPosition(0)
         rowLyt.addWidget(box, stretch=1)
 
-        btnView = QPushButton(qta.icon("fa6.eye"), t("View"))
+        btnView = QPushButton(t("View"))
+        btnView.setProperty('iconName', 'eye')
         btnView.clicked.connect(partial(self._viewIC, ic))
         rowLyt.addWidget(btnView)
 
-        btnRequestIsolate = QPushButton(qta.icon("fa6s.unlock-keyhole"), t("Request Isolate"))
+        btnRequestIsolate = QPushButton(t("Request Isolate"))
+        btnRequestIsolate.setProperty('iconName', 'unlock-keyhole')
         btnRequestIsolate.setEnabled(ic.getStatus() == IC.Status.APPROVED)
         btnRequestIsolate.clicked.connect(partial(self._requestIsolate, ic))
         rowLyt.addWidget(btnRequestIsolate)
