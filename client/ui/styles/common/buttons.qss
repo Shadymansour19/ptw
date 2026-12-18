@@ -175,4 +175,25 @@ QToolButton[class='show-hide-section'] {
 
 
 
+QRadioButton[class='in-group'] {
+    padding: 6px 14px 6px 10px;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 15px;
+    spacing: 8px;   
+    background-color: transparent;
+    outline: none;
+}
+
+QRadioButton[class='in-group']:checked {
+    font-weight: 600;
+}
+
+QRadioButton[class='in-group']::indicator {
+    width: 12px;
+    height: 12px;
+    border-width: 2px;
+    border-style: solid;
+    border-radius: 8px;
+}
 

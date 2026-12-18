@@ -127,8 +127,37 @@ background-color: '#1a630a';
 color: '#d7d3d3';
 }
 
-QPushButton[class='in-group']:checked {
-background-color: '#53ca3e';
+QRadioButton[class='in-group'] {
+    border-color: #c8ccd2;
+}
+QRadioButton[class='in-group']:hover {
+    background-color: rgba(83, 202, 62, 0.15);
+}
+QRadioButton[class='in-group']::indicator {
+    border-color: #8a8f98;
+    background-color: transparent;
+}
+QRadioButton[class='in-group']:checked {
+    background-color: #53ca3e;
+    border-color: #3da82b;
+    color: #0f2b0a;
+}
+QRadioButton[class='in-group']:checked:hover {
+    background-color: #4bbd37;
+}
+QRadioButton[class='in-group']::indicator:checked {
+    border-color: #0f2b0a;
+    background-color: qradialgradient(cx:0.5, cy:0.5, radius:0.5, fx:0.5, fy:0.5,
+        stop:0 #0f2b0a, stop:0.4 #0f2b0a, stop:0.45 transparent, stop:1 transparent);
+}
+QRadioButton[class='in-group']:disabled {
+    color: #a0a4ab;
+    border-color: #e1e4e8;
+    background-color: transparent;
+}
+QRadioButton[class='in-group']::indicator:disabled {
+    border-color: #c4c8ce;
+    background-color: transparent;
 }
 
 QPushButton[class="floating"] {

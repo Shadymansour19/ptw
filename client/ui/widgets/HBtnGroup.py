@@ -1,5 +1,5 @@
-from PyQt6.QtCore import pyqtSignal
-from PyQt6.QtWidgets import (QHBoxLayout, QWidget, QPushButton, QButtonGroup)
+from PyQt6.QtCore import Qt, pyqtSignal
+from PyQt6.QtWidgets import (QHBoxLayout, QWidget, QRadioButton, QButtonGroup)
 import qtawesome as qta
 from helper.i18n import t
 
@@ -20,13 +20,12 @@ class HBtnGroup(QWidget):
         self.btnGroup.setExclusive(True)
         self.btnGroup.idClicked.connect(lambda id: self.selectionChanged.emit(options[id]))
 
-        btns: list[QPushButton] = []
+        btns: list[QRadioButton] = []
         for i, option in enumerate(options):
-            btn = QPushButton(option)
+            btn = QRadioButton(option)
             btn.setProperty('class', 'in-group')
-            btn.setCheckable(True)
+            btn.setCursor(Qt.CursorShape.PointingHandCursor)
             lyt.addWidget(btn)
-            btns.append(btn)
             self.btnGroup.addButton(btn, i)
         self.btnGroup.button(0).setChecked(True)
 
