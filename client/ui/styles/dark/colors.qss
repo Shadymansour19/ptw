@@ -150,15 +150,7 @@ QRadioButton[class='in-group']::indicator:checked {
     background-color: qradialgradient(cx:0.5, cy:0.5, radius:0.5, fx:0.5, fy:0.5,
         stop:0 #ffffff, stop:0.4 #ffffff, stop:0.45 transparent, stop:1 transparent);
 }
-QRadioButton[class='in-group']:disabled {
-    color: #6b7280;
-    border-color: #2b3036;
-    background-color: transparent;
-}
-QRadioButton[class='in-group']::indicator:disabled {
-    border-color: #4b5058;
-    background-color: transparent;
-}
+
 
 QPushButton[class="floating"] {
 background-color: '#2e4569';

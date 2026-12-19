@@ -51,6 +51,8 @@ class ExpandableWidget(QWidget):
             line.setVisible(expanded)
             self.expansionChanged.emit(expanded)
             self.btnToggleSectionVisibility.setProperty('iconName', 'arrow-down' if expanded else 'arrow-right')
+            self.btnToggleSectionVisibility.style().unpolish(self.btnToggleSectionVisibility)
+            self.btnToggleSectionVisibility.style().polish(self.btnToggleSectionVisibility)
         self.btnToggleSectionVisibility.toggled.connect(onToggled)
         self.btnToggleSectionVisibility.setCursor(Qt.CursorShape.PointingHandCursor)
 
