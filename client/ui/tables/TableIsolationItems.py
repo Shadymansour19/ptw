@@ -56,8 +56,7 @@ class TableIsolationItems(QWidget):
             self.__addItemToGUI(item)
 
         if not readonly:
-            self.btnAddItemsFAB = FloatingActionButton(self)
-            self.btnAddItemsFAB.setProperty('iconName', 'plus')
+            self.btnAddItemsFAB = FloatingActionButton(self, iconName='plus')
             self.btnAddItemsFAB.setToolTip(t('New Isolation Item'))
             self.btnAddItemsFAB.triggered.connect(self.newItemDialog)
 

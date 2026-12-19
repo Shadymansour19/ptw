@@ -128,8 +128,7 @@ class TableAttachments(QWidget):
         self.expansionChanged()
 
         if not readonly:
-            self.btnAddItemsFAB = FloatingActionButton(self)
-            self.btnAddItemsFAB.setProperty('iconName', 'plus')
+            self.btnAddItemsFAB = FloatingActionButton(self, iconName='plus')
             self.btnAddItemsFAB.setToolTip(t('Attach new file'))
             self.btnAddItemsFAB.triggered.connect(self.newAttachment)
 

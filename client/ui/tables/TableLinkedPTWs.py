@@ -47,8 +47,7 @@ class TableLinkedPTWs(QWidget):
                 self.addLinkedPtwRow(ptwId)
 
         if canLink:
-            self.btnNewPtwLinkFAB = FloatingActionButton(self)
-            self.btnNewPtwLinkFAB.setProperty('iconName', 'link')
+            self.btnNewPtwLinkFAB = FloatingActionButton(self, iconName='link')
             self.btnNewPtwLinkFAB.setToolTip(t('Link New PTW'))
             self.btnNewPtwLinkFAB.triggered.connect(self._linkNewPTW)
 

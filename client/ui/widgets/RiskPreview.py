@@ -164,8 +164,7 @@ class RiskItemsTable(QWidget):
         lyt.addWidget(self.tbl)
 
         if not readonly:
-            self.btnAddItemsFAB = FloatingActionButton(self)
-            self.btnAddItemsFAB.setProperty('iconName', 'plus')
+            self.btnAddItemsFAB = FloatingActionButton(self, iconName='plus')
             self.btnAddItemsFAB.setToolTip(t('Add Risk Items'))
             
             self.btnAddItemsFAB.addSubButton(iconName='keyboard', text=t("Type Manually"), callback=self.addRiskItemManual)

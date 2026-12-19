@@ -43,8 +43,7 @@ class TableLinkedICs(QWidget):
                 self.addLinkedIcRow(icId)
 
         if canLink:
-            self.btnNewIcLinkFAB = FloatingActionButton(self)
-            self.btnNewIcLinkFAB.setProperty('iconName', 'link')
+            self.btnNewIcLinkFAB = FloatingActionButton(self, iconName='link')
             self.btnNewIcLinkFAB.setToolTip(t('Link New IC'))
             self.btnNewIcLinkFAB.triggered.connect(self._linkNewIC)
 

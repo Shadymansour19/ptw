@@ -20,15 +20,17 @@ class FloatingActionButton(QPushButton):
     ANIM_MS = 180
     STAGGER_MS = 40
 
-    def __init__(self, parent: QWidget, size=60, margin=20):
+    def __init__(self, parent: QWidget, iconName: str = '', size=60, margin=20):
         super().__init__(parent)
         self._margin = margin
+        self.iconName = iconName
         self._subs = []            # list of (button, opacity effect)
         self._expanded = False
         self._anim = None
 
         self.setFixedSize(size, size)
         self.setProperty('class', 'floating')
+        self.setProperty('iconName', iconName)
 
         self._effect = QGraphicsOpacityEffect(self)
         self._effect.setOpacity(self.MIN_OPACITY)
@@ -66,6 +68,9 @@ class FloatingActionButton(QPushButton):
         self._effect.setOpacity(1.0)          # main button stays fully visible
         QApplication.instance().installEventFilter(self)
         self._animate(True)
+        self.setProperty('iconName', 'cancel')
+        self.style().unpolish(self)
+        self.style().polish(self)
 
     def collapse(self):
         if not self._expanded:
@@ -73,6 +78,9 @@ class FloatingActionButton(QPushButton):
         self._expanded = False
         QApplication.instance().removeEventFilter(self)
         self._animate(False)
+        self.setProperty('iconName', self.iconName)
+        self.style().unpolish(self)
+        self.style().polish(self)
 
     def raiseAll(self):
         self.raise_()
