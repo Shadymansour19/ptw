@@ -23,14 +23,6 @@ import helper.i18n as i18n
 from helper.i18n import t
 
 
-# qtawesome resolves an icon's default color from the active application palette's text
-# color (see qtawesome.iconic_font._default_options) - which is exactly what made these
-# icons pick up the wrong (theme-following) color once the buttons/fields around them
-# were pinned to an explicit light look. Every qta.icon() call on this screen passes
-# this color explicitly instead, so icons always match the login card's fixed palette
-# regardless of the OS/app color scheme.
-_ICON_COLOR = '#202124'
-
 
 SERVICE_NAME = "PTW-login-credentials"
 SETTINGS_REMEMBERED_USERS_KEY = "login/rememberedUsernames"
