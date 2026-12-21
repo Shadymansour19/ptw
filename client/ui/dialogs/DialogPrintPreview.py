@@ -8,7 +8,7 @@ from reports.ReportHelpers import ReportHelpers
 
 
 class DialogPrintPreview(QDialog):
-    def __init__(self, job, printer, parent=None, title='Print Preview', theme: ThemeManager.Types = ThemeManager.Types.SYSTEM):
+    def __init__(self, job, printer, parent=None, title='Print Preview'):
         super().__init__(parent)
         self.job = job
         self.setWindowTitle(title)
@@ -17,6 +17,7 @@ class DialogPrintPreview(QDialog):
         self.resize(int(screen.width() * 0.8), int(screen.height() * 0.85))
 
         self.preview = QPrintPreviewWidget(printer, self)
+        self.preview.setViewMode(QPrintPreviewWidget.ViewMode.SinglePageView)
         self.preview.paintRequested.connect(job.paint)
         self.preview.previewChanged.connect(self._sync)
         
@@ -75,16 +76,15 @@ class DialogPrintPreview(QDialog):
         topBar.addSeparator()
 
         g = QActionGroup(self)
-        V = QPrintPreviewWidget.ViewMode
-        addAction(tip='Single', slot=lambda: self.preview.setViewMode(V.SinglePageView), iconName='page-single', group=g, checked=True)
-        addAction(tip='Facing', slot=lambda: self.preview.setViewMode(V.FacingPagesView), iconName='page-facing', group=g)
-        addAction(tip='All', slot=lambda: self.preview.setViewMode(V.AllPagesView), iconName='page-all', group=g)
+        addAction(tip='Single Page', slot=lambda: self.preview.setViewMode(QPrintPreviewWidget.ViewMode.SinglePageView), iconName='page-single', group=g, checked=True)
+        # addAction(tip='Facing Page', slot=lambda: self.preview.setViewMode(QPrintPreviewWidget.ViewMode.FacingPagesView), iconName='page-facing', group=g)
+        addAction(tip='All Pages', slot=lambda: self.preview.setViewMode(QPrintPreviewWidget.ViewMode.AllPagesView), iconName='page-all', group=g)
 
-        lay = QVBoxLayout(self)
-        lay.setContentsMargins(0, 0, 0, 0)
-        lay.setSpacing(0)
-        lay.addWidget(topBar)
-        lay.addWidget(self.preview, 1)
+        lyt = QVBoxLayout(self)
+        lyt.setContentsMargins(0, 0, 0, 0)
+        lyt.setSpacing(0)
+        lyt.addWidget(topBar)
+        lyt.addWidget(self.preview, 1)
 
         QTimer.singleShot(0, lambda: self._zoom(self.preview.fitToWidth))
     
@@ -108,13 +108,13 @@ class DialogPrintPreview(QDialog):
 
     def _openExternal(self):
         try:
-            ReportHelpers.openPDF(self.job.toTempPdf())
+            ReportHelpers.openPDF(self.job.toTempPdf(), inApp=False)
         except Exception as e:
             QMessageBox.warning(self, 'Open in App', f'Could not open the file:\n{e}')
 
     def _savePdf(self):
-        path, _ = QFileDialog.getSaveFileName(self, 'Save PDF', f'{self.job.filePrefix.rstrip("-")}.pdf',
-                                              'PDF (*.pdf)')
+        defaultName = self.job.filePrefix.rstrip('-')
+        path, _ = QFileDialog.getSaveFileName(self, 'Save PDF', f'{defaultName}.pdf', 'PDF (*.pdf)')
         if not path:
             return
         try:
