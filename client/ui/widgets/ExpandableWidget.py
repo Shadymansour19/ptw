@@ -7,7 +7,7 @@ from PyQt6.QtWidgets import (QFrame, QVBoxLayout, QHBoxLayout, QToolButton, QWid
 class ExpandableWidget(QWidget):
     expansionChanged = pyqtSignal(bool)
 
-    def __init__(self, title: str, content: QWidget, headerExtra: QWidget = None, parent=None) -> QWidget:
+    def __init__(self, title: str, content: QWidget, headerExtra: QWidget = None, defaultExpanded: bool = True, parent=None) -> QWidget:
         """A header row — toggle button, optionally with a trailing widget (e.g. "Close All")
         pinned to its right — that shows/hides `content` below it. `headerExtra` stays in the
         header row itself, so it's reachable even while `content` is collapsed. Starts expanded
@@ -53,6 +53,7 @@ class ExpandableWidget(QWidget):
             self.btnToggleSectionVisibility.setProperty('iconName', 'arrow-down' if expanded else 'arrow-right')
             self.btnToggleSectionVisibility.style().unpolish(self.btnToggleSectionVisibility)
             self.btnToggleSectionVisibility.style().polish(self.btnToggleSectionVisibility)
+
         self.btnToggleSectionVisibility.toggled.connect(onToggled)
         self.btnToggleSectionVisibility.setCursor(Qt.CursorShape.PointingHandCursor)
 
@@ -65,18 +66,22 @@ class ExpandableWidget(QWidget):
         lyt.addLayout(lytHeader)
         lyt.addWidget(line)
         lyt.addLayout(lytContent)
+        if defaultExpanded:
+            self.expand()
+        else:
+            self.collapse()
 
 
     def isExpanded(self) -> bool:
         return self.btnToggleSectionVisibility.isChecked()
 
-    def setExpanded(self):
-        return self.btnToggleSectionVisibility.setChecked(True)
+    def expand(self):
+        self.btnToggleSectionVisibility.setChecked(True)
     
-    def setExpanded(self):
-        return self.btnToggleSectionVisibility.setChecked(False)
+    def collapse(self):
+        self.btnToggleSectionVisibility.setChecked(False)
     
     def toggleExpanded(self):
-        return self.btnToggleSectionVisibility.toggle()
+        self.btnToggleSectionVisibility.toggle()
     
         

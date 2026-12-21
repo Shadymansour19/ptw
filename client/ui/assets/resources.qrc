@@ -31,6 +31,7 @@
         <file alias="light-home.svg">icons/light/home.svg</file>
         <file alias="light-hourglass-half.svg">icons/light/hourglass-half.svg</file>
         <file alias="light-hourglass.svg">icons/light/hourglass.svg</file>
+        <file alias="light-key.svg">icons/light/key.svg</file>
         <file alias="light-keyboard.svg">icons/light/keyboard.svg</file>
         <file alias="light-language.svg">icons/light/language.svg</file>
         <file alias="light-link.svg">icons/light/link.svg</file>
@@ -104,6 +105,7 @@
         <file alias="dark-home.svg">icons/dark/home.svg</file>
         <file alias="dark-hourglass-half.svg">icons/dark/hourglass-half.svg</file>
         <file alias="dark-hourglass.svg">icons/dark/hourglass.svg</file>
+        <file alias="dark-key.svg">icons/dark/key.svg</file>
         <file alias="dark-keyboard.svg">icons/dark/keyboard.svg</file>
         <file alias="dark-language.svg">icons/dark/language.svg</file>
         <file alias="dark-link.svg">icons/dark/link.svg</file>

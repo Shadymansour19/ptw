@@ -91,6 +91,7 @@ ICONS = {
     'history': 'fa6s.clock-rotate-left', 
     'user-check': 'fa6s.user-check', 
     'user-slash': 'fa6s.user-slash',
+    'key': 'fa6s.key', 
 }
 
 COLORS = {

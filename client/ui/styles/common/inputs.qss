@@ -6,10 +6,8 @@ QLineEdit[window='login'], QComboBox[window='login'] {
 }
 
 QTextEdit[class='logsEditor'] { 
-    font-size: 12px;
+    font-size: 14px;
     font-family: "Courier New";
     border: none; 
-    border-top-width: 2px;
-    border-top-style: solid;
     border-radius: 0px; 
 }

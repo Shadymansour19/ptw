@@ -13,6 +13,7 @@ import qtawesome as qta
 
 from network.clientRequests import ClientRequests
 from ui.widgets.CheckableComboBox import CheckableComboBox
+from ui.widgets.ExpandableWidget import ExpandableWidget
 from helper.i18n import t
 
 LOG_LEVELS = ["DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"]
@@ -180,39 +181,15 @@ class TabServerLogs(QWidget):
 
     def _addLogEntry(self, filename: str):
         """Build and append one collapsible panel (header + content QTextEdit) for a log file."""
-        entry = QFrame()
-        entry.setFrameShape(QFrame.Shape.StyledPanel)
-        entry.setProperty('class', 'log-entry')
-        entryLayout = QVBoxLayout(entry)
-        entryLayout.setContentsMargins(0, 0, 0, 0)
-        entryLayout.setSpacing(0)
-
-        headerWidget = QWidget()
-        headerWidget.setProperty('transparent', True)
-        headerWidget.setCursor(Qt.CursorShape.PointingHandCursor)
-        headerLayout = QHBoxLayout(headerWidget)
-        headerLayout.setContentsMargins(8, 8, 8, 8)
-        headerLayout.setSpacing(8)
-
-        toggleBtn = QPushButton(qta.icon('fa6s.chevron-right'), "")
-        toggleBtn.setFixedSize(26, 26)
-        toggleBtn.setCheckable(True)
-        toggleBtn.setCursor(Qt.CursorShape.PointingHandCursor)
-        toggleBtn.setProperty('class', 'icon-only')
-
-        filenameLabel = QLabel(filename)
-        filenameLabel.setProperty('textSize', 'large')
-
-        headerLayout.addWidget(toggleBtn)
-        headerLayout.addWidget(filenameLabel)
-        headerLayout.addStretch()
-
         contentEdit = QTextEdit()
         contentEdit.setReadOnly(True)
         contentEdit.setVisible(False)
         contentEdit.setMinimumHeight(200)
         contentEdit.setMaximumHeight(600)
         contentEdit.setProperty('class', 'logsEditor')
+        contentEdit.setContentsMargins(0, 0, 0, 0)
+
+        entry = ExpandableWidget(filename, contentEdit, defaultExpanded=False)
 
         self._contentEdits[filename] = contentEdit
 
@@ -226,7 +203,6 @@ class TabServerLogs(QWidget):
             collapse, just hides the content edit.
             """
             if checked:
-                toggleBtn.setIcon(qta.icon('fa6s.chevron-down'))
                 edit.setVisible(True)
                 if fn not in self._rawContent:
                     edit.setPlainText("Loading…")
@@ -245,12 +221,8 @@ class TabServerLogs(QWidget):
                 else:
                     _setColoredText(edit, self._rawContent[fn], self._levelFilter.checkedItems())
             else:
-                toggleBtn.setIcon(qta.icon('fa6s.chevron-right'))
                 edit.setVisible(False)
 
-        toggleBtn.toggled.connect(onToggle)
-        headerWidget.mousePressEvent = lambda event: toggleBtn.toggle()
-        entryLayout.addWidget(headerWidget)
-        entryLayout.addWidget(contentEdit)
+        entry.expansionChanged.connect(onToggle)
 
         self._containerLayout.insertWidget(self._containerLayout.count() - 1, entry)
