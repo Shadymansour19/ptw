@@ -34,6 +34,7 @@ from network.clientRequests import ClientRequests
 from helper.utils import resource_path
 from reports.ArabicText import isRtlBase
 from reports.ReportHelpers import ReportHelpers
+from ui.dialogs.DialogPrintPreview import DialogPrintPreview
 
 PT_PER_MM = 72.0 / 25.4
 PT_PER_INCH = 72.0
@@ -119,13 +120,11 @@ class ReportJob:
         with tempfile.NamedTemporaryFile(delete=False, prefix=self.filePrefix, suffix='.pdf') as f:
             path = f.name
         return self.toPdf(path)
-
+    
     def preview(self, parent=None, printer: QPrinter = None):
-        """Show Qt's print preview dialog (which has its own Print / Page Setup buttons)."""
+        """Show the custom print preview dialog."""
         printer = self.configure(printer) if printer else self.newPrinter()
-        dialog = QPrintPreviewDialog(printer, parent)
-        dialog.paintRequested.connect(self.paint)
-        dialog.exec()
+        DialogPrintPreview(self, printer, parent).exec()
 
     def printOut(self, parent=None, printer: QPrinter = None, showDialog=True) -> bool:
         """Print the report. With `showDialog` (default) the QPrintDialog is shown first;
@@ -260,7 +259,7 @@ class ReportsPrinter:
 
     @staticmethod
     def _wrapHtml(body, size=16) -> str:
-        return f'<html><body style="font-family:{BASE_FONT};font-size:{size}pt;">{body}</body></html>'
+        return f'<html><body style="font-family:{BASE_FONT};font-size:{size}pt;color:#000000;">{body}</body></html>'
 
 
 

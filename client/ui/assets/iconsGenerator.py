@@ -92,6 +92,16 @@ ICONS = {
     'user-check': 'fa6s.user-check', 
     'user-slash': 'fa6s.user-slash',
     'key': 'fa6s.key', 
+    
+    'zoom-in': 'fa6s.magnifying-glass-plus',
+    'zoom-out': 'fa6s.magnifying-glass-minus',
+    'fit-width': 'fa6s.left-right',
+    'fit-page': 'fa6s.expand',
+    'external-link': 'fa6s.arrow-up-right-from-square',
+    'file-pdf': 'fa6s.file-pdf',
+    'page-single': 'fa6s.file',
+    'page-facing': 'fa6s.book-open',
+    'page-all': 'fa6s.table-cells-large',
 }
 
 COLORS = {

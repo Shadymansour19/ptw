@@ -12,7 +12,7 @@ QMainWindow QLineEdit, QDialog QLineEdit {
 color: '#4c4f69';
 }
 
-QPushButton, QTextEdit, QLineEdit, QComboBox {
+QToolButton, QPushButton, QTextEdit, QLineEdit, QComboBox {
 background-color: '#d4d4d6';
 color: '#141419';
 border-color: '#8c8c8d';
@@ -403,6 +403,11 @@ background: '#26808080';
 QToolButton[class='top-bar']:pressed {
 background: '#4D808080';
 }
+
+QToolButton[class='top-bar']:checked {
+background: '#4D808080';
+}
+
 
 QWidget[class='dialog-tab-container'] {
 background: '#dce0e8';

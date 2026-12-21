@@ -1137,7 +1137,8 @@ class MainWindow(QMainWindow):
         while it's produced."""
         self._refreshOverlay.showBusy()
         try:
-            PdfReports.icReport(self.loggedUser, ic)
+            ReportsPrinter.icReport(self.loggedUser, ic, output='preview')
+            # PdfReports.icReport(self.loggedUser, ic)
         finally:
             self._refreshOverlay.hideBusy()
 
@@ -2144,7 +2145,8 @@ class MainWindow(QMainWindow):
         while it's produced."""
         self._refreshOverlay.showBusy()
         try:
-            PdfReports.ptwReport(self.loggedUser, ptw)
+            ReportsPrinter.ptwReport(self.loggedUser, ptw, output='preview')
+            # PdfReports.ptwReport(self.loggedUser, ptw)
         finally:
             self._refreshOverlay.hideBusy()
 

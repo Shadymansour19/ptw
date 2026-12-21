@@ -19,11 +19,15 @@
         <file alias="light-download.svg">icons/light/download.svg</file>
         <file alias="light-excel.svg">icons/light/excel.svg</file>
         <file alias="light-exclamation-triangle.svg">icons/light/exclamation-triangle.svg</file>
+        <file alias="light-external-link.svg">icons/light/external-link.svg</file>
         <file alias="light-eye-slash.svg">icons/light/eye-slash.svg</file>
         <file alias="light-eye.svg">icons/light/eye.svg</file>
         <file alias="light-file-document-outline.svg">icons/light/file-document-outline.svg</file>
         <file alias="light-file-lines.svg">icons/light/file-lines.svg</file>
+        <file alias="light-file-pdf.svg">icons/light/file-pdf.svg</file>
         <file alias="light-filter.svg">icons/light/filter.svg</file>
+        <file alias="light-fit-page.svg">icons/light/fit-page.svg</file>
+        <file alias="light-fit-width.svg">icons/light/fit-width.svg</file>
         <file alias="light-flask.svg">icons/light/flask.svg</file>
         <file alias="light-floppy-disk.svg">icons/light/floppy-disk.svg</file>
         <file alias="light-gas-pump.svg">icons/light/gas-pump.svg</file>
@@ -42,6 +46,9 @@
         <file alias="light-logout.svg">icons/light/logout.svg</file>
         <file alias="light-magnifying-glass.svg">icons/light/magnifying-glass.svg</file>
         <file alias="light-moon.svg">icons/light/moon.svg</file>
+        <file alias="light-page-all.svg">icons/light/page-all.svg</file>
+        <file alias="light-page-facing.svg">icons/light/page-facing.svg</file>
+        <file alias="light-page-single.svg">icons/light/page-single.svg</file>
         <file alias="light-palette.svg">icons/light/palette.svg</file>
         <file alias="light-paperclip.svg">icons/light/paperclip.svg</file>
         <file alias="light-pause.svg">icons/light/pause.svg</file>
@@ -75,6 +82,8 @@
         <file alias="light-user.svg">icons/light/user.svg</file>
         <file alias="light-users-gear.svg">icons/light/users-gear.svg</file>
         <file alias="light-wrench.svg">icons/light/wrench.svg</file>
+        <file alias="light-zoom-in.svg">icons/light/zoom-in.svg</file>
+        <file alias="light-zoom-out.svg">icons/light/zoom-out.svg</file>
         <file alias="dark-account-hard-hat.svg">icons/dark/account-hard-hat.svg</file>
         <file alias="dark-alert-octagon-outline.svg">icons/dark/alert-octagon-outline.svg</file>
         <file alias="dark-archive.svg">icons/dark/archive.svg</file>
@@ -93,11 +102,15 @@
         <file alias="dark-download.svg">icons/dark/download.svg</file>
         <file alias="dark-excel.svg">icons/dark/excel.svg</file>
         <file alias="dark-exclamation-triangle.svg">icons/dark/exclamation-triangle.svg</file>
+        <file alias="dark-external-link.svg">icons/dark/external-link.svg</file>
         <file alias="dark-eye-slash.svg">icons/dark/eye-slash.svg</file>
         <file alias="dark-eye.svg">icons/dark/eye.svg</file>
         <file alias="dark-file-document-outline.svg">icons/dark/file-document-outline.svg</file>
         <file alias="dark-file-lines.svg">icons/dark/file-lines.svg</file>
+        <file alias="dark-file-pdf.svg">icons/dark/file-pdf.svg</file>
         <file alias="dark-filter.svg">icons/dark/filter.svg</file>
+        <file alias="dark-fit-page.svg">icons/dark/fit-page.svg</file>
+        <file alias="dark-fit-width.svg">icons/dark/fit-width.svg</file>
         <file alias="dark-flask.svg">icons/dark/flask.svg</file>
         <file alias="dark-floppy-disk.svg">icons/dark/floppy-disk.svg</file>
         <file alias="dark-gas-pump.svg">icons/dark/gas-pump.svg</file>
@@ -116,6 +129,9 @@
         <file alias="dark-logout.svg">icons/dark/logout.svg</file>
         <file alias="dark-magnifying-glass.svg">icons/dark/magnifying-glass.svg</file>
         <file alias="dark-moon.svg">icons/dark/moon.svg</file>
+        <file alias="dark-page-all.svg">icons/dark/page-all.svg</file>
+        <file alias="dark-page-facing.svg">icons/dark/page-facing.svg</file>
+        <file alias="dark-page-single.svg">icons/dark/page-single.svg</file>
         <file alias="dark-palette.svg">icons/dark/palette.svg</file>
         <file alias="dark-paperclip.svg">icons/dark/paperclip.svg</file>
         <file alias="dark-pause.svg">icons/dark/pause.svg</file>
@@ -149,6 +165,8 @@
         <file alias="dark-user.svg">icons/dark/user.svg</file>
         <file alias="dark-users-gear.svg">icons/dark/users-gear.svg</file>
         <file alias="dark-wrench.svg">icons/dark/wrench.svg</file>
+        <file alias="dark-zoom-in.svg">icons/dark/zoom-in.svg</file>
+        <file alias="dark-zoom-out.svg">icons/dark/zoom-out.svg</file>
     </qresource>
     <qresource prefix="/fonts">
         <file alias="NotoNaskhArabic-Bold.ttf">fonts/NotoNaskhArabic/NotoNaskhArabic-Bold.ttf</file>
