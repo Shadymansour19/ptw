@@ -23,12 +23,10 @@ class DialogPrintPreview(QDialog):
         topBar = QToolBar(self)
         topBar.setProperty('class', 'top-bar')
         topBar.setMovable(False)
-        topBar.setToolButtonStyle(Qt.ToolButtonStyle.ToolButtonTextBesideIcon)
+        topBar.setToolButtonStyle(Qt.ToolButtonStyle.ToolButtonIconOnly)
 
-        def addAction(slot, text='', iconName=None, shortcut=None, group=None, checked=None, tip=None):
+        def addAction(slot, iconName=None, shortcut=None, group=None, checked=None, tip=None):
             a = QAction(self)
-            if text:
-                a.setText(text)
             if shortcut:
                 a.setShortcut(QKeySequence(shortcut))
                 tip = (tip + f' [{shortcut}]').strip()

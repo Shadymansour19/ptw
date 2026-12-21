@@ -95,14 +95,15 @@ class ReportJob:
         for page in range(total):
             if page:
                 printer.newPage()
-            painter.save()
-            self.decorate(painter, W, H, page + 1, total, s)
-            painter.restore()
 
             painter.save()
             painter.setClipRect(QRectF(left, top, contentW, contentH))
             painter.translate(left, top - page * contentH)
             doc.drawContents(painter, QRectF(0, page * contentH, contentW, contentH))
+            painter.restore()
+
+            painter.save()
+            self.decorate(painter, W, H, page + 1, total, s)
             painter.restore()
         painter.end()
         return True
@@ -308,7 +309,6 @@ class ReportsPrinter:
 
         def decorate(p: QPainter, W, H, pageNo, total, s):
             Hpt = H / s
-            ReportsPrinter._watermark(p, W, H, f'Printed @ {timestamp}', 35)
             x = (0.7 * margin + (qrWidth - logoWidth) / 2.0) * s
             # ReportLab positions by the bottom edge in a y-up system; convert to y-down.
             yTop = (Hpt - ((Hpt - logoWidth) / 2.0 + Hpt / 3.5) - logoWidth) * s
@@ -324,6 +324,7 @@ class ReportsPrinter:
             centerX = (0.7 * margin + qrWidth / 2.0) * s
             p.drawText(QRectF(centerX - qrWidth * s / 2.0, (Hpt - margin - 24) * s, qrWidth * s, 30 * s),
                        (Qt.AlignmentFlag.AlignHCenter | Qt.AlignmentFlag.AlignTop).value, f'Page {pageNo} of {total}')
+            ReportsPrinter._watermark(p, W, H, f'Printed @ {timestamp}', 35)
 
         return decorate
 
@@ -336,7 +337,6 @@ class ReportsPrinter:
         logo2 = ReportsPrinter._loadImage('ui/assets/logos/burullus-logo.png')
 
         def decorate(p: QPainter, W, H, pageNo, total, s):
-            ReportsPrinter._watermark(p, W, H, f'Printed @ {timestamp}', angle)
             side = sideFactor * logoWidth * s
             x, y, w, h = xPt * s, topPt * s, widthPt * s, (logoWidth + 10) * s
             cells = [(x, side), (x + side, w - 2 * side), (x + w - side, side)]
@@ -349,6 +349,7 @@ class ReportsPrinter:
                 p.drawImage(QRectF(cx + (cw - logoWidth * s) / 2.0, y + (h - logoWidth * s) / 2.0, logoWidth * s, logoWidth * s), img)
             cx, cw = cells[1]
             ReportsPrinter._drawHtml(p, titleHtml, QRectF(cx + 6 * s, y, cw - 12 * s, h))
+            ReportsPrinter._watermark(p, W, H, f'Printed @ {timestamp}', angle)
 
         return decorate
 
