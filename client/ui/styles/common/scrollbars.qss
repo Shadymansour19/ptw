@@ -1,6 +1,6 @@
 QScrollBar:vertical {
     width: 18px;
-    padding: 2px 2px 2px 2px;
+    padding: 2px 0px 2px 0px;
     margin: 2px 2px 2px 2px;
     border-radius: 6px;
     border-width: 1px;
@@ -9,20 +9,30 @@ QScrollBar:vertical {
 
 QScrollBar::handle:vertical {
     min-height: 35px;
-    border-radius: 4px;
+    border-radius: 2px;
     border: none;
+    margin: 0px 4px 0px 4px;
+}
+
+QScrollBar::handle:vertical:hover {
+    border-radius: 4px;
+    margin: 0px 2px 0px 2px;
 }
 
 QScrollBar:horizontal {
-    height: 14px;
+    height: 18px;
+    padding: 0px 2px 0px 2px;
     margin: 2px 2px 2px 2px;
-    border: none;
+    border-radius: 6px;
+    border-width: 1px;
+    border-style: solid;
 }
 
 QScrollBar::handle:horizontal {
     min-width: 35px;
-    border-radius: 4px;
+    border-radius: 2px;
     border: none;
+    margin: 4px 0px 4px 0px;
 }
 
 QScrollBar::add-line:vertical,

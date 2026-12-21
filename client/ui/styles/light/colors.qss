@@ -611,7 +611,7 @@ background: transparent;
 
 QScrollBar {
     background: transparent;
-    border-color: '#b3454759';
+    border-color: transparent;
 }
 
 QScrollBar:hover {
@@ -619,7 +619,7 @@ QScrollBar:hover {
 }
 
 QScrollBar::handle {
-    background: '#91454759';
+    background: '#66454759';
 }
 
 QScrollBar::handle:hover {
@@ -666,4 +666,16 @@ QMenu::separator {
 
 QMenu::indicator:checked {
     background-color: '#135710';
+}
+
+
+
+QToolTip {
+    background-color: '#1e1e24';
+    color: '#f4f4f6';
+    border-color: '#383842';
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-family: "Segoe UI", "Inter", sans-serif;
+    font-size: 12px;
 }
