@@ -13,6 +13,7 @@ import qtawesome as qta
 ICONS = {
     'pen': 'fa6s.pen', 
     'eye': 'fa6.eye', 
+    'eye-slash': 'fa6.eye-slash', 
     'request': 'fa6s.paper-plane', 
     'trash': 'fa6s.trash-can', 
     'archive': 'fa6s.box-archive', 
@@ -67,6 +68,7 @@ ICONS = {
     'desktop': 'fa6s.desktop', 
     'palette': 'fa6s.palette', 
     'logout': 'fa6s.arrow-right-from-bracket', 
+    'login': 'fa6s.arrow-right-to-bracket', 
     'language': 'fa5s.language', 
 
     'file-document-outline': 'mdi6.file-document-outline', 

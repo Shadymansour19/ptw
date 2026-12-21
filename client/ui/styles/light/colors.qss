@@ -322,38 +322,30 @@ QPushButton[class='hyperlink']:pressed {
 color: '#0c2866';
 }
 
+QWidget[class='login-background'] {
+    background-color: qradialgradient(
+        cx: 1.0, cy: 1.0, radius: 1.2,
+        fx: 1.0, fy: 1.0,
+        stop: 0.0 '#3aa57c',
+        stop: 0.3 '#1f6b52',
+        stop: 0.6 '#12403a',
+        stop: 0.85 '#0c2428',
+        stop: 1.0 '#08141c'
+    );
+}
+
 QWidget[class='login-card'] {
-background-color: '#96FFFFFF';
+    background-color: '#e6ffffff';
+    border-color: '#602f6a49';
 }
 
-QLabel[window='login'], QCheckBox[window='login'] {
-color: '#202124';
-background: transparent;
+QLabel[class='caption'] {
+    color: '#e61fa053';
+    background: transparent;
 }
 
-QLineEdit[window='login'], QComboBox[window='login'] {
-background-color: '#D2FFFFFF';
-color: '#202124';
-border-color: '#3C000000';
-}
 
-QComboBox[window='login'] QAbstractItemView {
-background-color: '#ffffff';
-color: '#202124';
-selection-background-color: '#2f7d52';
-selection-color: '#ffffff';
-}
 
-QPushButton[window='login'] {
-padding: 5px 10px;
-background-color: '#D2FFFFFF';
-color: '#202124';
-border-color: '#3C000000';
-}
-
-QPushButton[window='login']:hover {
-background-color: '#F5FFFFFF';
-}
 
 QPushButton[class='sidebar'] {
 background: transparent;
@@ -584,11 +576,6 @@ background: '#9db8f9';
 QLabel[class='logo'] {
 background: transparent;
 background-color: 'transparent';
-}
-
-QLabel[class='caption'] {
-color: rgba(76, 79, 105, 215);
-background: transparent;
 }
 
 

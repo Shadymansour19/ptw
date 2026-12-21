@@ -19,6 +19,7 @@
         <file alias="light-download.svg">icons/light/download.svg</file>
         <file alias="light-excel.svg">icons/light/excel.svg</file>
         <file alias="light-exclamation-triangle.svg">icons/light/exclamation-triangle.svg</file>
+        <file alias="light-eye-slash.svg">icons/light/eye-slash.svg</file>
         <file alias="light-eye.svg">icons/light/eye.svg</file>
         <file alias="light-file-document-outline.svg">icons/light/file-document-outline.svg</file>
         <file alias="light-file-lines.svg">icons/light/file-lines.svg</file>
@@ -36,6 +37,7 @@
         <file alias="light-lock-open-variant-outline.svg">icons/light/lock-open-variant-outline.svg</file>
         <file alias="light-lock-open.svg">icons/light/lock-open.svg</file>
         <file alias="light-lock.svg">icons/light/lock.svg</file>
+        <file alias="light-login.svg">icons/light/login.svg</file>
         <file alias="light-logout.svg">icons/light/logout.svg</file>
         <file alias="light-magnifying-glass.svg">icons/light/magnifying-glass.svg</file>
         <file alias="light-moon.svg">icons/light/moon.svg</file>
@@ -90,6 +92,7 @@
         <file alias="dark-download.svg">icons/dark/download.svg</file>
         <file alias="dark-excel.svg">icons/dark/excel.svg</file>
         <file alias="dark-exclamation-triangle.svg">icons/dark/exclamation-triangle.svg</file>
+        <file alias="dark-eye-slash.svg">icons/dark/eye-slash.svg</file>
         <file alias="dark-eye.svg">icons/dark/eye.svg</file>
         <file alias="dark-file-document-outline.svg">icons/dark/file-document-outline.svg</file>
         <file alias="dark-file-lines.svg">icons/dark/file-lines.svg</file>
@@ -107,6 +110,7 @@
         <file alias="dark-lock-open-variant-outline.svg">icons/dark/lock-open-variant-outline.svg</file>
         <file alias="dark-lock-open.svg">icons/dark/lock-open.svg</file>
         <file alias="dark-lock.svg">icons/dark/lock.svg</file>
+        <file alias="dark-login.svg">icons/dark/login.svg</file>
         <file alias="dark-logout.svg">icons/dark/logout.svg</file>
         <file alias="dark-magnifying-glass.svg">icons/dark/magnifying-glass.svg</file>
         <file alias="dark-moon.svg">icons/dark/moon.svg</file>

@@ -17,7 +17,7 @@ import qtawesome as qta
 
 from ui.widgets.SearchableComboBox import SearchableComboBox
 from ui.widgets.RefreshOverlay import RefreshOverlay
-from ui.widgets.LoginBackground import LoginBackground
+from ui.ThemeManager import ThemeManager
 from helper.utils import resource_path
 import helper.i18n as i18n
 from helper.i18n import t
@@ -60,13 +60,13 @@ class PasswordLineEdit(QLineEdit):
     # anything but masking dots, so their exact value doesn't matter.
     _SENTINEL = '•' * 10
 
-    def __init__(self, parent=None):
+    def __init__(self, parent=None, theme: ThemeManager.Types = ThemeManager.Types.SYSTEM):
         """Build the line edit in password-echo mode with the show/hide toggle button overlaid."""
         super().__init__(parent)
 
         self._visible = False
         self._realValue = ''
-        self._icons = [qta.icon('fa6.eye', color=_ICON_COLOR), qta.icon('fa6.eye-slash', color=_ICON_COLOR)]
+        self._icons = [ThemeManager.getIcon(theme, 'eye'), ThemeManager.getIcon(theme, 'eye-slash')]
 
         self._btn = QToolButton(self)
         self._btn.setFocusPolicy(Qt.FocusPolicy.NoFocus)
@@ -299,7 +299,7 @@ class LoginWindow(QMainWindow):
 
     on_login_success = pyqtSignal(object)
     
-    def __init__(self, parent=None):
+    def __init__(self, parent=None, theme: ThemeManager.Types = ThemeManager.Types.SYSTEM):
         """Build the login window's UI (username/password fields, remember-me checkbox,
         forgot-password link, Login/Guest/Cancel buttons) and load any remembered usernames
         into the username combo."""
@@ -309,7 +309,9 @@ class LoginWindow(QMainWindow):
         self.setWindowFlags(self.windowFlags() | Qt.WindowType.CustomizeWindowHint)
         self.setWindowFlags(self.windowFlags() & ~Qt.WindowType.WindowMaximizeButtonHint)
 
-        background = LoginBackground()
+        background = QWidget()
+        background.setProperty('class', 'login-background')
+        background.setAttribute(Qt.WidgetAttribute.WA_StyledBackground, True)
         self.setCentralWidget(background)
 
         # The card deliberately pins itself to an explicit light look (background,
@@ -319,7 +321,6 @@ class LoginWindow(QMainWindow):
         # child widgets (labels, checkboxes, inputs) while the card itself stays
         # light is what produced unreadable white-on-white text.
         card = QWidget()
-        card.setObjectName("loginCard")
         card.setProperty('class', 'login-card')
         card.setMinimumWidth(380)
 
@@ -336,7 +337,7 @@ class LoginWindow(QMainWindow):
         brandLayout.setSpacing(10)
 
         logoLabel = QLabel()
-        logoLabel.setPixmap(QPixmap(resource_path('ui/assets/logos/ptw-logo.png')).scaled(
+        logoLabel.setPixmap(QPixmap(':/logos/ptw-logo.png').scaled(
             360, 250, Qt.AspectRatioMode.KeepAspectRatio, Qt.TransformationMode.SmoothTransformation))
         logoLabel.setProperty('class', 'logo')
         logoLabel.setProperty('transparent', True)
@@ -355,7 +356,7 @@ class LoginWindow(QMainWindow):
         outerLayout.addWidget(card, 1, 1, Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignBottom)
 
         self.boxUsername = SearchableComboBox()
-        self.boxPassword = PasswordLineEdit()
+        self.boxPassword = PasswordLineEdit(theme=theme)
         self.btnRememberMe = QCheckBox(t('Remember me'))
         self.btnForgotPassword = QPushButton(t('Forgot Password?'))
         lblUsername = QLabel(t("Username"))
@@ -373,12 +374,11 @@ class LoginWindow(QMainWindow):
         self.boxPassword.returnPressed.connect(self.login)
         self.btnForgotPassword.clicked.connect(self.forgotPassword)
 
-        self.btnCancel = QPushButton(qta.icon('fa5s.times', color=_ICON_COLOR), t("&Cancel"))
-        self.btnLogin = QPushButton(qta.icon('fa6s.arrow-right-to-bracket', color=_ICON_COLOR), t("&Login"))
-        self.btnGuest = QPushButton(qta.icon('fa5s.user', color=_ICON_COLOR), t("Login as a &Guest"))
+        self.btnCancel = QPushButton(ThemeManager.getIcon(theme, 'cancel'), t("&Cancel"))
+        self.btnLogin = QPushButton(ThemeManager.getIcon(theme, 'login'), t("&Login"))
+        self.btnGuest = QPushButton(ThemeManager.getIcon(theme, 'user'), t("Login as a &Guest"))
         
-        for btn in (lblUsername, lblPassword, self.boxUsername, self.btnRememberMe, self.boxPassword, self.btnCancel, self.btnLogin, self.btnGuest):
-            btn.setProperty('window', 'login')
+        self.btnLogin.setProperty('class', 'primary')
 
         self.btnCancel.clicked.connect(self.close)
         self.btnLogin.clicked.connect(self.login)

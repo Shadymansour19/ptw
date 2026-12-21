@@ -210,7 +210,7 @@ _tmp.close()
 _pixmap.save(_tmp.name, 'PNG')
 _checkmark_path = _tmp.name.replace('\\', '/')
 
-loginWindow = LoginWindow()
+loginWindow = LoginWindow(theme=themeManager.current_theme)
 loginWindow.on_login_success.connect(on_login_success)
 loginWindow.show()
 app.exec()
