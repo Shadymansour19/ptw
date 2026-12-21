@@ -14,7 +14,6 @@ class SettingsMenu(QMenu):
 
     def __init__(self, btn: QPushButton, currentTheme: ThemeManager.Types = ThemeManager.Types.SYSTEM, currentLanguage: str = 'en'):
         super().__init__(btn)
-        self.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
         self.setProperty('class', 'settings')
 
         self.btn = btn
@@ -30,7 +29,6 @@ class SettingsMenu(QMenu):
         self.addSeparator()
 
         appearance = self.addMenu(ThemeManager.getIcon(currentTheme, 'palette'), t("Appearance"))
-        appearance.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
 
         self.dark = QAction(ThemeManager.getIcon(currentTheme, 'moon'), t("Dark Theme"), self)
         self.light = QAction(ThemeManager.getIcon(currentTheme, 'sun'), t("Light Theme"), self)
@@ -56,7 +54,6 @@ class SettingsMenu(QMenu):
         appearance.addAction(self.system)
 
         language = self.addMenu(ThemeManager.getIcon(currentTheme, 'language'), t("Language"))
-        language.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
 
         self.english = QAction(t("English"), self)
         self.arabic = QAction(t("Arabic"), self)

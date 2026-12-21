@@ -470,7 +470,6 @@ class TablePTWs(QWidget):
 
         ptw = self.ptwsData[row.row()]
         menu = QMenu(self.tbl)
-        menu.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
 
         for option in self.options:
             if option.visibleFor is not None and not option.visibleFor(ptw):

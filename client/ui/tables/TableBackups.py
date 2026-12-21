@@ -16,6 +16,7 @@ import qtawesome as qta
 
 from network.clientRequests import ClientRequests
 from helper.i18n import t
+from ui.ThemeManager import ThemeManager
 
 _WARN_AGE_HOURS = 36
 _CRIT_AGE_HOURS = 72
@@ -59,10 +60,12 @@ class TableBackups(QWidget):
     through `ClientRequests` calls to the `/backups` endpoint.
     """
 
-    def __init__(self, parent, loggedUser, title: str = "Backups"):
+    def __init__(self, parent, loggedUser, title: str, themeManager: ThemeManager):
         """Build the header (status label, Backup Now/Refresh buttons) and backups table."""
         super().__init__(parent)
         self.loggedUser = loggedUser
+        self.themeManager = themeManager
+
         self.backups: list[dict] = []
         self.retentionDays = 14
 
@@ -209,8 +212,8 @@ class TableBackups(QWidget):
         name = self.tbl.item(index.row(), 0).data(Qt.ItemDataRole.UserRole)
 
         menu = QMenu(self.tbl)
-        actionDownload = QAction(qta.icon('fa6s.download'), t('Download…'), self.tbl)
-        actionDelete = QAction(qta.icon('fa5s.trash'), t('Delete'), self.tbl)
+        actionDownload = QAction(self.themeManager.getThemedIcon('download'), t('Download…'), self.tbl)
+        actionDelete = QAction(self.themeManager.getThemedIcon('trash'), t('Delete'), self.tbl)
         actionDownload.triggered.connect(lambda: self._downloadBackup(name))
         actionDelete.triggered.connect(lambda: self._deleteBackup(name))
         menu.addAction(actionDownload)

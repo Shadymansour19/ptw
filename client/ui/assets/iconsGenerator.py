@@ -87,6 +87,8 @@ ICONS = {
     'filter': 'fa6s.filter', 
     'unlink': 'mdi.link-variant-off', 
     'history': 'fa6s.clock-rotate-left', 
+    'user-check': 'fa6s.user-check', 
+    'user-slash': 'fa6s.user-slash',
 }
 
 COLORS = {

@@ -66,6 +66,8 @@
         <file alias="light-unlink.svg">icons/light/unlink.svg</file>
         <file alias="light-unlock-keyhole.svg">icons/light/unlock-keyhole.svg</file>
         <file alias="light-unlock.svg">icons/light/unlock.svg</file>
+        <file alias="light-user-check.svg">icons/light/user-check.svg</file>
+        <file alias="light-user-slash.svg">icons/light/user-slash.svg</file>
         <file alias="light-user-tie.svg">icons/light/user-tie.svg</file>
         <file alias="light-user.svg">icons/light/user.svg</file>
         <file alias="light-users-gear.svg">icons/light/users-gear.svg</file>
@@ -135,6 +137,8 @@
         <file alias="dark-unlink.svg">icons/dark/unlink.svg</file>
         <file alias="dark-unlock-keyhole.svg">icons/dark/unlock-keyhole.svg</file>
         <file alias="dark-unlock.svg">icons/dark/unlock.svg</file>
+        <file alias="dark-user-check.svg">icons/dark/user-check.svg</file>
+        <file alias="dark-user-slash.svg">icons/dark/user-slash.svg</file>
         <file alias="dark-user-tie.svg">icons/dark/user-tie.svg</file>
         <file alias="dark-user.svg">icons/dark/user.svg</file>
         <file alias="dark-users-gear.svg">icons/dark/users-gear.svg</file>

@@ -18,6 +18,7 @@ from network.clientRequests import ClientRequests
 from reports.ImportUsersExcel import ImportUsersExcel, DialogUsersPreview
 from GlobalData import globalData
 from ui.widgets.CheckableComboBox import CheckableComboBox
+from ui.ThemeManager import ThemeManager
 from helper.i18n import t
 
 class TableUsers(QWidget):
@@ -28,7 +29,7 @@ class TableUsers(QWidget):
     import from Excel/CSV.
     """
 
-    def __init__(self, parent, loggedUser, label: str):
+    def __init__(self, parent, loggedUser, label: str, themeManager: ThemeManager):
         """Build the table, header/filter bar, and per-column filter combos."""
         super().__init__(parent)
         lyt = QVBoxLayout()
@@ -37,6 +38,7 @@ class TableUsers(QWidget):
         self.tbl = QTableWidget()
         self.loggedUser = loggedUser
         self.users = []
+        self.themeManager = themeManager
 
         self.summeryLabels = [t('Username'), t('Name'), t('Role'), t('Department'), t('Email'), t('EXT'), t('Status')]
         self.summeryFields = ['username',    'name',    'role',    'department',    'email',    'ext',    'is_active']
@@ -293,14 +295,14 @@ class TableUsers(QWidget):
         user = self.users[row]
         menu = QMenu(self.tbl)
 
-        actionView = QAction(qta.icon('fa6s.eye'), t('View'), self.tbl)
-        actionEdit = QAction(qta.icon('fa6s.pen'), t('Edit'), self.tbl)
-        # actionDelete = QAction(qta.icon('fa5s.trash'), 'Delete', self.tbl)
+        actionView = QAction(self.themeManager.getThemedIcon('eye'), t('View'), self.tbl)
+        actionEdit = QAction(self.themeManager.getThemedIcon('pen'), t('Edit'), self.tbl)
+        # actionDelete = QAction(self.themeManager.getThemedIcon('trash'), 'Delete', self.tbl)
         if user.getIsActive():
-            actionToggleActive = QAction(qta.icon('fa6s.user-slash'), t('Inactivate'), self.tbl)
+            actionToggleActive = QAction(self.themeManager.getThemedIcon('user-slash'), t('Inactivate'), self.tbl)
         else:
-            actionToggleActive = QAction(qta.icon('fa6s.user-check'), t('Activate'), self.tbl)
-        actionForcePasswordChange = QAction(qta.icon('fa6s.key'), t('Force Password Change'), self.tbl)
+            actionToggleActive = QAction(self.themeManager.getThemedIcon('user-check'), t('Activate'), self.tbl)
+        actionForcePasswordChange = QAction(self.themeManager.getThemedIcon('key'), t('Force Password Change'), self.tbl)
 
         actionView.triggered.connect(lambda: self.viewUser(row))
         actionEdit.triggered.connect(lambda: self.updateUser(row))

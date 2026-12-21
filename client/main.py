@@ -33,6 +33,7 @@ import helper.i18n as i18n
 from helper.i18n import t
 from pathlib import Path
 from ui.ThemeManager import ThemeManager
+from ui.widgets.PopupRounderHelper import PopupRounder
 
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
@@ -187,6 +188,7 @@ def on_logout():
 
 app = QApplication([])
 app.setQuitOnLastWindowClosed(False)
+PopupRounder.install(app)
 
 themeManager = ThemeManager(app)
 themeManager.load_saved_theme()

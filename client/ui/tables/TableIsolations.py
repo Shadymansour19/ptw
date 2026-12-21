@@ -121,7 +121,6 @@ class TablePTWIsolations(QWidget):
             return
         row = row.row()
         menu = QMenu(self.tbl)
-        menu.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
         actionDelete = QAction(qta.icon('fa6s.trash-can'), t('Delete'), self.tbl)
         actionDelete.triggered.connect(self.deleteSelectedRows)
         menu.addAction(actionDelete)

@@ -211,7 +211,7 @@ class MainWindow(QMainWindow):
         self.tabWaitingClsConfirmationPTWs = TablePTWs(self.stack, self.loggedUser, t("Waiting Close Confirmation PTWs"), themeManager)
         self.tabClosedPTWs = TablePTWs(self.stack, self.loggedUser, t("Closed PTWs"), themeManager)
         self.tabArchivedPTWs = TablePTWs(self.stack, self.loggedUser, t("Archived PTWs"), themeManager)
-        self.tabAllUsers = TableUsers(self.stack, self.loggedUser, t("All Users"))
+        self.tabAllUsers = TableUsers(self.stack, self.loggedUser, t("All Users"), themeManager)
         self.tabRisks = TableRisks(self.stack, self.loggedUser, t("All Risks"), readonly=False, selectable=False)
         self.tabRequestedICs = TableICs(self.stack, self.loggedUser, t("Requested ICs"), themeManager)
         self.tabUnderReviewICs = TableICs(self.stack, self.loggedUser, t("Under Review ICs"), themeManager)
@@ -225,7 +225,7 @@ class MainWindow(QMainWindow):
         self.tabClosedICs = TableICs(self.stack, self.loggedUser, t("Closed ICs"), themeManager)
         self.tabEquipmentStatus = TableEquipmentStatus(self.stack, self.loggedUser, t("Equipment Status"))
         self.tabServerLogs = TabServerLogs(self.stack, self.loggedUser, t("Server Logs"))
-        self.tabBackups = TableBackups(self.stack, self.loggedUser, t("Backups"))
+        self.tabBackups = TableBackups(self.stack, self.loggedUser, t("Backups"), themeManager)
 
         self._homeApprovalIdx: int | None = None
         self._homeRunningIdx: int | None = None
@@ -1589,7 +1589,6 @@ class MainWindow(QMainWindow):
             btn.setPopupMode(QToolButton.ToolButtonPopupMode.InstantPopup)
             btn.setProperty('class', 'top-bar')
             menu = QMenu(self)
-            menu.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground)
             for a in actions:
                 if a:
                     lbl = a.text()
