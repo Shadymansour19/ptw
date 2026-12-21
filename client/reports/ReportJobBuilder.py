@@ -1,21 +1,16 @@
-"""Qt (QTextDocument) version of the PTW / IC / MOS / risk assessment reports.
+"""Builders of the PTW / IC / MOS / risk assessment reports 
+ready to be rendered to any QPrinter (preview, print, PDF).
 
-Produces the same report format as `reports/PdfReports.py` (landscape-A4 permit and
-certificate pages with the QR code, logos and "Page X of Y" in the left margin, the
-diagonal "Printed @ ..." watermark, the same tables and signature blocks), but the
-body is laid out as rich text in a `QTextDocument` and painted page by page with a
-`QPainter`. Since everything is painted to a `QPrinter`, one report can be:
+Same report format as `reports/PdfReports.py` (landscape-A4 permit and certificate pages
+with the QR code, logos and "Page X of Y" in the left margin, the diagonal "Printed @ ..."
+watermark, the same tables and signature blocks), laid out as rich text in a
+`QTextDocument`. Each `build*Job` / `*Report` returns a `ReportPrintJob` (or None when
+there is nothing to print) that `DialogPreview.addPrintJob()` previews, prints or saves.
 
-  * written to a PDF file          -> `ReportJob.toPdf(path)`
-  * shown in a print preview       -> `ReportJob.preview(parent)`
-  * sent to a physical printer     -> `ReportJob.printOut(parent)` (shows QPrintDialog)
-
-Arabic needs no special handling here (unlike ReportLab): Qt shapes and reorders
-bidirectional text itself, so the text is passed through as-is and only the paragraph
-direction/alignment is set from `isRtlBase`.
-
-Requires PyQt6.
+Arabic needs no special handling: Qt shapes and reorders bidirectional text itself,
+only the paragraph direction/alignment is set from `isRtlBase`.
 """
+
 
 import html as _html
 import os
@@ -34,14 +29,21 @@ from network.clientRequests import ClientRequests
 from helper.utils import resource_path
 from reports.ArabicText import isRtlBase
 from reports.ReportHelpers import ReportHelpers
-from ui.dialogs.DialogPrintPreview import DialogPrintPreview
+
+
+import tempfile
+
+from PyQt6.QtCore import QRectF, QSizeF
+from PyQt6.QtGui import QPageSize, QPainter, QTextDocument
+from PyQt6.QtPrintSupport import QPrinter
 
 PT_PER_MM = 72.0 / 25.4
 PT_PER_INCH = 72.0
 BASE_FONT = "Helvetica, Arial, 'Noto Naskh Arabic'"
 
-class ReportJob:
-    """A report ready to be rendered: rich-text body + per-page decoration + page setup.
+
+class ReportPrintJob:
+    """Rich-text body + per-page decoration + page setup.
     The same job can be rendered any number of times to any QPrinter."""
 
     def __init__(self, html, orientation, marginsPt, decorate, filePrefix):
@@ -52,7 +54,7 @@ class ReportJob:
             marginsPt: (left, top, right, bottom) content margins in points.
             decorate: callable(painter, W, H, pageNo, total, scale) drawing the page
                 decoration in device pixels (`scale` = pixels per point).
-            filePrefix: prefix of the temp PDF file name.
+            filePrefix: prefix of temp / default file names.
         """
         self.html = html
         self.orientation = orientation
@@ -60,18 +62,19 @@ class ReportJob:
         self.decorate = decorate
         self.filePrefix = filePrefix
 
-    def configure(self, printer: QPrinter):
-        """Apply A4 + this report's orientation to a printer, drawing on the full page."""
+    def configure(self, printer: QPrinter) -> QPrinter:
+        """Apply A4 + this report's orientation, drawing on the full page."""
         printer.setPageSize(QPageSize(QPageSize.PageSizeId.A4))
         printer.setPageOrientation(self.orientation)
         printer.setFullPage(True)
         return printer
 
     def newPrinter(self) -> QPrinter:
+        """A fresh high-resolution printer already configured for this job."""
         return self.configure(QPrinter(QPrinter.PrinterMode.HighResolution))
 
     def paint(self, printer: QPrinter) -> bool:
-        """Render every page to `printer` (also the slot of QPrintPreviewDialog.paintRequested)."""
+        """Render every page to `printer` (also the slot of QPrintPreviewWidget.paintRequested)."""
         printer.setFullPage(True)
         dpi = printer.resolution()
         s = dpi / PT_PER_INCH
@@ -103,46 +106,30 @@ class ReportJob:
             painter.restore()
 
             painter.save()
-            self.decorate(painter, W, H, page + 1, total, s)
+            self.decorate(painter, W, H, page + 1, total, s)   # on top of the body
             painter.restore()
         painter.end()
         return True
 
     def toPdf(self, path: str) -> str:
-        """Write the report to a PDF file and return its path."""
-        printer = self.newPrinter()
+        """Write the report to a PDF file (own printer: never touches shared state)."""
+        printer = QPrinter(QPrinter.PrinterMode.HighResolution)
         printer.setOutputFormat(QPrinter.OutputFormat.PdfFormat)
         printer.setOutputFileName(path)
-        self.paint(printer)
+        self.configure(printer)
+        if not self.paint(printer):
+            raise RuntimeError(f'Could not write PDF: {path}')
         return path
 
     def toTempPdf(self) -> str:
-        """Write the report to a temp PDF file and return its path."""
         with tempfile.NamedTemporaryFile(delete=False, prefix=self.filePrefix, suffix='.pdf') as f:
             path = f.name
         return self.toPdf(path)
-    
-    def preview(self, parent=None, printer: QPrinter = None):
-        """Show the custom print preview dialog."""
-        printer = self.configure(printer) if printer else self.newPrinter()
-        DialogPrintPreview(self, printer, parent).exec()
-
-    def printOut(self, parent=None, printer: QPrinter = None, showDialog=True) -> bool:
-        """Print the report. With `showDialog` (default) the QPrintDialog is shown first;
-        returns False if the user cancelled."""
-        printer = self.configure(printer) if printer else self.newPrinter()
-        if showDialog:
-            dialog = QPrintDialog(printer, parent)
-            if not dialog.exec():
-                return False
-        return self.paint(printer)
 
 
-# --------------------------------------------------------------------------- the reports
-
-class ReportsPrinter:
+class ReportsPrintJobBuilder:
     """Namespace of QTextDocument-based report builders. `build*Job` return a
-    `ReportJob` (preview / print / save as you like); the other methods mirror the
+    `ReportPrintJob` (preview / print / save as you like); the other methods mirror the
     `PdfReports` API and deliver the job according to `output`."""
 
     SIDE_PANEL_MARGIN = 0.6 * PT_PER_INCH
@@ -158,15 +145,15 @@ class ReportsPrinter:
     def _loadFonts():
         """Register the bundled Arabic and signature fonts with Qt, once. Sets the font
         family stack used for signature names (Satisfy, falling back to italic Helvetica)."""
-        if ReportsPrinter._fontState['loaded']:
+        if ReportsPrintJobBuilder._fontState['loaded']:
             return
-        for rel in ('ui/assets/fonts/NotoNaskhArabic/NotoNaskhArabic-Regular.ttf',
-                    'ui/assets/fonts/NotoNaskhArabic/NotoNaskhArabic-Bold.ttf'):
-            QFontDatabase.addApplicationFont(resource_path(rel))
-        fontId = QFontDatabase.addApplicationFont(resource_path('ui/assets/fonts/Satisfy/Satisfy-Regular.ttf'))
+        for rel in (':/fonts/NotoNaskhArabic/NotoNaskhArabic-Regular.ttf',
+                    ':/fonts/NotoNaskhArabic/NotoNaskhArabic-Bold.ttf'):
+            QFontDatabase.addApplicationFont(rel)
+        fontId = QFontDatabase.addApplicationFont(':/fonts/Satisfy/Satisfy-Regular.ttf')
         if fontId != -1 and QFontDatabase.applicationFontFamilies(fontId):
-            ReportsPrinter._fontState['signature'] = f"'{QFontDatabase.applicationFontFamilies(fontId)[0]}', 'Noto Naskh Arabic'"
-        ReportsPrinter._fontState['loaded'] = True
+            ReportsPrintJobBuilder._fontState['signature'] = f"'{QFontDatabase.applicationFontFamilies(fontId)[0]}', 'Noto Naskh Arabic'"
+        ReportsPrintJobBuilder._fontState['loaded'] = True
 
 
 
@@ -191,7 +178,7 @@ class ReportsPrinter:
             style += f'font-family:{family};'
         style += extra
         dirAttr = ' dir="rtl"' if rtl else ''
-        return f'<p align="{align}"{dirAttr} style="{style}">{ReportsPrinter._e(text) or "&nbsp;"}</p>'
+        return f'<p align="{align}"{dirAttr} style="{style}">{ReportsPrintJobBuilder._e(text) or "&nbsp;"}</p>'
 
 
     @staticmethod
@@ -199,7 +186,7 @@ class ReportsPrinter:
         """Section title, optionally starting a new page."""
         pb = 'page-break-before:always;' if pageBreak else ''
         return (f'<p align="{align}" style="margin-top:0px;margin-bottom:14px;margin-left:0px;margin-right:0px;'
-                f'font-size:{size}pt;font-weight:bold;{pb}">{ReportsPrinter._e(text)}</p>')
+                f'font-size:{size}pt;font-weight:bold;{pb}">{ReportsPrintJobBuilder._e(text)}</p>')
 
 
     @staticmethod
@@ -218,7 +205,7 @@ class ReportsPrinter:
         if not items:
             return ''
         lis = ''.join(
-            f'<li{ReportsPrinter._rtlAttr(i)} style="font-size:{size}pt;">{ReportsPrinter._e(i)}</li>' for i in items)
+            f'<li{ReportsPrintJobBuilder._rtlAttr(i)} style="font-size:{size}pt;">{ReportsPrintJobBuilder._e(i)}</li>' for i in items)
         return f'<ul style="margin-top:0px;margin-bottom:0px;-qt-list-indent:1;">{lis}</ul>'
 
 
@@ -249,12 +236,12 @@ class ReportsPrinter:
                 label, sig, ts = col if col is not None else ('', '', '')
                 border = line if col is not None else ''
                 rows[0] += (f'<td width="{widthPct:.2f}%" valign="middle" style="{border}">'
-                            f'{ReportsPrinter._p(label, 13, True, "center", force=False)}</td>')
+                            f'{ReportsPrintJobBuilder._p(label, 13, True, "center", force=False)}</td>')
                 rows[1] += (f'<td valign="middle" style="{border}">'
-                            f'{ReportsPrinter._p(sig, 16, False, "center", ReportsPrinter._fontState["signature"], force=False)}</td>')
-                rows[2] += f'<td valign="middle">{ReportsPrinter._p(ts, 12, False, "center", force=False)}</td>'
+                            f'{ReportsPrintJobBuilder._p(sig, 16, False, "center", ReportsPrintJobBuilder._fontState["signature"], force=False)}</td>')
+                rows[2] += f'<td valign="middle">{ReportsPrintJobBuilder._p(ts, 12, False, "center", force=False)}</td>'
             out.append('<table width="100%" border="0" cellspacing="0" cellpadding="4">'
-                       + ''.join(f'<tr>{r}</tr>' for r in rows) + '</table>' + ReportsPrinter._spacer(6))
+                       + ''.join(f'<tr>{r}</tr>' for r in rows) + '</table>' + ReportsPrintJobBuilder._spacer(6))
         return ''.join(out)
 
 
@@ -286,7 +273,7 @@ class ReportsPrinter:
         doc = QTextDocument()
         doc.documentLayout().setPaintDevice(p.device())
         doc.setDocumentMargin(0)
-        doc.setHtml(ReportsPrinter._wrapHtml(html))
+        doc.setHtml(ReportsPrintJobBuilder._wrapHtml(html))
         doc.setTextWidth(rect.width())
         p.save()
         p.translate(rect.left(), rect.top() + max((rect.height() - doc.size().height()) / 2.0, 0))
@@ -296,15 +283,15 @@ class ReportsPrinter:
 
     @staticmethod
     def _loadImage(rel) -> QImage:
-        return QImage(resource_path(rel))
+        return QImage(rel)
 
 
     @staticmethod
     def _sidePanelDecorator(qrPath, timestamp, margin, qrWidth, logoWidth):
         """Page decoration of the PTW/IC reports (all sizes in points): watermark, the two
         logos and the QR code in the left margin, "Page X of Y" under them."""
-        logoTop = ReportsPrinter._loadImage('ui/assets/logos/rashpetco-logo.png')
-        logoBottom = ReportsPrinter._loadImage('ui/assets/logos/burullus-logo.png')
+        logoTop = ReportsPrintJobBuilder._loadImage(':/logos/rashpetco-logo.png')
+        logoBottom = ReportsPrintJobBuilder._loadImage(':/logos/burullus-logo.png')
         qrImage = QImage(qrPath)
 
         def decorate(p: QPainter, W, H, pageNo, total, s):
@@ -324,7 +311,7 @@ class ReportsPrinter:
             centerX = (0.7 * margin + qrWidth / 2.0) * s
             p.drawText(QRectF(centerX - qrWidth * s / 2.0, (Hpt - margin - 24) * s, qrWidth * s, 30 * s),
                        (Qt.AlignmentFlag.AlignHCenter | Qt.AlignmentFlag.AlignTop).value, f'Page {pageNo} of {total}')
-            ReportsPrinter._watermark(p, W, H, f'Printed @ {timestamp}', 35)
+            ReportsPrintJobBuilder._watermark(p, W, H, f'Printed @ {timestamp}', 35)
 
         return decorate
 
@@ -333,8 +320,8 @@ class ReportsPrinter:
     def _headerDecorator(titleHtml, timestamp, logoWidth, sideFactor, xPt, widthPt, topPt, angle):
         """Page decoration of the MOS / risk reports: watermark plus a one-row header table
         (logo | title | logo) drawn at the top of every page (all sizes in points)."""
-        logo1 = ReportsPrinter._loadImage('ui/assets/logos/rashpetco-logo.png')
-        logo2 = ReportsPrinter._loadImage('ui/assets/logos/burullus-logo.png')
+        logo1 = ReportsPrintJobBuilder._loadImage(':/logos/rashpetco-logo.png')
+        logo2 = ReportsPrintJobBuilder._loadImage(':/logos/burullus-logo.png')
 
         def decorate(p: QPainter, W, H, pageNo, total, s):
             side = sideFactor * logoWidth * s
@@ -348,8 +335,8 @@ class ReportsPrinter:
             for (cx, cw), img in ((cells[0], logo1), (cells[2], logo2)):
                 p.drawImage(QRectF(cx + (cw - logoWidth * s) / 2.0, y + (h - logoWidth * s) / 2.0, logoWidth * s, logoWidth * s), img)
             cx, cw = cells[1]
-            ReportsPrinter._drawHtml(p, titleHtml, QRectF(cx + 6 * s, y, cw - 12 * s, h))
-            ReportsPrinter._watermark(p, W, H, f'Printed @ {timestamp}', angle)
+            ReportsPrintJobBuilder._drawHtml(p, titleHtml, QRectF(cx + 6 * s, y, cw - 12 * s, h))
+            ReportsPrintJobBuilder._watermark(p, W, H, f'Printed @ {timestamp}', angle)
 
         return decorate
 
@@ -376,22 +363,22 @@ class ReportsPrinter:
 
     @staticmethod
     def _sidePanelMargins():
-        m = ReportsPrinter.SIDE_PANEL_MARGIN
-        return (m + ReportsPrinter.QR_WIDTH, m * 0.7, m, m * 0.7)
+        m = ReportsPrintJobBuilder.SIDE_PANEL_MARGIN
+        return (m + ReportsPrintJobBuilder.QR_WIDTH, m * 0.7, m, m * 0.7)
 
     @staticmethod
     def _labelPct():
-        m, qr = ReportsPrinter.SIDE_PANEL_MARGIN, ReportsPrinter.QR_WIDTH
-        dataWidth = (ReportsPrinter._landscapeWidth() - 2 * m - qr)
-        return ReportsPrinter.LABELS_WIDTH / dataWidth * 100.0
+        m, qr = ReportsPrintJobBuilder.SIDE_PANEL_MARGIN, ReportsPrintJobBuilder.QR_WIDTH
+        dataWidth = (ReportsPrintJobBuilder._landscapeWidth() - 2 * m - qr)
+        return ReportsPrintJobBuilder.LABELS_WIDTH / dataWidth * 100.0
 
     @staticmethod
-    def buildPtwJob(ptw: PTW, attachNames=()) -> ReportJob:
+    def buildPtwJob(ptw: PTW, attachNames=()) -> ReportPrintJob:
         """Landscape-A4 PTW permit: Summary, Additional Info, Method of Statement,
         Approvals and Running Confirmations (same content as `PdfReports.ptwReport`)."""
-        ReportsPrinter._loadFonts()
+        ReportsPrintJobBuilder._loadFonts()
         timestamp = datetime.now().strftime('%d-%m-%Y - %H:%M:%S')
-        labelPct = ReportsPrinter._labelPct()
+        labelPct = ReportsPrintJobBuilder._labelPct()
 
         basicInfo = [
             ['PTW#', str(ptw.id)],
@@ -400,29 +387,29 @@ class ReportsPrinter:
             ['Status', ptw.runningStatusDisplay()],
             ['Request Date', str(ptw.request_date)],
             ['Department', str(ptw.department)],
-            ['Requestor', ReportsPrinter._nameFor(ptw.requestor) if ptw.requestor in globalData.allUsers else 'None'],
-            ['PA', ReportsPrinter._nameFor(ptw.getPerforming()) if ptw.getPerforming() in globalData.allUsers else 'None'],
+            ['Requestor', ReportsPrintJobBuilder._nameFor(ptw.requestor) if ptw.requestor in globalData.allUsers else 'None'],
+            ['PA', ReportsPrintJobBuilder._nameFor(ptw.getPerforming()) if ptw.getPerforming() in globalData.allUsers else 'None'],
             ['Location', str(ptw.location)],
             ['Equipment', str(ptw.equipment)],
             ['Area Class', str(ptw.area_class)],
             ['Description', str(ptw.description)],
         ]
-        body = [ReportsPrinter._title('Summery:'),
-                ReportsPrinter._kvTable([(ReportsPrinter._p(k, bold=True), ReportsPrinter._p(v)) for k, v in basicInfo], labelPct)]
+        body = [ReportsPrintJobBuilder._title('Summery:'),
+                ReportsPrintJobBuilder._kvTable([(ReportsPrintJobBuilder._p(k, bold=True), ReportsPrintJobBuilder._p(v)) for k, v in basicInfo], labelPct)]
 
         additional = [
-            (ReportsPrinter._p('Tools', bold=True), ReportsPrinter._bullets(ptw.tools)),
-            (ReportsPrinter._p('Hazards', bold=True), ReportsPrinter._bullets(ptw.hazards)),
-            (ReportsPrinter._p('Controls', bold=True), ReportsPrinter._bullets(ptw.controls)),
+            (ReportsPrintJobBuilder._p('Tools', bold=True), ReportsPrintJobBuilder._bullets(ptw.tools)),
+            (ReportsPrintJobBuilder._p('Hazards', bold=True), ReportsPrintJobBuilder._bullets(ptw.hazards)),
+            (ReportsPrintJobBuilder._p('Controls', bold=True), ReportsPrintJobBuilder._bullets(ptw.controls)),
         ]
         if ptw.miwi:
-            additional.append((ReportsPrinter._p('MIWI', bold=True), ReportsPrinter._bullets([ptw.miwi])))
+            additional.append((ReportsPrintJobBuilder._p('MIWI', bold=True), ReportsPrintJobBuilder._bullets([ptw.miwi])))
         if attachNames:
-            additional.append((ReportsPrinter._p('Attachments', bold=True), ReportsPrinter._bullets(list(attachNames))))
-        body += [ReportsPrinter._title('Additional Info:', pageBreak=True), ReportsPrinter._kvTable(additional, labelPct)]
+            additional.append((ReportsPrintJobBuilder._p('Attachments', bold=True), ReportsPrintJobBuilder._bullets(list(attachNames))))
+        body += [ReportsPrintJobBuilder._title('Additional Info:', pageBreak=True), ReportsPrintJobBuilder._kvTable(additional, labelPct)]
 
         if ptw.mos:
-            body += [ReportsPrinter._title('Method Of Statement:', pageBreak=True), ReportsPrinter._bullets(ptw.mos.split('\n'))]
+            body += [ReportsPrintJobBuilder._title('Method Of Statement:', pageBreak=True), ReportsPrintJobBuilder._bullets(ptw.mos.split('\n'))]
 
         def lastApprovalFor(approver):
             match = None
@@ -449,22 +436,22 @@ class ReportsPrinter:
             ('PA', globalData.allUsers[performing].getName() if performing in globalData.allUsers else str(performing or ''), ptw.getPerformingTimestamp() or ''),
             ('IA', globalData.allUsers[issuing].getName() if issuing in globalData.allUsers else str(issuing or ''), ptw.getIssuingTimestamp() or ''),
         ]
-        body += [ReportsPrinter._title('Approvals:', pageBreak=True), ReportsPrinter._sigTables(approvals), ReportsPrinter._spacer(10),
-                 ReportsPrinter._title('Running Confirmations:'), ReportsPrinter._sigTables(running)]
+        body += [ReportsPrintJobBuilder._title('Approvals:', pageBreak=True), ReportsPrintJobBuilder._sigTables(approvals), ReportsPrintJobBuilder._spacer(10),
+                 ReportsPrintJobBuilder._title('Running Confirmations:'), ReportsPrintJobBuilder._sigTables(running)]
 
         qrPath = ReportHelpers.makeQrWithLogo(ptw)
-        decorate = ReportsPrinter._sidePanelDecorator(qrPath, timestamp, ReportsPrinter.SIDE_PANEL_MARGIN, ReportsPrinter.QR_WIDTH, ReportsPrinter.LOGO_WIDTH)
-        return ReportJob(ReportsPrinter._wrapHtml(''.join(body)), QPageLayout.Orientation.Landscape,
-                         ReportsPrinter._sidePanelMargins(), decorate, f'ptw-{ptw.id}-')
+        decorate = ReportsPrintJobBuilder._sidePanelDecorator(qrPath, timestamp, ReportsPrintJobBuilder.SIDE_PANEL_MARGIN, ReportsPrintJobBuilder.QR_WIDTH, ReportsPrintJobBuilder.LOGO_WIDTH)
+        return ReportPrintJob(ReportsPrintJobBuilder._wrapHtml(''.join(body)), QPageLayout.Orientation.Landscape,
+                         ReportsPrintJobBuilder._sidePanelMargins(), decorate, f'ptw-{ptw.id}-')
 
     @staticmethod
-    def buildIcJob(ic: IC) -> ReportJob:
+    def buildIcJob(ic: IC) -> ReportPrintJob:
         """Landscape-A4 IC: Summary, Isolation Items, Linked PTWs, Approvals and the
         isolate / sanction / re-isolate / de-isolate signature sequences (same content
         as `PdfReports.icReport`)."""
-        ReportsPrinter._loadFonts()
+        ReportsPrintJobBuilder._loadFonts()
         timestamp = datetime.now().strftime('%d-%m-%Y - %H:%M:%S')
-        labelPct = ReportsPrinter._labelPct()
+        labelPct = ReportsPrintJobBuilder._labelPct()
 
         basicInfo = [
             ['IC#', str(ic.id)],
@@ -474,33 +461,33 @@ class ReportsPrinter:
             ['Request Date', str(ic.requestor_timestamp)],
             ['Requestor Dept', str(ic.requestor_department)],
             ['Execution Dept', str(ic.execution_department)],
-            ['Requestor', ReportsPrinter._nameFor(ic.requestor)],
+            ['Requestor', ReportsPrintJobBuilder._nameFor(ic.requestor)],
             ['Location', str(ic.location)],
             ['Equipment', str(ic.equipment)],
             ['Reason', str(ic.reason)],
             ['Long Term', (f'Yes - {ic.long_term_reason}' if ic.long_term_reason else 'Yes') if ic.long_term else 'No'],
         ]
-        body = [ReportsPrinter._title('Summery:'),
-                ReportsPrinter._kvTable([(ReportsPrinter._p(k, bold=True), ReportsPrinter._p(v)) for k, v in basicInfo], labelPct)]
+        body = [ReportsPrintJobBuilder._title('Summery:'),
+                ReportsPrintJobBuilder._kvTable([(ReportsPrintJobBuilder._p(k, bold=True), ReportsPrintJobBuilder._p(v)) for k, v in basicInfo], labelPct)]
 
         if ic.items:
             weights = [7, 16, 40, 11, 11, 11]
             headers = ['No.', 'Tag', 'Description', 'State', 'Lock#', 'Lock Box#']
             table = ['<table width="100%" border="1" cellspacing="0" cellpadding="6" style="border-collapse:collapse;border-color:#000000;">',
                      '<thead><tr>' + ''.join(
-                         f'<td width="{w * 100.0 / sum(weights):.2f}%" bgcolor="#cccccc" valign="middle">{ReportsPrinter._p(h, bold=True, align="center")}</td>'
+                         f'<td width="{w * 100.0 / sum(weights):.2f}%" bgcolor="#cccccc" valign="middle">{ReportsPrintJobBuilder._p(h, bold=True, align="center")}</td>'
                          for h, w in zip(headers, weights)) + '</tr></thead>']
             for i, item in enumerate(ic.items, start=1):
-                cells = [ReportsPrinter._p(i, align='center'), ReportsPrinter._p(item.tag or ''), ReportsPrinter._p(item.description or ''),
-                         ReportsPrinter._p(item.state or '', align='center'),
-                         ReportsPrinter._p(item.lock_num or '', align='center', force=False),
-                         ReportsPrinter._p(item.lock_box_num or '', align='center', force=False)]
+                cells = [ReportsPrintJobBuilder._p(i, align='center'), ReportsPrintJobBuilder._p(item.tag or ''), ReportsPrintJobBuilder._p(item.description or ''),
+                         ReportsPrintJobBuilder._p(item.state or '', align='center'),
+                         ReportsPrintJobBuilder._p(item.lock_num or '', align='center', force=False),
+                         ReportsPrintJobBuilder._p(item.lock_box_num or '', align='center', force=False)]
                 table.append('<tr>' + ''.join(f'<td valign="middle">{c}</td>' for c in cells) + '</tr>')
             table.append('</table>')
-            body += [ReportsPrinter._title('Isolation Items:', pageBreak=True), ''.join(table)]
+            body += [ReportsPrintJobBuilder._title('Isolation Items:', pageBreak=True), ''.join(table)]
 
         if ic.linked_ptws:
-            body += [ReportsPrinter._title('Linked PTWs:', pageBreak=True), ReportsPrinter._bullets([f'PTW #{i}' for i in ic.linked_ptws])]
+            body += [ReportsPrintJobBuilder._title('Linked PTWs:', pageBreak=True), ReportsPrintJobBuilder._bullets([f'PTW #{i}' for i in ic.linked_ptws])]
 
         def lastApprovalFor(approver):
             match = None
@@ -514,71 +501,71 @@ class ReportsPrinter:
             for approver in stage:
                 approval = lastApprovalFor(approver)
                 if approval and approval.action == IC.ApprovalActions.APPROVED:
-                    approvals.append((str(approver), ReportsPrinter._nameFor(approval.username), approval.timestamp or ''))
+                    approvals.append((str(approver), ReportsPrintJobBuilder._nameFor(approval.username), approval.timestamp or ''))
                 else:
                     approvals.append((str(approver), '', ''))
         while len(approvals) < 5:
             approvals.append(None)
 
         isolate = [
-            ('Isolate Requested', ReportsPrinter._nameFor(ic.isolate_requestor), ic.isolate_requestor_timestamp or ''),
-            (f'Isolate {ic.isolate_issuing_action}' if ic.isolate_issuing_action else 'Isolate Confirmed', ReportsPrinter._nameFor(ic.isolate_issuing), ic.isolate_issuing_timestamp or ''),
-            ('Isolate Carried Out', ReportsPrinter._nameFor(ic.isolate_isolator), ic.isolate_isolator_timestamp or ''),
+            ('Isolate Requested', ReportsPrintJobBuilder._nameFor(ic.isolate_requestor), ic.isolate_requestor_timestamp or ''),
+            (f'Isolate {ic.isolate_issuing_action}' if ic.isolate_issuing_action else 'Isolate Confirmed', ReportsPrintJobBuilder._nameFor(ic.isolate_issuing), ic.isolate_issuing_timestamp or ''),
+            ('Isolate Carried Out', ReportsPrintJobBuilder._nameFor(ic.isolate_isolator), ic.isolate_isolator_timestamp or ''),
         ]
         sanction = [
-            ('Sanction Requested', ReportsPrinter._nameFor(ic.sanction_requestor), ic.sanction_requestor_timestamp or ''),
-            ('Sanction Confirmed', ReportsPrinter._nameFor(ic.sanction_issuing), ic.sanction_issuing_timestamp or ''),
-            ('Sanction Carried Out', ReportsPrinter._nameFor(ic.sanction_isolator), ic.sanction_isolator_timestamp or ''),
+            ('Sanction Requested', ReportsPrintJobBuilder._nameFor(ic.sanction_requestor), ic.sanction_requestor_timestamp or ''),
+            ('Sanction Confirmed', ReportsPrintJobBuilder._nameFor(ic.sanction_issuing), ic.sanction_issuing_timestamp or ''),
+            ('Sanction Carried Out', ReportsPrintJobBuilder._nameFor(ic.sanction_isolator), ic.sanction_isolator_timestamp or ''),
         ]
         reisolate = [
-            ('Re-isolate Requested', ReportsPrinter._nameFor(ic.reisolate_requestor), ic.reisolate_requestor_timestamp or ''),
-            ('Re-isolate Confirmed', ReportsPrinter._nameFor(ic.reisolate_issuing), ic.reisolate_issuing_timestamp or ''),
-            ('Re-isolate Carried Out', ReportsPrinter._nameFor(ic.reisolate_isolator), ic.reisolate_isolator_timestamp or ''),
+            ('Re-isolate Requested', ReportsPrintJobBuilder._nameFor(ic.reisolate_requestor), ic.reisolate_requestor_timestamp or ''),
+            ('Re-isolate Confirmed', ReportsPrintJobBuilder._nameFor(ic.reisolate_issuing), ic.reisolate_issuing_timestamp or ''),
+            ('Re-isolate Carried Out', ReportsPrintJobBuilder._nameFor(ic.reisolate_isolator), ic.reisolate_isolator_timestamp or ''),
         ]
         deisolate = [
-            ('De-isolate Requested', ReportsPrinter._nameFor(ic.deisolate_requestor), ic.deisolate_requestor_timestamp or ''),
-            (f'De-isolate {ic.deisolate_issuing_action}' if ic.deisolate_issuing_action else 'De-isolate Confirmed', ReportsPrinter._nameFor(ic.deisolate_issuing), ic.deisolate_issuing_timestamp or ''),
-            ('De-isolate Carried Out', ReportsPrinter._nameFor(ic.deisolate_isolator), ic.deisolate_isolator_timestamp or ''),
+            ('De-isolate Requested', ReportsPrintJobBuilder._nameFor(ic.deisolate_requestor), ic.deisolate_requestor_timestamp or ''),
+            (f'De-isolate {ic.deisolate_issuing_action}' if ic.deisolate_issuing_action else 'De-isolate Confirmed', ReportsPrintJobBuilder._nameFor(ic.deisolate_issuing), ic.deisolate_issuing_timestamp or ''),
+            ('De-isolate Carried Out', ReportsPrintJobBuilder._nameFor(ic.deisolate_isolator), ic.deisolate_isolator_timestamp or ''),
         ]
-        body += [ReportsPrinter._title('Approvals:', pageBreak=True), ReportsPrinter._sigTables(approvals),
-                 ReportsPrinter._title('Isolation:', pageBreak=True), ReportsPrinter._sigTables(isolate), ReportsPrinter._spacer(10),
-                 ReportsPrinter._title('Sanction for Test:'), ReportsPrinter._sigTables(sanction), ReportsPrinter._spacer(10),
-                 ReportsPrinter._title('Re-isolation:'), ReportsPrinter._sigTables(reisolate), ReportsPrinter._spacer(10),
-                 ReportsPrinter._title('De-isolation:'), ReportsPrinter._sigTables(deisolate)]
+        body += [ReportsPrintJobBuilder._title('Approvals:', pageBreak=True), ReportsPrintJobBuilder._sigTables(approvals),
+                 ReportsPrintJobBuilder._title('Isolation:', pageBreak=True), ReportsPrintJobBuilder._sigTables(isolate), ReportsPrintJobBuilder._spacer(10),
+                 ReportsPrintJobBuilder._title('Sanction for Test:'), ReportsPrintJobBuilder._sigTables(sanction), ReportsPrintJobBuilder._spacer(10),
+                 ReportsPrintJobBuilder._title('Re-isolation:'), ReportsPrintJobBuilder._sigTables(reisolate), ReportsPrintJobBuilder._spacer(10),
+                 ReportsPrintJobBuilder._title('De-isolation:'), ReportsPrintJobBuilder._sigTables(deisolate)]
 
         qrPath = ReportHelpers.makeQrWithLogoIC(ic)
-        decorate = ReportsPrinter._sidePanelDecorator(qrPath, timestamp, ReportsPrinter.SIDE_PANEL_MARGIN, ReportsPrinter.QR_WIDTH, ReportsPrinter.LOGO_WIDTH)
-        return ReportJob(ReportsPrinter._wrapHtml(''.join(body)), QPageLayout.Orientation.Landscape,
-                         ReportsPrinter._sidePanelMargins(), decorate, f'ic-{ic.id}-')
+        decorate = ReportsPrintJobBuilder._sidePanelDecorator(qrPath, timestamp, ReportsPrintJobBuilder.SIDE_PANEL_MARGIN, ReportsPrintJobBuilder.QR_WIDTH, ReportsPrintJobBuilder.LOGO_WIDTH)
+        return ReportPrintJob(ReportsPrintJobBuilder._wrapHtml(''.join(body)), QPageLayout.Orientation.Landscape,
+                         ReportsPrintJobBuilder._sidePanelMargins(), decorate, f'ic-{ic.id}-')
 
     @staticmethod
-    def buildMosJob(mos: str, ptwId, ptwTitle) -> ReportJob:
+    def buildMosJob(mos: str, ptwId, ptwTitle) -> ReportPrintJob:
         """Portrait-A4 Method of Statement: logo | "MOS for PTW# <id>" | logo header on
         every page, then the steps as a bulleted list. None if `mos` is empty."""
         if not mos:
             return None
-        ReportsPrinter._loadFonts()
+        ReportsPrintJobBuilder._loadFonts()
         timestamp = datetime.now().strftime('%d-%m-%Y - %H:%M:%S')
         logo, margin = 30 * PT_PER_MM, 0.8 * PT_PER_INCH
         pageW = 210 * PT_PER_MM
 
-        titleHtml = ReportsPrinter._p(f'MOS for PTW# {ptwId}', 20, True, 'center', force=False) \
-            + ReportsPrinter._p(ptwTitle, 20, True, 'center', force=False)
-        decorate = ReportsPrinter._headerDecorator(titleHtml, timestamp, logo, 1.1, margin, pageW - 2 * margin, margin - 6, 55)
-        body = ReportsPrinter._title('Method of Statement:', size=20, align='center') + ReportsPrinter._bullets(mos.split('\n'))
-        return ReportJob(ReportsPrinter._wrapHtml(body), QPageLayout.Orientation.Portrait,
+        titleHtml = ReportsPrintJobBuilder._p(f'MOS for PTW# {ptwId}', 20, True, 'center', force=False) \
+            + ReportsPrintJobBuilder._p(ptwTitle, 20, True, 'center', force=False)
+        decorate = ReportsPrintJobBuilder._headerDecorator(titleHtml, timestamp, logo, 1.1, margin, pageW - 2 * margin, margin - 6, 55)
+        body = ReportsPrintJobBuilder._title('Method of Statement:', size=20, align='center') + ReportsPrintJobBuilder._bullets(mos.split('\n'))
+        return ReportPrintJob(ReportsPrintJobBuilder._wrapHtml(body), QPageLayout.Orientation.Portrait,
                          (margin, 1.5 * margin + logo, margin, margin), decorate, f'mos-{ptwId}-')
 
     @staticmethod
-    def buildRiskJob(riskAssessment: RiskAssessment) -> ReportJob:
+    def buildRiskJob(riskAssessment: RiskAssessment) -> ReportPrintJob:
         """Landscape-A4 specific risk assessment table with a repeating two-row header
         and the logo | title | logo page header. None if there are no risks."""
         if not riskAssessment or not riskAssessment.risks:
             return None
-        ReportsPrinter._loadFonts()
+        ReportsPrintJobBuilder._loadFonts()
         timestamp = datetime.now().strftime('%d-%m-%Y - %H:%M:%S')
         logo, margin = 35 * PT_PER_MM, 0.35 * PT_PER_INCH
-        pageW = ReportsPrinter._landscapeWidth()
+        pageW = ReportsPrintJobBuilder._landscapeWidth()
         ptwId, title = riskAssessment.ptw_id, riskAssessment.title
 
         weights = [8, 30, 32, 4, 4, 9, 52, 5, 5, 10, 20]
@@ -586,11 +573,11 @@ class ReportsPrinter:
         pct = [f'{w * 100 / total:.2f}%' for w in weights]
 
         def head(text):
-            return ReportsPrinter._p(text, 14, True, 'center', force=False)
+            return ReportsPrintJobBuilder._p(text, 14, True, 'center', force=False)
 
         def bulleted(text):
             lines = [l for l in (text or '').split('\n') if l.strip()]
-            return ''.join(ReportsPrinter._p('• ' + l, 12, extra='margin-left:10px;text-indent:-10px;') for l in lines)
+            return ''.join(ReportsPrintJobBuilder._p('• ' + l, 12, extra='margin-left:10px;text-indent:-10px;') for l in lines)
 
         def slr(text):
             t = text or ''
@@ -610,69 +597,36 @@ class ReportsPrinter:
         for n, item in enumerate(riskAssessment.risks, start=1):
             sf, lf, rf = slr(item.free_analysis)
             sc, lc, rc = slr(item.ctrl_analysis)
-            cells = [ReportsPrinter._p(n, 12, align='center'), bulleted(item.hazard), bulleted(item.effect),
-                     ReportsPrinter._p(sf, 12, align='center'), ReportsPrinter._p(lf, 12, align='center'), ReportsPrinter._p(rf, 12, align='center'),
+            cells = [ReportsPrintJobBuilder._p(n, 12, align='center'), bulleted(item.hazard), bulleted(item.effect),
+                     ReportsPrintJobBuilder._p(sf, 12, align='center'), ReportsPrintJobBuilder._p(lf, 12, align='center'), ReportsPrintJobBuilder._p(rf, 12, align='center'),
                      bulleted(item.ctrl),
-                     ReportsPrinter._p(sc, 12, align='center'), ReportsPrinter._p(lc, 12, align='center'), ReportsPrinter._p(rc, 12, align='center'),
-                     ReportsPrinter._p(item.eval, 12, align='center', force=False)]
+                     ReportsPrintJobBuilder._p(sc, 12, align='center'), ReportsPrintJobBuilder._p(lc, 12, align='center'), ReportsPrintJobBuilder._p(rc, 12, align='center'),
+                     ReportsPrintJobBuilder._p(item.eval, 12, align='center', force=False)]
             rows.append('<tr>' + ''.join(f'<td valign="middle">{c}</td>' for c in cells) + '</tr>')
         rows.append('</table>')
 
-        titleHtml = ((ReportsPrinter._p(f'PTW#{ptwId} - Specific Risk Assessment', 20, True, 'center', force=False)) if ptwId else '') \
-            + ReportsPrinter._p(title, 20, True, 'center', force=False)
-        decorate = ReportsPrinter._headerDecorator(titleHtml, timestamp, logo, 1.2, 2 * margin, pageW - 4 * margin, margin - 6, 35)
-        return ReportJob(ReportsPrinter._wrapHtml(''.join(rows), 12),
+        titleHtml = ((ReportsPrintJobBuilder._p(f'PTW#{ptwId} - Specific Risk Assessment', 20, True, 'center', force=False)) if ptwId else '') \
+            + ReportsPrintJobBuilder._p(title, 20, True, 'center', force=False)
+        decorate = ReportsPrintJobBuilder._headerDecorator(titleHtml, timestamp, logo, 1.2, 2 * margin, pageW - 4 * margin, margin - 6, 35)
+        return ReportPrintJob(ReportsPrintJobBuilder._wrapHtml(''.join(rows), 12),
                          QPageLayout.Orientation.Landscape,
                          (2 * margin, 1.5 * margin + logo, 2 * margin, margin), decorate, f'risk-{ptwId}-')
 
-    # ---- delivery
-
     @staticmethod
-    def deliver(job: ReportJob, output='pdf', parent=None, printer: QPrinter = None):
-        """Deliver a job: output='pdf' writes a temp PDF and opens it in the default
-        viewer (returns its path), 'preview' shows the Qt print preview dialog,
-        'print' shows the print dialog (or prints straight to `printer` if one is
-        given without a dialog - use `job.printOut(showDialog=False)` for that)."""
-        if job is None:
-            return None
-        if output == 'pdf':
-            path = job.toTempPdf()
-            ReportHelpers.openPDF(path)
-            return path
-        if output == 'preview':
-            job.preview(parent, printer)
-        elif output == 'print':
-            job.printOut(parent, printer)
-        else:
-            raise ValueError(f"Unknown output '{output}' (expected 'pdf', 'preview' or 'print')")
-        return None
-
-    @staticmethod
-    def ptwReport(loggedUser, ptw: PTW, output='pdf', parent=None, printer: QPrinter = None):
-        """Qt version of `PdfReports.ptwReport`: builds the permit and delivers it
-        according to `output` ('pdf' | 'preview' | 'print'), then opens the related
-        documents (MIWI, risk assessment, attachments, required docs) in the default
-        PDF viewer. Returns an error string if the MIWI couldn't be fetched, else None."""
+    def ptwReport(loggedUser, ptw: PTW) -> ReportPrintJob:
         err, attachNames = ClientRequests.getPtwAttachmentNames(loggedUser, ptw.id)
         if err:
             attachNames = []
-        ReportsPrinter.deliver(ReportsPrinter.buildPtwJob(ptw, attachNames), output, parent, printer)
-        return ReportHelpers.openPtwRelatedDocuments(
-            loggedUser, ptw, lambda risk: ReportsPrinter.riskAssessmentReport(risk))
+        return ReportsPrintJobBuilder.buildPtwJob(ptw, attachNames)
 
     @staticmethod
-    def icReport(loggedUser, ic: IC, output='pdf', parent=None, printer: QPrinter = None):
-        """Qt version of `PdfReports.icReport`."""
-        ReportsPrinter.deliver(ReportsPrinter.buildIcJob(ic), output, parent, printer)
+    def icReport(ic: IC) -> ReportPrintJob:
+        return ReportsPrintJobBuilder.buildIcJob(ic)
 
     @staticmethod
-    def MOSReport(mos: str, ptwId, ptwTitle, output='pdf', parent=None, printer: QPrinter = None):
-        """Qt version of `PdfReports.MOSReport` (no-op if `mos` is empty)."""
-        ReportsPrinter.deliver(ReportsPrinter.buildMosJob(mos, ptwId, ptwTitle), output, parent, printer)
+    def MOSReport(mos: str, ptwId, ptwTitle) -> ReportPrintJob:
+        return ReportsPrintJobBuilder.buildMosJob(mos, ptwId, ptwTitle)
 
     @staticmethod
-    def riskAssessmentReport(riskAssessment: RiskAssessment = None, output='pdf', parent=None, printer: QPrinter = None):
-        """Qt version of `PdfReports.riskAssessmentReport` (no-op if there are no risks)."""
-        ReportsPrinter.deliver(ReportsPrinter.buildRiskJob(riskAssessment), output, parent, printer)
-
-
+    def riskAssessmentReport(riskAssessment: RiskAssessment = None) -> ReportPrintJob:
+        return ReportsPrintJobBuilder.buildRiskJob(riskAssessment)

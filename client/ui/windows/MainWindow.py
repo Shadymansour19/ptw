@@ -50,7 +50,8 @@ from network.clientRequests import ClientRequests
 from network.requestConfig import SERVER_URL, VERIFY
 from GlobalData import globalData
 from reports.PdfReports import PdfReports
-from reports.ReportsPrinter import ReportsPrinter
+from reports.ReportJobBuilder import ReportsPrintJobBuilder
+from ui.dialogs.DialogPrintPreview import DialogPrintPreview
 from reports.ExcelReports import ExcelReports
 from reports.ReportHelpers import ReportHelpers
 from network.SSEListener import SSEListener
@@ -1137,7 +1138,10 @@ class MainWindow(QMainWindow):
         while it's produced."""
         self._refreshOverlay.showBusy()
         try:
-            ReportsPrinter.icReport(self.loggedUser, ic, output='preview')
+            dialog = DialogPrintPreview(self)
+            dialog.addPrintJob(ReportsPrintJobBuilder.icReport(ic))
+            dialog.exec()
+            # ReportsPrintJobBuilder.icReport(self.loggedUser, ic, output='preview')
             # PdfReports.icReport(self.loggedUser, ic)
         finally:
             self._refreshOverlay.hideBusy()
@@ -2145,7 +2149,34 @@ class MainWindow(QMainWindow):
         while it's produced."""
         self._refreshOverlay.showBusy()
         try:
-            ReportsPrinter.ptwReport(self.loggedUser, ptw, output='preview')
+            dialog = DialogPrintPreview(self)
+            dialog.addPrintJob(ReportsPrintJobBuilder.ptwReport(self.loggedUser, ptw))
+
+            err, ptwSpecificRisk = ClientRequests.getPTWSpecificRiskAssessment(self.loggedUser, ptw.id)
+            if not err:
+                dialog.addPrintJob(ReportsPrintJobBuilder.riskAssessmentReport(ptwSpecificRisk))
+
+            if ptw.miwi:
+                err, filepath = ClientRequests.getMIWI(self.loggedUser, ptw.miwi, department=ptw.department)
+                if not err:
+                    dialog.addPdf(filepath)
+
+            err, attachs = ClientRequests.getPtwAttachmentNames(self.loggedUser, ptw.id)
+            if err:
+                attachs = []
+
+            for attach in attachs:
+                err, filepath = ClientRequests.getPtwAttachment(self.loggedUser, ptw.id, attach)
+                if err:
+                    print(f"Failed to fetch attachment '{attach}': {err}")
+                else:
+                    dialog.addPdf(filepath)
+
+            requiredDocsPath = ReportHelpers.requiredDocsPdf(ptw)
+            if requiredDocsPath:
+                dialog.addPdf(requiredDocsPath)
+
+            dialog.exec()
             # PdfReports.ptwReport(self.loggedUser, ptw)
         finally:
             self._refreshOverlay.hideBusy()

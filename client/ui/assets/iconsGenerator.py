@@ -102,6 +102,8 @@ ICONS = {
     'page-single': 'fa6s.file',
     'page-facing': 'fa6s.book-open',
     'page-all': 'fa6s.table-cells-large',
+    'save-all': 'mdi6.content-save-all', 
+    'printer': 'mdi6.printer', 
 }
 
 COLORS = {

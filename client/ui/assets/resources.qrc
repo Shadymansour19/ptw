@@ -59,10 +59,12 @@
         <file alias="light-plug-circle-exclamation.svg">icons/light/plug-circle-exclamation.svg</file>
         <file alias="light-plus.svg">icons/light/plus.svg</file>
         <file alias="light-print.svg">icons/light/print.svg</file>
+        <file alias="light-printer.svg">icons/light/printer.svg</file>
         <file alias="light-rectangle-list.svg">icons/light/rectangle-list.svg</file>
         <file alias="light-refresh.svg">icons/light/refresh.svg</file>
         <file alias="light-reject.svg">icons/light/reject.svg</file>
         <file alias="light-request.svg">icons/light/request.svg</file>
+        <file alias="light-save-all.svg">icons/light/save-all.svg</file>
         <file alias="light-settings.svg">icons/light/settings.svg</file>
         <file alias="light-shield-check-outline.svg">icons/light/shield-check-outline.svg</file>
         <file alias="light-shield-check.svg">icons/light/shield-check.svg</file>
@@ -142,10 +144,12 @@
         <file alias="dark-plug-circle-exclamation.svg">icons/dark/plug-circle-exclamation.svg</file>
         <file alias="dark-plus.svg">icons/dark/plus.svg</file>
         <file alias="dark-print.svg">icons/dark/print.svg</file>
+        <file alias="dark-printer.svg">icons/dark/printer.svg</file>
         <file alias="dark-rectangle-list.svg">icons/dark/rectangle-list.svg</file>
         <file alias="dark-refresh.svg">icons/dark/refresh.svg</file>
         <file alias="dark-reject.svg">icons/dark/reject.svg</file>
         <file alias="dark-request.svg">icons/dark/request.svg</file>
+        <file alias="dark-save-all.svg">icons/dark/save-all.svg</file>
         <file alias="dark-settings.svg">icons/dark/settings.svg</file>
         <file alias="dark-shield-check-outline.svg">icons/dark/shield-check-outline.svg</file>
         <file alias="dark-shield-check.svg">icons/dark/shield-check.svg</file>

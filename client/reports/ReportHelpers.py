@@ -128,11 +128,15 @@ class ReportHelpers:
             subprocess.call(['xdg-open', filepath])
 
     @staticmethod
-    def openPDF(filepath: str, inApp : bool = True):
+    def openPDF(filepath: str, inApp : bool = True, parent=None, title: str = ''):
         """Open the given file in a new browser tab."""
         if inApp:
             from ui.dialogs.DialogPdfPreview import DialogPdfPreview
-            DialogPdfPreview(filepath).exec()
+            from ui.dialogs.DialogPreview import DialogPreview
+            dlg = DialogPreview(parent, title or 'Preview')
+            dlg.addPdf(filepath, title)
+            dlg.exec()
+            return
         else:
             webbrowser.open_new_tab(filepath)
 

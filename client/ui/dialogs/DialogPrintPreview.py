@@ -1,26 +1,54 @@
-from PyQt6.QtCore import Qt, QTimer
-from PyQt6.QtGui import QAction, QActionGroup, QKeySequence, QIntValidator
-from PyQt6.QtPrintSupport import QPrintPreviewWidget
-from PyQt6.QtWidgets import (QApplication, QDialog, QFileDialog, QLabel, QMessageBox,
-                             QSpinBox, QToolBar, QVBoxLayout, QLineEdit)
-from ui.ThemeManager import ThemeManager
+import os
+import re
+import shutil
+
+from PyQt6.QtCore import Qt, QPointF, QRectF, QSize, QTimer
+from PyQt6.QtGui import QAction, QActionGroup, QKeySequence, QIntValidator, QPainter, QPageLayout, QPageSize
+from PyQt6.QtPdf import QPdfDocument
+from PyQt6.QtPdfWidgets import QPdfView
+from PyQt6.QtPrintSupport import QPrintDialog, QPrintPreviewWidget, QPrinter
+from PyQt6.QtWidgets import (QApplication, QDialog, QFileDialog, QLabel, QLineEdit, QMessageBox,
+                             QTabWidget, QToolBar, QVBoxLayout)
+
 from reports.ReportHelpers import ReportHelpers
 
 
 class DialogPrintPreview(QDialog):
-    def __init__(self, job, printer, parent=None, title='Print Preview'):
+    """One preview dialog for any number of documents, each in its own tab. A tab is
+    either a ReportPrintJob (`addPrintJob`) or an existing PDF file (`addPdf`)."""
+
+    PDF_PRINT_DPI = 300   # cap when rasterizing a PDF for the printer
+
+    class _PdfTab:
+        def __init__(self, widget, document, name, path):
+            self.widget, self.document, self.name, self.path = widget, document, name, path
+
+    class _PrintJobTab:
+        def __init__(self, widget, job, printer, name):
+            self.widget, self.job, self.name = widget, job, name
+            self.tempPath = None
+            self.fitted = False
+            self.printer = printer
+
+    def __init__(self, parent=None, title='Preview'):
         super().__init__(parent)
-        self.job = job
         self.setWindowTitle(title)
         self.setWindowFlag(Qt.WindowType.WindowMaximizeButtonHint, True)
         screen = QApplication.primaryScreen().availableGeometry()
         self.resize(int(screen.width() * 0.8), int(screen.height() * 0.85))
 
-        self.preview = QPrintPreviewWidget(printer, self)
-        self.preview.setViewMode(QPrintPreviewWidget.ViewMode.SinglePageView)
-        self.preview.paintRequested.connect(job.paint)
-        self.preview.previewChanged.connect(self._sync)
-        
+        # Only used for printing (remembers the chosen printer between prints).
+        # Every print-job tab has its own printer for its preview.
+        self.printPrinter = QPrinter(QPrinter.PrinterMode.HighResolution)
+        self._items: list = []
+
+        self.tabs = QTabWidget(self)
+        self.tabs.setDocumentMode(True)
+        self.tabs.setTabsClosable(True)
+        self.tabs.tabBar().setVisible(False)
+        self.tabs.currentChanged.connect(lambda _: self._sync())
+        self.tabs.tabCloseRequested.connect(self._onTabCloseRequested)
+
         topBar = QToolBar(self)
         topBar.setProperty('class', 'top-bar')
         topBar.setMovable(False)
@@ -38,7 +66,6 @@ class DialogPrintPreview(QDialog):
                 group.addAction(a)
             if checked:
                 a.setChecked(True)
-
             a.triggered.connect(slot)
             topBar.addAction(a)
             btn = topBar.widgetForAction(a)
@@ -48,76 +75,320 @@ class DialogPrintPreview(QDialog):
                 a.changed.connect(lambda b=btn: (b.style().unpolish(b), b.style().polish(b)))
             return a
 
-        addAction(tip='Print', slot=self._print, iconName='print', shortcut='Ctrl+P')
-        addAction(tip='Save as PDF', slot=self._savePdf, iconName='floppy-disk', shortcut='Ctrl+S')
-        addAction(slot=self._openExternal, iconName='external-link', shortcut='Ctrl+O', tip='Open in external PDF viewer')
+        addAction(tip='Print', slot=self.printCurrent, iconName='print', shortcut='Ctrl+P')
+        addAction(tip='Print All', slot=self.printAll, iconName='printer', shortcut='Ctrl+Shift+P')
+        addAction(tip='Save as PDF', slot=self.saveCurrent, iconName='floppy-disk', shortcut='Ctrl+S')
+        addAction(tip='Save All as PDF', slot=self.saveAll, iconName='save-all', shortcut='Ctrl+Shift+S')
+        addAction(tip='Open in external PDF viewer', slot=self.openExternal, iconName='external-link', shortcut='Ctrl+O')
         topBar.addSeparator()
 
-        addAction(tip='Zoom Out', slot=lambda: self._zoom(self.preview.zoomOut), iconName='zoom-out', shortcut='Ctrl+-')
+        addAction(tip='Zoom Out', slot=lambda: self._zoom('out'), iconName='zoom-out', shortcut='Ctrl+-')
         self.zoomLabel = QLabel('100%')
         self.zoomLabel.setMinimumWidth(52)
         self.zoomLabel.setAlignment(Qt.AlignmentFlag.AlignCenter)
         topBar.addWidget(self.zoomLabel)
-        addAction(tip='Zoom In', slot=lambda: self._zoom(self.preview.zoomIn), iconName='zoom-in', shortcut='Ctrl++')
-        addAction(tip='Fit Width', slot=lambda: self._zoom(self.preview.fitToWidth), iconName='fit-width')
-        addAction(tip='Fit Page', slot=lambda: self._zoom(self.preview.fitInView), iconName='fit-page')
+        addAction(tip='Zoom In', slot=lambda: self._zoom('in'), iconName='zoom-in', shortcut='Ctrl++')
+        addAction(tip='Fit Width', slot=lambda: self._zoom('width'), iconName='fit-width')
+        addAction(tip='Fit Page', slot=lambda: self._zoom('page'), iconName='fit-page')
         topBar.addSeparator()
 
-        addAction(slot=lambda: self._goto(self.preview.currentPage() - 1), iconName='arrow-left', tip='Prev Page', shortcut='PgUp')
+        addAction(tip='Prev Page', slot=lambda: self.goto(self._currentPage() - 1), iconName='arrow-left', shortcut='PgUp')
         self.pageEdit = QLineEdit('1')
         self.pageEdit.setFixedWidth(48)
         self.pageEdit.setAlignment(Qt.AlignmentFlag.AlignCenter)
         self.pageEdit.setValidator(QIntValidator(1, 9999, self))
-        self.pageEdit.returnPressed.connect(lambda: self._goto(int(self.pageEdit.text() or 1)))
+        self.pageEdit.returnPressed.connect(lambda: self.goto(int(self.pageEdit.text() or 1)))
         topBar.addWidget(self.pageEdit)
         self.pageLabel = QLabel(' of 1 ')
         topBar.addWidget(self.pageLabel)
-        addAction(slot=lambda: self._goto(self.preview.currentPage() + 1), iconName='arrow-right', tip='Next Page', shortcut='PgDown')
+        addAction(tip='Next Page', slot=lambda: self.goto(self._currentPage() + 1), iconName='arrow-right', shortcut='PgDown')
         topBar.addSeparator()
 
-        g = QActionGroup(self)
-        addAction(tip='Single Page', slot=lambda: self.preview.setViewMode(QPrintPreviewWidget.ViewMode.SinglePageView), iconName='page-single', group=g, checked=True)
-        # addAction(tip='Facing Page', slot=lambda: self.preview.setViewMode(QPrintPreviewWidget.ViewMode.FacingPagesView), iconName='page-facing', group=g)
-        addAction(tip='All Pages', slot=lambda: self.preview.setViewMode(QPrintPreviewWidget.ViewMode.AllPagesView), iconName='page-all', group=g)
+        self.viewGroup = QActionGroup(self)
+        self.viewGroup.setExclusive(True)
+        self.singleAction = addAction(tip='Single Page', slot=lambda: self.setViewMode('single'),
+                                      iconName='page-single', group=self.viewGroup, checked=True)
+        self.allAction = addAction(tip='All Pages', slot=lambda: self.setViewMode('all'),
+                                   iconName='page-all', group=self.viewGroup)
 
         lyt = QVBoxLayout(self)
         lyt.setContentsMargins(0, 0, 0, 0)
         lyt.setSpacing(0)
         lyt.addWidget(topBar)
-        lyt.addWidget(self.preview, 1)
+        lyt.addWidget(self.tabs, 1)
 
-        QTimer.singleShot(0, lambda: self._zoom(self.preview.fitToWidth))
-    
-    def _sync(self):
-        n = max(self.preview.pageCount(), 1)
-        self.pageEdit.setText(str(self.preview.currentPage()))
+    # ------------------------------------------------------------------ adding / removing tabs
+
+    def addPrintJob(self, job, title=''):
+        """Add a ReportPrintJob as a tab. Returns the tab index, or -1 if `job` is None
+        (the report builders return None when there is nothing to print)."""
+        if job is None:
+            return -1
+        printer = job.newPrinter()
+        preview = QPrintPreviewWidget(printer, self)
+        preview.setViewMode(QPrintPreviewWidget.ViewMode.SinglePageView)
+        preview.paintRequested.connect(job.paint)
+        preview.previewChanged.connect(lambda: (preview.setCurrentPage(1), self._sync()))
+        name = title or job.filePrefix.rstrip('-') or 'Report'
+        return self._addTab(self._PrintJobTab(preview, job, printer, name))
+
+    def addPdf(self, path, title=''):
+        """Add an existing PDF file as a tab. Raises if it can't be opened."""
+        path = os.path.abspath(path)
+        if not os.path.isfile(path):
+            raise FileNotFoundError(f'PDF file not found: {path}')
+
+        document = QPdfDocument(self)
+        view = QPdfView(self)
+        view.setDocument(document)
+        view.setPageMode(QPdfView.PageMode.MultiPage)
+        view.setZoomMode(QPdfView.ZoomMode.FitToWidth)
+        view.pageNavigator().currentPageChanged.connect(self._sync)
+
+        name = title or os.path.splitext(os.path.basename(path))[0]
+        tab = self._PdfTab(view, document, name, path)
+        error = document.load(path)
+        if error != QPdfDocument.Error.None_:
+            view.deleteLater()
+            document.deleteLater()
+            raise RuntimeError(f'Could not load PDF: {path} ({error.name})')
+        return self._addTab(tab)
+
+    def _addTab(self, tab):
+        self._items.append(tab)
+        index = self.tabs.addTab(tab.widget, tab.name)
+        self.tabs.setCurrentIndex(index)
+        self.tabs.tabBar().setVisible(self.tabs.count() > 1)
+        self._sync()
+        return index
+
+    def removeTab(self, index=None):
+        index = self.tabs.currentIndex() if index is None else index
+        if not 0 <= index < self.tabs.count():
+            return
+        widget = self.tabs.widget(index)
+        tab = next((i for i in self._items if i.widget is widget), None)
+        if tab:
+            self._items.remove(tab)
+            self.tabs.removeTab(index)
+            tab.widget.deleteLater()
+            if isinstance(tab, self._PdfTab):
+                tab.document.deleteLater()
+        self.tabs.tabBar().setVisible(self.tabs.count() > 1)
+        self._sync()
+
+    def _onTabCloseRequested(self, index):
+        self.removeTab(index)
+        if not self._items:
+            self.reject()
+
+    # ------------------------------------------------------------------ state
+
+    def _active(self):
+        widget = self.tabs.currentWidget()
+        return next((i for i in self._items if i.widget is widget), None)
+
+    def _sync(self, *_):
+        item = self._active()
+        if not item:
+            self.pageEdit.setText('0')
+            self.pageLabel.setText(' of 0 ')
+            self.zoomLabel.setText('100%')
+            return
+
+        view = item.widget
+        if isinstance(item, self._PrintJobTab):
+            n, page, zoom = max(view.pageCount(), 1), view.currentPage(), view.zoomFactor()
+            single = view.viewMode() == QPrintPreviewWidget.ViewMode.SinglePageView
+            if not item.fitted and view.pageCount() > 0:     # first render: fit to width
+                item.fitted = True
+                QTimer.singleShot(0, lambda t=item: self._fitPrintTab(t))
+        else:
+            n, page, zoom = max(item.document.pageCount(), 1), view.pageNavigator().currentPage() + 1, view.zoomFactor()
+            single = view.pageMode() == QPdfView.PageMode.SinglePage
+
+        (self.singleAction if single else self.allAction).setChecked(True)
+        self.pageEdit.setText(str(page))
         self.pageLabel.setText(f' of {n} ')
-        self.zoomLabel.setText(f'{round(self.preview.zoomFactor() * 100)}%')
-    
-    def _zoom(self, fn):
-        fn()
+        self.zoomLabel.setText(f'{round(zoom * 100)}%')
+
+    def _fitPrintTab(self, tab):
+        if tab in self._items:
+            tab.widget.fitToWidth()
+            self._sync()
+
+    def _currentPage(self):
+        item = self._active()
+        if not item:
+            return 1
+        if isinstance(item, self._PrintJobTab):
+            return item.widget.currentPage()
+        return item.widget.pageNavigator().currentPage() + 1
+
+    def _pageCount(self, item):
+        return item.widget.pageCount() if isinstance(item, self._PrintJobTab) else item.document.pageCount()
+
+    # ------------------------------------------------------------------ navigation / zoom / view
+
+    def goto(self, page):
+        item = self._active()
+        if not item:
+            return
+        page = min(max(page, 1), max(self._pageCount(item), 1))
+        if isinstance(item, self._PrintJobTab):
+            item.widget.setCurrentPage(page)
+        else:
+            item.widget.pageNavigator().jump(page - 1, QPointF(0, 0))   # zoom 0 = keep current
         self._sync()
 
-    def _goto(self, page):
-        page = min(max(page, 1), max(self.preview.pageCount(), 1))
-        self.preview.setCurrentPage(page)
+    def _zoom(self, mode):
+        item = self._active()
+        if not item:
+            return
+        view = item.widget
+        if isinstance(item, self._PrintJobTab):
+            {'in': view.zoomIn, 'out': view.zoomOut, 'width': view.fitToWidth, 'page': view.fitInView}[mode]()
+        elif mode in ('in', 'out'):
+            view.setZoomMode(QPdfView.ZoomMode.Custom)
+            view.setZoomFactor(view.zoomFactor() * (1.2 if mode == 'in' else 1 / 1.2))
+        else:
+            view.setZoomMode(QPdfView.ZoomMode.FitToWidth if mode == 'width' else QPdfView.ZoomMode.FitInView)
         self._sync()
 
-    def _print(self):
-        self.job.printOut(self)
+    def setViewMode(self, mode):
+        item = self._active()
+        if not item:
+            return
+        single = mode == 'single'
+        if isinstance(item, self._PrintJobTab):
+            item.widget.setViewMode(QPrintPreviewWidget.ViewMode.SinglePageView if single
+                                    else QPrintPreviewWidget.ViewMode.AllPagesView)
+        else:
+            item.widget.setPageMode(QPdfView.PageMode.SinglePage if single else QPdfView.PageMode.MultiPage)
+        self._sync()
 
-    def _openExternal(self):
+    # ------------------------------------------------------------------ printing
+
+    def printCurrent(self):
+        item = self._active()
+        if item:
+            self._printItem(item)
+
+    def printAll(self):
+        current = self.tabs.currentIndex()
+        for item in self._items.copy():
+            self.tabs.setCurrentWidget(item.widget)      # so the user sees what is being printed
+            self._printItem(item)
+        if 0 <= current < self.tabs.count():
+            self.tabs.setCurrentIndex(current)
+
+    def _printItem(self, item):
         try:
-            ReportHelpers.openPDF(self.job.toTempPdf(), inApp=False)
+            if isinstance(item, self._PrintJobTab):
+                item.job.configure(self.printPrinter)
+                if QPrintDialog(self.printPrinter, self).exec():
+                    item.job.configure(self.printPrinter)    # keep A4 / the job's orientation
+                    item.job.paint(self.printPrinter)
+            else:
+                self._printPdf(item)
         except Exception as e:
-            QMessageBox.warning(self, 'Open in App', f'Could not open the file:\n{e}')
+            QMessageBox.warning(self, 'Print', f'Could not print:\n{e}')
 
-    def _savePdf(self):
-        defaultName = self.job.filePrefix.rstrip('-')
-        path, _ = QFileDialog.getSaveFileName(self, 'Save PDF', f'{defaultName}.pdf', 'PDF (*.pdf)')
-        if not path:
+    def _printPdf(self, item):
+        printer = self.printPrinter
+        first = item.document.pagePointSize(0)
+        printer.setPageSize(QPageSize(QPageSize.PageSizeId.A4))
+        printer.setPageOrientation(QPageLayout.Orientation.Landscape if first.width() > first.height()
+                                   else QPageLayout.Orientation.Portrait)
+        printer.setFullPage(False)
+        if not QPrintDialog(printer, self).exec():
+            return
+
+        painter = QPainter(printer)
+        if not painter.isActive():
+            raise RuntimeError('Printer is not available')
+        pageRect = printer.pageRect(QPrinter.Unit.DevicePixel)
+        ratio = min(printer.resolution(), self.PDF_PRINT_DPI) / printer.resolution()
+        for page in range(item.document.pageCount()):
+            if page:
+                printer.newPage()
+            pt = item.document.pagePointSize(page)
+            scale = min(pageRect.width() / pt.width(), pageRect.height() / pt.height())
+            w, h = pt.width() * scale, pt.height() * scale
+            target = QRectF(pageRect.x() + (pageRect.width() - w) / 2.0,
+                            pageRect.y() + (pageRect.height() - h) / 2.0, w, h)
+            image = item.document.render(page, QSize(max(int(w * ratio), 1), max(int(h * ratio), 1)))
+            if image.isNull():
+                continue
+            painter.fillRect(target, Qt.GlobalColor.white)
+            painter.drawImage(target, image)
+        painter.end()
+
+    # ------------------------------------------------------------------ saving / external
+
+    @staticmethod
+    def _safeName(name):
+        return re.sub(r'[<>:"/\\|?*#]+', '-', os.path.basename(name or '')).strip() or 'Preview'
+
+    def saveCurrent(self):
+        item = self._active()
+        if not item:
+            return
+        path, _ = QFileDialog.getSaveFileName(self, 'Save PDF', f'{self._safeName(item.name)}.pdf', 'PDF (*.pdf)')
+        if path:
+            self._saveItem(item, path, showError=True)
+
+    def saveAll(self):
+        if not self._items:
+            return
+        directory = QFileDialog.getExistingDirectory(self, 'Select Destination Folder')
+        if not directory:
+            return
+        errors = []
+        for item in self._items:
+            try:
+                self._saveItem(item, self._uniquePath(directory, item.name))
+            except Exception as e:
+                errors.append(f'{item.name}: {e}')
+        if errors:
+            QMessageBox.warning(self, 'Save All', 'Some files could not be saved:\n\n' + '\n'.join(errors))
+        else:
+            QMessageBox.information(self, 'Save All', f'All files saved successfully to:\n{directory}')
+
+    def _saveItem(self, item, path, showError=False):
+        if not path.lower().endswith('.pdf'):
+            path += '.pdf'
+        try:
+            if isinstance(item, self._PrintJobTab):
+                item.job.toPdf(path)
+            else:
+                shutil.copy2(item.path, path)
+        except Exception as e:
+            if not showError:
+                raise
+            QMessageBox.warning(self, 'Save PDF', f'Could not save the file:\n{e}')
+
+    def _uniquePath(self, directory, name):
+        name = self._safeName(name)
+        if name.lower().endswith('.pdf'):
+            name = name[:-4]
+        path, counter = os.path.join(directory, f'{name}.pdf'), 1
+        while os.path.exists(path):
+            path = os.path.join(directory, f'{name} ({counter}).pdf')
+            counter += 1
+        return path
+
+    def openExternal(self):
+        item = self._active()
+        if not item:
             return
         try:
-            self.job.toPdf(path)
+            if isinstance(item, self._PrintJobTab):
+                if not item.tempPath or not os.path.isfile(item.tempPath):
+                    item.tempPath = item.job.toTempPdf()
+                path = item.tempPath
+            else:
+                path = item.path
+            ReportHelpers.openPDF(path, inApp=False)
         except Exception as e:
-            QMessageBox.warning(self, 'Save PDF', f'Could not save the file:\n{e}')
+            QMessageBox.warning(self, 'Open in App', f'Could not open the file:\n{e}')

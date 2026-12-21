@@ -500,8 +500,12 @@ class _RiskPreviewDialog(QDialog):
         """Render this risk assessment via `PdfReports.riskAssessmentReport`."""
         # from reports.PdfReports import PdfReports
         # PdfReports.riskAssessmentReport(riskAssessment=self.riskAssessment)
-        from reports.ReportsPrinter import ReportsPrinter
-        ReportsPrinter.riskAssessmentReport(riskAssessment=self.riskAssessment, output='preview')
+        from reports.ReportJobBuilder import ReportsPrintJobBuilder
+        from ui.dialogs.DialogPrintPreview import DialogPrintPreview
+        
+        dialog = DialogPrintPreview()
+        dialog.addPrintJob(ReportsPrintJobBuilder.riskAssessmentReport(riskAssessment=self.riskAssessment))
+        dialog.exec()
 
 
 class _RiskPreviewWidget(QWidget):
@@ -554,8 +558,12 @@ class _RiskPreviewWidget(QWidget):
         """Render this risk assessment via `PdfReports.riskAssessmentReport`."""
         # from reports.PdfReports import PdfReports
         # PdfReports.riskAssessmentReport(riskAssessment=self.riskAssessment)
-        from reports.ReportsPrinter import ReportsPrinter
-        ReportsPrinter.riskAssessmentReport(riskAssessment=self.riskAssessment, output='preview')
+        from reports.ReportJobBuilder import ReportsPrintJobBuilder
+        from ui.dialogs.DialogPrintPreview import DialogPrintPreview
+        
+        dialog = DialogPrintPreview()
+        dialog.addPrintJob(ReportsPrintJobBuilder.riskAssessmentReport(riskAssessment=self.riskAssessment))
+        dialog.exec()
 
 
 def RiskAssessmentPreview(parent, riskAssessment: RiskAssessment, readonly: bool = False, popup: bool = False):
