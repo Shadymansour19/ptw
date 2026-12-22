@@ -2,7 +2,7 @@ import os
 import re
 import shutil
 
-from PyQt6.QtCore import Qt, QPointF, QRectF, QSize, QTimer
+from PyQt6.QtCore import Qt, QPointF, QRectF, QSize, QTimer, QThread, pyqtSignal
 from PyQt6.QtGui import QAction, QActionGroup, QShortcut, QKeySequence, QIntValidator, QPainter, QPageLayout, QPageSize
 from PyQt6.QtPdf import QPdfDocument
 from PyQt6.QtPdfWidgets import QPdfView
@@ -11,6 +11,27 @@ from PyQt6.QtWidgets import (QApplication, QDialog, QFileDialog, QLabel, QLineEd
                              QTabWidget, QToolBar, QVBoxLayout)
 
 from reports.ReportHelpers import ReportHelpers
+import traceback
+
+
+_activeLoaders = set()   # keeps a running loader alive even if its dialog closes
+
+class _Loader(QThread):
+    loaded = pyqtSignal(object)
+
+    def __init__(self, fetch, items):
+        super().__init__()
+        self._fetch, self._items = fetch, list(items)
+
+    def run(self):
+        for item in self._items:
+            if self.isInterruptionRequested():
+                return
+            try:
+                self.loaded.emit(self._fetch(item))
+            except Exception:
+                traceback.print_exc()
+                self.loaded.emit(None)     # keeps the progress counter moving
 
 
 class DialogPrintPreview(QDialog):
@@ -48,6 +69,8 @@ class DialogPrintPreview(QDialog):
         self.printer.setFullPage(True)
         
         self._items: list = []
+        self._loader = None
+        self._done = self._total = 0
 
         self.tabs = QTabWidget(self)
         self.tabs.setDocumentMode(True)
@@ -193,7 +216,8 @@ class DialogPrintPreview(QDialog):
     def _addTab(self, tab):
         self._items.append(tab)
         index = self.tabs.addTab(tab.widget, tab.name)
-        self.tabs.setCurrentIndex(index)
+        if self.tabs.count() == 1:
+            self.tabs.setCurrentIndex(index)
         self.tabs.tabBar().setVisible(self.tabs.count() > 1)
         self._sync()
         return index
@@ -265,6 +289,45 @@ class DialogPrintPreview(QDialog):
     def _pageCount(self, item):
         return item.widget.pageCount() if isinstance(item, self._PrintJobTab) else item.document.pageCount()
 
+    # ------------------------------------------------------------------ async loading
+
+    def loadAsync(self, items, fetch, add):
+        """fetch(item) runs in a worker thread (network / file work only, NO Qt objects);
+        its result is passed to add(data), which runs in the GUI thread (build tabs there)."""
+        self._baseTitle = self.windowTitle()
+        self._add, self._done, self._total = add, 0, len(items)
+        loader = self._loader = _Loader(fetch, items)
+        _activeLoaders.add(loader)
+        loader.loaded.connect(self._onLoaded)
+        loader.finished.connect(lambda l=loader: _activeLoaders.discard(l))
+        self._updateLoadTitle()
+        loader.start()
+
+    def _onLoaded(self, data):
+        self._done += 1
+        if data is not None:
+            try:
+                self._add(data)
+            except Exception:
+                traceback.print_exc()
+        self._updateLoadTitle()
+
+    def _updateLoadTitle(self):
+        self.setWindowTitle(self._baseTitle if not self._isLoading()
+                            else f'{self._baseTitle} - loading {self._done}/{self._total}')
+
+    def _isLoading(self):
+        return self._loader is not None and self._done < self._total
+
+    def _warnLoading(self):
+        QMessageBox.information(self, 'Loading', 'Still loading documents, please wait.')
+
+    def done(self, result):
+        if self._loader and self._loader.isRunning():
+            self._loader.loaded.disconnect(self._onLoaded)
+            self._loader.requestInterruption()      # stops after the current record
+        super().done(result)
+
     # ------------------------------------------------------------------ navigation / zoom / view
 
     def goto(self, page):
@@ -320,6 +383,8 @@ class DialogPrintPreview(QDialog):
             self._printItems([item])
 
     def printAll(self):
+        if self._isLoading():
+            return self._warnLoading()
         if self._items and self._askPrinter():
             self._printItems(self._items.copy())
 
@@ -376,6 +441,8 @@ class DialogPrintPreview(QDialog):
             self._saveItem(item, path, showError=True)
 
     def saveAll(self):
+        if self._isLoading():
+            return self._warnLoading()
         if not self._items:
             return
         directory = QFileDialog.getExistingDirectory(self, 'Select Destination Folder')

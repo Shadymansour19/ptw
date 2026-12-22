@@ -1147,16 +1147,11 @@ class MainWindow(QMainWindow):
 
     def printICs(self, rows: list, ics: list[IC]):
         dialog = DialogPrintPreview(self)
-        self._refreshOverlay.showBusy()
-        try:
-            for ic in ics:
-                try:
-                    dialog.addPrintJob(ReportsPrintJobBuilder.icReport(ic), f'IC# {ic.id}')
-                except Exception:
-                    traceback.print_exc()
-        finally:
-            self._refreshOverlay.hideBusy()
+        dialog.loadAsync(
+            ics, fetch=lambda ic: ic,
+            add=lambda ic: dialog.addPrintJob(ReportsPrintJobBuilder.icReport(ic), f'IC# {ic.id}'))
         dialog.exec()
+        dialog.deleteLater()
 
     def _findTagConflicts(self, ic: IC) -> dict:
         """Return {tag: [otherIc, ...]} for every isolation item tag in `ic` that
@@ -2172,43 +2167,42 @@ class MainWindow(QMainWindow):
 
     def printPTWs(self, rows: list, ptws: list[PTW]):
         dialog = DialogPrintPreview(self)
-        self._refreshOverlay.showBusy()
-        try:
-            for ptw in ptws:
-                try:
-                    self._addPtwTab(dialog, ptw)
-                except Exception:
-                    traceback.print_exc()
-        finally:
-            self._refreshOverlay.hideBusy()
+        dialog.loadAsync(ptws, fetch=self._fetchPtwData, add=lambda data: self._addPtwTabs(dialog, data))
         dialog.exec()
+        dialog.deleteLater()
 
-    def _addPtwTab(self, dialog, ptw: PTW):
-        tag = f'PTW# {ptw.id}'
-        err, attachs = ClientRequests.getPtwAttachmentNames(self.loggedUser, ptw.id)
-        if err:
-            attachs = []
-        dialog.addPrintJob(ReportsPrintJobBuilder.buildPtwJob(ptw, attachs), tag)
-
-        err, risk = ClientRequests.getPTWSpecificRiskAssessment(self.loggedUser, ptw.id)
-        if not err:
-            dialog.addPrintJob(ReportsPrintJobBuilder.riskAssessmentReport(risk), f'{tag} - Risk')
-
+    def _fetchPtwData(self, ptw: PTW) -> dict:
+        """Runs in a worker thread: network / file work only, no widgets or Qt objects."""
+        user = self.loggedUser
+        err, attachNames = ClientRequests.getPtwAttachmentNames(user, ptw.id)
+        attachNames = [] if err else attachNames
+        err, risk = ClientRequests.getPTWSpecificRiskAssessment(user, ptw.id)
+        data = {'ptw': ptw, 'attachNames': attachNames, 'risk': None if err else risk,
+                'miwi': None, 'attachments': [], 'requiredDocs': None}
         if ptw.miwi:
-            err, path = ClientRequests.getMIWI(self.loggedUser, ptw.miwi, department=ptw.department)
-            if not err:
-                dialog.addPdf(path, f'{tag} - MIWI')
-
-        for attach in attachs:
-            err, path = ClientRequests.getPtwAttachment(self.loggedUser, ptw.id, attach)
+            err, path = ClientRequests.getMIWI(user, ptw.miwi, department=ptw.department)
+            data['miwi'] = None if err else path
+        for name in attachNames:
+            err, path = ClientRequests.getPtwAttachment(user, ptw.id, name)
             if err:
-                print(f"Failed to fetch attachment '{attach}': {err}")
+                print(f"Failed to fetch attachment '{name}': {err}")
             else:
-                dialog.addPdf(path, f'{tag} - {attach}')
+                data['attachments'].append((name, path))
+        data['requiredDocs'] = ReportHelpers.requiredDocsPdf(ptw)
+        return data
 
-        requiredDocsPath = ReportHelpers.requiredDocsPdf(ptw)
-        if requiredDocsPath:
-            dialog.addPdf(requiredDocsPath, f'{tag} - Required Docs')
+    def _addPtwTabs(self, dialog, data: dict):
+        """Runs in the GUI thread: builds the tabs from what the worker fetched."""
+        ptw = data['ptw']
+        tag = f'PTW# {ptw.id}'
+        dialog.addPrintJob(ReportsPrintJobBuilder.buildPtwJob(ptw, data['attachNames']), title=tag)
+        dialog.addPrintJob(ReportsPrintJobBuilder.riskAssessmentReport(data['risk']), title=f'{tag} - Risk')
+        if data['miwi']:
+            dialog.addPdf(data['miwi'], title=f'{tag} - MIWI')
+        for name, path in data['attachments']:
+            dialog.addPdf(path, title=f'{tag} - {name}')
+        if data['requiredDocs']:
+            dialog.addPdf(data['requiredDocs'], title=f'{tag} - Required Docs')
 
     def _printActiveTab(self):
         tab = self.stack.currentWidget()
