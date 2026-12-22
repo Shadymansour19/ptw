@@ -46,6 +46,7 @@ from ui.widgets.TabServerLogs import TabServerLogs
 from ui.tables.TableBackups import TableBackups
 from ui.dialogs.DialogSettings import DialogSettings
 from ui.widgets.RefreshOverlay import RefreshOverlay
+from ui.widgets.SkeletonOverlay import SkeletonOverlay
 from ui.assets import resources_rc
 from network.clientRequests import ClientRequests
 from network.requestConfig import SERVER_URL, VERIFY
@@ -464,6 +465,8 @@ class MainWindow(QMainWindow):
         self.addToolBar(self.toolbar)
 
         self._refreshOverlay = RefreshOverlay(self)
+        self._skeleton = SkeletonOverlay(self.stack)
+        self._loadedOnce = False
 
         # Start the SSE listener before the initial fetch below (not after, as it used to
         # be) so the server registers this connection's event queue no later than that
@@ -849,11 +852,7 @@ class MainWindow(QMainWindow):
     
     def viewPTW(self, row: int, ptw: PTW):
         """Open a read-only `DialogPTW` for `ptw`, e.g. from a table's View action."""
-        self._refreshOverlay.showBusy()
-        try:
-            viewPTWDialog = DialogPTW(self, self.loggedUser, ptw, None, False, True, t('View Mode - PTW# {0}').format(ptw.id))
-        finally:
-            self._refreshOverlay.hideBusy()
+        viewPTWDialog = DialogPTW(self, self.loggedUser, ptw, None, False, True, t('View Mode - PTW# {0}').format(ptw.id))
         viewPTWDialog.exec()
 
     def _savePTWRiskAssessment(self, ptwId: int, risk: RiskAssessment, callback=None):
@@ -2026,6 +2025,7 @@ class MainWindow(QMainWindow):
         tabs from the refreshed cache; optionally also refresh archived PTWs; and
         update the home dashboard."""
         def on_done(err, _):
+            self._skeleton.stop()
             if err:
                 self._refreshOverlay.hideBusy()
                 QMessageBox.warning(self, t("Error"), t("Failed to refresh data:") + f" {err}")
@@ -2052,9 +2052,9 @@ class MainWindow(QMainWindow):
 
             QApplication.beep()
             self.statusBar().showMessage(t("GUI refreshed successfully."), 2000)
-            self._refreshOverlay.hideBusy()
 
-        self._refreshOverlay.showBusy()
+        self._skeleton.start()
+
         globalData.refresh(
             self.loggedUser,
             self.loggedUser.getDepartment() if self.loggedUser.getRole() in (UserRoles.USER, UserRoles.GUEST) else None,
@@ -2085,15 +2085,17 @@ class MainWindow(QMainWindow):
         self.tabArchivedPTWs.clear()
 
         def on_done(err, _):
-            self._refreshOverlay.hideBusy()
+            self._skeleton.stop()
+            # self._refreshOverlay.hideBusy()
             if err:
                 QMessageBox.warning(self, t("Error"), t("Failed to refresh archived PTWs:") + f" {err}")
                 return
             for ptw in globalData.archivedPTWs.values():
                 self.tabArchivedPTWs.addPTWToGUI(ptw)
             self.tabArchivedPTWs.sort()
-
-        self._refreshOverlay.showBusy()
+        
+        self._skeleton.start()
+        # self._refreshOverlay.showBusy()
         globalData.refresh(
             self.loggedUser,
             self.loggedUser.getDepartment() if self.loggedUser.getRole() in (UserRoles.USER, UserRoles.GUEST) else None,

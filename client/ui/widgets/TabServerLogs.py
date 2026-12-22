@@ -113,7 +113,8 @@ class TabServerLogs(QWidget):
         self._levelFilter.setFixedWidth(200)
         self._levelFilter.filterChanged.connect(self._applyFilter)
 
-        btnRefreshLogs = QPushButton(qta.icon('fa6s.rotate-right'), " Refresh")
+        btnRefreshLogs = QPushButton("Refresh")
+        btnRefreshLogs.setProperty('iconName', 'refresh')
         btnRefreshLogs.setCursor(Qt.CursorShape.PointingHandCursor)
         btnRefreshLogs.clicked.connect(self.refresh)
 
@@ -146,17 +147,12 @@ class TabServerLogs(QWidget):
         Clears all existing panels and cached content, then re-fetches the
         filename list from the server and adds a collapsed panel per file.
         """
-        while self._containerLayout.count() > 1:
-            item = self._containerLayout.takeAt(0)
-            if item.widget():
-                item.widget().deleteLater()
-        self._rawContent.clear()
-        self._contentEdits.clear()
         self._statusLabel.setText("")
 
         def on_done(err, filenames):
             """Handle the getLogFiles response; add a panel per filename or show an error."""
-            self.window()._refreshOverlay.hideBusy()
+            self.window()._skeleton.stop()
+            
             if err:
                 self._statusLabel.setText(err)
                 QMessageBox.warning(self, "Server Logs", f"Failed to refresh logs: {err}")
@@ -164,10 +160,17 @@ class TabServerLogs(QWidget):
             if not filenames:
                 self._statusLabel.setText("No log files found.")
                 return
+            
+            while self._containerLayout.count() > 1:
+                item = self._containerLayout.takeAt(0)
+                if item.widget():
+                    item.widget().deleteLater()
+            self._rawContent.clear()
+            self._contentEdits.clear()
             for filename in filenames:
                 self._addLogEntry(filename)
 
-        self.window()._refreshOverlay.showBusy()
+        self.window()._skeleton.start()
         ClientRequests.getLogFiles(self.loggedUser, callback=on_done)
 
     def _applyFilter(self):
@@ -209,14 +212,14 @@ class TabServerLogs(QWidget):
 
                     def on_done(err, content):
                         """Handle the getLog response; cache and render the fetched content, or show an error."""
-                        self.window()._refreshOverlay.hideBusy()
+                        self.window()._skeleton.stop()
                         if err:
                             edit.setPlainText(f"Error: {err}")
                             return
                         self._rawContent[fn] = content or ""
                         _setColoredText(edit, self._rawContent[fn], self._levelFilter.checkedItems())
 
-                    self.window()._refreshOverlay.showBusy()
+                    self.window()._skeleton.start(targetObjects=[contentEdit])
                     ClientRequests.getLog(self.loggedUser, fn, callback=on_done)
                 else:
                     _setColoredText(edit, self._rawContent[fn], self._levelFilter.checkedItems())

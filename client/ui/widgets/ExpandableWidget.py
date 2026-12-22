@@ -41,6 +41,7 @@ class ExpandableWidget(QWidget):
         self.btnToggleSectionVisibility.setAutoRaise(True)
         self.btnToggleSectionVisibility.setToolButtonStyle(Qt.ToolButtonStyle.ToolButtonTextBesideIcon)
         self.btnToggleSectionVisibility.setProperty('iconName', 'arrow-down')
+        self.btnToggleSectionVisibility.setProperty('skeleton', True)
         self.btnToggleSectionVisibility.setText(title)
         self.btnToggleSectionVisibility.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Preferred)
         self.btnToggleSectionVisibility.setProperty('class', 'show-hide-section')

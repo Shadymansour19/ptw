@@ -107,7 +107,6 @@ class AdminMainWindow(MainWindow):
         def on_done(err, _):
             """Hide the busy overlay, then rebuild the Users table and dashboard, or
             report the error."""
-            self._refreshOverlay.hideBusy()
             if err:
                 QMessageBox.warning(self, t("Error"), t("Failed to refresh data:") + f" {err}")
                 return
@@ -121,7 +120,7 @@ class AdminMainWindow(MainWindow):
             QApplication.beep()
             self.statusBar().showMessage(t("GUI refreshed successfully."), 2000)
 
-        self._refreshOverlay.showBusy()
+        self._skeleton.start()
         globalData.refresh(self.loggedUser, None, refreshUsers=True, callback=on_done)
         self.tabServerLogs.refresh()
-        self.tabBackups.refresh()
+        self.tabBackups.refresh(onDone=lambda: self._skeleton.stop())

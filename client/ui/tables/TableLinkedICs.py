@@ -52,6 +52,13 @@ class TableLinkedICs(QWidget):
         self.icsId.append(icId)
         self._lytIcRows.addWidget(self._icLinkRow(icId))
 
+    def removeLinkedIcRow(self, icId):
+        try:
+            idx = self.icsId.index(icId)
+            self.icsId.pop(idx)
+            self._lytIcRows.takeAt(idx).widget().deleteLater()
+        except:
+            print(f'IC# {icId} not found.')
 
     def _linkNewIC(self):
         """Prompt for an IC number and link it to this PTW.

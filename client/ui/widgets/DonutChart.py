@@ -47,6 +47,10 @@ class _Ring(QWidget):
     def sizeHint(self):
         return QSize(280, 280)
 
+    def skeletonPath(self) -> QPainterPath:
+        rect, outerR, innerR = self._geometry()
+        return self._segmentPath(rect, outerR, innerR, 0, 359.99)
+
     def setData(self, labels: list[str], counts: list[int], colors: list[QColor]):
         """Replace the drawn data (parallel lists), clear hover state, and repaint."""
         self._labels = labels
@@ -65,7 +69,7 @@ class _Ring(QWidget):
         self.update()
 
     def _total(self) -> int:
-        return sum(c for c in self._counts)
+        return sum(self._counts)
 
     def _geometry(self):
         """Ring rect (centered, capped at RING_MAX_SIDE) and outer/inner radii (inner = 0.55 * outer)."""
@@ -297,6 +301,7 @@ class DonutChart(QWidget):
         body = QHBoxLayout()
         body.setSpacing(16)
         self._ring = _Ring()
+        self._ring.setProperty('skeleton', True)
         self._ring.segmentClicked.connect(self.segmentClicked)
         self._ring.hoverChanged.connect(self._onHoverChanged)
         body.addWidget(self._ring, 2)
@@ -353,6 +358,7 @@ class DonutChart(QWidget):
         for i, (label, count, color) in enumerate(zip(labels, counts, colors)):
             percentage = (count / total * 100) if total else 0
             row = _LegendRow(i, label, count, percentage, color)
+            row.setProperty('skeleton', True)
             row.segmentClicked.connect(self.segmentClicked)
             row.hoverChanged.connect(self._onHoverChanged)
             self._legendRows.append(row)

@@ -33,6 +33,7 @@ from ui.widgets.Timeline import Timeline, TimelineEntry
 from ui.dialogs.DialogSaveAs import DialogSaveAs
 from ui.tables.TableLinkedICs import TableLinkedICs
 from ui.widgets.RefreshOverlay import RefreshOverlay
+from ui.widgets.SkeletonOverlay import SkeletonOverlay
 from ui.widgets.SearchableComboBox import SearchableComboBox
 from ui.dialogs.TabbedDialog import TabbedDialog
 from ui.widgets.HBtnGroup import HBtnGroup
@@ -136,6 +137,8 @@ class DialogPTW(TabbedDialog):
         self.readonly = readOnly
         self.requiredAttachs = self.ptw.requiredAttachs()
 
+        self._skeleton = SkeletonOverlay(self._stack)
+        self._skeleton.start()
         attachs = []
 
         if not new:
@@ -428,7 +431,7 @@ class DialogPTW(TabbedDialog):
         self.ptwTypeChanged()
 
         self._refreshOverlay = RefreshOverlay(self)
-
+        self._skeleton.stop()
 
     def _makeReadOnlyField(self, text: str) -> QLineEdit:
         """Build a read-only QLineEdit showing `text`, cursor reset to the start."""
@@ -466,8 +469,7 @@ class DialogPTW(TabbedDialog):
             if err:
                 QMessageBox.warning(self, t("Link Failed"), err)
                 return
-            QMessageBox.information(self, t("Linked"), t("IC #{0} has been linked. Reopen this PTW to see the updated linkage.").format(icId))
-            self.reject()
+            self.tabLinkage.addLinkedIcRow(icId)
         self._refreshOverlay.showBusy()
         ClientRequests.linkPTWToIC(self.loggedUser, int(icId), self.ptw.id, callback=on_done)
 
@@ -497,8 +499,7 @@ class DialogPTW(TabbedDialog):
             if err:
                 QMessageBox.warning(self, t("Unlink Failed"), err)
                 return
-            QMessageBox.information(self, t("Unlinked"), t("IC #{0} has been unlinked. Reopen this PTW to see the updated linkage.").format(icId))
-            self.reject()
+            self.tabLinkage.removeLinkedIcRow(icId)
         self._refreshOverlay.showBusy()
         ClientRequests.unlinkPTWFromIC(self.loggedUser, int(icId), self.ptw.id, callback=on_done)
 

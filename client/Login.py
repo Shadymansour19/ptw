@@ -525,7 +525,7 @@ class LoginWindow(QMainWindow):
         password : str = self.boxPassword.getPassword()
 
         def on_done(err, user):
-            self._refreshOverlay.hideBusy()
+            self.setCursor(Qt.CursorShape.ArrowCursor)
             if err is not None:
                 QMessageBox.warning(self, t("Error"), err)
                 return
@@ -535,12 +535,6 @@ class LoginWindow(QMainWindow):
                     self.storeLoginCredentials(username, password)
                 except KeyringError as e:
                     QMessageBox.warning(self, t("Error"), str(e))
-
-            # theme = user.getTheme()
-            # if theme == 'dark':
-            #     QApplication.styleHints().setColorScheme(Qt.ColorScheme.Dark)
-            # elif theme == 'light':
-            #     QApplication.styleHints().setColorScheme(Qt.ColorScheme.Light)
 
             # Always resolve and re-apply *some* language, even with no saved preference
             # (falls back to the OS locale, same default main.py starts with) - the
@@ -558,7 +552,7 @@ class LoginWindow(QMainWindow):
 
             self.on_login_success.emit(user)
 
-        self._refreshOverlay.showBusy()
+        self.setCursor(Qt.CursorShape.WaitCursor)
         ClientRequests.login(username, password, callback=on_done)
 
     def loginAsGuest(self):

@@ -117,19 +117,21 @@ class TableBackups(QWidget):
         self.tbl.verticalHeader().hide()
         lyt.addWidget(self.tbl)
 
-    def refresh(self):
+    def refresh(self, onDone=None):
         """Slot for the Refresh button clicked signal; reload the backup list from the server."""
         def on_done(err, summary):
             """Handle the getBackups response; populate the table or show an error."""
-            self.window()._refreshOverlay.hideBusy()
+            self.window()._skeleton.stop()
             if err:
                 self._statusLabel.setText(err)
                 self._statusLabel.setStyleSheet(f"color: {_CRIT_COLOR}; font-weight: bold;")
                 QMessageBox.warning(self, t("Backups"), t("Failed to refresh backups:") + f" {err}")
                 return
             self._populate(summary)
+            if onDone:
+                onDone()
 
-        self.window()._refreshOverlay.showBusy()
+        self.window()._skeleton.start()
         ClientRequests.getBackups(self.loggedUser, callback=on_done)
 
     def _populate(self, summary: dict):
