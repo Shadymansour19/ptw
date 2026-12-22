@@ -409,7 +409,7 @@ class TableICs(QWidget):
         for option in self.options:
             if option.visibleFor is not None and not option.visibleFor(ic):
                 continue
-            action = QAction(option.icn, option.lbl, self.tbl)
+            action = QAction(self.themeManager.getThemedIcon(option.icn), option.lbl, self.tbl)
             menu.addAction(action)
             action.triggered.connect(partial(self.optionDoForAllSelected, option.fun, option.allAtOnce, option.visibleFor))
         menu.exec(self.tbl.mapToGlobal(pos))

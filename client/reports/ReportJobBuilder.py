@@ -46,21 +46,28 @@ class ReportPrintJob:
     """Rich-text body + per-page decoration + page setup.
     The same job can be rendered any number of times to any QPrinter."""
 
-    def __init__(self, html, orientation, marginsPt, decorate, filePrefix):
-        """
-        Args:
-            html: report body (full HTML document string).
-            orientation: QPageLayout.Orientation of the A4 page.
-            marginsPt: (left, top, right, bottom) content margins in points.
-            decorate: callable(painter, W, H, pageNo, total, scale) drawing the page
-                decoration in device pixels (`scale` = pixels per point).
-            filePrefix: prefix of temp / default file names.
-        """
+    def __init__(self, html, orientation, marginsPt, decorate, filePrefix, paginate=None):
+        """`paginate`: optional callable(measure, pageHeightPx) -> list of HTML strings, one per
+        page group. `measure(html)` returns the laid-out height of an HTML fragment in the
+        current printer's pixels. Used so table rows are never split across pages."""
         self.html = html
         self.orientation = orientation
         self.margins = marginsPt
         self.decorate = decorate
         self.filePrefix = filePrefix
+        self.paginate = paginate
+
+    @staticmethod
+    def _layoutDoc(printer, html, contentW, contentH=None) -> QTextDocument:
+        doc = QTextDocument()
+        doc.documentLayout().setPaintDevice(printer)
+        doc.setDocumentMargin(0)
+        doc.setHtml(html)
+        if contentH is None:
+            doc.setTextWidth(contentW)
+        else:
+            doc.setPageSize(QSizeF(contentW, contentH))
+        return doc
 
     def configure(self, printer: QPrinter) -> QPrinter:
         """Apply A4 + this report's orientation, drawing on the full page."""
@@ -68,10 +75,6 @@ class ReportPrintJob:
         printer.setPageOrientation(self.orientation)
         printer.setFullPage(True)
         return printer
-
-    def newPrinter(self) -> QPrinter:
-        """A fresh high-resolution printer already configured for this job."""
-        return self.configure(QPrinter(QPrinter.PrinterMode.HighResolution))
 
     def paint(self, printer: QPrinter) -> bool:
         """Render every page to `printer` (also the slot of QPrintPreviewWidget.paintRequested)."""
@@ -83,31 +86,35 @@ class ReportPrintJob:
         left, top, right, bottom = (m * s for m in self.margins)
         contentW, contentH = W - left - right, H - top - bottom
 
-        doc = QTextDocument()
-        doc.documentLayout().setPaintDevice(printer)
-        doc.setDocumentMargin(0)
-        doc.setHtml(self.html)
-        doc.setPageSize(QSizeF(contentW, contentH))
-        total = max(doc.pageCount(), 1)
+        if self.paginate:
+            measure = lambda html: self._layoutDoc(printer, html, contentW).size().height()
+            htmls = self.paginate(measure, contentH)
+        else:
+            htmls = [self.html]
+        docs = [self._layoutDoc(printer, h, contentW, contentH) for h in htmls]
+        total = max(sum(max(d.pageCount(), 1) for d in docs), 1)
 
         painter = QPainter(printer)
         if not painter.isActive():
             return False
         painter.setRenderHint(QPainter.RenderHint.Antialiasing)
         painter.setRenderHint(QPainter.RenderHint.SmoothPixmapTransform)
-        for page in range(total):
-            if page:
-                printer.newPage()
+        pageNo = 0
+        for doc in docs:
+            for page in range(max(doc.pageCount(), 1)):
+                if pageNo:
+                    printer.newPage()
+                pageNo += 1
 
-            painter.save()
-            painter.setClipRect(QRectF(left, top, contentW, contentH))
-            painter.translate(left, top - page * contentH)
-            doc.drawContents(painter, QRectF(0, page * contentH, contentW, contentH))
-            painter.restore()
+                painter.save()
+                painter.setClipRect(QRectF(left, top, contentW, contentH))
+                painter.translate(left, top - page * contentH)
+                doc.drawContents(painter, QRectF(0, page * contentH, contentW, contentH))
+                painter.restore()
 
-            painter.save()
-            self.decorate(painter, W, H, page + 1, total, s)   # on top of the body
-            painter.restore()
+                painter.save()
+                self.decorate(painter, W, H, pageNo, total, s)   # on top of the body
+                painter.restore()
         painter.end()
         return True
 
@@ -147,10 +154,10 @@ class ReportsPrintJobBuilder:
         family stack used for signature names (Satisfy, falling back to italic Helvetica)."""
         if ReportsPrintJobBuilder._fontState['loaded']:
             return
-        for rel in (':/fonts/NotoNaskhArabic/NotoNaskhArabic-Regular.ttf',
-                    ':/fonts/NotoNaskhArabic/NotoNaskhArabic-Bold.ttf'):
+        for rel in (':/fonts/NotoNaskhArabic-Regular.ttf',
+                    ':/fonts/NotoNaskhArabic-Bold.ttf'):
             QFontDatabase.addApplicationFont(rel)
-        fontId = QFontDatabase.addApplicationFont(':/fonts/Satisfy/Satisfy-Regular.ttf')
+        fontId = QFontDatabase.addApplicationFont(':/fonts/Satisfy-Regular.ttf')
         if fontId != -1 and QFontDatabase.applicationFontFamilies(fontId):
             ReportsPrintJobBuilder._fontState['signature'] = f"'{QFontDatabase.applicationFontFamilies(fontId)[0]}', 'Noto Naskh Arabic'"
         ReportsPrintJobBuilder._fontState['loaded'] = True
@@ -269,14 +276,19 @@ class ReportsPrintJobBuilder:
 
     @staticmethod
     def _drawHtml(p: QPainter, html: str, rect: QRectF):
-        """Draw rich text centered (vertically) inside rect, wrapped to rect's width."""
+        """Draw rich text centered (vertically) inside rect; shrinks to fit if too tall."""
         doc = QTextDocument()
         doc.documentLayout().setPaintDevice(p.device())
         doc.setDocumentMargin(0)
         doc.setHtml(ReportsPrintJobBuilder._wrapHtml(html))
         doc.setTextWidth(rect.width())
+        k = min(1.0, rect.height() / max(doc.size().height(), 1.0))
+        if k < 1.0:
+            doc.setTextWidth(rect.width() / k)
         p.save()
-        p.translate(rect.left(), rect.top() + max((rect.height() - doc.size().height()) / 2.0, 0))
+        p.setClipRect(rect)
+        p.translate(rect.left(), rect.top() + max((rect.height() - doc.size().height() * k) / 2.0, 0))
+        p.scale(k, k)
         doc.drawContents(p)
         p.restore()
 
@@ -558,14 +570,15 @@ class ReportsPrintJobBuilder:
 
     @staticmethod
     def buildRiskJob(riskAssessment: RiskAssessment) -> ReportPrintJob:
-        """Landscape-A4 specific risk assessment table with a repeating two-row header
-        and the logo | title | logo page header. None if there are no risks."""
+        """Landscape-A4 specific risk assessment table: header repeated on every page, rows
+        never split across pages, logo | title | logo page header. None if there are no risks."""
         if not riskAssessment or not riskAssessment.risks:
             return None
-        ReportsPrintJobBuilder._loadFonts()
+        B = ReportsPrintJobBuilder
+        B._loadFonts()
         timestamp = datetime.now().strftime('%d-%m-%Y - %H:%M:%S')
         logo, margin = 35 * PT_PER_MM, 0.35 * PT_PER_INCH
-        pageW = ReportsPrintJobBuilder._landscapeWidth()
+        pageW = B._landscapeWidth()
         ptwId, title = riskAssessment.ptw_id, riskAssessment.title
 
         weights = [8, 30, 32, 4, 4, 9, 52, 5, 5, 10, 20]
@@ -573,44 +586,62 @@ class ReportsPrintJobBuilder:
         pct = [f'{w * 100 / total:.2f}%' for w in weights]
 
         def head(text):
-            return ReportsPrintJobBuilder._p(text, 14, True, 'center', force=False)
+            return B._p(text, 14, True, 'center', force=False)
 
         def bulleted(text):
             lines = [l for l in (text or '').split('\n') if l.strip()]
-            return ''.join(ReportsPrintJobBuilder._p('• ' + l, 12, extra='margin-left:10px;text-indent:-10px;') for l in lines)
+            return ''.join(B._p('• ' + l, 12, extra='margin-left:10px;text-indent:-10px;') for l in lines)
 
         def slr(text):
             t = text or ''
             return (t[:1] or ' '), (t[-1:] or ' '), t
 
         bg = ' bgcolor="#cccccc"'
-        rows = ['<table width="100%" border="1" cellspacing="0" cellpadding="3" style="border-collapse:collapse;border-color:#000000;"><thead>',
-                f'<tr><td rowspan="2" width="{pct[0]}"{bg} valign="middle">{head("No.")}</td>'
-                f'<td rowspan="2" width="{pct[1]}"{bg} valign="middle">{head("Hazard")}</td>'
-                f'<td rowspan="2" width="{pct[2]}"{bg} valign="middle">{head("Effect")}</td>'
-                f'<td colspan="3"{bg} valign="middle">{head("Free Analysis")}</td>'
-                f'<td rowspan="2" width="{pct[6]}"{bg} valign="middle">{head("Control")}</td>'
-                f'<td colspan="3"{bg} valign="middle">{head("Controlled Analysis")}</td>'
-                f'<td rowspan="2" width="{pct[10]}"{bg} valign="middle">{head("Evaluation")}</td></tr>',
-                '<tr>' + ''.join(f'<td width="{pct[i]}"{bg} valign="middle">{head(t)}</td>'
-                                 for i, t in ((3, 'S'), (4, 'L'), (5, 'Risk'), (7, 'S'), (8, 'L'), (9, 'Risk'))) + '</tr></thead>']
+        headHtml = ('<table width="100%" border="1" cellspacing="0" cellpadding="3" style="border-collapse:collapse;border-color:#000000;">'
+                    f'<tr><td rowspan="2" width="{pct[0]}"{bg} valign="middle">{head("No.")}</td>'
+                    f'<td rowspan="2" width="{pct[1]}"{bg} valign="middle">{head("Hazard")}</td>'
+                    f'<td rowspan="2" width="{pct[2]}"{bg} valign="middle">{head("Effect")}</td>'
+                    f'<td colspan="3"{bg} valign="middle">{head("Free Analysis")}</td>'
+                    f'<td rowspan="2" width="{pct[6]}"{bg} valign="middle">{head("Control")}</td>'
+                    f'<td colspan="3"{bg} valign="middle">{head("Controlled Analysis")}</td>'
+                    f'<td rowspan="2" width="{pct[10]}"{bg} valign="middle">{head("Evaluation")}</td></tr>'
+                    '<tr>' + ''.join(f'<td width="{pct[i]}"{bg} valign="middle">{head(t)}</td>'
+                                     for i, t in ((3, 'S'), (4, 'L'), (5, 'Risk'), (7, 'S'), (8, 'L'), (9, 'Risk'))) + '</tr>')
+
+        rowHtmls = []
         for n, item in enumerate(riskAssessment.risks, start=1):
             sf, lf, rf = slr(item.free_analysis)
             sc, lc, rc = slr(item.ctrl_analysis)
-            cells = [ReportsPrintJobBuilder._p(n, 12, align='center'), bulleted(item.hazard), bulleted(item.effect),
-                     ReportsPrintJobBuilder._p(sf, 12, align='center'), ReportsPrintJobBuilder._p(lf, 12, align='center'), ReportsPrintJobBuilder._p(rf, 12, align='center'),
+            cells = [B._p(n, 12, align='center'), bulleted(item.hazard), bulleted(item.effect),
+                     B._p(sf, 12, align='center'), B._p(lf, 12, align='center'), B._p(rf, 12, align='center'),
                      bulleted(item.ctrl),
-                     ReportsPrintJobBuilder._p(sc, 12, align='center'), ReportsPrintJobBuilder._p(lc, 12, align='center'), ReportsPrintJobBuilder._p(rc, 12, align='center'),
-                     ReportsPrintJobBuilder._p(item.eval, 12, align='center', force=False)]
-            rows.append('<tr>' + ''.join(f'<td valign="middle">{c}</td>' for c in cells) + '</tr>')
-        rows.append('</table>')
+                     B._p(sc, 12, align='center'), B._p(lc, 12, align='center'), B._p(rc, 12, align='center'),
+                     B._p(item.eval, 12, align='center', force=False)]
+            rowHtmls.append('<tr>' + ''.join(f'<td valign="middle">{c}</td>' for c in cells) + '</tr>')
 
-        titleHtml = ((ReportsPrintJobBuilder._p(f'PTW#{ptwId} - Specific Risk Assessment', 20, True, 'center', force=False)) if ptwId else '') \
-            + ReportsPrintJobBuilder._p(title, 20, True, 'center', force=False)
-        decorate = ReportsPrintJobBuilder._headerDecorator(titleHtml, timestamp, logo, 1.2, 2 * margin, pageW - 4 * margin, margin - 6, 35)
-        return ReportPrintJob(ReportsPrintJobBuilder._wrapHtml(''.join(rows), 12),
-                         QPageLayout.Orientation.Landscape,
-                         (2 * margin, 1.5 * margin + logo, 2 * margin, margin), decorate, f'risk-{ptwId}-')
+        def wrap(rows):
+            return B._wrapHtml(headHtml + ''.join(rows) + '</table>', 12)
+
+        def paginate(measure, pageH):
+            """Greedy packing: as many whole rows per page as fit, header on every page."""
+            limit = pageH * 0.97
+            pages, cur = [], []
+            for row in rowHtmls:
+                if cur and measure(wrap(cur + [row])) > limit:
+                    pages.append(wrap(cur))
+                    cur = [row]
+                else:
+                    cur.append(row)
+            if cur:
+                pages.append(wrap(cur))
+            return pages
+
+        titleHtml = ((B._p(f'PTW#{ptwId} - Specific Risk Assessment', 20, True, 'center', force=False)) if ptwId else '') \
+            + B._p(title, 20, True, 'center', force=False)
+        decorate = B._headerDecorator(titleHtml, timestamp, logo, 1.2, 2 * margin, pageW - 4 * margin, margin - 6, 35)
+        return ReportPrintJob(wrap(rowHtmls), QPageLayout.Orientation.Landscape,
+                              (2 * margin, 1.5 * margin + logo, 2 * margin, margin), decorate, f'risk-{ptwId}-',
+                              paginate=paginate)
 
     @staticmethod
     def ptwReport(loggedUser, ptw: PTW) -> ReportPrintJob:

@@ -1,0 +1,35 @@
+QTabWidget {
+    background-color: transparent;
+    border: none;
+}
+
+QTabWidget::pane {
+    top: -1px;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 8px;
+    border-top-left-radius: 0px;
+}
+
+QTabBar::tab {
+    border-width: 1px;
+    border-bottom-width: 4px;
+    border-style: solid;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    padding: 6px 12px 6px 18px;
+    margin: 2px 0px 0px 0px;
+    min-width: 90px;
+    min-height: 26px;
+}
+
+QTabBar::close-button {
+    subcontrol-origin: content;
+    subcontrol-position: right;
+    border-radius: 4px;
+    margin: 0px 4px 0px 0px;
+}
+
+QTabBar::close-button {
+    image: url(:/icons/@theme-cancel.svg);
+}

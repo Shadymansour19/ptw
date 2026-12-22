@@ -104,6 +104,9 @@ ICONS = {
     'page-all': 'fa6s.table-cells-large',
     'save-all': 'mdi6.content-save-all', 
     'printer': 'mdi6.printer', 
+
+    'rotate-left': 'fa6s.rotate-left',
+    'rotate-right': 'fa6s.rotate-right',
 }
 
 COLORS = {

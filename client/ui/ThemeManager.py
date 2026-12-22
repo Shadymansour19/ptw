@@ -94,7 +94,7 @@ class ThemeManager:
             for name in iconNames
         )
 
-        # styles = styles.replace("@theme", theme)
+        styles = styles.replace("@theme", theme)
         self.app.setStyleSheet(styles)
     
     def save_as_default_theme(self):

@@ -55,8 +55,8 @@ color: '#ffffff';
 
 
 QTableWidget {
-background-color: '#ffffff';
-alternate-background-color: '#989a9d';
+background-color: '#e3dede';
+alternate-background-color: '#d4cdcd';
 color: '#1b1b1c';
 selection-background-color: '#0d6efd';
 selection-color: '#303bb6';
@@ -663,9 +663,41 @@ QMenu::indicator:checked {
 
 
 QToolTip {
-    background-color: '#1e1e24';
-    color: '#f4f4f6';
-    border-color: '#383842';
-    border-radius: 6px;
-    padding: 6px 10px;
+    background-color: '#f4f4f6';
+    color: '#1e1e24';
+    border-color: transparent;
+}
+
+
+QTabWidget::pane {
+    background-color: '#a6adc8';
+    border-color: '#a0a4b5';
+}
+
+QTabBar {
+    background-color: transparent;
+}
+
+QTabBar::tab {
+    background-color: '#a6adc8';
+    color: '#181825';
+    border-color: '#a6adc8';
+}
+
+QTabBar::tab:hover {
+    background-color: '#b9bfd6';
+    border-color: '#a3a9bf';
+}
+
+QTabBar::tab:selected {
+    background-color: '#c4c8db';
+    border-bottom-color: '#888810';
+}
+
+QTabBar::tab:!selected {
+    color: '#99181825';
+}
+
+QTabBar::close-button:hover {
+    background-color: '#1b060606';
 }

@@ -132,8 +132,8 @@ class ReportHelpers:
         """Open the given file in a new browser tab."""
         if inApp:
             from ui.dialogs.DialogPdfPreview import DialogPdfPreview
-            from ui.dialogs.DialogPreview import DialogPreview
-            dlg = DialogPreview(parent, title or 'Preview')
+            from ui.dialogs.DialogPrintPreview import DialogPrintPreview
+            dlg = DialogPrintPreview(parent, title or 'Preview')
             dlg.addPdf(filepath, title)
             dlg.exec()
             return
@@ -146,9 +146,9 @@ class ReportHelpers:
         resolved from reports/docs/) into a single temp PDF and return its path, or
         None if there is nothing to print.
 
-        Every page is normalized to one uniform size and orientation - portrait A4.
-        Landscape pages (the audit and gas-test forms) are first rotated with
-        /Rotate 270, putting their content's top at the portrait page's left edge
+        Every page is normalized to one uniform size and orientation - landscape A4.
+        Portrait pages (e.g. the toolbox form) are first rotated with /Rotate 270,
+        putting their content's top at the landscape page's left edge
         (the binding convention where turning the sheet clockwise makes it
         readable), then each page is uniformly scaled to fit A4 and centered on an
         exact-A4 page: the A3 toolbox form shrinks 1:1 (same aspect ratio), while
@@ -164,12 +164,12 @@ class ReportHelpers:
         if not len(requiredDocs.pages):
             return None
 
-        A4_WIDTH, A4_HEIGHT = float(PaperSize.A4.width), float(PaperSize.A4.height)
+        A4_WIDTH, A4_HEIGHT = float(PaperSize.A4.height), float(PaperSize.A4.width)   # landscape
         for page in requiredDocs.pages:
             displayedWidth, displayedHeight = float(page.mediabox.width), float(page.mediabox.height)
             if page.rotation % 180:
                 displayedWidth, displayedHeight = displayedHeight, displayedWidth
-            if displayedWidth > displayedHeight:
+            if displayedHeight > displayedWidth:      # portrait -> rotate to landscape
                 page.rotate(270)
             if page.rotation:
                 page.transfer_rotation_to_content()

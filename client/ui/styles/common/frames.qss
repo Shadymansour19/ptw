@@ -63,6 +63,16 @@ QWidget[class='dialog-tab-container'] {
 }
 
 
+
+QToolTip {
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 14px;
+    padding: 6px 10px;
+}
+
+
+
 *[class='icon-only'] {
     background: transparent;
     background-color: transparent; 

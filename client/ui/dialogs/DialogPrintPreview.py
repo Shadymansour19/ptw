@@ -3,10 +3,10 @@ import re
 import shutil
 
 from PyQt6.QtCore import Qt, QPointF, QRectF, QSize, QTimer
-from PyQt6.QtGui import QAction, QActionGroup, QKeySequence, QIntValidator, QPainter, QPageLayout, QPageSize
+from PyQt6.QtGui import QAction, QActionGroup, QShortcut, QKeySequence, QIntValidator, QPainter, QPageLayout, QPageSize
 from PyQt6.QtPdf import QPdfDocument
 from PyQt6.QtPdfWidgets import QPdfView
-from PyQt6.QtPrintSupport import QPrintDialog, QPrintPreviewWidget, QPrinter
+from PyQt6.QtPrintSupport import QPrintDialog, QPrintPreviewWidget, QPrinter, QPrinterInfo
 from PyQt6.QtWidgets import (QApplication, QDialog, QFileDialog, QLabel, QLineEdit, QMessageBox,
                              QTabWidget, QToolBar, QVBoxLayout)
 
@@ -24,11 +24,10 @@ class DialogPrintPreview(QDialog):
             self.widget, self.document, self.name, self.path = widget, document, name, path
 
     class _PrintJobTab:
-        def __init__(self, widget, job, printer, name):
+        def __init__(self, widget, job, name):
             self.widget, self.job, self.name = widget, job, name
             self.tempPath = None
             self.fitted = False
-            self.printer = printer
 
     def __init__(self, parent=None, title='Preview'):
         super().__init__(parent)
@@ -37,14 +36,23 @@ class DialogPrintPreview(QDialog):
         screen = QApplication.primaryScreen().availableGeometry()
         self.resize(int(screen.width() * 0.8), int(screen.height() * 0.85))
 
-        # Only used for printing (remembers the chosen printer between prints).
-        # Every print-job tab has its own printer for its preview.
-        self.printPrinter = QPrinter(QPrinter.PrinterMode.HighResolution)
+        # One printer shared by every tab (previews and printing), so the print dialog
+        # selection (printer, copies, color, duplex) applies to all documents.
+        self.printer = QPrinter(QPrinter.PrinterMode.HighResolution)
+        defaultInfo = QPrinterInfo.defaultPrinter()
+        if not defaultInfo.isNull():
+            self.printer.setPrinterName(defaultInfo.printerName())
+        self.printer.setPageSize(QPageSize(QPageSize.PageSizeId.A4))
+        self.printer.setPageOrientation(QPageLayout.Orientation.Landscape)
+        self.printer.setFullPage(True)
+        
         self._items: list = []
 
         self.tabs = QTabWidget(self)
         self.tabs.setDocumentMode(True)
         self.tabs.setTabsClosable(True)
+        self.tabs.setMovable(True)
+        self.tabs.setDocumentMode(True)
         self.tabs.tabBar().setVisible(False)
         self.tabs.currentChanged.connect(lambda _: self._sync())
         self.tabs.tabCloseRequested.connect(self._onTabCloseRequested)
@@ -58,7 +66,7 @@ class DialogPrintPreview(QDialog):
             a = QAction(self)
             if shortcut:
                 a.setShortcut(QKeySequence(shortcut))
-                tip = (tip + f' [{shortcut}]').strip()
+                tip = (tip + f'  ({shortcut})').strip()
             if tip:
                 a.setToolTip(tip)
             if group is not None:
@@ -89,7 +97,7 @@ class DialogPrintPreview(QDialog):
         topBar.addWidget(self.zoomLabel)
         addAction(tip='Zoom In', slot=lambda: self._zoom('in'), iconName='zoom-in', shortcut='Ctrl++')
         addAction(tip='Fit Width', slot=lambda: self._zoom('width'), iconName='fit-width')
-        addAction(tip='Fit Page', slot=lambda: self._zoom('page'), iconName='fit-page')
+        addAction(tip='Fit Page', slot=lambda: self._zoom('page'), iconName='fit-page', shortcut='Ctrl+0')
         topBar.addSeparator()
 
         addAction(tip='Prev Page', slot=lambda: self.goto(self._currentPage() - 1), iconName='arrow-left', shortcut='PgUp')
@@ -111,6 +119,30 @@ class DialogPrintPreview(QDialog):
         self.allAction = addAction(tip='All Pages', slot=lambda: self.setViewMode('all'),
                                    iconName='page-all', group=self.viewGroup)
 
+
+        # Global Shortcuts
+        def bindShortcut(keys, slot):
+            sc = QShortcut(QKeySequence(keys), self)
+            sc.setContext(Qt.ShortcutContext.WidgetWithChildrenShortcut)
+            sc.activated.connect(slot)
+            return sc
+
+        # --- Tab Navigation ---
+        bindShortcut('Ctrl+Tab', lambda: self._cycleTab(1))
+        bindShortcut('Ctrl+Shift+Tab', lambda: self._cycleTab(-1))
+        bindShortcut('Ctrl+W', lambda: self._onTabCloseRequested(self.tabs.currentIndex()))
+        bindShortcut('Ctrl+F4', lambda: self._onTabCloseRequested(self.tabs.currentIndex()))
+
+        # Jump directly to tabs 1–8, and Ctrl+9 for the last tab (browser/PDF standard)
+        for i in range(1, 9):
+            bindShortcut(f'Ctrl+{i}', lambda idx=i-1: self.tabs.setCurrentIndex(idx))
+        bindShortcut('Ctrl+9', lambda: self.tabs.setCurrentIndex(self.tabs.count() - 1))
+
+        # --- Page Navigation Shortcuts ---
+        bindShortcut('Home', lambda: self.goto(1))
+        bindShortcut('End', lambda: self.goto(self._pageCount(self._active())))
+        bindShortcut('Ctrl+G', lambda: self.pageEdit.setFocus())
+
         lyt = QVBoxLayout(self)
         lyt.setContentsMargins(0, 0, 0, 0)
         lyt.setSpacing(0)
@@ -120,17 +152,18 @@ class DialogPrintPreview(QDialog):
     # ------------------------------------------------------------------ adding / removing tabs
 
     def addPrintJob(self, job, title=''):
-        """Add a ReportPrintJob as a tab. Returns the tab index, or -1 if `job` is None
-        (the report builders return None when there is nothing to print)."""
         if job is None:
             return -1
-        printer = job.newPrinter()
-        preview = QPrintPreviewWidget(printer, self)
+        preview = QPrintPreviewWidget(self.printer, self)
         preview.setViewMode(QPrintPreviewWidget.ViewMode.SinglePageView)
-        preview.paintRequested.connect(job.paint)
-        preview.previewChanged.connect(lambda: (preview.setCurrentPage(1), self._sync()))
+        preview.paintRequested.connect(lambda printer, j=job: self._paintJob(j, printer))
+        preview.previewChanged.connect(self._sync)
         name = title or job.filePrefix.rstrip('-') or 'Report'
-        return self._addTab(self._PrintJobTab(preview, job, printer, name))
+        return self._addTab(self._PrintJobTab(preview, job, name))
+
+    def _paintJob(self, job, printer):
+        job.configure(printer)      # each job sets its own A4 orientation on the shared printer
+        job.paint(printer)
 
     def addPdf(self, path, title=''):
         """Add an existing PDF file as a tab. Raises if it can't be opened."""
@@ -215,6 +248,7 @@ class DialogPrintPreview(QDialog):
     def _fitPrintTab(self, tab):
         if tab in self._items:
             tab.widget.fitToWidth()
+            tab.widget.setCurrentPage(1)
             self._sync()
 
     def _currentPage(self):
@@ -267,43 +301,43 @@ class DialogPrintPreview(QDialog):
             item.widget.setPageMode(QPdfView.PageMode.SinglePage if single else QPdfView.PageMode.MultiPage)
         self._sync()
 
+    def _cycleTab(self, shift: int):
+        targetIdx = (self.tabs.currentIndex() + shift) % self.tabs.count()
+        self.tabs.setCurrentIndex(targetIdx)
+
     # ------------------------------------------------------------------ printing
+
+    def _askPrinter(self) -> bool:
+        dlg = QPrintDialog(self.printer, self)
+        return bool(dlg.exec())
 
     def printCurrent(self):
         item = self._active()
-        if item:
-            self._printItem(item)
+        if item and self._askPrinter():
+            self._printItems([item])
 
     def printAll(self):
-        current = self.tabs.currentIndex()
-        for item in self._items.copy():
-            self.tabs.setCurrentWidget(item.widget)      # so the user sees what is being printed
-            self._printItem(item)
-        if 0 <= current < self.tabs.count():
-            self.tabs.setCurrentIndex(current)
+        if self._items and self._askPrinter():
+            self._printItems(self._items.copy())
 
-    def _printItem(self, item):
-        try:
-            if isinstance(item, self._PrintJobTab):
-                item.job.configure(self.printPrinter)
-                if QPrintDialog(self.printPrinter, self).exec():
-                    item.job.configure(self.printPrinter)    # keep A4 / the job's orientation
-                    item.job.paint(self.printPrinter)
-            else:
-                self._printPdf(item)
-        except Exception as e:
-            QMessageBox.warning(self, 'Print', f'Could not print:\n{e}')
+    def _printItems(self, items):
+        errors = []
+        for item in items:
+            try:
+                self.printer.setDocName(item.name)
+                if isinstance(item, self._PrintJobTab):
+                    item.job.configure(self.printer)
+                    if not item.job.paint(self.printer):
+                        raise RuntimeError('Printer is not available')
+                else:
+                    self._printPdf(item)
+            except Exception as e:
+                errors.append(f'{item.name}: {e}')
+        if errors:
+            QMessageBox.warning(self, 'Print', 'Could not print:\n\n' + '\n'.join(errors))
 
     def _printPdf(self, item):
-        printer = self.printPrinter
-        first = item.document.pagePointSize(0)
-        printer.setPageSize(QPageSize(QPageSize.PageSizeId.A4))
-        printer.setPageOrientation(QPageLayout.Orientation.Landscape if first.width() > first.height()
-                                   else QPageLayout.Orientation.Portrait)
-        printer.setFullPage(False)
-        if not QPrintDialog(printer, self).exec():
-            return
-
+        printer = self.printer
         painter = QPainter(printer)
         if not painter.isActive():
             raise RuntimeError('Printer is not available')

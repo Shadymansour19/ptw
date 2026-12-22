@@ -35,6 +35,11 @@ QScrollBar::handle:horizontal {
     margin: 4px 0px 4px 0px;
 }
 
+QScrollBar::handle:horizontal:hover {
+    border-radius: 4px;
+    margin: 2px 0px 2px 0px;
+}
+
 QScrollBar::add-line:vertical,
 QScrollBar::sub-line:vertical {
     height: 0px;

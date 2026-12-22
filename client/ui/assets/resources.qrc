@@ -64,6 +64,8 @@
         <file alias="light-refresh.svg">icons/light/refresh.svg</file>
         <file alias="light-reject.svg">icons/light/reject.svg</file>
         <file alias="light-request.svg">icons/light/request.svg</file>
+        <file alias="light-rotate-left.svg">icons/light/rotate-left.svg</file>
+        <file alias="light-rotate-right.svg">icons/light/rotate-right.svg</file>
         <file alias="light-save-all.svg">icons/light/save-all.svg</file>
         <file alias="light-settings.svg">icons/light/settings.svg</file>
         <file alias="light-shield-check-outline.svg">icons/light/shield-check-outline.svg</file>
@@ -149,6 +151,8 @@
         <file alias="dark-refresh.svg">icons/dark/refresh.svg</file>
         <file alias="dark-reject.svg">icons/dark/reject.svg</file>
         <file alias="dark-request.svg">icons/dark/request.svg</file>
+        <file alias="dark-rotate-left.svg">icons/dark/rotate-left.svg</file>
+        <file alias="dark-rotate-right.svg">icons/dark/rotate-right.svg</file>
         <file alias="dark-save-all.svg">icons/dark/save-all.svg</file>
         <file alias="dark-settings.svg">icons/dark/settings.svg</file>
         <file alias="dark-shield-check-outline.svg">icons/dark/shield-check-outline.svg</file>
