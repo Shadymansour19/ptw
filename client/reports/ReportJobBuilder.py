@@ -75,6 +75,10 @@ class ReportPrintJob:
         printer.setFullPage(True)
         return printer
 
+    def newPrinter(self) -> QPrinter:
+        """A fresh high-resolution printer already configured for this job."""
+        return self.configure(QPrinter(QPrinter.PrinterMode.HighResolution))
+
     def paint(self, printer: QPrinter) -> bool:
         """Render every page to `printer` (also the slot of QPrintPreviewWidget.paintRequested)."""
         printer.setFullPage(True)

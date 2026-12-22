@@ -24,8 +24,8 @@ class DialogPrintPreview(QDialog):
             self.widget, self.document, self.name, self.path = widget, document, name, path
 
     class _PrintJobTab:
-        def __init__(self, widget, job, name):
-            self.widget, self.job, self.name = widget, job, name
+        def __init__(self, widget, job, printer, name):
+            self.widget, self.job, self.printer, self.name = widget, job, printer, name
             self.tempPath = None
             self.fitted = False
 
@@ -39,6 +39,7 @@ class DialogPrintPreview(QDialog):
         # One printer shared by every tab (previews and printing), so the print dialog
         # selection (printer, copies, color, duplex) applies to all documents.
         self.printer = QPrinter(QPrinter.PrinterMode.HighResolution)
+        self._previewPrinters = []   # one per preview widget; must outlive the widgets
         defaultInfo = QPrinterInfo.defaultPrinter()
         if not defaultInfo.isNull():
             self.printer.setPrinterName(defaultInfo.printerName())
@@ -154,12 +155,14 @@ class DialogPrintPreview(QDialog):
     def addPrintJob(self, job, title=''):
         if job is None:
             return -1
-        preview = QPrintPreviewWidget(self.printer, self)
+        printer = job.newPrinter()               # own printer: previews must never share one
+        self._previewPrinters.append(printer)
+        preview = QPrintPreviewWidget(printer, self)
         preview.setViewMode(QPrintPreviewWidget.ViewMode.SinglePageView)
-        preview.paintRequested.connect(lambda printer, j=job: self._paintJob(j, printer))
+        preview.paintRequested.connect(job.paint)
         preview.previewChanged.connect(self._sync)
         name = title or job.filePrefix.rstrip('-') or 'Report'
-        return self._addTab(self._PrintJobTab(preview, job, name))
+        return self._addTab(self._PrintJobTab(preview, job, printer, name))
 
     def _paintJob(self, job, printer):
         job.configure(printer)      # each job sets its own A4 orientation on the shared printer

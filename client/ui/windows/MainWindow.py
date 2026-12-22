@@ -12,6 +12,7 @@ from datetime import datetime, timedelta
 from collections import Counter
 import copy
 import re
+import traceback
 from PyQt6.QtCore import Qt, QSize, QEvent, QPropertyAnimation, QEasingCurve, QTimer, QSettings, pyqtSignal, QPoint
 from PyQt6.QtWidgets import (QMainWindow, QWidget, QStackedWidget, QVBoxLayout, QHBoxLayout,
                               QLabel, QPushButton, QToolButton,
@@ -146,14 +147,14 @@ class MainWindow(QMainWindow):
         self.optionRequestEditsPTW = TablePTWs.MenuOption(t('Request Edits'), self.requestEditsPTW, 'undo')
         self.optionAcceptPTW = TablePTWs.MenuOption(t('Accept'), self.acceptPTW, 'check')
         self.optionExportPTW = TablePTWs.MenuOption(t('Export'), self.exportPTWs, 'excel', allAtOnce=True)
-        self.optionPrintPTW = TablePTWs.MenuOption(t('Print'), self.printPTW, 'print')
+        self.optionPrintPTW = TablePTWs.MenuOption(t('Print'), self.printPTWs, 'print', allAtOnce=True)
         self.optionRecordGasTestPTW = TablePTWs.MenuOption(t('Record Gas Test'), self.recordGasTestPTW, 'gas-pump', allAtOnce=True)
         self.viewHeldICsOption = TablePTWs.MenuOption(t('View Held ICs'), self.viewHeldICs, 'unlock-keyhole')
         self.optionViewRequestorPTW = TablePTWs.MenuOption(t('View Requestor'), self.viewRequestorPTW, 'user')
         self.optionViewPerformingPTW = TablePTWs.MenuOption(t('View PA'), self.viewPerformingPTW, 'account-hard-hat')
         self.viewIssuingOption = TablePTWs.MenuOption(t('View IA'), self.viewIssuing, 'user-tie')
         self.optionViewIC = TablePTWs.MenuOption(t('View'), self.viewIC, 'eye')
-        self.optionPrintIC = TablePTWs.MenuOption(t('Print'), self.printIC, 'print')
+        self.optionPrintIC = TablePTWs.MenuOption(t('Print'), self.printICs, 'print', allAtOnce=True)
         self.optionAcceptIC = TablePTWs.MenuOption(t('Accept'), self.acceptIC, 'check')
         self.optionRequestEditsIC = TablePTWs.MenuOption(t('Request Edits'), self.requestEditsIC, 'undo')
         self.optionRequestIsolateIC = TablePTWs.MenuOption(t('Request Isolate'), self.requestIsolateIC, 'unlock-keyhole')
@@ -1141,10 +1142,21 @@ class MainWindow(QMainWindow):
             dialog = DialogPrintPreview(self)
             dialog.addPrintJob(ReportsPrintJobBuilder.icReport(ic))
             dialog.exec()
-            # ReportsPrintJobBuilder.icReport(self.loggedUser, ic, output='preview')
-            # PdfReports.icReport(self.loggedUser, ic)
         finally:
             self._refreshOverlay.hideBusy()
+
+    def printICs(self, rows: list, ics: list[IC]):
+        dialog = DialogPrintPreview(self)
+        self._refreshOverlay.showBusy()
+        try:
+            for ic in ics:
+                try:
+                    dialog.addPrintJob(ReportsPrintJobBuilder.icReport(ic), f'IC# {ic.id}')
+                except Exception:
+                    traceback.print_exc()
+        finally:
+            self._refreshOverlay.hideBusy()
+        dialog.exec()
 
     def _findTagConflicts(self, ic: IC) -> dict:
         """Return {tag: [otherIc, ...]} for every isolation item tag in `ic` that
@@ -2147,44 +2159,56 @@ class MainWindow(QMainWindow):
     def printPTW(self, row: int, ptw: PTW):
         """Generate and open a printable report for `ptw`, showing the busy overlay
         while it's produced."""
+        dialog = DialogPrintPreview(self)
         self._refreshOverlay.showBusy()
         try:
-            err, attachNames = ClientRequests.getPtwAttachmentNames(self.loggedUser, ptw.id)
-            if err:
-                attachNames = []
-            
-            dialog = DialogPrintPreview(self)
-            dialog.addPrintJob(ReportsPrintJobBuilder.ptwReport(ptw, attachNames))
-
-            err, ptwSpecificRisk = ClientRequests.getPTWSpecificRiskAssessment(self.loggedUser, ptw.id)
-            if not err:
-                dialog.addPrintJob(ReportsPrintJobBuilder.riskAssessmentReport(ptwSpecificRisk))
-
-            if ptw.miwi:
-                err, filepath = ClientRequests.getMIWI(self.loggedUser, ptw.miwi, department=ptw.department)
-                if not err:
-                    dialog.addPdf(filepath)
-
-            err, attachs = ClientRequests.getPtwAttachmentNames(self.loggedUser, ptw.id)
-            if err:
-                attachs = []
-
-            for attach in attachs:
-                err, filepath = ClientRequests.getPtwAttachment(self.loggedUser, ptw.id, attach)
-                if err:
-                    print(f"Failed to fetch attachment '{attach}': {err}")
-                else:
-                    dialog.addPdf(filepath)
-
-            requiredDocsPath = ReportHelpers.requiredDocsPdf(ptw)
-            if requiredDocsPath:
-                dialog.addPdf(requiredDocsPath)
-
-            dialog.exec()
-            # PdfReports.ptwReport(self.loggedUser, ptw)
+            try:
+                self._addPtwTab(dialog, ptw)
+            except Exception:
+                traceback.print_exc()
         finally:
             self._refreshOverlay.hideBusy()
+        dialog.exec()
 
+    def printPTWs(self, rows: list, ptws: list[PTW]):
+        dialog = DialogPrintPreview(self)
+        self._refreshOverlay.showBusy()
+        try:
+            for ptw in ptws:
+                try:
+                    self._addPtwTab(dialog, ptw)
+                except Exception:
+                    traceback.print_exc()
+        finally:
+            self._refreshOverlay.hideBusy()
+        dialog.exec()
+
+    def _addPtwTab(self, dialog, ptw: PTW):
+        tag = f'PTW# {ptw.id}'
+        err, attachs = ClientRequests.getPtwAttachmentNames(self.loggedUser, ptw.id)
+        if err:
+            attachs = []
+        dialog.addPrintJob(ReportsPrintJobBuilder.buildPtwJob(ptw, attachs), tag)
+
+        err, risk = ClientRequests.getPTWSpecificRiskAssessment(self.loggedUser, ptw.id)
+        if not err:
+            dialog.addPrintJob(ReportsPrintJobBuilder.riskAssessmentReport(risk), f'{tag} - Risk')
+
+        if ptw.miwi:
+            err, path = ClientRequests.getMIWI(self.loggedUser, ptw.miwi, department=ptw.department)
+            if not err:
+                dialog.addPdf(path, f'{tag} - MIWI')
+
+        for attach in attachs:
+            err, path = ClientRequests.getPtwAttachment(self.loggedUser, ptw.id, attach)
+            if err:
+                print(f"Failed to fetch attachment '{attach}': {err}")
+            else:
+                dialog.addPdf(path, f'{tag} - {attach}')
+
+        requiredDocsPath = ReportHelpers.requiredDocsPdf(ptw)
+        if requiredDocsPath:
+            dialog.addPdf(requiredDocsPath, f'{tag} - Required Docs')
 
     def _printActiveTab(self):
         tab = self.stack.currentWidget()
@@ -2196,25 +2220,14 @@ class MainWindow(QMainWindow):
     def printCurrentTabPTWs(self):
         """Print every PTW currently in the active tab (or all PTWs), one report at a time."""
         tab = self.stack.currentWidget()
-        self._refreshOverlay.showBusy()
         ptws = tab.ptwsData
-        try:
-            for i,ptw in enumerate(ptws):
-                self.printPTW(i, ptw)
-        finally:
-            self._refreshOverlay.hideBusy()
+        self.printPTWs([i for i in range(len(ptws))], ptws)
     
     def printCurrentTabICs(self):
         """Print every IC currently in the active tab (or all ICs), one report at a time."""
         tab = self.stack.currentWidget()
-        self._refreshOverlay.showBusy()
         ics = tab.icsData
-        try:
-            for i,ic in enumerate(ics):
-                self.printIC(i, ic)
-        finally:
-            self._refreshOverlay.hideBusy()
-
+        self.printICs([i for i in range(len(ics))], ics)
 
     def _exportActiveTab(self):
         tab = self.stack.currentWidget()
