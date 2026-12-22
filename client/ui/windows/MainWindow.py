@@ -2149,8 +2149,12 @@ class MainWindow(QMainWindow):
         while it's produced."""
         self._refreshOverlay.showBusy()
         try:
+            err, attachNames = ClientRequests.getPtwAttachmentNames(self.loggedUser, ptw.id)
+            if err:
+                attachNames = []
+            
             dialog = DialogPrintPreview(self)
-            dialog.addPrintJob(ReportsPrintJobBuilder.ptwReport(self.loggedUser, ptw))
+            dialog.addPrintJob(ReportsPrintJobBuilder.ptwReport(ptw, attachNames))
 
             err, ptwSpecificRisk = ClientRequests.getPTWSpecificRiskAssessment(self.loggedUser, ptw.id)
             if not err:

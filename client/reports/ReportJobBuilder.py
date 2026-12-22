@@ -25,7 +25,6 @@ from PyQt6.QtPrintSupport import QPrintDialog, QPrintPreviewDialog, QPrinter
 from GlobalData import globalData
 from models.PTW import PTW, RiskAssessment
 from models.Isolation import IC
-from network.clientRequests import ClientRequests
 from helper.utils import resource_path
 from reports.ArabicText import isRtlBase
 from reports.ReportHelpers import ReportHelpers
@@ -644,10 +643,7 @@ class ReportsPrintJobBuilder:
                               paginate=paginate)
 
     @staticmethod
-    def ptwReport(loggedUser, ptw: PTW) -> ReportPrintJob:
-        err, attachNames = ClientRequests.getPtwAttachmentNames(loggedUser, ptw.id)
-        if err:
-            attachNames = []
+    def ptwReport(ptw: PTW, attachNames: list[str]) -> ReportPrintJob:
         return ReportsPrintJobBuilder.buildPtwJob(ptw, attachNames)
 
     @staticmethod
