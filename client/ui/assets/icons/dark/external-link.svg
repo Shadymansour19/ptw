@@ -1,28 +1,3 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg width="22.5778mm" height="22.5778mm"
- viewBox="0 0 64 64"
- xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny">
-<title>Qt SVG Document</title>
-<desc>Generated with Qt</desc>
-<defs>
-</defs>
-<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
-
-<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Cabin" font-size="13" font-weight="400" font-style="normal" 
->
-</g>
-
-<g fill="none" stroke="#dedcdc" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Font Awesome 6 Free Solid" font-size="56" font-weight="400" font-style="normal" 
->
-<text fill="#dedcdc" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="53" font-family="Font Awesome 6 Free Solid" font-size="56" font-weight="400" font-style="normal" 
- ></text>
-</g>
-
-<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Cabin" font-size="13" font-weight="400" font-style="normal" 
->
-</g>
-</g>
+<svg xmlns="http://w3.org" width="64" height="64" viewBox="0 0 64 64">
+  <path d="M320 448Q306 448 297 439Q288 430 288 416Q288 402 297 393Q306 384 320 384H403L201 183Q192 173 192 160Q192 147 201 137Q211 128 224 128Q237 128 247 137L448 339V256Q448 242 457 233Q466 224 480 224Q494 224 503 233Q512 242 512 256V416Q512 430 503 439Q494 448 480 448H320ZM80 416Q46 415 23 393Q1 370 0 336V16Q1 -18 23 -41Q46 -63 80 -64H400Q434 -63 457 -41Q479 -18 480 16V128Q480 142 471 151Q462 160 448 160Q434 160 425 151Q416 142 416 128V16Q415 1 400 0H80Q65 1 64 16V336Q65 351 80 352H192Q206 352 215 361Q224 370 224 384Q224 398 215 407Q206 416 192 416H80Z" fill="#DEDCDC" transform="translate(1.32, 55.01) scale(0.11985, -0.11985)"/>
 </svg>

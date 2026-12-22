@@ -26,7 +26,6 @@ from ui.windows.ManagerMainWindow import ManagerMainWindow
 from ui.windows.AdminMainWindow import AdminMainWindow
 from ui.windows.IsolatorMainWindow import IsolatorMainWindow
 from models.User import UserRoles
-from helper.utils import resource_path
 from qdarktheme import load_palette, load_stylesheet
 from helper.OcrConfig import configureTesseract
 import helper.i18n as i18n
@@ -202,13 +201,7 @@ i18n.apply_layout(app)
 # app.setStyleSheet(load_stylesheet('dark'))
 app.setApplicationName("PTW")
 app.setDesktopFileName("PTW")
-app.setWindowIcon(QIcon(resource_path('assets/ptw-logo-icon.png')))
-
-_pixmap = qta.icon('fa5s.check', color='white').pixmap(16, 16)
-_tmp = tempfile.NamedTemporaryFile(suffix='.png', delete=False)
-_tmp.close()
-_pixmap.save(_tmp.name, 'PNG')
-_checkmark_path = _tmp.name.replace('\\', '/')
+app.setWindowIcon(QIcon(':/logos/ptw-logo-icon.png'))
 
 loginWindow = LoginWindow(theme=themeManager.current_theme)
 loginWindow.on_login_success.connect(on_login_success)

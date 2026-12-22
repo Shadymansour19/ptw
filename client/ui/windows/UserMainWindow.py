@@ -75,6 +75,9 @@ class UserMainWindow(MainWindow):
         self.addFloatingSubAction(iconName='request', text=t("New PTW"), callback=self.addPTWDialog)
         self.addFloatingSubAction(iconName='unlock-keyhole', text=t("New IC"), callback=self.tabRequestedICs.addNewICDialog)
         
+        from ui.dialogs.DialogMIWI import DialogMIWI
+        self.addFloatingSubAction(iconName='upload', text=t("New MIWI"), callback=lambda: DialogMIWI().exec())
+        
     def stackTabChanged(self):
         """lazily fetch archived PTWs the first time that tab is opened."""
         super().stackTabChanged()

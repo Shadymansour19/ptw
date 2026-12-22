@@ -1,28 +1,3 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg width="22.5778mm" height="22.5778mm"
- viewBox="0 0 64 64"
- xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny">
-<title>Qt SVG Document</title>
-<desc>Generated with Qt</desc>
-<defs>
-</defs>
-<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
-
-<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Cabin" font-size="13" font-weight="400" font-style="normal" 
->
-</g>
-
-<g fill="none" stroke="#dedcdc" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Font Awesome 6 Free Solid" font-size="56" font-weight="400" font-style="normal" 
->
-<text fill="#dedcdc" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="53" font-family="Font Awesome 6 Free Solid" font-size="56" font-weight="400" font-style="normal" 
- ></text>
-</g>
-
-<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Cabin" font-size="13" font-weight="400" font-style="normal" 
->
-</g>
-</g>
+<svg xmlns="http://w3.org" width="64" height="64" viewBox="0 0 64 64">
+  <path d="M75 373 41 407 75 373 41 407Q29 418 15 412Q1 407 0 390V280Q2 258 24 256H134Q151 257 156 271Q162 285 151 297L120 328Q174 382 256 384Q338 382 392 328Q446 274 448 192Q446 110 392 56Q338 2 256 0Q194 1 146 34Q135 42 122 40Q110 37 102 26Q94 15 96 3Q99 -10 110 -18Q173 -63 256 -64Q328 -63 385 -29Q443 5 477 63Q511 120 512 192Q511 264 477 321Q443 379 385 413Q328 447 256 448Q203 448 156 428Q110 408 75 373ZM256 320Q234 318 232 296V192Q232 182 239 175L311 103Q328 89 345 103Q359 120 345 137L280 202V296Q278 318 256 320Z" fill="#DEDCDC" transform="translate(1.32, 55.01) scale(0.11985, -0.11985)"/>
 </svg>

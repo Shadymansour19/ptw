@@ -701,3 +701,17 @@ QTabBar::tab:!selected {
 QTabBar::close-button:hover {
     background-color: '#1b060606';
 }
+
+
+
+DragAndDrop {
+    border-color: '#888888';
+    color: '#555555';
+}
+
+DragAndDrop[dragging="true"] {
+    border-color: '#51ae3e';
+    background-color: '#4051ae3e';
+    color: '#1f652d';
+}
+

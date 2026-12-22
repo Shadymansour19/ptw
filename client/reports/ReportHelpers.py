@@ -61,7 +61,7 @@ class ReportHelpers:
         qrImg = qr.make_image(fill_color="black", back_color="white").convert("RGB")
         qr_w, qr_h = qrImg.size
 
-        rawLogo = PILImage.open(resource_path("ui/assets/logos/qr-logo.png")).convert("RGB")
+        rawLogo = PILImage.open(":/logos/qr-logo.png").convert("RGB")
         module_size = qr.box_size
         logo = rawLogo.resize((int(15.5 * module_size), int(13.5 * module_size)), PILImage.LANCZOS)
 

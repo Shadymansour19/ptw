@@ -7,6 +7,9 @@ from PyQt6.QtGui import QPainter
 from PyQt6.QtSvg import QSvgGenerator
 
 import qtawesome as qta
+from fontTools.ttLib import TTFont
+from fontTools.pens.svgPathPen import SVGPathPen
+from functools import lru_cache
 
 
 # QtAwesome icon names and their output filenames
@@ -60,7 +63,8 @@ ICONS = {
     'plus': 'fa6s.plus', 
     'keyboard': 'fa6s.keyboard', 
     'excel': 'fa6s.file-excel', 
-    'download': 'fa6s.download', 
+    'download': 'msc.cloud-download', 
+    'upload': 'msc.cloud-upload', 
     'print': 'fa6s.print', 
 
     'moon': 'fa6s.moon', 
@@ -118,20 +122,68 @@ OUTPUT_DIR = Path(__file__).resolve().parent / "icons"
 ICON_SIZE = 64
 
 
+@lru_cache(maxsize=None)
+def _load_font_for_prefix(prefix: str) -> TTFont:
+    iconic = qta._instance()
+    fonts_dir = Path(qta.__file__).resolve().parent / "fonts"
+
+    # 1. Check if QtAwesome stores the filename directly in its font metadata
+    if hasattr(iconic, "fonts") and prefix in iconic.fonts:
+        font_info = iconic.fonts[prefix]
+        # font_info is typically a tuple/list containing the ttf filename
+        for item in (font_info if isinstance(font_info, (list, tuple)) else [font_info]):
+            if isinstance(item, str) and item.endswith(".ttf"):
+                candidate = fonts_dir / item
+                if candidate.exists():
+                    return TTFont(candidate)
+
+    # 2. Otherwise match by inspecting the TTF's internal name table
+    target_family = iconic.fontname[prefix].lower()
+    for ttf_path in fonts_dir.glob("*.ttf"):
+        tt = TTFont(ttf_path)
+        names = {
+            record.toUnicode().lower()
+            for record in tt["name"].names
+            if record.nameID in (1, 4, 16)
+        }
+        if any(target_family in n or n in target_family for n in names):
+            return tt
+
+    raise FileNotFoundError(f"Could not find TTF file for prefix '{prefix}' in {fonts_dir}")
+
+
 def export_icon(icon_name, filename, color):
     output = filename.parent / f"{filename.stem}.svg"
 
-    generator = QSvgGenerator()
-    generator.setFileName(str(output))
-    generator.setSize(QSize(ICON_SIZE, ICON_SIZE))
-    generator.setViewBox(QRect(0, 0, ICON_SIZE, ICON_SIZE))
+    iconic = qta._instance()
+    prefix, name = icon_name.split(".")
+    char = iconic.charmap[prefix][name]
 
-    icon = qta.icon(icon_name, color=color)
+    tt = _load_font_for_prefix(prefix)
+    cmap = tt.getBestCmap()
+    glyph_name = cmap[ord(char)]
+    glyph_set = tt.getGlyphSet()
 
-    painter = QPainter(generator)
-    icon.paint(painter, QRect(0, 0, ICON_SIZE, ICON_SIZE))
-    painter.end()
+    pen = SVGPathPen(glyph_set)
+    glyph_set[glyph_name].draw(pen)
 
+    ascent = tt["hhea"].ascent
+    descent = tt["hhea"].descent
+    height = ascent - descent
+    advance = tt["hmtx"][glyph_name][0]
+
+    scale = ICON_SIZE / height
+    tx = (ICON_SIZE - advance * scale) / 2
+    ty = ascent * scale
+
+    svg_content = (
+        f'<svg xmlns="http://w3.org" '
+        f'width="{ICON_SIZE}" height="{ICON_SIZE}" viewBox="0 0 {ICON_SIZE} {ICON_SIZE}">\n'
+        f'  <path d="{pen.getCommands()}" fill="{color}" '
+        f'transform="translate({tx:.2f}, {ty:.2f}) scale({scale:.5f}, -{scale:.5f})"/>\n'
+        f'</svg>\n'
+    )
+    output.write_text(svg_content, encoding="utf-8")
     print(f"Exported: {output}")
 
 

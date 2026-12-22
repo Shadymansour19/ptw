@@ -380256,14360 +380256,7328 @@ R>\xf7\xf9,i \x04H\x0c_k\xe3\xe5\xe7,\
 \x8a\x9e\xa1\xd0\x8b\xb9\xadw\x19f\xfd\xff\x00\x0eJ;\
 G\xd42\x83=\x00\x00\x00\x00IEND\xaeB`\
 \x82\
-\x00\x00\x05<\
+\x00\x00\x02<\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x8b\xb9</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05@\
+ 64\x22>\x0a  <path d=\
+\x22M464 224H472H46\
+4H472Q494 226 49\
+6 248V376Q495 39\
+2 481 398Q467 40\
+4 455 393L413 35\
+1Q369 395 312 40\
+9Q255 423 199 40\
+9Q142 394 98 350\
+Q54 306 39 249Q2\
+5 192 39 135Q54 \
+78 98 34Q142 -10\
+ 199 -25Q256 -39\
+ 313 -25Q370 -10\
+ 414 34Q424 43 4\
+24 56Q424 69 414\
+ 79Q405 88 392 8\
+8Q379 88 369 79Q\
+320 32 256 32Q19\
+2 32 143 79Q96 1\
+28 96 192Q96 256\
+ 143 305Q192 352\
+ 255 352Q319 352\
+ 368 306L327 265\
+Q316 253 322 239\
+Q328 225 344 224\
+H464Z\x22 fill=\x22#DE\
+DCDC\x22 transform=\
+\x22translate(1.32,\
+ 55.01) scale(0.\
+11985, -0.11985)\
+\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xfc\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 5 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-2.75\x22 y=\x2253\x22 fon\
-t-family=\x22Font A\
-wesome 5 Free So\
-lid\x22 font-size=\x22\
-56\x22 font-weight=\
-\x22400\x22 font-style\
-=\x22normal\x22 \x0a >\xef\x80\x8d\
-</text>\x0a</g>\x0a\x0a<g\
- fill=\x22none\x22 str\
-oke=\x22#000000\x22 st\
-roke-opacity=\x221\x22\
- stroke-width=\x221\
-\x22 stroke-linecap\
-=\x22square\x22 stroke\
--linejoin=\x22bevel\
-\x22 transform=\x22mat\
-rix(1,0,0,1,0,0)\
-\x22\x0afont-family=\x22C\
-abin\x22 font-size=\
-\x2213\x22 font-weight\
-=\x22400\x22 font-styl\
-e=\x22normal\x22 \x0a>\x0a</\
-g>\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05:\
+ 64\x22>\x0a  <path d=\
+\x22M244 192 344 92\
+Q353 83 353.0 70\
+.0Q353 57 344 47\
+L322 25Q312 16 2\
+99.0 16.0Q286 16\
+ 277 25L177 125L\
+77 25Q68 16 55.0\
+ 16.0Q42 16 32 2\
+5L10 47Q1 57 1.0\
+ 70.0Q1 83 10 92\
+L110 192L10 292Q\
+1 301 1.0 314.0Q\
+1 327 10 337L32 \
+359Q42 368 55.0 \
+368.0Q68 368 77 \
+359L177 259L277 \
+359Q286 368 299.\
+0 368.0Q312 368 \
+322 359L344 337Q\
+353 327 353.0 31\
+4.0Q353 301 344 \
+292Z\x22 fill=\x22#DED\
+CDC\x22 transform=\x22\
+translate(10.00,\
+ 56.00) scale(0.\
+12500, -0.12500)\
+\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xdf\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-text fill=\x22#dedc\
-dc\x22 fill-opacity\
-=\x221\x22 stroke=\x22non\
-e\x22 xml:space=\x22pr\
-eserve\x22 x=\x224\x22 y=\
-\x2253.1563\x22 font-f\
-amily=\x22Material \
-Design Icons\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a >\xf3\xb0\x90\xaa</text\
->\x0a</g>\x0a\x0a<g fill=\
-\x22none\x22 stroke=\x22#\
-000000\x22 stroke-o\
-pacity=\x221\x22 strok\
-e-width=\x221\x22 stro\
-ke-linecap=\x22squa\
-re\x22 stroke-linej\
-oin=\x22bevel\x22 tran\
-sform=\x22matrix(1,\
-0,0,1,0,0)\x22\x0afont\
--family=\x22Cabin\x22 \
-font-size=\x2213\x22 f\
-ont-weight=\x22400\x22\
- font-style=\x22nor\
-mal\x22 \x0a>\x0a</g>\x0a</g\
->\x0a</svg>\x0a\
-\x00\x00\x05:\
+ 64\x22>\x0a  <path d=\
+\x22M384 384H128V29\
+9H384ZM405 192Q3\
+96 192 390.0 198\
+.0Q384 204 384.0\
+ 213.0Q384 222 3\
+90.0 228.5Q396 2\
+35 405.0 235.0Q4\
+14 235 420.5 228\
+.5Q427 222 427.0\
+ 213.0Q427 204 4\
+20.5 198.0Q414 1\
+92 405 192ZM341 \
+43H171V149H341ZM\
+405 277H107Q80 2\
+77 61.5 258.5Q43\
+ 240 43 213V85H1\
+28V0H384V85H469V\
+213Q469 240 450.\
+5 258.5Q432 277 \
+405 277Z\x22 fill=\x22\
+#DEDCDC\x22 transfo\
+rm=\x22translate(0.\
+00, 56.00) scale\
+(0.12500, -0.125\
+00)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\xc7\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-text fill=\x22#dedc\
-dc\x22 fill-opacity\
-=\x221\x22 stroke=\x22non\
-e\x22 xml:space=\x22pr\
-eserve\x22 x=\x224\x22 y=\
-\x2253.1563\x22 font-f\
-amily=\x22Material \
-Design Icons\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a >\xf3\xb0\xbf\x87</text\
->\x0a</g>\x0a\x0a<g fill=\
-\x22none\x22 stroke=\x22#\
-000000\x22 stroke-o\
-pacity=\x221\x22 strok\
-e-width=\x221\x22 stro\
-ke-linecap=\x22squa\
-re\x22 stroke-linej\
-oin=\x22bevel\x22 tran\
-sform=\x22matrix(1,\
-0,0,1,0,0)\x22\x0afont\
--family=\x22Cabin\x22 \
-font-size=\x2213\x22 f\
-ont-weight=\x22400\x22\
- font-style=\x22nor\
-mal\x22 \x0a>\x0a</g>\x0a</g\
->\x0a</svg>\x0a\
-\x00\x00\x05=\
+ 64\x22>\x0a  <path d=\
+\x22M213 171Q231 17\
+1 243.5 158.5Q25\
+6 146 256.0 128.\
+0Q256 110 243.5 \
+97.5Q231 85 213.\
+5 85.0Q196 85 18\
+3.5 97.5Q171 110\
+ 171.0 128.0Q171\
+ 146 183.5 158.5\
+Q196 171 213 171\
+ZM384 427Q355 42\
+7 330.5 412.5Q30\
+6 398 291.5 373.\
+5Q277 349 277 32\
+0V277H85Q68 277 \
+55.5 264.5Q43 25\
+2 43 235V21Q43 4\
+ 55.5 -8.5Q68 -2\
+1 85 -21H341Q359\
+ -21 371.5 -8.5Q\
+384 4 384 21V235\
+Q384 252 371.5 2\
+64.5Q359 277 341\
+ 277H320V320Q320\
+ 347 338.5 365.5\
+Q357 384 384.0 3\
+84.0Q411 384 429\
+.5 365.5Q448 347\
+ 448 320V277H491\
+V320Q491 349 476\
+.5 373.5Q462 398\
+ 437.5 412.5Q413\
+ 427 384 427ZM34\
+1 235V21H85V235Z\
+\x22 fill=\x22#DEDCDC\x22\
+ transform=\x22tran\
+slate(0.00, 56.0\
+0) scale(0.12500\
+, -0.12500)\x22/>\x0a<\
+/svg>\x0a\
+\x00\x00\x01X\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x85\x9b</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05H\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons 5.9.55\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a<text fill\
-=\x22#dedcdc\x22 fill-\
-opacity=\x221\x22 stro\
-ke=\x22none\x22 xml:sp\
-ace=\x22preserve\x22 x\
-=\x224\x22 y=\x2253.1563\x22\
- font-family=\x22Ma\
-terial Design Ic\
-ons 5.9.55\x22 font\
--size=\x2256\x22 font-\
-weight=\x22400\x22 fon\
-t-style=\x22normal\x22\
- \x0a >\xf3\xb0\x8c\xba</text>\x0a\
-</g>\x0a\x0a<g fill=\x22n\
-one\x22 stroke=\x22#00\
-0000\x22 stroke-opa\
-city=\x221\x22 stroke-\
-width=\x221\x22 stroke\
--linecap=\x22square\
-\x22 stroke-linejoi\
-n=\x22bevel\x22 transf\
-orm=\x22matrix(1,0,\
-0,1,0,0)\x22\x0afont-f\
-amily=\x22Cabin\x22 fo\
-nt-size=\x2213\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a</g>\x0a</g>\x0a\
+ 64\x22>\x0a  <path d=\
+\x22M0 384Q1 411 19\
+ 429Q37 447 64 4\
+48H224V320Q224 3\
+06 233 297Q242 2\
+88 256 288H384V0\
+Q383 -27 365 -45\
+Q347 -63 320 -64\
+H64Q37 -63 19 -4\
+5Q1 -27 0 0V384Z\
+M384 320H256H384\
+H256V448L384 320\
+Z\x22 fill=\x22#222020\
+\x22 transform=\x22tra\
+nslate(8.99, 55.\
+01) scale(0.1198\
+5, -0.11985)\x22/>\x0a\
 </svg>\x0a\
-\x00\x00\x05:\
+\x00\x00\x03\x8e\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-text fill=\x22#2220\
-20\x22 fill-opacity\
-=\x221\x22 stroke=\x22non\
-e\x22 xml:space=\x22pr\
-eserve\x22 x=\x224\x22 y=\
-\x2253.1563\x22 font-f\
-amily=\x22Material \
-Design Icons\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a >\xf3\xb0\x86\x94</text\
->\x0a</g>\x0a\x0a<g fill=\
-\x22none\x22 stroke=\x22#\
-000000\x22 stroke-o\
-pacity=\x221\x22 strok\
-e-width=\x221\x22 stro\
-ke-linecap=\x22squa\
-re\x22 stroke-linej\
-oin=\x22bevel\x22 tran\
-sform=\x22matrix(1,\
-0,0,1,0,0)\x22\x0afont\
--family=\x22Cabin\x22 \
-font-size=\x2213\x22 f\
-ont-weight=\x22400\x22\
- font-style=\x22nor\
-mal\x22 \x0a>\x0a</g>\x0a</g\
->\x0a</svg>\x0a\
-\x00\x00\x05<\
+ 64\x22>\x0a  <path d=\
+\x22M43 336 70 363 \
+427 6 400 -21 29\
+7 82 241 26Q220 \
+6 192.5 -1.5Q165\
+ -9 137.5 -1.5Q1\
+10 6 90.0 26.0Q7\
+0 46 62.5 73.5Q5\
+5 101 62.5 128.5\
+Q70 156 90 177L1\
+22 209Q121 182 1\
+30 157L120 147Q1\
+01 128 101.0 101\
+.5Q101 75 120.0 \
+56.0Q139 37 165.\
+5 37.0Q192 37 21\
+1 56L267 112L232\
+ 146Q232 138 226\
+.0 131.5Q220 125\
+ 211.0 125.0Q202\
+ 125 196 132Q179\
+ 148 171.0 169.5\
+Q163 191 165 213\
+ZM271 358Q292 37\
+8 319.5 385.5Q34\
+7 393 374.5 385.\
+5Q402 378 422.0 \
+358.0Q442 338 44\
+9.5 310.5Q457 28\
+3 449.5 255.5Q44\
+2 228 422 207L39\
+0 175Q391 202 38\
+2 227L392 237Q41\
+1 256 411.0 282.\
+5Q411 309 392.0 \
+328.0Q373 347 34\
+6.5 347.0Q320 34\
+7 301 328L230 25\
+7L200 287ZM286 2\
+52Q292 259 301.0\
+ 259.0Q310 259 3\
+16 252Q338 231 3\
+45.0 202.0Q352 1\
+73 343 144L305 1\
+82Q303 206 286 2\
+22Q280 228 280.0\
+ 237.0Q280 246 2\
+86 252Z\x22 fill=\x22#\
+DEDCDC\x22 transfor\
+m=\x22translate(0.0\
+0, 56.00) scale(\
+0.12500, -0.1250\
+0)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\x14\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x82\xb0</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
+ 64\x22>\x0a  <path d=\
+\x22M363 299V384H14\
+9V299ZM299 85Q32\
+5 85 344.0 104.0\
+Q363 123 363.0 1\
+49.5Q363 176 344\
+.0 194.5Q325 213\
+ 298.5 213.0Q272\
+ 213 253.5 194.5\
+Q235 176 235.0 1\
+49.5Q235 123 253\
+.5 104.0Q272 85 \
+299 85ZM405 427 \
+491 341V85Q491 6\
+8 478.5 55.5Q466\
+ 43 448 43H149Q1\
+32 43 119.5 55.5\
+Q107 68 107 85V3\
+84Q107 402 119.5\
+ 414.5Q132 427 1\
+49 427ZM21 299H6\
+4V0H363V-43H64Q4\
+6 -43 33.5 -30.5\
+Q21 -18 21 0Z\x22 f\
+ill=\x22#222020\x22 tr\
+ansform=\x22transla\
+te(0.00, 56.00) \
+scale(0.12500, -\
+0.12500)\x22/>\x0a</sv\
+g>\x0a\
+\x00\x00\x017\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x81\x99</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
+ 64\x22>\x0a  <path d=\
+\x22M4 393Q15 415 4\
+0 416H472Q497 41\
+5 508 393Q518 37\
+0 503 351L320 12\
+7V0Q319 -19 302 \
+-29Q285 -37 269 \
+-26L205 22Q192 3\
+2 192 48V127L9 3\
+51Q-6 370 4 393Z\
+\x22 fill=\x22#DEDCDC\x22\
+ transform=\x22tran\
+slate(1.32, 55.0\
+1) scale(0.11985\
+, -0.11985)\x22/>\x0a<\
+/svg>\x0a\
+\x00\x00\x02\xe1\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x84\xbe</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\x99</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x82\xad</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05:\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-text fill=\x22#2220\
-20\x22 fill-opacity\
-=\x221\x22 stroke=\x22non\
-e\x22 xml:space=\x22pr\
-eserve\x22 x=\x224\x22 y=\
-\x2253.1563\x22 font-f\
-amily=\x22Material \
-Design Icons\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a >\xf3\xb0\x96\xb5</text\
->\x0a</g>\x0a\x0a<g fill=\
-\x22none\x22 stroke=\x22#\
-000000\x22 stroke-o\
-pacity=\x221\x22 strok\
-e-width=\x221\x22 stro\
-ke-linecap=\x22squa\
-re\x22 stroke-linej\
-oin=\x22bevel\x22 tran\
-sform=\x22matrix(1,\
-0,0,1,0,0)\x22\x0afont\
--family=\x22Cabin\x22 \
-font-size=\x2213\x22 f\
-ont-weight=\x22400\x22\
- font-style=\x22nor\
-mal\x22 \x0a>\x0a</g>\x0a</g\
->\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x8c\xb7</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\x93</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05=\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x80\xae</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x87\x9a</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05B\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Regular\x22 fon\
-t-size=\x2256\x22 font\
--weight=\x22400\x22 fo\
-nt-style=\x22normal\
-\x22 \x0a>\x0a<text fill=\
-\x22#222020\x22 fill-o\
-pacity=\x221\x22 strok\
-e=\x22none\x22 xml:spa\
-ce=\x22preserve\x22 x=\
-\x220.5\x22 y=\x2253\x22 fon\
-t-family=\x22Font A\
-wesome 6 Free Re\
-gular\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a >\xef\
-\x81\xae</text>\x0a</g>\x0a\x0a\
-<g fill=\x22none\x22 s\
-troke=\x22#000000\x22 \
-stroke-opacity=\x22\
-1\x22 stroke-width=\
-\x221\x22 stroke-linec\
-ap=\x22square\x22 stro\
-ke-linejoin=\x22bev\
-el\x22 transform=\x22m\
-atrix(1,0,0,1,0,\
-0)\x22\x0afont-family=\
-\x22Cabin\x22 font-siz\
-e=\x2213\x22 font-weig\
-ht=\x22400\x22 font-st\
-yle=\x22normal\x22 \x0a>\x0a\
-</g>\x0a</g>\x0a</svg>\
-\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x86\x85</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 5 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x220\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 5 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x80\x95</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\x8e</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05:\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-text fill=\x22#2220\
-20\x22 fill-opacity\
-=\x221\x22 stroke=\x22non\
-e\x22 xml:space=\x22pr\
-eserve\x22 x=\x224\x22 y=\
-\x2253.1563\x22 font-f\
-amily=\x22Material \
-Design Icons\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a >\xf3\xb0\x90\xaa</text\
->\x0a</g>\x0a\x0a<g fill=\
-\x22none\x22 stroke=\x22#\
-000000\x22 stroke-o\
-pacity=\x221\x22 strok\
-e-width=\x221\x22 stro\
-ke-linecap=\x22squa\
-re\x22 stroke-linej\
-oin=\x22bevel\x22 tran\
-sform=\x22matrix(1,\
-0,0,1,0,0)\x22\x0afont\
--family=\x22Cabin\x22 \
-font-size=\x2213\x22 f\
-ont-weight=\x22400\x22\
- font-style=\x22nor\
-mal\x22 \x0a>\x0a</g>\x0a</g\
->\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x8c\x84</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x01\xf4\
-(\
-\xb5/\xfd`1\x06U\x0f\x00v\x19S+\x80m\x0e\
-30\x0330\x0f\x04>6A\xbe\x94Z\x139\xc5\
-\x0a6J\x11R\x93:'\x84\x07\xdb\xc4\x1a\x05\x00D\
-\xe8\x17\xa3\xc9a;c\x04F\x00H\x00F\x00\x15\xa1\
-h\xac1\x87\x9f\x95x?\xbb\xae\xf2g\x9b\xffi\xe7\
-8\xc6b\x91 \x18\x0c\x0e?YN\xaf\xb7\x0e?\xaa\
-\x0c\xe2\xb6:\xfcji\x945f\xdc\xce\xb0*\x9a\x8d\
-\xc3\xadNi\xb5\xfa\xed\x18\xa1\xe0\xb0\xda\x89\xefwM\
-\xb9\x0f\xf2\x08^\xcb\xcf\xf1~}K\xa6\xe1\x97\xd7#\
-\xd7\xe7H\x9a\xa5\xb4\x85\x93\xe9\x8c\xc9\x9e\xe6\x99\x1fU\
-\xe6\xa5:\xb3\xc3\xa7\xd3c\xef\xe5q\xec\xb4\x1b\xfcj\
-4\x1a\x85P\x9d\xf4s\xf8\x85a\x98\xe1\xda\xae%\x1c\
-<\x82\xe7y\xd7\xe5\x10\xe5\xfcq\x88\x03\xb9ZO\xe5\
-\x02lP\x08|\xf3\xe6\xc89\xe4\xae\xf5\xe0\x1ao.\
-\xe5\xa9E\x91\xc5\x00U\xd6N;\x0e\xeb\xb4\xa0\xbf\x91\
-4\xc2\x0eEQ{)m\xfd\xeeI\xd7\xf2\x82\x15\xd2\
-\x22\xed8\xfc\x90\xbd\x19\xb7\x7f\xa5\xbd]\xd8\x83\xe9O\
-\x9e\x01U\xb6u\xf8z\x9cP\xa9\xac\x13\xed\x07\xcba\
-w\x1f\xff\x15a\x07\xe5\xbe\xfc}V$\xe4\xa46\xd3\
-\xff\xb7\xd2\x8a~\xce\xe2\xf7\x22]\xd1\xa4&_nU\
-;\x8d\xdc\xa5\xa5\x8ca\x08\xefPp\xf8\xa6\x89\xdb\xeb\
-\xec\xc4\x09\x9d\x5c\xf4X\x01=  \xc4\x18\xe6\xea\xb6\
-\x01\x98\x19(3I\x0a.rI\x81\xef\xd5V\x17\x13\
-\x88\xc0\x9d\x83\x82\x05F\x03 4P\x8e\x88P?A\
-\xbc\xc0\x16\x01z\x94\x91\x11T\xbc\x9f\x83\xc1\x00\x17\x00\
-U\xe9\x88\x1b\xd6\xcbD\x91\x18D\xc8lP\xbeb\xf2\
-Ck\xd0\x0e\x1f\xbe\xc2\x0c\xf0:\x118>\x83\xde\xc0\
-\xfc\x16\xa0\x17\xce\x07\xb5%`\xd6#\x85\x06\x00Y&\
-\x92\x18O.\x82\x90YA\x02\x0f\x0d\x04\xc8\x007\x19\
-\x13\x87\xf6\xb3\xd5\x0a\x07\x01\x16\x02\xb8~\x15\xe1Y\x84\
-[\xcdB\xcb\x0c\xbb\x83\x04\x06'`\x18@h\xc0R\
-\xc6a3\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x220\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x94\x98</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05:\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-text fill=\x22#dedc\
-dc\x22 fill-opacity\
-=\x221\x22 stroke=\x22non\
-e\x22 xml:space=\x22pr\
-eserve\x22 x=\x224\x22 y=\
-\x2253.1563\x22 font-f\
-amily=\x22Material \
-Design Icons\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a >\xf3\xb0\xa7\xae</text\
->\x0a</g>\x0a\x0a<g fill=\
-\x22none\x22 stroke=\x22#\
-000000\x22 stroke-o\
-pacity=\x221\x22 strok\
-e-width=\x221\x22 stro\
-ke-linecap=\x22squa\
-re\x22 stroke-linej\
-oin=\x22bevel\x22 tran\
-sform=\x22matrix(1,\
-0,0,1,0,0)\x22\x0afont\
--family=\x22Cabin\x22 \
-font-size=\x2213\x22 f\
-ont-weight=\x22400\x22\
- font-style=\x22nor\
-mal\x22 \x0a>\x0a</g>\x0a</g\
->\x0a</svg>\x0a\
-\x00\x00\x05:\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-text fill=\x22#dedc\
-dc\x22 fill-opacity\
-=\x221\x22 stroke=\x22non\
-e\x22 xml:space=\x22pr\
-eserve\x22 x=\x224\x22 y=\
-\x2253.1563\x22 font-f\
-amily=\x22Material \
-Design Icons\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a >\xf3\xb0\x9f\xa5</text\
->\x0a</g>\x0a\x0a<g fill=\
-\x22none\x22 stroke=\x22#\
-000000\x22 stroke-o\
-pacity=\x221\x22 strok\
-e-width=\x221\x22 stro\
-ke-linecap=\x22squa\
-re\x22 stroke-linej\
-oin=\x22bevel\x22 tran\
-sform=\x22matrix(1,\
-0,0,1,0,0)\x22\x0afont\
--family=\x22Cabin\x22 \
-font-size=\x2213\x22 f\
-ont-weight=\x22400\x22\
- font-style=\x22nor\
-mal\x22 \x0a>\x0a</g>\x0a</g\
->\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x87\x9a</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 5 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 5 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x83\xa2</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x01\xf2\
-(\
-\xb5/\xfd`1\x06E\x0f\x00f\x99R+\x80m\x0e\
-30\x0330\x0f':~\xb7\xa3\x94Z\x139\xc5\
-\x0a6&$\xddg\xc3\xa1\xe1\xc16\xb1F\x01\x04A\
-\xd1C\xbaIC;=\x02F\x00G\x00F\x00\x15\xa1\
-h\xd8\xd0\xe3g%\xde\xcf\xae\xab\xfc\xd9\xe6\x7f\xda9\
-\x8e\xb1X$\x0a\xd7\xe5\xf1\x93\xb5\xe9\xf5\xd6\xe1G\x85\
-A\xdcV\x8f_-\x95Z\x95\x19\xb73\x08\x15\xcd\xc6\
-\xe3V\xa7f\xb3\xfa\xed\xb0`\xf0X\xed\xc4\xf7\xbb\xa6\
-\xdc\x07y\x04^k\x9f\xe5\xfd\xfa\x16,\xc3\xafY\x8f\
-\x5c\x9f#e\x96\xd2\x16N\xa63\x06{\x9ag~T\
-\x98\x97\xea\xcc\x1e\x9fN\x8f\xbd\x97\xc7\xb2\xd3~\xb9\xd5\
-h4\x0c\xa1:\xe9\xe7p\x0bBxY\xdb\xb5\x85\x83\
-W\xf0<\xcf\xb2\x1c\xa2\x9c?\x1eq\xb9ZO\xe5\x02\
-80\x04\xbey\xb3\xe4<r\xd7zp\x957\x97\xf2\
-\xcc\xa4\xc8B@\x85\xb5\xd3\x8e\xc7:-\xe8\xaf$\x8d\
-\xb0G\x91\xcc^\xd3l\xfd\xeeI\x97\xe0\x06B(\x93\
-\xb4\xe3\xf1C\xf6f\xdc\xfe\x95\xf6fa\x0f\xa6?y\
-\x06\x15\xb6u\xd8z\x9cP)\xacK\xed\x07\x82\xc7\xee\
->\xfe+\xc2\x0e\xca}\xf9\xfb\xacHh\x93\xdaL\xff\
-\xdfJ+\xfa9\x8b\xdf\x8bt\xe5\x82\xd7umU;\
-\x95\xdc\xa5\xa5\x0c!\xc2;\x18<\xbei\xe2\xf6:;\
-rB''=\x84=  \xc4\x18\xe6\xea\xb6\x01\x98\
-\x19(3I\x0a.rI\x81\xef\xd5V\x17\x13\x88\x00\
-\x18\x00\x0c\x16\x18\x0d\x80\xd0@9\x22B\xfd\x04\xf1\x02\
-[\x04\xe8QFFP\xf1~\x0e\x06\x03\xdc\x00\x94\xa6\
-#XX\xaf\x1dEb\x10!\xb3A\xf9\x8a\xc9\x0f\xad\
-A;|\xf8\x0a3\xc0\xebD\xe0\xf8\x0cz\x03\xf3[\
-\x80^8\x1f\xd4\x96\x80Y\x8f\x14\x1a\x00d\x99Hb\
-<\xb9\x08Bf\x05\x09<4\x10 \x03\xdcdL\x1c\
-\xda\xcfV+\x1c\x04X\x08\xe0\xfaU\x84g\x11n5\
-\x0b-3\xec\x0e\x12\x18\x9c\x80a\x00\xa1\x01K\x19\x87\
-\xcd\
-\x00\x00\x01\xf4\
-(\
-\xb5/\xfd`1\x06U\x0f\x00v\x19S+\x80m\x0e\
-30\x03\x9d\x91\xa4&\xdbp\xd9_J\xad\x89\x9cb\
-\x05\x1b\xa5\x08\xa9I\x9d\x13\xc2\x83mb\x8d\x02\x00\x22\
-\xf4\x8b\xd1\xe4\xb0\x9d1\x02F\x00H\x00F\x00\x15\xa1\
-h\xac1\x87\x9f\x95x?\xbb\xae\xf2g\x9b\xffi\xe7\
-8\xc6b\x91 \x18\x0c\x0e?YN\xaf\xb7\x0e?\xaa\
-\x0c\xe2\xb6:\xfcji\x945f\xdc\xce\xb0*\x9a\x8d\
-\xc3\xadNi\xb5\xfa\xed\x18\xa1\xe0\xb0\xda\x89\xefwM\
-\xb9\x0f\xf2\x08^\xcb\xcf\xf1~}K\xa6\xe1\x97\xd7#\
-\xd7\xe7H\x9a\xa5\xb4\x85\x93\xe9\x8c\xc9\x9e\xe6\x99\x1fU\
-\xe6\xa5:\xb3\xc3\xa7\xd3c\xef\xe5q\xec\xb4\x1b\xfcj\
-4\x1a\x85P\x9d\xf4s\xf8\x85a\x98\xe1\xda\xae%\x1c\
-<\x82\xe7y\xd7\xe5\x10\xe5\xfcq\x88\x03\xb9ZO\xe5\
-\x02lP\x08|\xf3\xe6\xc89\xe4\xae\xf5\xe0\x1ao.\
-\xe5\xa9E\x91\xc5\x00U\xd6N;\x0e\xeb\xb4\xa0\xbf\x91\
-4\xc2\x0eEQ{)m\xfd\xeeI\xd7\xf2\x82\x15\xd2\
-\x22\xed8\xfc\x90\xbd\x19\xb7\x7f\xa5\xbd]\xd8\x83\xe9O\
-\x9e\x01U\xb6u\xf8z\xa0N\xa9\xac\x13\xed\x07\xcba\
-w\x1f\xff\x15a\x07\xe5\xbe\xfc}V$\xe4\xa46\xd3\
-\xff\xb7\xd2\x8a~\xce\xe2\xf7\x22]\xd1\xa4&_nU\
-;\x8d\xdc\xa5\xa5\x8ca\x08\xefPp\xf8\xa6\x89\xdb\xeb\
-\xec\xc4\x09\x9d\x5c\xf4X\x01=  \xc4\x18\xe6\xea\xb6\
-\x01\x98\x19(3I\x0a.rI\x81\xef\xd5V\x17\x13\
-\x88\xc0\x9d\x83\x82\x05F\x03 4P\x8e\x88P?A\
-\xbc\xc0\x16\x01z\x94\x91\x11T\xbc\x9f\x83\xc1\x00\x17\x00\
-U\xe9\x88\x1b\xd6\xcbD\x91\x18D\xc8lP\xbeb\xf2\
-Ck\xd0\x0e\x1f\xbe\xc2\x0c\xf0:\x118>\x83\xde\xc0\
-\xfc\x16\xa0\x17\xce\x07\xb5%`\xd6#\x85\x06\x00Y&\
-\x92\x18O.\x82\x90YA\x02\x0f\x0d\x04\xc8\x007\x19\
-\x13\x87\xf6\xb3\xd5\x0a\x07\x01\x16\x02\xb8~\x15\xe1Y\x84\
-[\xcdB\xcb\x0c\xbb\x83\x04\x06'`\x18@h\xc0R\
-\xc6a3\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >+</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x86\x87</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x94\x88</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x80\x8c</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05A\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Regular\x22 fon\
-t-size=\x2256\x22 font\
--weight=\x22400\x22 fo\
-nt-style=\x22normal\
-\x22 \x0a>\x0a<text fill=\
-\x22#dedcdc\x22 fill-o\
-pacity=\x221\x22 strok\
-e=\x22none\x22 xml:spa\
-ce=\x22preserve\x22 x=\
-\x2211\x22 y=\x2253\x22 font\
--family=\x22Font Aw\
-esome 6 Free Reg\
-ular\x22 font-size=\
-\x2256\x22 font-weight\
-=\x22400\x22 font-styl\
-e=\x22normal\x22 \x0a >\xef\x89\
-\x94</text>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#000000\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Cabin\x22 font-size\
-=\x2213\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-/g>\x0a</g>\x0a</svg>\x0a\
+ 64\x22>\x0a  <path d=\
+\x22M256 -64Q326 -6\
+3 384 -30Q442 4 \
+478 64Q512 125 5\
+12 192Q512 259 4\
+78 320Q442 380 3\
+84 414Q326 447 2\
+56 448Q186 447 1\
+28 414Q70 380 34\
+ 320Q0 259 0 192\
+Q0 125 34 64Q70 \
+4 128 -30Q186 -6\
+3 256 -64ZM170 2\
+83Q176 300 190 3\
+10Q204 320 223 3\
+20H281Q308 319 3\
+26 301Q343 284 3\
+44 257Q343 221 3\
+12 202L280 184Q2\
+78 162 256 160Q2\
+34 162 232 184V1\
+97Q232 211 244 2\
+18L288 244Q296 2\
+48 296 257Q295 2\
+71 281 272H223Q2\
+17 272 215 267V2\
+65Q205 245 184 2\
+51Q164 260 169 2\
+81L170 283ZM224 \
+96Q224 110 233 1\
+19Q242 128 256 1\
+28Q270 128 279 1\
+19Q288 110 288 9\
+6Q288 82 279 73Q\
+270 64 256 64Q24\
+2 64 233 73Q224 \
+82 224 96Z\x22 fill\
+=\x22#DEDCDC\x22 trans\
+form=\x22translate(\
+1.32, 55.01) sca\
+le(0.11985, -0.1\
+1985)\x22/>\x0a</svg>\x0a\
 \
-\x00\x00\x05<\
+\x00\x00\x02\x82\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\x82</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05:\
+ 64\x22>\x0a  <path d=\
+\x22M224 384Q190 38\
+3 167 361Q145 33\
+8 144 304V256H38\
+4Q411 255 429 23\
+7Q447 219 448 19\
+2V0Q447 -27 429 \
+-45Q411 -63 384 \
+-64H64Q37 -63 19\
+ -45Q1 -27 0 0V1\
+92Q1 219 19 237Q\
+37 255 64 256H80\
+V304Q82 365 122 \
+406Q163 446 224 \
+448Q268 447 302 \
+425Q336 403 354 \
+366Q360 353 355 \
+341Q351 329 339 \
+323Q326 318 314 \
+322Q302 326 296 \
+338Q286 359 267 \
+371Q248 384 224 \
+384ZM256 64Q270 \
+64 279 73Q288 82\
+ 288 96Q288 110 \
+279 119Q270 128 \
+256 128H192Q178 \
+128 169 119Q160 \
+110 160 96Q160 8\
+2 169 73Q178 64 \
+192 64H256Z\x22 fil\
+l=\x22#DEDCDC\x22 tran\
+sform=\x22translate\
+(5.15, 55.01) sc\
+ale(0.11985, -0.\
+11985)\x22/>\x0a</svg>\
+\x0a\
+\x00\x00\x03\x0f\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-text fill=\x22#2220\
-20\x22 fill-opacity\
-=\x221\x22 stroke=\x22non\
-e\x22 xml:space=\x22pr\
-eserve\x22 x=\x224\x22 y=\
-\x2253.1563\x22 font-f\
-amily=\x22Material \
-Design Icons\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a >\xf3\xb0\x95\xa5</text\
->\x0a</g>\x0a\x0a<g fill=\
-\x22none\x22 stroke=\x22#\
-000000\x22 stroke-o\
-pacity=\x221\x22 strok\
-e-width=\x221\x22 stro\
-ke-linecap=\x22squa\
-re\x22 stroke-linej\
-oin=\x22bevel\x22 tran\
-sform=\x22matrix(1,\
-0,0,1,0,0)\x22\x0afont\
--family=\x22Cabin\x22 \
-font-size=\x2213\x22 f\
-ont-weight=\x22400\x22\
- font-style=\x22nor\
-mal\x22 \x0a>\x0a</g>\x0a</g\
+ 64\x22>\x0a  <path d=\
+\x22M224 188H225Q24\
+8 187 264.5 171.\
+0Q281 155 281.0 \
+131.5Q281 108 26\
+4.5 91.5Q248 75 \
+225 75V94Q240 94\
+ 250.5 105.0Q261\
+ 116 261.0 131.0\
+Q261 146 250.5 1\
+57.0Q240 168 225\
+ 169H208L206 185\
+Q204 200 192.5 2\
+11.0Q181 222 165\
+.5 224.5Q150 227\
+ 136.5 219.0Q123\
+ 211 117 197L111\
+ 183L95 186Q90 1\
+87 85 188Q65 188\
+ 52 174Q42 164 3\
+9.0 150.0Q36 136\
+ 41.5 123.0Q47 1\
+10 59.0 102.0Q71\
+ 94 85 94H94V75H\
+85Q71 75 58.0 80\
+.5Q45 86 36 97Q2\
+4 110 20.5 127.5\
+Q17 145 22.5 162\
+.0Q28 179 41.5 1\
+90.5Q55 202 72 2\
+05Q86 208 100 20\
+4Q109 224 128.0 \
+235.0Q147 246 16\
+8.5 243.0Q190 24\
+0 205.5 224.5Q22\
+1 209 224 188ZM1\
+26 91 150 67V169\
+H169V68L193 91L2\
+06 78L166 38H153\
+L113 78Z\x22 fill=\x22\
+#222020\x22 transfo\
+rm=\x22translate(0.\
+00, 64.00) scale\
+(0.21333, -0.213\
+33)\x22/>\x0a</svg>\x0a\
+\x00\x00\x024\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M352 128Q420 13\
+0 465 175Q510 22\
+0 512 288Q512 31\
+1 506 332Q503 34\
+0 495 342Q488 34\
+3 482 337L405 26\
+1Q400 256 393 25\
+6H336Q321 257 32\
+0 272V329Q320 33\
+6 325 341L402 41\
+8Q407 424 406 43\
+1Q404 439 396 44\
+2Q375 448 352 44\
+8Q284 446 239 40\
+1Q194 356 192 28\
+8Q192 259 202 23\
+3L20 52Q0 32 0 4\
+Q1 -25 20 -44Q39\
+ -63 68 -64Q96 -\
+64 116 -44L298 1\
+37Q323 128 352 1\
+28ZM80 40Q102 38\
+ 104 16Q102 -6 8\
+0 -8Q58 -6 56 16\
+Q58 38 80 40Z\x22 f\
+ill=\x22#222020\x22 tr\
+ansform=\x22transla\
+te(1.32, 55.01) \
+scale(0.11985, -\
+0.11985)\x22/>\x0a</sv\
+g>\x0a\
+\x00\x00\x02\x85\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M256 128Q210 12\
+8 170.5 116.5Q13\
+1 105 108.0 85.5\
+Q85 66 85 43V0H4\
+27V43Q427 66 404\
+.0 85.5Q381 105 \
+341.5 116.5Q302 \
+128 256 128ZM171\
+ 256Q171 221 196\
+.0 196.0Q221 171\
+ 256.0 171.0Q291\
+ 171 316.0 196.0\
+Q341 221 341 256\
+ZM245 405Q241 40\
+5 238.0 402.0Q23\
+5 399 235 395V33\
+1H213V384L206 38\
+0Q197 375 189 36\
+7Q179 356 173 34\
+3Q165 325 165 30\
+4L161 302Q156 30\
+0 153 295Q149 28\
+8 149 277H363Q36\
+2 292 354 300Q35\
+0 303 347 304Q34\
+7 343 323 367Q31\
+1 379 299 384V33\
+1H277V395Q277 39\
+9 274.5 402.0Q27\
+2 405 267 405Z\x22 \
+fill=\x22#222020\x22 t\
+ransform=\x22transl\
+ate(0.00, 56.00)\
+ scale(0.12500, \
+-0.12500)\x22/>\x0a</s\
+vg>\x0a\
+\x00\x00\x01\x95\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M504 174Q512 18\
+2 512 192Q512 20\
+2 504 210L392 31\
+4Q381 324 366 31\
+8Q353 311 352 29\
+6V240H160V296Q15\
+9 311 146 318Q13\
+1 324 120 314L8 \
+210Q0 202 0 192Q\
+0 182 8 174L120 \
+70Q131 60 146 66\
+Q159 73 160 88V1\
+44H352V88Q353 73\
+ 366 66Q381 60 3\
+92 70L504 174Z\x22 \
+fill=\x22#DEDCDC\x22 t\
+ransform=\x22transl\
+ate(1.32, 55.01)\
+ scale(0.11985, \
+-0.11985)\x22/>\x0a</s\
+vg>\x0a\
+\x00\x00\x03m\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M496 281Q500 26\
+7 490 257L446 21\
+7Q448 205 448 19\
+2Q448 179 446 16\
+7L490 127Q500 11\
+7 496 103Q489 85\
+ 480 68L475 60Q4\
+65 44 453 29Q443\
+ 18 429 22L373 4\
+0Q353 24 329 15L\
+317 -43Q313 -57 \
+298 -60Q278 -64 \
+256 -64Q234 -64 \
+213 -60Q199 -57 \
+195 -43L183 15Q1\
+59 24 139 40L83 \
+22Q69 18 59 29Q4\
+6 44 37 60L32 68\
+Q23 85 16 102Q12\
+ 117 22 127L66 1\
+66Q64 179 64 192\
+Q64 205 66 217L2\
+2 257Q12 267 16 \
+281Q23 299 32 31\
+6L37 324Q46 340 \
+59 355Q69 366 83\
+ 362L139 344Q159\
+ 360 183 370L195\
+ 427Q199 441 214\
+ 444Q234 448 256\
+ 448Q278 448 299\
+ 444Q313 441 317\
+ 427L329 370Q353\
+ 360 373 344L429\
+ 362Q443 366 453\
+ 355Q466 340 476\
+ 324L480 316Q489\
+ 299 496 281ZM25\
+6 112Q301 113 32\
+5 152Q347 192 32\
+5 232Q301 271 25\
+6 272Q211 271 18\
+7 232Q165 192 18\
+7 152Q211 113 25\
+6 112Z\x22 fill=\x22#D\
+EDCDC\x22 transform\
+=\x22translate(1.32\
+, 55.01) scale(0\
+.11985, -0.11985\
+)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01F\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M0 400V-40V400V\
+-40Q2 -62 24 -64\
+Q32 -64 38 -60L1\
+92 48L346 -60Q35\
+2 -64 360 -64Q38\
+2 -62 384 -40V40\
+0Q383 420 370 43\
+4Q356 447 336 44\
+8H48Q28 447 14 4\
+34Q1 420 0 400Z\x22\
+ fill=\x22#DEDCDC\x22 \
+transform=\x22trans\
+late(8.99, 55.01\
+) scale(0.11985,\
+ -0.11985)\x22/>\x0a</\
+svg>\x0a\
+\x00\x00\x02\xa6\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M75 373 41 407 \
+75 373 41 407Q29\
+ 418 15 412Q1 40\
+7 0 390V280Q2 25\
+8 24 256H134Q151\
+ 257 156 271Q162\
+ 285 151 297L120\
+ 328Q174 382 256\
+ 384Q338 382 392\
+ 328Q446 274 448\
+ 192Q446 110 392\
+ 56Q338 2 256 0Q\
+194 1 146 34Q135\
+ 42 122 40Q110 3\
+7 102 26Q94 15 9\
+6 3Q99 -10 110 -\
+18Q173 -63 256 -\
+64Q328 -63 385 -\
+29Q443 5 477 63Q\
+511 120 512 192Q\
+511 264 477 321Q\
+443 379 385 413Q\
+328 447 256 448Q\
+203 448 156 428Q\
+110 408 75 373ZM\
+256 320Q234 318 \
+232 296V192Q232 \
+182 239 175L311 \
+103Q328 89 345 1\
+03Q359 120 345 1\
+37L280 202V296Q2\
+78 318 256 320Z\x22\
+ fill=\x22#DEDCDC\x22 \
+transform=\x22trans\
+late(1.32, 55.01\
+) scale(0.11985,\
+ -0.11985)\x22/>\x0a</\
+svg>\x0a\
+\x00\x00\x04`\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M288 368Q239 36\
+7 199 348Q159 33\
+0 128 300Q99 273\
+ 79 244Q60 215 4\
+9 192Q60 169 79 \
+140Q99 111 128 8\
+4Q159 54 199 36Q\
+239 17 288 16Q33\
+7 17 377 36Q417 \
+54 448 84Q477 11\
+1 497 140Q516 16\
+9 527 192Q516 21\
+5 497 244Q477 27\
+3 448 300Q417 33\
+0 377 348Q337 36\
+7 288 368ZM95 33\
+5Q131 369 179 39\
+2Q227 415 288 41\
+6Q349 415 397 39\
+2Q445 369 481 33\
+5Q516 302 539 26\
+7Q562 232 574 20\
+4Q579 192 574 18\
+0Q562 152 539 11\
+7Q516 82 481 49Q\
+445 15 397 -8Q34\
+9 -31 288 -32Q22\
+7 -31 179 -8Q131\
+ 15 95 49Q60 82 \
+37 117Q14 152 3 \
+180Q-2 192 3 204\
+Q14 232 37 267Q6\
+0 302 95 335ZM28\
+8 112Q322 113 34\
+5 135Q367 158 36\
+8 192Q367 226 34\
+5 249Q322 271 28\
+8 272Q287 272 28\
+7 272Q287 272 28\
+6 272Q288 264 28\
+8 256Q287 229 26\
+9 211Q251 193 22\
+4 192Q216 192 20\
+8 194Q208 193 20\
+8 193Q208 193 20\
+8 192Q209 158 23\
+1 135Q254 113 28\
+8 112ZM288 320Q3\
+23 320 352 303Q3\
+81 286 399 256Q4\
+16 226 416 192Q4\
+16 158 399 128Q3\
+81 98 352 81Q323\
+ 64 288 64Q253 6\
+4 224 81Q195 98 \
+177 128Q160 158 \
+160 192Q160 226 \
+177 256Q195 286 \
+224 303Q253 320 \
+288 320Z\x22 fill=\x22\
+#222020\x22 transfo\
+rm=\x22translate(-2\
+.91, 55.27) scal\
+e(0.12121, -0.12\
+121)\x22/>\x0a</svg>\x0a\
+\x00\x00\x03\x9c\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M362 447Q369 44\
+3 371 435L391 32\
+7L499 307Q507 30\
+5 511 298Q514 29\
+0 509 282L447 19\
+2L509 102Q514 94\
+ 511 86Q507 79 4\
+99 77L391 57L371\
+ -51Q369 -59 362\
+ -63Q354 -66 346\
+ -61L256 1L166 -\
+61Q158 -66 151 -\
+63Q143 -59 141 -\
+51L121 57L13 77Q\
+5 79 1 86Q-2 94 \
+3 102L65 192L3 2\
+82Q-2 290 1 297Q\
+5 305 13 307L121\
+ 327L141 435Q143\
+ 443 151 447Q158\
+ 450 166 445L256\
+ 383L346 445Q354\
+ 450 362 447ZM16\
+0 192Q160 218 17\
+3 240Q186 262 20\
+8 275Q231 288 25\
+6 288Q281 288 30\
+4 275Q326 262 33\
+9 240Q352 218 35\
+2 192Q352 166 33\
+9 144Q326 122 30\
+4 109Q281 96 256\
+ 96Q231 96 208 1\
+09Q186 122 173 1\
+44Q160 166 160 1\
+92ZM384 192Q384 \
+227 367 256Q350 \
+285 320 303Q290 \
+320 256 320Q222 \
+320 192 303Q162 \
+285 145 256Q128 \
+227 128 192Q128 \
+157 145 128Q162 \
+99 192 81Q222 64\
+ 256 64Q290 64 3\
+20 81Q350 99 367\
+ 128Q384 157 384\
+ 192Z\x22 fill=\x22#DE\
+DCDC\x22 transform=\
+\x22translate(1.32,\
+ 55.01) scale(0.\
+11985, -0.11985)\
+\x22/>\x0a</svg>\x0a\
+\x00\x00\x03\x0d\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M281 300Q285 30\
+2 289.0 302.0Q29\
+3 302 297 300L48\
+1 148V-16Q481 -2\
+3 476.5 -27.5Q47\
+2 -32 465 -32H35\
+3Q346 -32 341.5 \
+-27.0Q337 -22 33\
+7 -16V80Q337 87 \
+332.5 91.5Q328 9\
+6 321 96H257Q250\
+ 96 245.5 91.5Q2\
+41 87 241 80V-16\
+Q241 -22 236.5 -\
+27.0Q232 -32 225\
+ -32H113Q106 -32\
+ 101.5 -27.5Q97 \
+-23 97 -16V148ZM\
+573 197Q577 193 \
+577 187Q577 183 \
+574 180L549 149Q\
+545 144 540 144Q\
+535 144 532 147L\
+297 341Q293 343 \
+289.0 343.0Q285 \
+343 281 341L46 1\
+47Q43 144 39 144\
+Q33 144 29 149L4\
+ 180Q1 183 1 187\
+Q1 193 5 197L258\
+ 405Q272 416 289\
+.0 416.0Q306 416\
+ 319 405L409 331\
+V404Q409 409 412\
+.5 412.5Q416 416\
+ 421 416H477Q482\
+ 416 485.5 412.5\
+Q489 409 489 404\
+V265Z\x22 fill=\x22#22\
+2020\x22 transform=\
+\x22translate(-4.00\
+, 56.00) scale(0\
+.12500, -0.12500\
+)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\x19\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M416 240Q415 17\
+0 376 117L503 -9\
+Q512 -19 512 -32\
+Q512 -45 503 -55\
+Q493 -64 480 -64\
+Q467 -64 457 -55\
+L331 72Q278 33 2\
+08 32Q120 34 61 \
+93Q2 152 0 240Q2\
+ 328 61 387Q120 \
+446 208 448Q296 \
+446 355 387Q414 \
+328 416 240ZM184\
+ 152Q186 130 208\
+ 128Q230 130 232\
+ 152V216H296Q318\
+ 218 320 240Q318\
+ 262 296 264H232\
+V328Q230 350 208\
+ 352Q186 350 184\
+ 328V264H120Q98 \
+262 96 240Q98 21\
+8 120 216H184V15\
+2Z\x22 fill=\x22#DEDCD\
+C\x22 transform=\x22tr\
+anslate(1.32, 55\
+.01) scale(0.119\
+85, -0.11985)\x22/>\
+\x0a</svg>\x0a\
+\x00\x00\x03\x1e\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M224 188H225Q24\
+8 187 264.5 171.\
+0Q281 155 281.0 \
+131.5Q281 108 26\
+4.5 91.5Q248 75 \
+225 75H188V94H22\
+5Q240 94 250.5 1\
+05.0Q261 116 261\
+.0 131.0Q261 146\
+ 250.5 157.0Q240\
+ 168 225 169H208\
+L206 185Q204 200\
+ 192.5 211.0Q181\
+ 222 165.5 224.5\
+Q150 227 136.5 2\
+19.0Q123 211 117\
+ 197L111 183L95 \
+186Q90 187 85 18\
+8Q65 187 52 174Q\
+42 164 39.0 150.\
+0Q36 136 41.5 12\
+3.0Q47 110 59.0 \
+102.0Q71 94 85 9\
+4H132V75H85Q71 7\
+5 58.0 80.5Q45 8\
+6 36 97Q21 113 1\
+9.0 134.5Q17 156\
+ 28 174Q35 186 4\
+6.5 194.5Q58 203\
+ 72.0 205.5Q86 2\
+08 100 204Q109 2\
+24 128.0 235.0Q1\
+47 246 168.5 243\
+.0Q190 240 205.5\
+ 224.5Q221 209 2\
+24 187ZM193 115 \
+168 140V38H150V1\
+39L126 115L113 1\
+29L153 169H166L2\
+06 129Z\x22 fill=\x22#\
+DEDCDC\x22 transfor\
+m=\x22translate(0.0\
+0, 64.00) scale(\
+0.21333, -0.2133\
+3)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xdf\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M384 384H128V29\
+9H384ZM405 192Q3\
+96 192 390.0 198\
+.0Q384 204 384.0\
+ 213.0Q384 222 3\
+90.0 228.5Q396 2\
+35 405.0 235.0Q4\
+14 235 420.5 228\
+.5Q427 222 427.0\
+ 213.0Q427 204 4\
+20.5 198.0Q414 1\
+92 405 192ZM341 \
+43H171V149H341ZM\
+405 277H107Q80 2\
+77 61.5 258.5Q43\
+ 240 43 213V85H1\
+28V0H384V85H469V\
+213Q469 240 450.\
+5 258.5Q432 277 \
+405 277Z\x22 fill=\x22\
+#222020\x22 transfo\
+rm=\x22translate(0.\
+00, 56.00) scale\
+(0.12500, -0.125\
+00)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\x95\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M363 429 314 38\
+0 363 429 314 38\
+0 444 250 493 29\
+9Q511 318 511 34\
+4Q511 369 493 38\
+9L453 429Q434 44\
+7 408 447Q383 44\
+7 363 429ZM292 3\
+58 59 124 292 35\
+8 59 124Q43 109 \
+36 87L1 -33Q-3 -\
+47 7 -57Q17 -67 \
+31 -63L151 -28Q1\
+72 -21 188 -6L42\
+2 228L292 358Z\x22 \
+fill=\x22#DEDCDC\x22 t\
+ransform=\x22transl\
+ate(1.32, 55.01)\
+ scale(0.11985, \
+-0.11985)\x22/>\x0a</s\
+vg>\x0a\
+\x00\x00\x07\xdf\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M144 288Q189 28\
+9 213 328Q235 36\
+8 213 408Q189 44\
+7 144 448Q99 447\
+ 75 408Q53 368 7\
+5 328Q99 289 144\
+ 288ZM512 288Q55\
+7 289 581 328Q60\
+3 368 581 408Q55\
+7 447 512 448Q46\
+7 447 443 408Q42\
+1 368 443 328Q46\
+7 289 512 288ZM0\
+ 149Q2 130 21 12\
+8H235Q235 128 23\
+5 128Q235 128 23\
+5 128Q194 165 19\
+2 224Q192 235 19\
+4 246Q173 256 14\
+9 256H107Q61 255\
+ 31 225Q1 195 0 \
+149ZM320 128Q357\
+ 129 383 151Q386\
+ 157 391 162Q395\
+ 167 400 170Q416\
+ 194 416 224Q415\
+ 265 388 292Q361\
+ 319 320 320Q279\
+ 319 252 292Q225\
+ 265 224 224Q225\
+ 183 252 156Q279\
+ 129 320 128ZM38\
+5 68Q369 77 365 \
+96H261Q205 95 16\
+7 57Q129 19 128 \
+-37Q130 -62 155 \
+-64H455Q452 -56 \
+452 -48V-45Q450 \
+-44 448 -42L445 \
+-44Q432 -51 417 \
+-49Q402 -47 391 \
+-34Q384 -26 378 \
+-17V-16L376 -12Q\
+370 -2 367 8Q361\
+ 24 367 38Q373 5\
+2 386 60L388 62Q\
+388 63 388 64Q38\
+8 65 388 66L386 \
+68ZM533 256H491H\
+533H491Q467 256 \
+446 246Q448 235 \
+448 224Q448 198 \
+438 175Q442 174 \
+445 172L448 170Q\
+450 171 452 172V\
+175Q452 191 461 \
+203Q471 215 488 \
+218Q500 220 512 \
+220Q524 220 536 \
+218Q553 215 562 \
+203Q572 191 572 \
+175V172Q574 171 \
+576 170L578 172Q\
+592 179 607 177Q\
+622 175 633 162Q\
+637 158 640 153Q\
+637 197 607 226Q\
+577 255 533 256Z\
+M625 92Q635 99 6\
+31 110Q628 118 6\
+24 126L622 130Q6\
+17 138 611 144Q6\
+03 153 592 147L5\
+90 146Q575 138 5\
+60 147Q545 156 5\
+44 172V176Q543 1\
+88 532 190Q522 1\
+92 512 192Q502 1\
+92 492 190Q481 1\
+88 480 176V172Q4\
+79 156 464 147Q4\
+49 138 434 146L4\
+31 147Q421 153 4\
+12 144Q407 138 4\
+02 130L400 126Q3\
+96 118 392 110Q3\
+89 99 399 92L402\
+ 90Q416 81 416 6\
+4Q416 47 402 38L\
+399 36Q389 29 39\
+2 18Q395 10 400 \
+2L402 -2Q407 -9 \
+412 -16Q420 -25 \
+431 -19L434 -18Q\
+449 -10 464 -19Q\
+479 -27 480 -44V\
+-47Q480 -59 492 \
+-62Q502 -64 512 \
+-64Q522 -64 532 \
+-62Q543 -59 544 \
+-47V-44Q545 -27 \
+560 -19Q575 -10 \
+589 -18L592 -19Q\
+603 -25 611 -16Q\
+617 -9 621 -2L62\
+4 2Q628 10 631 1\
+8Q635 30 625 36L\
+622 38Q608 47 60\
+8 64Q608 81 622 \
+91L625 92ZM472 6\
+4Q473 87 492 99Q\
+512 109 532 99Q5\
+51 87 552 64Q551\
+ 41 532 29Q512 1\
+9 492 29Q473 41 \
+472 64Z\x22 fill=\x22#\
+DEDCDC\x22 transfor\
+m=\x22translate(-6.\
+35, 55.01) scale\
+(0.11985, -0.119\
+85)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02j\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M250 -24Q258 -2\
+6 265 -21Q272 -1\
+7 272 -8V369Q272\
+ 376 267 380Q252\
+ 393 220 404Q188\
+ 415 144 416Q106\
+ 416 73 408Q40 4\
+00 18 392Q1 384 \
+0 364V-6Q0 -15 8\
+ -20Q15 -25 24 -\
+23Q49 -14 81 -7Q\
+114 0 144 0Q170 \
+-1 200 -8Q229 -1\
+6 250 -24ZM326 -\
+24Q347 -16 376 -\
+8Q406 -1 432 0Q4\
+62 0 495 -7Q527 \
+-14 552 -23Q561 \
+-25 568 -20Q576 \
+-15 576 -6V364Q5\
+75 384 558 392Q5\
+36 400 503 408Q4\
+70 416 432 416Q3\
+88 415 356 404Q3\
+24 393 309 380Q3\
+04 376 304 369V-\
+8Q304 -17 311 -2\
+1Q318 -26 326 -2\
+4Z\x22 fill=\x22#22202\
+0\x22 transform=\x22tr\
+anslate(-2.52, 5\
+5.01) scale(0.11\
+985, -0.11985)\x22/\
 >\x0a</svg>\x0a\
-\x00\x00\x05=\
+\x00\x00\x01i\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x86\x86</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05:\
+ 64\x22>\x0a  <path d=\
+\x22M128 405Q110 40\
+5 97.5 392.5Q85 \
+380 85 363V21Q85\
+ 4 97.5 -8.5Q110\
+ -21 128 -21H384\
+Q402 -21 414.5 -\
+8.5Q427 4 427 21\
+V277L299 405ZM12\
+8 363H277V256H38\
+4V21H128ZM171 19\
+2V149H341V192ZM1\
+71 107V64H277V10\
+7Z\x22 fill=\x22#DEDCD\
+C\x22 transform=\x22tr\
+anslate(0.00, 56\
+.00) scale(0.125\
+00, -0.12500)\x22/>\
+\x0a</svg>\x0a\
+\x00\x00\x01M\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-text fill=\x22#2220\
-20\x22 fill-opacity\
-=\x221\x22 stroke=\x22non\
-e\x22 xml:space=\x22pr\
-eserve\x22 x=\x224\x22 y=\
-\x2253.1563\x22 font-f\
-amily=\x22Material \
-Design Icons\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a >\xf3\xb0\xa7\xae</text\
->\x0a</g>\x0a\x0a<g fill=\
-\x22none\x22 stroke=\x22#\
-000000\x22 stroke-o\
-pacity=\x221\x22 strok\
-e-width=\x221\x22 stro\
-ke-linecap=\x22squa\
-re\x22 stroke-linej\
-oin=\x22bevel\x22 tran\
-sform=\x22matrix(1,\
-0,0,1,0,0)\x22\x0afont\
--family=\x22Cabin\x22 \
-font-size=\x2213\x22 f\
-ont-weight=\x22400\x22\
- font-style=\x22nor\
-mal\x22 \x0a>\x0a</g>\x0a</g\
->\x0a</svg>\x0a\
-\x00\x00\x05<\
+ 64\x22>\x0a  <path d=\
+\x22M469 149H427V10\
+7H299V171H341V21\
+3H299V320Q299 33\
+8 286.5 350.5Q27\
+4 363 256 363H85\
+V405H43V235H85V2\
+77H213V213H171V1\
+71H213V64Q213 46\
+ 225.5 33.5Q238 \
+21 256 21H427V-2\
+1H469Z\x22 fill=\x22#D\
+EDCDC\x22 transform\
+=\x22translate(0.00\
+, 56.00) scale(0\
+.12500, -0.12500\
+)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\xa6\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\xaf</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05=\
+ 64\x22>\x0a  <path d=\
+\x22M75 373 41 407 \
+75 373 41 407Q29\
+ 418 15 412Q1 40\
+7 0 390V280Q2 25\
+8 24 256H134Q151\
+ 257 156 271Q162\
+ 285 151 297L120\
+ 328Q174 382 256\
+ 384Q338 382 392\
+ 328Q446 274 448\
+ 192Q446 110 392\
+ 56Q338 2 256 0Q\
+194 1 146 34Q135\
+ 42 122 40Q110 3\
+7 102 26Q94 15 9\
+6 3Q99 -10 110 -\
+18Q173 -63 256 -\
+64Q328 -63 385 -\
+29Q443 5 477 63Q\
+511 120 512 192Q\
+511 264 477 321Q\
+443 379 385 413Q\
+328 447 256 448Q\
+203 448 156 428Q\
+110 408 75 373ZM\
+256 320Q234 318 \
+232 296V192Q232 \
+182 239 175L311 \
+103Q328 89 345 1\
+03Q359 120 345 1\
+37L280 202V296Q2\
+78 318 256 320Z\x22\
+ fill=\x22#222020\x22 \
+transform=\x22trans\
+late(1.32, 55.01\
+) scale(0.11985,\
+ -0.11985)\x22/>\x0a</\
+svg>\x0a\
+\x00\x00\x02^\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x85\x9c</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
+ 64\x22>\x0a  <path d=\
+\x22M212 224H12Q7 2\
+24 3.5 227.5Q0 2\
+31 0 236V436Q0 4\
+48 12 448H60Q72 \
+448 72 436V358Q1\
+07 397 155.5 418\
+.5Q204 440 258 4\
+40Q361 439 433.0\
+ 366.5Q505 294 5\
+04.5 191.5Q504 8\
+9 431.5 16.5Q359\
+ -56 256 -56Q161\
+ -56 90 8Q80 17 \
+89 26L123 60Q131\
+ 68 140 60Q190 1\
+6 256 16Q329 16 \
+380.5 67.5Q432 1\
+19 432.0 192.0Q4\
+32 265 380.5 316\
+.5Q329 368 256 3\
+68Q213 368 176.0\
+ 348.5Q139 329 1\
+14 296H212Q217 2\
+96 220.5 292.5Q2\
+24 289 224 284V2\
+36Q224 231 220.5\
+ 227.5Q217 224 2\
+12 224Z\x22 fill=\x22#\
+222020\x22 transfor\
+m=\x22translate(0.0\
+0, 56.00) scale(\
+0.12500, -0.1250\
+0)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xc2\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x81\x9a</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
+ 64\x22>\x0a  <path d=\
+\x22M39 443Q20 455 \
+5 439Q-7 420 9 4\
+05L601 -59Q620 -\
+71 635 -55Q647 -\
+36 631 -21L353 1\
+96Q395 208 421 2\
+41Q447 275 448 3\
+20Q447 374 411 4\
+11Q374 447 320 4\
+48Q266 447 230 4\
+11Q194 376 192 3\
+23L39 443ZM264 1\
+44Q192 138 145 8\
+8Q98 39 96 -34Q9\
+6 -47 105 -55Q11\
+3 -64 126 -64H51\
+4Q520 -64 525 -6\
+2L264 144Z\x22 fill\
+=\x22#222020\x22 trans\
+form=\x22translate(\
+-6.35, 55.01) sc\
+ale(0.11985, -0.\
+11985)\x22/>\x0a</svg>\
+\x0a\
+\x00\x00\x04\xd0\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x83\x87</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05>\
+ 64\x22>\x0a  <path d=\
+\x22M72 360Q73 392 \
+100 408Q128 424 \
+156 408Q183 392 \
+184 360Q183 328 \
+156 312Q128 296 \
+100 312Q73 328 7\
+2 360ZM64 202Q49\
+ 185 48 160Q49 1\
+35 64 118V202ZM2\
+08 252Q162 210 1\
+60 144Q161 92 19\
+2 53V32Q192 18 1\
+83 9Q174 0 160 0\
+H96Q82 0 73 9Q64\
+ 18 64 32V59Q35 \
+73 18 99Q0 126 0\
+ 160Q1 208 33 23\
+9Q64 271 112 272\
+H144Q181 271 208\
+ 252ZM448 32V53V\
+32V53Q479 92 480\
+ 144Q478 210 432\
+ 252Q459 271 496\
+ 272H528Q576 271\
+ 607 239Q639 208\
+ 640 160Q640 126\
+ 622 99Q605 73 5\
+76 59V32Q576 18 \
+567 9Q558 0 544 \
+0H480Q466 0 457 \
+9Q448 18 448 32Z\
+M456 360Q457 392\
+ 484 408Q512 424\
+ 540 408Q567 392\
+ 568 360Q567 328\
+ 540 312Q512 296\
+ 484 312Q457 328\
+ 456 360ZM576 20\
+2V118V202V118Q59\
+2 135 592 160Q59\
+2 185 576 202ZM3\
+20 416Q356 415 3\
+75 384Q393 352 3\
+75 320Q356 289 3\
+20 288Q284 289 2\
+65 320Q247 352 2\
+65 384Q284 415 3\
+20 416ZM240 144Q\
+241 119 256 102V\
+186Q241 169 240 \
+144ZM384 186V102\
+V186V102Q400 119\
+ 400 144Q400 169\
+ 384 186ZM448 14\
+4Q448 110 430 83\
+Q413 57 384 43V0\
+Q384 -14 375 -23\
+Q366 -32 352 -32\
+H288Q274 -32 265\
+ -23Q256 -14 256\
+ 0V43Q227 57 210\
+ 83Q192 110 192 \
+144Q193 192 225 \
+223Q256 255 304 \
+256H336Q384 255 \
+415 223Q447 192 \
+448 144Z\x22 fill=\x22\
+#DEDCDC\x22 transfo\
+rm=\x22translate(-6\
+.35, 55.01) scal\
+e(0.11985, -0.11\
+985)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xc0\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x82\x9c</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
+ 64\x22>\x0a  <path d=\
+\x22M256 368Q256 38\
+2 247 391Q238 40\
+0 224 400Q210 40\
+0 201 391Q192 38\
+2 192 368V224H48\
+Q34 224 25 215Q1\
+6 206 16 192Q16 \
+178 25 169Q34 16\
+0 48 160H192V16Q\
+192 2 201 -7Q210\
+ -16 224 -16Q238\
+ -16 247 -7Q256 \
+2 256 16V160H400\
+Q414 160 423 169\
+Q432 178 432 192\
+Q432 206 423 215\
+Q414 224 400 224\
+H256V368Z\x22 fill=\
+\x22#DEDCDC\x22 transf\
+orm=\x22translate(5\
+.15, 55.01) scal\
+e(0.11985, -0.11\
+985)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xde\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\xac</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05@\
+ 64\x22>\x0a  <path d=\
+\x22M32 416H480H32H\
+480Q494 416 503 \
+407Q512 398 512 \
+384V352Q512 338 \
+503 329Q494 320 \
+480 320H32Q18 32\
+0 9 329Q0 338 0 \
+352V384Q0 398 9 \
+407Q18 416 32 41\
+6ZM32 288H480H32\
+H480V32Q479 5 46\
+1 -13Q443 -31 41\
+6 -32H96Q69 -31 \
+51 -13Q33 5 32 3\
+2V288ZM160 208Q1\
+61 193 176 192H3\
+36Q351 193 352 2\
+08Q351 223 336 2\
+24H176Q161 223 1\
+60 208Z\x22 fill=\x22#\
+DEDCDC\x22 transfor\
+m=\x22translate(1.3\
+2, 55.01) scale(\
+0.11985, -0.1198\
+5)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\xdb\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Regular\x22 fon\
-t-size=\x2256\x22 font\
--weight=\x22400\x22 fo\
-nt-style=\x22normal\
-\x22 \x0a>\x0a<text fill=\
-\x22#dedcdc\x22 fill-o\
-pacity=\x221\x22 strok\
-e=\x22none\x22 xml:spa\
-ce=\x22preserve\x22 x=\
-\x224\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Regu\
-lar\x22 font-size=\x22\
-56\x22 font-weight=\
-\x22400\x22 font-style\
-=\x22normal\x22 \x0a >\xef\x80\x97\
-</text>\x0a</g>\x0a\x0a<g\
- fill=\x22none\x22 str\
-oke=\x22#000000\x22 st\
-roke-opacity=\x221\x22\
- stroke-width=\x221\
-\x22 stroke-linecap\
-=\x22square\x22 stroke\
--linejoin=\x22bevel\
-\x22 transform=\x22mat\
-rix(1,0,0,1,0,0)\
-\x22\x0afont-family=\x22C\
-abin\x22 font-size=\
-\x2213\x22 font-weight\
-=\x22400\x22 font-styl\
-e=\x22normal\x22 \x0a>\x0a</\
-g>\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
+ 64\x22>\x0a  <path d=\
+\x22M96 320Q96 285 \
+113 256Q130 227 \
+160 209Q190 192 \
+224 192Q258 192 \
+288 209Q318 227 \
+335 256Q352 285 \
+352 320Q352 355 \
+335 384Q318 413 \
+288 431Q258 448 \
+224 448Q190 448 \
+160 431Q130 413 \
+113 384Q96 355 9\
+6 320ZM191 120 2\
+09 89 191 120 20\
+9 89 176 -35 140\
+ 112Q135 125 122\
+ 123Q68 109 35 6\
+7Q1 24 0 -33Q0 -\
+46 9 -55Q18 -64 \
+31 -64H162Q162 -\
+64 162 -64Q162 -\
+64 163 -64H168H2\
+86Q285 -64 286 -\
+64Q286 -64 286 -\
+64H417Q430 -64 4\
+39 -55Q448 -46 4\
+48 -33Q447 24 41\
+3 67Q380 109 326\
+ 123Q313 125 308\
+ 112L272 -35L239\
+ 89L258 120Q262 \
+128 258 136Q253 \
+143 244 144H224H\
+204Q195 143 190 \
+136Q186 128 191 \
+120Z\x22 fill=\x22#222\
+020\x22 transform=\x22\
+translate(5.15, \
+55.01) scale(0.1\
+1985, -0.11985)\x22\
+/>\x0a</svg>\x0a\
+\x00\x00\x01^\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 5 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 5 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x83\xa2</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
+ 64\x22>\x0a  <path d=\
+\x22M439 343Q448 33\
+3 448 320Q448 30\
+7 439 297L183 41\
+Q173 32 160 32Q1\
+47 32 137 41L9 1\
+69Q0 179 0 192Q0\
+ 205 9 215Q19 22\
+4 32 224Q45 224 \
+55 215L160 109L3\
+93 343Q403 352 4\
+16 352Q429 352 4\
+39 343Z\x22 fill=\x22#\
+DEDCDC\x22 transfor\
+m=\x22translate(5.1\
+5, 55.01) scale(\
+0.11985, -0.1198\
+5)\x22/>\x0a</svg>\x0a\
+\x00\x00\x029\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x87\x98</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
+ 64\x22>\x0a  <path d=\
+\x22M24 448Q2 446 0\
+ 424Q2 402 24 40\
+0H32V381Q33 318 \
+77 273L158 192L7\
+7 110Q33 66 32 3\
+V-16H24Q2 -18 0 \
+-40Q2 -62 24 -64\
+H360Q382 -62 384\
+ -40Q382 -18 360\
+ -16H352V3Q351 6\
+6 308 110L226 19\
+2L307 273Q351 31\
+8 352 381V400H36\
+0Q382 402 384 42\
+4Q382 446 360 44\
+8H24ZM192 158 27\
+4 77 192 158 274\
+ 77Q303 46 304 3\
+V-16H80V3Q81 46 \
+111 76L192 158ZM\
+192 226 111 307 \
+192 226 111 307Q\
+81 338 80 381V40\
+0H304V381Q303 33\
+8 274 307L192 22\
+6Z\x22 fill=\x22#DEDCD\
+C\x22 transform=\x22tr\
+anslate(8.73, 55\
+.27) scale(0.121\
+21, -0.12121)\x22/>\
+\x0a</svg>\x0a\
+\x00\x00\x023\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x8c\xb7</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x01\xf4\
-(\
-\xb5/\xfd`1\x06U\x0f\x00v\x19S+\x80m\x0e\
-30C\x88\x91x\x0c6\x22A\xbe\x94Z\x139\xc5\
-\x0a6J\x11R\x93:'\x84\x07\xdb\xc4\x1a\x05\x00D\
-\xe8\x17\xa3\xc9a;c\x04F\x00H\x00F\x00\x15\xa1\
-h\xac1\x87\x9f\x95x?\xbb\xae\xf2g\x9b\xffi\xe7\
-8\xc6b\x91 \x18\x0c\x0e?YN\xaf\xb7\x0e?\xaa\
-\x0c\xe2\xb6:\xfcji\x945f\xdc\xce\xb0*\x9a\x8d\
-\xc3\xadNi\xb5\xfa\xed\x18\xa1\xe0\xb0\xda\x89\xefwM\
-\xb9\x0f\xf2\x08^\xcb\xcf\xf1~}K\xa6\xe1\x97\xd7#\
-\xd7\xe7H\x9a\xa5\xb4\x85\x93\xe9\x8c\xc9\x9e\xe6\x99\x1fU\
-\xe6\xa5:\xb3\xc3\xa7\xd3c\xef\xe5q\xec\xb4\x1b\xfcj\
-4\x1a\x85P\x9d\xf4s\xf8\x85a\x98\xe1\xda\xae%\x1c\
-<\x82\xe7y\xd7\xe5\x10\xe5\xfcq\x88\x03\xb9ZO\xe5\
-\x02lP\x08|\xf3\xe6\xc89\xe4\xae\xf5\xe0\x1ao.\
-\xe5\xa9E\x91\xc5\x00U\xd6N;\x0e\xeb\xb4\xa0\xbf\x91\
-4\xc2\x0eEQ{)m\xfd\xeeI\xd7\xf2\x82\x15\xd2\
-\x22\xed8\xfc\x90\xbd\x19\xb7\x7f\xa5\xbd]\xd8\x83\xe9O\
-\x9e\x01U\xb6u\xf8z\xa0N\xa9\xac\x13\xed\x07\xcba\
-w\x1f\xff\x15a\x07\xe5\xbe\xfc}V$\xe4\xa46\xd3\
-\xff\xb7\xd2\x8a~\xce\xe2\xf7\x22]\xd1\xa4&_nU\
-;\x8d\xdc\xa5\xa5\x8ca\x08\xefPp\xf8\xa6\x89\xdb\xeb\
-\xec\xc4\x09\x9d\x5c\xf4X\x01=  \xc4\x18\xe6\xea\xb6\
-\x01\x98\x19(3I\x0a.rI\x81\xef\xd5V\x17\x13\
-\x88\xc0\x9d\x83\x82\x05F\x03 4P\x8e\x88P?A\
-\xbc\xc0\x16\x01z\x94\x91\x11T\xbc\x9f\x83\xc1\x00\x17\x00\
-U\xe9\x88\x1b\xd6\xcbD\x91\x18D\xc8lP\xbeb\xf2\
-Ck\xd0\x0e\x1f\xbe\xc2\x0c\xf0:\x118>\x83\xde\xc0\
-\xfc\x16\xa0\x17\xce\x07\xb5%`\xd6#\x85\x06\x00Y&\
-\x92\x18O.\x82\x90YA\x02\x0f\x0d\x04\xc8\x007\x19\
-\x13\x87\xf6\xb3\xd5\x0a\x07\x01\x16\x02\xb8~\x15\xe1Y\x84\
-[\xcdB\xcb\x0c\xbb\x83\x04\x06'`\x18@h\xc0R\
-\xc6a3\
-\x00\x00\x05>\
+ 64\x22>\x0a  <path d=\
+\x22M416 240Q415 17\
+0 376 117L503 -9\
+Q512 -19 512 -32\
+Q512 -45 503 -55\
+Q493 -64 480 -64\
+Q467 -64 457 -55\
+L331 72Q278 33 2\
+08 32Q120 34 61 \
+93Q2 152 0 240Q2\
+ 328 61 387Q120 \
+446 208 448Q296 \
+446 355 387Q414 \
+328 416 240ZM208\
+ 96Q247 96 280 1\
+15Q313 134 333 1\
+68Q352 202 352 2\
+40Q352 278 333 3\
+12Q313 346 280 3\
+65Q247 384 208 3\
+84Q169 384 136 3\
+65Q103 346 83 31\
+2Q64 278 64 240Q\
+64 202 83 168Q10\
+3 134 136 115Q16\
+9 96 208 96Z\x22 fi\
+ll=\x22#DEDCDC\x22 tra\
+nsform=\x22translat\
+e(1.32, 55.01) s\
+cale(0.11985, -0\
+.11985)\x22/>\x0a</svg\
+>\x0a\
+\x00\x00\x01X\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 5 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x220\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 5 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x81\xb1</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05A\
+ 64\x22>\x0a  <path d=\
+\x22M213 85 128 171\
+ 158 201 213 146\
+ 354 286 384 256\
+ZM256 427 64 341\
+V213Q64 155 89.0\
+ 101.0Q114 47 15\
+8.0 9.0Q202 -29 \
+256 -43Q310 -29 \
+354.0 9.0Q398 47\
+ 423.0 101.0Q448\
+ 155 448 213V341\
+Z\x22 fill=\x22#222020\
+\x22 transform=\x22tra\
+nslate(0.00, 56.\
+00) scale(0.1250\
+0, -0.12500)\x22/>\x0a\
+</svg>\x0a\
+\x00\x00\x01\xac\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Regular\x22 fon\
-t-size=\x2256\x22 font\
--weight=\x22400\x22 fo\
-nt-style=\x22normal\
-\x22 \x0a>\x0a<text fill=\
-\x22#222020\x22 fill-o\
-pacity=\x221\x22 strok\
-e=\x22none\x22 xml:spa\
-ce=\x22preserve\x22 x=\
-\x2211\x22 y=\x2253\x22 font\
--family=\x22Font Aw\
-esome 6 Free Reg\
-ular\x22 font-size=\
-\x2256\x22 font-weight\
-=\x22400\x22 font-styl\
-e=\x22normal\x22 \x0a >\xef\x89\
-\x94</text>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#000000\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Cabin\x22 font-size\
-=\x2213\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-/g>\x0a</g>\x0a</svg>\x0a\
+ 64\x22>\x0a  <path d=\
+\x22M224 416Q161 41\
+5 111 385Q60 356\
+ 30 305Q1 255 0 \
+192Q1 129 31 79Q\
+60 28 111 -1Q161\
+ -31 224 -32Q317\
+ -30 379 31Q387 \
+40 382 50Q377 60\
+ 365 59Q351 56 3\
+35 56Q261 58 211\
+ 108Q162 157 160\
+ 232Q160 282 184\
+ 322Q209 362 249\
+ 385Q259 391 257\
+ 403Q254 413 242\
+ 415Q233 416 223\
+ 416Z\x22 fill=\x22#DE\
+DCDC\x22 transform=\
+\x22translate(8.99,\
+ 55.01) scale(0.\
+11985, -0.11985)\
+\x22/>\x0a</svg>\x0a\
+\x00\x00\x01i\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M128 405Q110 40\
+5 97.5 392.5Q85 \
+380 85 363V21Q85\
+ 4 97.5 -8.5Q110\
+ -21 128 -21H384\
+Q402 -21 414.5 -\
+8.5Q427 4 427 21\
+V277L299 405ZM12\
+8 363H277V256H38\
+4V21H128ZM171 19\
+2V149H341V192ZM1\
+71 107V64H277V10\
+7Z\x22 fill=\x22#22202\
+0\x22 transform=\x22tr\
+anslate(0.00, 56\
+.00) scale(0.125\
+00, -0.12500)\x22/>\
+\x0a</svg>\x0a\
+\x00\x00\x02]\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M128 448Q101 44\
+7 83 429Q65 411 \
+64 384V288H128V3\
+84H355L384 355V2\
+88H448V355Q448 3\
+81 429 400L400 4\
+29Q381 448 355 4\
+48H128ZM384 96V6\
+4V96V64V0H128V64\
+V80V96H384ZM448 \
+64H480H448H480Q4\
+94 64 503 73Q512\
+ 82 512 96V192Q5\
+11 219 493 237Q4\
+75 255 448 256H6\
+4Q37 255 19 237Q\
+1 219 0 192V96Q0\
+ 82 9 73Q18 64 3\
+2 64H64V0Q65 -27\
+ 83 -45Q101 -63 \
+128 -64H384Q411 \
+-63 429 -45Q447 \
+-27 448 0V64ZM43\
+2 200Q454 198 45\
+6 176Q454 154 43\
+2 152Q410 154 40\
+8 176Q410 198 43\
+2 200Z\x22 fill=\x22#D\
+EDCDC\x22 transform\
+=\x22translate(1.32\
+, 55.01) scale(0\
+.11985, -0.11985\
+)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02O\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M64 448Q37 447 \
+19 429Q1 411 0 3\
+84V0Q1 -27 19 -4\
+5Q37 -63 64 -64H\
+320Q347 -63 365 \
+-45Q383 -27 384 \
+0V288H256Q242 28\
+8 233 297Q224 30\
+6 224 320V448H64\
+ZM256 448V320V44\
+8V320H384L256 44\
+8ZM112 192H272H1\
+12H272Q287 191 2\
+88 176Q287 161 2\
+72 160H112Q97 16\
+1 96 176Q97 191 \
+112 192ZM112 128\
+H272H112H272Q287\
+ 127 288 112Q287\
+ 97 272 96H112Q9\
+7 97 96 112Q97 1\
+27 112 128ZM112 \
+64H272H112H272Q2\
+87 63 288 48Q287\
+ 33 272 32H112Q9\
+7 33 96 48Q97 63\
+ 112 64Z\x22 fill=\x22\
+#222020\x22 transfo\
+rm=\x22translate(8.\
+99, 55.01) scale\
+(0.11985, -0.119\
+85)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\x82\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M256 -64Q326 -6\
+3 384 -30Q442 4 \
+478 64Q512 125 5\
+12 192Q512 259 4\
+78 320Q442 380 3\
+84 414Q326 447 2\
+56 448Q186 447 1\
+28 414Q70 380 34\
+ 320Q0 259 0 192\
+Q0 125 34 64Q70 \
+4 128 -30Q186 -6\
+3 256 -64ZM216 1\
+12H240H216H240V1\
+76H216Q194 178 1\
+92 200Q194 222 2\
+16 224H264Q286 2\
+22 288 200V112H2\
+96Q318 110 320 8\
+8Q318 66 296 64H\
+216Q194 66 192 8\
+8Q194 110 216 11\
+2ZM256 320Q270 3\
+20 279 311Q288 3\
+02 288 288Q288 2\
+74 279 265Q270 2\
+56 256 256Q242 2\
+56 233 265Q224 2\
+74 224 288Q224 3\
+02 233 311Q242 3\
+20 256 320Z\x22 fil\
+l=\x22#DEDCDC\x22 tran\
+sform=\x22translate\
+(1.32, 55.01) sc\
+ale(0.11985, -0.\
+11985)\x22/>\x0a</svg>\
+\x0a\
+\x00\x00\x02'\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M64 416Q37 415 \
+19 397Q1 379 0 3\
+52V32Q1 5 19 -13\
+Q37 -31 64 -32H3\
+84Q411 -31 429 -\
+13Q447 5 448 32V\
+275Q448 301 429 \
+320L352 397Q333 \
+416 307 416H64ZM\
+64 320Q64 334 73\
+ 343Q82 352 96 3\
+52H288Q302 352 3\
+11 343Q320 334 3\
+20 320V256Q320 2\
+42 311 233Q302 2\
+24 288 224H96Q82\
+ 224 73 233Q64 2\
+42 64 256V320ZM2\
+24 160Q260 159 2\
+79 128Q297 96 27\
+9 64Q260 33 224 \
+32Q188 33 169 64\
+Q151 96 169 128Q\
+188 159 224 160Z\
+\x22 fill=\x22#DEDCDC\x22\
+ transform=\x22tran\
+slate(5.15, 55.0\
+1) scale(0.11985\
+, -0.11985)\x22/>\x0a<\
+/svg>\x0a\
+\x00\x00\x01\xfb\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M144 304Q145 33\
+8 167 361Q190 38\
+3 224 384Q248 38\
+4 267 371Q286 35\
+9 296 338Q302 32\
+6 314 322Q327 31\
+8 339 323Q351 32\
+9 355 341Q360 35\
+3 354 366Q336 40\
+3 302 425Q268 44\
+7 224 448Q163 44\
+6 122 406Q82 365\
+ 80 304V256H64Q3\
+7 255 19 237Q1 2\
+19 0 192V0Q1 -27\
+ 19 -45Q37 -63 6\
+4 -64H384Q411 -6\
+3 429 -45Q447 -2\
+7 448 0V192Q447 \
+219 429 237Q411 \
+255 384 256H144V\
+304Z\x22 fill=\x22#DED\
+CDC\x22 transform=\x22\
+translate(5.15, \
+55.01) scale(0.1\
+1985, -0.11985)\x22\
+/>\x0a</svg>\x0a\
+\x00\x00\x02\x80\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M345 409 473 28\
+0 345 409 473 28\
+0Q512 238 512 18\
+4Q512 130 473 88\
+L361 -25Q344 -39\
+ 327 -25Q313 -8 \
+327 9L439 122Q46\
+4 149 464 184Q46\
+4 219 439 246L31\
+1 375Q297 392 31\
+1 409Q328 423 34\
+5 409ZM0 218V368\
+V218V368Q1 388 1\
+4 402Q28 415 48 \
+416H198Q224 416 \
+243 397L411 229Q\
+430 210 430 184Q\
+430 159 411 139L\
+277 5Q258 -13 23\
+2 -13Q207 -13 18\
+7 5L19 173Q0 192\
+ 0 218ZM144 304Q\
+144 318 135 327Q\
+126 336 112 336Q\
+98 336 89 327Q80\
+ 318 80 304Q80 2\
+90 89 281Q98 272\
+ 112 272Q126 272\
+ 135 281Q144 290\
+ 144 304Z\x22 fill=\
+\x22#222020\x22 transf\
+orm=\x22translate(1\
+.32, 55.01) scal\
+e(0.11985, -0.11\
+985)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\x95\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M464 192Q464 13\
+5 436 88Q409 41 \
+360 12Q311 -16 2\
+56 -16Q201 -16 1\
+52 12Q103 41 76 \
+88Q48 135 48 192\
+Q48 249 76 296Q1\
+03 343 152 372Q2\
+01 400 256 400Q3\
+11 400 360 372Q4\
+09 343 436 296Q4\
+64 249 464 192ZM\
+0 192Q1 122 34 6\
+4Q68 6 128 -30Q1\
+89 -64 256 -64Q3\
+23 -64 384 -30Q4\
+44 6 478 64Q511 \
+122 512 192Q511 \
+262 478 320Q444 \
+378 384 414Q323 \
+448 256 448Q189 \
+448 128 414Q68 3\
+78 34 320Q1 262 \
+0 192ZM232 328V1\
+92V328V192Q232 1\
+79 243 172L339 1\
+08Q358 97 372 11\
+5Q383 134 365 14\
+8L280 205V328Q27\
+8 350 256 352Q23\
+4 350 232 328Z\x22 \
+fill=\x22#DEDCDC\x22 t\
+ransform=\x22transl\
+ate(0.97, 55.27)\
+ scale(0.12121, \
+-0.12121)\x22/>\x0a</s\
+vg>\x0a\
+\x00\x00\x02^\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M212 224H12Q7 2\
+24 3.5 227.5Q0 2\
+31 0 236V436Q0 4\
+48 12 448H60Q72 \
+448 72 436V358Q1\
+07 397 155.5 418\
+.5Q204 440 258 4\
+40Q361 439 433.0\
+ 366.5Q505 294 5\
+04.5 191.5Q504 8\
+9 431.5 16.5Q359\
+ -56 256 -56Q161\
+ -56 90 8Q80 17 \
+89 26L123 60Q131\
+ 68 140 60Q190 1\
+6 256 16Q329 16 \
+380.5 67.5Q432 1\
+19 432.0 192.0Q4\
+32 265 380.5 316\
+.5Q329 368 256 3\
+68Q213 368 176.0\
+ 348.5Q139 329 1\
+14 296H212Q217 2\
+96 220.5 292.5Q2\
+24 289 224 284V2\
+36Q224 231 220.5\
+ 227.5Q217 224 2\
+12 224Z\x22 fill=\x22#\
+DEDCDC\x22 transfor\
+m=\x22translate(0.0\
+0, 56.00) scale(\
+0.12500, -0.1250\
+0)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\x8f\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M498 442Q514 43\
+1 512 411L448 -5\
+Q445 -20 432 -28\
+Q418 -35 404 -29\
+L284 20L216 -54Q\
+200 -69 180 -62Q\
+161 -53 160 -32V\
+52Q160 58 164 62\
+L332 245Q340 256\
+ 331 267Q321 276\
+ 309 268L106 87L\
+18 131Q1 140 0 1\
+59Q0 178 16 188L\
+464 444Q482 453 \
+498 442Z\x22 fill=\x22\
+#DEDCDC\x22 transfo\
+rm=\x22translate(1.\
+32, 55.01) scale\
+(0.11985, -0.119\
+85)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\x95\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M504 174Q512 18\
+2 512 192Q512 20\
+2 504 210L392 31\
+4Q381 324 366 31\
+8Q353 311 352 29\
+6V240H160V296Q15\
+9 311 146 318Q13\
+1 324 120 314L8 \
+210Q0 202 0 192Q\
+0 182 8 174L120 \
+70Q131 60 146 66\
+Q159 73 160 88V1\
+44H352V88Q353 73\
+ 366 66Q381 60 3\
+92 70L504 174Z\x22 \
+fill=\x22#222020\x22 t\
+ransform=\x22transl\
+ate(1.32, 55.01)\
+ scale(0.11985, \
+-0.11985)\x22/>\x0a</s\
+vg>\x0a\
+\x00\x00\x02w\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M96 320Q96 355 \
+113 384Q130 413 \
+160 431Q190 448 \
+224 448Q258 448 \
+288 431Q318 413 \
+335 384Q352 355 \
+352 320Q352 285 \
+335 256Q318 227 \
+288 209Q258 192 \
+224 192Q190 192 \
+160 209Q130 227 \
+113 256Q96 285 9\
+6 320ZM0 -34Q2 4\
+1 52 92Q103 142 \
+178 144H270Q345 \
+142 396 92Q446 4\
+1 448 -34Q448 -4\
+7 439 -55Q431 -6\
+4 418 -64H30Q17 \
+-64 9 -55Q0 -47 \
+0 -34ZM625 271 4\
+97 143 625 271 4\
+97 143Q480 129 4\
+63 143L399 207Q3\
+85 224 399 241Q4\
+16 255 433 241L4\
+80 194L591 305Q6\
+08 319 625 305Q6\
+39 288 625 271Z\x22\
+ fill=\x22#DEDCDC\x22 \
+transform=\x22trans\
+late(-6.35, 55.0\
+1) scale(0.11985\
+, -0.11985)\x22/>\x0a<\
+/svg>\x0a\
+\x00\x00\x02A\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M571 8Q584 -16 \
+570.5 -40.0Q557 \
+-64 529 -64H49Q2\
+1 -64 7.5 -40.0Q\
+-6 -16 7 8L247 4\
+24Q261 448 289.0\
+ 448.0Q317 448 3\
+31 424ZM321.5 80\
+.5Q308 94 289.0 \
+94.0Q270 94 256.\
+5 80.5Q243 67 24\
+3.0 48.0Q243 29 \
+256.5 15.5Q270 2\
+ 289.0 2.0Q308 2\
+ 321.5 15.5Q335 \
+29 335.0 48.0Q33\
+5 67 321.5 80.5Z\
+M245 259 253 123\
+Q253 112 265 112\
+H313Q325 112 325\
+ 123L333 259Q333\
+ 265 329.5 268.5\
+Q326 272 321 272\
+H257Q252 272 248\
+.5 268.5Q245 265\
+ 245 259Z\x22 fill=\
+\x22#DEDCDC\x22 transf\
+orm=\x22translate(-\
+4.00, 56.00) sca\
+le(0.12500, -0.1\
+2500)\x22/>\x0a</svg>\x0a\
 \
-\x00\x00\x05H\
+\x00\x00\x029\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons 5.9.55\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a<text fill\
-=\x22#dedcdc\x22 fill-\
-opacity=\x221\x22 stro\
-ke=\x22none\x22 xml:sp\
-ace=\x22preserve\x22 x\
-=\x224\x22 y=\x2253.1563\x22\
- font-family=\x22Ma\
-terial Design Ic\
-ons 5.9.55\x22 font\
--size=\x2256\x22 font-\
-weight=\x22400\x22 fon\
-t-style=\x22normal\x22\
- \x0a >\xf3\xb0\xb3\xa6</text>\x0a\
-</g>\x0a\x0a<g fill=\x22n\
-one\x22 stroke=\x22#00\
-0000\x22 stroke-opa\
-city=\x221\x22 stroke-\
-width=\x221\x22 stroke\
--linecap=\x22square\
-\x22 stroke-linejoi\
-n=\x22bevel\x22 transf\
-orm=\x22matrix(1,0,\
-0,1,0,0)\x22\x0afont-f\
-amily=\x22Cabin\x22 fo\
-nt-size=\x2213\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a</g>\x0a</g>\x0a\
-</svg>\x0a\
-\x00\x00\x05<\
+ 64\x22>\x0a  <path d=\
+\x22M24 448Q2 446 0\
+ 424Q2 402 24 40\
+0H32V381Q33 318 \
+77 273L158 192L7\
+7 110Q33 66 32 3\
+V-16H24Q2 -18 0 \
+-40Q2 -62 24 -64\
+H360Q382 -62 384\
+ -40Q382 -18 360\
+ -16H352V3Q351 6\
+6 308 110L226 19\
+2L307 273Q351 31\
+8 352 381V400H36\
+0Q382 402 384 42\
+4Q382 446 360 44\
+8H24ZM192 158 27\
+4 77 192 158 274\
+ 77Q303 46 304 3\
+V-16H80V3Q81 46 \
+111 76L192 158ZM\
+192 226 111 307 \
+192 226 111 307Q\
+81 338 80 381V40\
+0H304V381Q303 33\
+8 274 307L192 22\
+6Z\x22 fill=\x22#22202\
+0\x22 transform=\x22tr\
+anslate(8.73, 55\
+.27) scale(0.121\
+21, -0.12121)\x22/>\
+\x0a</svg>\x0a\
+\x00\x00\x013\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x8b\xb9</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05=\
+ 64\x22>\x0a  <path d=\
+\x22M176 384 64 272\
+V112L176 0H336L4\
+48 112V272L336 3\
+84ZM194 341H318L\
+405 254V130L318 \
+43H194L107 130V2\
+54ZM235 128H277V\
+85H235ZM235 299H\
+277V171H235Z\x22 fi\
+ll=\x22#DEDCDC\x22 tra\
+nsform=\x22translat\
+e(0.00, 56.00) s\
+cale(0.12500, -0\
+.12500)\x22/>\x0a</svg\
+>\x0a\
+\x00\x00\x02<\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x87\x83</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
+ 64\x22>\x0a  <path d=\
+\x22M464 224H472H46\
+4H472Q494 226 49\
+6 248V376Q495 39\
+2 481 398Q467 40\
+4 455 393L413 35\
+1Q369 395 312 40\
+9Q255 423 199 40\
+9Q142 394 98 350\
+Q54 306 39 249Q2\
+5 192 39 135Q54 \
+78 98 34Q142 -10\
+ 199 -25Q256 -39\
+ 313 -25Q370 -10\
+ 414 34Q424 43 4\
+24 56Q424 69 414\
+ 79Q405 88 392 8\
+8Q379 88 369 79Q\
+320 32 256 32Q19\
+2 32 143 79Q96 1\
+28 96 192Q96 256\
+ 143 305Q192 352\
+ 255 352Q319 352\
+ 368 306L327 265\
+Q316 253 322 239\
+Q328 225 344 224\
+H464Z\x22 fill=\x22#22\
+2020\x22 transform=\
+\x22translate(1.32,\
+ 55.01) scale(0.\
+11985, -0.11985)\
+\x22/>\x0a</svg>\x0a\
+\x00\x00\x02%\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\x82</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05:\
+ 64\x22>\x0a  <path d=\
+\x22M64 448Q37 447 \
+19 429Q1 411 0 3\
+84V0Q1 -27 19 -4\
+5Q37 -63 64 -64H\
+320Q347 -63 365 \
+-45Q383 -27 384 \
+0V288H256Q242 28\
+8 233 297Q224 30\
+6 224 320V448H64\
+ZM256 448V320V44\
+8V320H384L256 44\
+8ZM156 198 192 1\
+46 156 198 192 1\
+46 228 198Q243 2\
+15 262 204Q278 1\
+89 268 170L221 1\
+04L268 38Q279 19\
+ 262 4Q243 -7 22\
+8 10L192 62L156 \
+10Q141 -7 122 4Q\
+106 19 116 38L16\
+3 104L116 170Q10\
+5 189 122 204Q14\
+1 215 156 198Z\x22 \
+fill=\x22#DEDCDC\x22 t\
+ransform=\x22transl\
+ate(8.99, 55.01)\
+ scale(0.11985, \
+-0.11985)\x22/>\x0a</s\
+vg>\x0a\
+\x00\x00\x023\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-text fill=\x22#2220\
-20\x22 fill-opacity\
-=\x221\x22 stroke=\x22non\
-e\x22 xml:space=\x22pr\
-eserve\x22 x=\x224\x22 y=\
-\x2253.1563\x22 font-f\
-amily=\x22Material \
-Design Icons\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a >\xf3\xb0\xbf\x87</text\
->\x0a</g>\x0a\x0a<g fill=\
-\x22none\x22 stroke=\x22#\
-000000\x22 stroke-o\
-pacity=\x221\x22 strok\
-e-width=\x221\x22 stro\
-ke-linecap=\x22squa\
-re\x22 stroke-linej\
-oin=\x22bevel\x22 tran\
-sform=\x22matrix(1,\
-0,0,1,0,0)\x22\x0afont\
--family=\x22Cabin\x22 \
-font-size=\x2213\x22 f\
-ont-weight=\x22400\x22\
- font-style=\x22nor\
-mal\x22 \x0a>\x0a</g>\x0a</g\
+ 64\x22>\x0a  <path d=\
+\x22M416 240Q415 17\
+0 376 117L503 -9\
+Q512 -19 512 -32\
+Q512 -45 503 -55\
+Q493 -64 480 -64\
+Q467 -64 457 -55\
+L331 72Q278 33 2\
+08 32Q120 34 61 \
+93Q2 152 0 240Q2\
+ 328 61 387Q120 \
+446 208 448Q296 \
+446 355 387Q414 \
+328 416 240ZM208\
+ 96Q247 96 280 1\
+15Q313 134 333 1\
+68Q352 202 352 2\
+40Q352 278 333 3\
+12Q313 346 280 3\
+65Q247 384 208 3\
+84Q169 384 136 3\
+65Q103 346 83 31\
+2Q64 278 64 240Q\
+64 202 83 168Q10\
+3 134 136 115Q16\
+9 96 208 96Z\x22 fi\
+ll=\x22#222020\x22 tra\
+nsform=\x22translat\
+e(1.32, 55.01) s\
+cale(0.11985, -0\
+.11985)\x22/>\x0a</svg\
+>\x0a\
+\x00\x00\x02\xc7\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M213 171Q231 17\
+1 243.5 158.5Q25\
+6 146 256.0 128.\
+0Q256 110 243.5 \
+97.5Q231 85 213.\
+5 85.0Q196 85 18\
+3.5 97.5Q171 110\
+ 171.0 128.0Q171\
+ 146 183.5 158.5\
+Q196 171 213 171\
+ZM384 427Q355 42\
+7 330.5 412.5Q30\
+6 398 291.5 373.\
+5Q277 349 277 32\
+0V277H85Q68 277 \
+55.5 264.5Q43 25\
+2 43 235V21Q43 4\
+ 55.5 -8.5Q68 -2\
+1 85 -21H341Q359\
+ -21 371.5 -8.5Q\
+384 4 384 21V235\
+Q384 252 371.5 2\
+64.5Q359 277 341\
+ 277H320V320Q320\
+ 347 338.5 365.5\
+Q357 384 384.0 3\
+84.0Q411 384 429\
+.5 365.5Q448 347\
+ 448 320V277H491\
+V320Q491 349 476\
+.5 373.5Q462 398\
+ 437.5 412.5Q413\
+ 427 384 427ZM34\
+1 235V21H85V235Z\
+\x22 fill=\x22#222020\x22\
+ transform=\x22tran\
+slate(0.00, 56.0\
+0) scale(0.12500\
+, -0.12500)\x22/>\x0a<\
+/svg>\x0a\
+\x00\x00\x01\xdf\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M144 304V256V30\
+4V256H304V304Q30\
+3 338 281 361Q25\
+8 383 224 384Q19\
+0 383 167 361Q14\
+5 338 144 304ZM8\
+0 256V304V256V30\
+4Q82 365 122 406\
+Q163 446 224 448\
+Q285 446 326 406\
+Q366 365 368 304\
+V256H384Q411 255\
+ 429 237Q447 219\
+ 448 192V0Q447 -\
+27 429 -45Q411 -\
+63 384 -64H64Q37\
+ -63 19 -45Q1 -2\
+7 0 0V192Q1 219 \
+19 237Q37 255 64\
+ 256H80Z\x22 fill=\x22\
+#DEDCDC\x22 transfo\
+rm=\x22translate(5.\
+15, 55.01) scale\
+(0.11985, -0.119\
+85)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02j\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M250 -24Q258 -2\
+6 265 -21Q272 -1\
+7 272 -8V369Q272\
+ 376 267 380Q252\
+ 393 220 404Q188\
+ 415 144 416Q106\
+ 416 73 408Q40 4\
+00 18 392Q1 384 \
+0 364V-6Q0 -15 8\
+ -20Q15 -25 24 -\
+23Q49 -14 81 -7Q\
+114 0 144 0Q170 \
+-1 200 -8Q229 -1\
+6 250 -24ZM326 -\
+24Q347 -16 376 -\
+8Q406 -1 432 0Q4\
+62 0 495 -7Q527 \
+-14 552 -23Q561 \
+-25 568 -20Q576 \
+-15 576 -6V364Q5\
+75 384 558 392Q5\
+36 400 503 408Q4\
+70 416 432 416Q3\
+88 415 356 404Q3\
+24 393 309 380Q3\
+04 376 304 369V-\
+8Q304 -17 311 -2\
+1Q318 -26 326 -2\
+4Z\x22 fill=\x22#DEDCD\
+C\x22 transform=\x22tr\
+anslate(-2.52, 5\
+5.01) scale(0.11\
+985, -0.11985)\x22/\
 >\x0a</svg>\x0a\
-\x00\x00\x05>\
+\x00\x00\x04\x17\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x80\xa3</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05>\
+ 64\x22>\x0a  <path d=\
+\x22M512 192Q512 19\
+1 512 191Q512 19\
+0 512 189Q511 16\
+2 490 145Q470 12\
+8 442 128H344Q32\
+4 127 310 114Q29\
+7 100 296 80Q296\
+ 75 297 70Q300 5\
+6 307 42Q307 41 \
+308 40Q318 20 32\
+0 -2Q320 -26 305\
+ -44Q291 -62 267\
+ -64Q261 -64 256\
+ -64Q184 -63 127\
+ -29Q69 5 35 63Q\
+1 120 0 192Q1 26\
+4 35 321Q69 379 \
+127 413Q184 447 \
+256 448Q328 447 \
+385 413Q443 379 \
+477 321Q511 264 \
+512 192ZM128 160\
+Q128 174 119 183\
+Q110 192 96 192Q\
+82 192 73 183Q64\
+ 174 64 160Q64 1\
+46 73 137Q82 128\
+ 96 128Q110 128 \
+119 137Q128 146 \
+128 160ZM128 256\
+Q142 256 151 265\
+Q160 274 160 288\
+Q160 302 151 311\
+Q142 320 128 320\
+Q114 320 105 311\
+Q96 302 96 288Q9\
+6 274 105 265Q11\
+4 256 128 256ZM2\
+88 352Q288 366 2\
+79 375Q270 384 2\
+56 384Q242 384 2\
+33 375Q224 366 2\
+24 352Q224 338 2\
+33 329Q242 320 2\
+56 320Q270 320 2\
+79 329Q288 338 2\
+88 352ZM384 256Q\
+398 256 407 265Q\
+416 274 416 288Q\
+416 302 407 311Q\
+398 320 384 320Q\
+370 320 361 311Q\
+352 302 352 288Q\
+352 274 361 265Q\
+370 256 384 256Z\
+\x22 fill=\x22#DEDCDC\x22\
+ transform=\x22tran\
+slate(1.32, 55.0\
+1) scale(0.11985\
+, -0.11985)\x22/>\x0a<\
+/svg>\x0a\
+\x00\x00\x01\xcd\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x220\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x94\x98</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
+ 64\x22>\x0a  <path d=\
+\x22M343 297Q352 30\
+7 352 320Q352 33\
+3 343 343Q333 35\
+2 320 352Q307 35\
+2 297 343L192 23\
+7L87 343Q77 352 \
+64 352Q51 352 41\
+ 343Q32 333 32 3\
+20Q32 307 41 297\
+L147 192L41 87Q3\
+2 77 32 64Q32 51\
+ 41 41Q51 32 64 \
+32Q77 32 87 41L1\
+92 147L297 41Q30\
+7 32 320 32Q333 \
+32 343 41Q352 51\
+ 352 64Q352 77 3\
+43 87L237 192L34\
+3 297Z\x22 fill=\x22#2\
+22020\x22 transform\
+=\x22translate(8.99\
+, 55.01) scale(0\
+.11985, -0.11985\
+)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01F\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x94\xbf</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05=\
+ 64\x22>\x0a  <path d=\
+\x22M0 400V-40V400V\
+-40Q2 -62 24 -64\
+Q32 -64 38 -60L1\
+92 48L346 -60Q35\
+2 -64 360 -64Q38\
+2 -62 384 -40V40\
+0Q383 420 370 43\
+4Q356 447 336 44\
+8H48Q28 447 14 4\
+34Q1 420 0 400Z\x22\
+ fill=\x22#222020\x22 \
+transform=\x22trans\
+late(8.99, 55.01\
+) scale(0.11985,\
+ -0.11985)\x22/>\x0a</\
+svg>\x0a\
+\x00\x00\x025\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x80\x8d</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05=\
+ 64\x22>\x0a  <path d=\
+\x22M49 224H40H49H4\
+0Q18 226 16 248V\
+376Q17 392 31 39\
+8Q45 404 57 393L\
+99 351Q143 395 2\
+00 409Q257 423 3\
+13 409Q370 394 4\
+14 350Q458 306 4\
+73 249Q487 192 4\
+73 135Q458 78 41\
+4 34Q370 -10 313\
+ -25Q256 -39 199\
+ -25Q142 -10 98 \
+34Q88 43 88 56Q8\
+8 69 98 79Q107 8\
+8 120 88Q133 88 \
+143 79Q192 32 25\
+6 32Q320 32 369 \
+79Q416 128 416 1\
+92Q416 256 369 3\
+05Q320 352 257 3\
+52Q193 352 144 3\
+06L185 265Q196 2\
+53 190 239Q184 2\
+25 168 224H49Z\x22 \
+fill=\x22#222020\x22 t\
+ransform=\x22transl\
+ate(1.32, 55.01)\
+ scale(0.11985, \
+-0.11985)\x22/>\x0a</s\
+vg>\x0a\
+\x00\x00\x03\x0d\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x80\xae</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
+ 64\x22>\x0a  <path d=\
+\x22M281 300Q285 30\
+2 289.0 302.0Q29\
+3 302 297 300L48\
+1 148V-16Q481 -2\
+3 476.5 -27.5Q47\
+2 -32 465 -32H35\
+3Q346 -32 341.5 \
+-27.0Q337 -22 33\
+7 -16V80Q337 87 \
+332.5 91.5Q328 9\
+6 321 96H257Q250\
+ 96 245.5 91.5Q2\
+41 87 241 80V-16\
+Q241 -22 236.5 -\
+27.0Q232 -32 225\
+ -32H113Q106 -32\
+ 101.5 -27.5Q97 \
+-23 97 -16V148ZM\
+573 197Q577 193 \
+577 187Q577 183 \
+574 180L549 149Q\
+545 144 540 144Q\
+535 144 532 147L\
+297 341Q293 343 \
+289.0 343.0Q285 \
+343 281 341L46 1\
+47Q43 144 39 144\
+Q33 144 29 149L4\
+ 180Q1 183 1 187\
+Q1 193 5 197L258\
+ 405Q272 416 289\
+.0 416.0Q306 416\
+ 319 405L409 331\
+V404Q409 409 412\
+.5 412.5Q416 416\
+ 421 416H477Q482\
+ 416 485.5 412.5\
+Q489 409 489 404\
+V265Z\x22 fill=\x22#DE\
+DCDC\x22 transform=\
+\x22translate(-4.00\
+, 56.00) scale(0\
+.12500, -0.12500\
+)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01^\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x8b\xaa</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
+ 64\x22>\x0a  <path d=\
+\x22M439 343Q448 33\
+3 448 320Q448 30\
+7 439 297L183 41\
+Q173 32 160 32Q1\
+47 32 137 41L9 1\
+69Q0 179 0 192Q0\
+ 205 9 215Q19 22\
+4 32 224Q45 224 \
+55 215L160 109L3\
+93 343Q403 352 4\
+16 352Q429 352 4\
+39 343Z\x22 fill=\x22#\
+222020\x22 transfor\
+m=\x22translate(5.1\
+5, 55.01) scale(\
+0.11985, -0.1198\
+5)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02%\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 5 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x220\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 5 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x80\x95</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05>\
+ 64\x22>\x0a  <path d=\
+\x22M64 448Q37 447 \
+19 429Q1 411 0 3\
+84V0Q1 -27 19 -4\
+5Q37 -63 64 -64H\
+320Q347 -63 365 \
+-45Q383 -27 384 \
+0V288H256Q242 28\
+8 233 297Q224 30\
+6 224 320V448H64\
+ZM256 448V320V44\
+8V320H384L256 44\
+8ZM156 198 192 1\
+46 156 198 192 1\
+46 228 198Q243 2\
+15 262 204Q278 1\
+89 268 170L221 1\
+04L268 38Q279 19\
+ 262 4Q243 -7 22\
+8 10L192 62L156 \
+10Q141 -7 122 4Q\
+106 19 116 38L16\
+3 104L116 170Q10\
+5 189 122 204Q14\
+1 215 156 198Z\x22 \
+fill=\x22#222020\x22 t\
+ransform=\x22transl\
+ate(8.99, 55.01)\
+ scale(0.11985, \
+-0.11985)\x22/>\x0a</s\
+vg>\x0a\
+\x00\x00\x03\xef\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x80\x8c</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05=\
+ 64\x22>\x0a  <path d=\
+\x22M64 368Q49 367 \
+48 352V32Q49 17 \
+64 16H512Q527 17\
+ 528 32V352Q527 \
+367 512 368H64ZM\
+0 352Q1 379 19 3\
+97Q37 415 64 416\
+H512Q539 415 557\
+ 397Q575 379 576\
+ 352V32Q575 5 55\
+7 -13Q539 -31 51\
+2 -32H64Q37 -31 \
+19 -13Q1 5 0 32V\
+352ZM96 288Q96 3\
+02 105 311Q114 3\
+20 128 320Q142 3\
+20 151 311Q160 3\
+02 160 288Q160 2\
+74 151 265Q142 2\
+56 128 256Q114 2\
+56 105 265Q96 27\
+4 96 288ZM200 28\
+8Q202 310 224 31\
+2H448Q470 310 47\
+2 288Q470 266 44\
+8 264H224Q202 26\
+6 200 288ZM200 1\
+92Q202 214 224 2\
+16H448Q470 214 4\
+72 192Q470 170 4\
+48 168H224Q202 1\
+70 200 192ZM200 \
+96Q202 118 224 1\
+20H448Q470 118 4\
+72 96Q470 74 448\
+ 72H224Q202 74 2\
+00 96ZM128 160Q1\
+14 160 105 169Q9\
+6 178 96 192Q96 \
+206 105 215Q114 \
+224 128 224Q142 \
+224 151 215Q160 \
+206 160 192Q160 \
+178 151 169Q142 \
+160 128 160ZM96 \
+96Q96 110 105 11\
+9Q114 128 128 12\
+8Q142 128 151 11\
+9Q160 110 160 96\
+Q160 82 151 73Q1\
+42 64 128 64Q114\
+ 64 105 73Q96 82\
+ 96 96Z\x22 fill=\x22#\
+DEDCDC\x22 transfor\
+m=\x22translate(-2.\
+91, 55.27) scale\
+(0.12121, -0.121\
+21)\x22/>\x0a</svg>\x0a\
+\x00\x00\x03\x8e\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x87\x83</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05B\
+ 64\x22>\x0a  <path d=\
+\x22M43 336 70 363 \
+427 6 400 -21 29\
+7 82 241 26Q220 \
+6 192.5 -1.5Q165\
+ -9 137.5 -1.5Q1\
+10 6 90.0 26.0Q7\
+0 46 62.5 73.5Q5\
+5 101 62.5 128.5\
+Q70 156 90 177L1\
+22 209Q121 182 1\
+30 157L120 147Q1\
+01 128 101.0 101\
+.5Q101 75 120.0 \
+56.0Q139 37 165.\
+5 37.0Q192 37 21\
+1 56L267 112L232\
+ 146Q232 138 226\
+.0 131.5Q220 125\
+ 211.0 125.0Q202\
+ 125 196 132Q179\
+ 148 171.0 169.5\
+Q163 191 165 213\
+ZM271 358Q292 37\
+8 319.5 385.5Q34\
+7 393 374.5 385.\
+5Q402 378 422.0 \
+358.0Q442 338 44\
+9.5 310.5Q457 28\
+3 449.5 255.5Q44\
+2 228 422 207L39\
+0 175Q391 202 38\
+2 227L392 237Q41\
+1 256 411.0 282.\
+5Q411 309 392.0 \
+328.0Q373 347 34\
+6.5 347.0Q320 34\
+7 301 328L230 25\
+7L200 287ZM286 2\
+52Q292 259 301.0\
+ 259.0Q310 259 3\
+16 252Q338 231 3\
+45.0 202.0Q352 1\
+73 343 144L305 1\
+82Q303 206 286 2\
+22Q280 228 280.0\
+ 237.0Q280 246 2\
+86 252Z\x22 fill=\x22#\
+222020\x22 transfor\
+m=\x22translate(0.0\
+0, 56.00) scale(\
+0.12500, -0.1250\
+0)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02~\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Regular\x22 fon\
-t-size=\x2256\x22 font\
--weight=\x22400\x22 fo\
-nt-style=\x22normal\
-\x22 \x0a>\x0a<text fill=\
-\x22#dedcdc\x22 fill-o\
-pacity=\x221\x22 strok\
-e=\x22none\x22 xml:spa\
-ce=\x22preserve\x22 x=\
-\x220.5\x22 y=\x2253\x22 fon\
-t-family=\x22Font A\
-wesome 6 Free Re\
-gular\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a >\xef\
-\x80\xa2</text>\x0a</g>\x0a\x0a\
-<g fill=\x22none\x22 s\
-troke=\x22#000000\x22 \
-stroke-opacity=\x22\
-1\x22 stroke-width=\
-\x221\x22 stroke-linec\
-ap=\x22square\x22 stro\
-ke-linejoin=\x22bev\
-el\x22 transform=\x22m\
-atrix(1,0,0,1,0,\
-0)\x22\x0afont-family=\
-\x22Cabin\x22 font-siz\
-e=\x2213\x22 font-weig\
-ht=\x22400\x22 font-st\
-yle=\x22normal\x22 \x0a>\x0a\
-</g>\x0a</g>\x0a</svg>\
+ 64\x22>\x0a  <path d=\
+\x22M416 240Q415 17\
+0 376 117L503 -9\
+Q512 -19 512 -32\
+Q512 -45 503 -55\
+Q493 -64 480 -64\
+Q467 -64 457 -55\
+L331 72Q278 33 2\
+08 32Q120 34 61 \
+93Q2 152 0 240Q2\
+ 328 61 387Q120 \
+446 208 448Q296 \
+446 355 387Q414 \
+328 416 240ZM104\
+ 232V168V232V168\
+Q106 146 128 144\
+Q150 146 152 168\
+V232Q150 254 128\
+ 256Q106 254 104\
+ 232ZM184 328V16\
+8V328V168Q186 14\
+6 208 144Q230 14\
+6 232 168V328Q23\
+0 350 208 352Q18\
+6 350 184 328ZM2\
+64 264V168V264V1\
+68Q266 146 288 1\
+44Q310 146 312 1\
+68V264Q310 286 2\
+88 288Q266 286 2\
+64 264Z\x22 fill=\x22#\
+DEDCDC\x22 transfor\
+m=\x22translate(1.3\
+2, 55.01) scale(\
+0.11985, -0.1198\
+5)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xed\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M256 448Q263 44\
+8 269 445L458 36\
+5Q475 358 485 34\
+3Q496 328 496 30\
+8Q497 257 479 18\
+8Q461 119 414 54\
+Q368 -12 282 -55\
+Q256 -67 230 -55\
+Q144 -12 98 54Q5\
+1 119 33 188Q15 \
+257 16 308Q16 32\
+8 27 343Q37 358 \
+54 365L243 445Q2\
+49 448 256 448ZM\
+256 381V3V381V3Q\
+324 38 363 92Q40\
+1 146 417 203Q43\
+2 261 432 307L25\
+6 381Q256 381 25\
+6 381Q256 381 25\
+6 381Z\x22 fill=\x22#2\
+22020\x22 transform\
+=\x22translate(1.32\
+, 55.01) scale(0\
+.11985, -0.11985\
+)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01X\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M213 85 128 171\
+ 158 201 213 146\
+ 354 286 384 256\
+ZM256 427 64 341\
+V213Q64 155 89.0\
+ 101.0Q114 47 15\
+8.0 9.0Q202 -29 \
+256 -43Q310 -29 \
+354.0 9.0Q398 47\
+ 423.0 101.0Q448\
+ 155 448 213V341\
+Z\x22 fill=\x22#DEDCDC\
+\x22 transform=\x22tra\
+nslate(0.00, 56.\
+00) scale(0.1250\
+0, -0.12500)\x22/>\x0a\
+</svg>\x0a\
+\x00\x00\x02<\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M464 224H472H46\
+4H472Q494 226 49\
+6 248V376Q495 39\
+2 481 398Q467 40\
+4 455 393L413 35\
+1Q369 395 312 40\
+9Q255 423 199 40\
+9Q142 394 98 350\
+Q54 306 39 249Q2\
+5 192 39 135Q54 \
+78 98 34Q142 -10\
+ 199 -25Q256 -39\
+ 313 -25Q370 -10\
+ 414 34Q424 43 4\
+24 56Q424 69 414\
+ 79Q405 88 392 8\
+8Q379 88 369 79Q\
+320 32 256 32Q19\
+2 32 143 79Q96 1\
+28 96 192Q96 256\
+ 143 305Q192 352\
+ 255 352Q319 352\
+ 368 306L327 265\
+Q316 253 322 239\
+Q328 225 344 224\
+H464Z\x22 fill=\x22#22\
+2020\x22 transform=\
+\x22translate(1.32,\
+ 55.01) scale(0.\
+11985, -0.11985)\
+\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\x82\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M256 -64Q326 -6\
+3 384 -30Q442 4 \
+478 64Q512 125 5\
+12 192Q512 259 4\
+78 320Q442 380 3\
+84 414Q326 447 2\
+56 448Q186 447 1\
+28 414Q70 380 34\
+ 320Q0 259 0 192\
+Q0 125 34 64Q70 \
+4 128 -30Q186 -6\
+3 256 -64ZM216 1\
+12H240H216H240V1\
+76H216Q194 178 1\
+92 200Q194 222 2\
+16 224H264Q286 2\
+22 288 200V112H2\
+96Q318 110 320 8\
+8Q318 66 296 64H\
+216Q194 66 192 8\
+8Q194 110 216 11\
+2ZM256 320Q270 3\
+20 279 311Q288 3\
+02 288 288Q288 2\
+74 279 265Q270 2\
+56 256 256Q242 2\
+56 233 265Q224 2\
+74 224 288Q224 3\
+02 233 311Q242 3\
+20 256 320Z\x22 fil\
+l=\x22#222020\x22 tran\
+sform=\x22translate\
+(1.32, 55.01) sc\
+ale(0.11985, -0.\
+11985)\x22/>\x0a</svg>\
 \x0a\
-\x00\x00\x05H\
+\x00\x00\x02\x85\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons 5.9.55\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a<text fill\
-=\x22#222020\x22 fill-\
-opacity=\x221\x22 stro\
-ke=\x22none\x22 xml:sp\
-ace=\x22preserve\x22 x\
-=\x224\x22 y=\x2253.1563\x22\
- font-family=\x22Ma\
-terial Design Ic\
-ons 5.9.55\x22 font\
--size=\x2256\x22 font-\
-weight=\x22400\x22 fon\
-t-style=\x22normal\x22\
- \x0a >\xf3\xb0\x8c\xba</text>\x0a\
-</g>\x0a\x0a<g fill=\x22n\
-one\x22 stroke=\x22#00\
-0000\x22 stroke-opa\
-city=\x221\x22 stroke-\
-width=\x221\x22 stroke\
--linecap=\x22square\
-\x22 stroke-linejoi\
-n=\x22bevel\x22 transf\
-orm=\x22matrix(1,0,\
-0,1,0,0)\x22\x0afont-f\
-amily=\x22Cabin\x22 fo\
-nt-size=\x2213\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a</g>\x0a</g>\x0a\
-</svg>\x0a\
-\x00\x00\x05<\
+ 64\x22>\x0a  <path d=\
+\x22M256 128Q210 12\
+8 170.5 116.5Q13\
+1 105 108.0 85.5\
+Q85 66 85 43V0H4\
+27V43Q427 66 404\
+.0 85.5Q381 105 \
+341.5 116.5Q302 \
+128 256 128ZM171\
+ 256Q171 221 196\
+.0 196.0Q221 171\
+ 256.0 171.0Q291\
+ 171 316.0 196.0\
+Q341 221 341 256\
+ZM245 405Q241 40\
+5 238.0 402.0Q23\
+5 399 235 395V33\
+1H213V384L206 38\
+0Q197 375 189 36\
+7Q179 356 173 34\
+3Q165 325 165 30\
+4L161 302Q156 30\
+0 153 295Q149 28\
+8 149 277H363Q36\
+2 292 354 300Q35\
+0 303 347 304Q34\
+7 343 323 367Q31\
+1 379 299 384V33\
+1H277V395Q277 39\
+9 274.5 402.0Q27\
+2 405 267 405Z\x22 \
+fill=\x22#DEDCDC\x22 t\
+ransform=\x22transl\
+ate(0.00, 56.00)\
+ scale(0.12500, \
+-0.12500)\x22/>\x0a</s\
+vg>\x0a\
+\x00\x00\x02?\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xee\x94\xa2</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
+ 64\x22>\x0a  <path d=\
+\x22M448 368V320V36\
+8V320Q446 286 38\
+2 263Q319 241 22\
+4 240Q129 241 66\
+ 263Q2 286 0 320\
+V368Q2 402 66 42\
+5Q129 447 224 44\
+8Q319 447 382 42\
+5Q446 402 448 36\
+8ZM393 233Q425 2\
+44 448 262V160Q4\
+46 126 382 103Q3\
+19 81 224 80Q129\
+ 81 66 103Q2 126\
+ 0 160V262Q23 24\
+4 55 233Q125 209\
+ 224 208Q323 209\
+ 393 233ZM0 102Q\
+23 84 55 73Q125 \
+49 224 48Q323 49\
+ 393 73Q425 84 4\
+48 102V16Q446 -1\
+8 382 -41Q319 -6\
+3 224 -64Q129 -6\
+3 66 -41Q2 -18 0\
+ 16V102Z\x22 fill=\x22\
+#222020\x22 transfo\
+rm=\x22translate(5.\
+15, 55.01) scale\
+(0.11985, -0.119\
+85)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\xce\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x8f\xad</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05:\
+ 64\x22>\x0a  <path d=\
+\x22M320 448Q306 44\
+8 297 439Q288 43\
+0 288 416Q288 40\
+2 297 393Q306 38\
+4 320 384H403L20\
+1 183Q192 173 19\
+2 160Q192 147 20\
+1 137Q211 128 22\
+4 128Q237 128 24\
+7 137L448 339V25\
+6Q448 242 457 23\
+3Q466 224 480 22\
+4Q494 224 503 23\
+3Q512 242 512 25\
+6V416Q512 430 50\
+3 439Q494 448 48\
+0 448H320ZM80 41\
+6Q46 415 23 393Q\
+1 370 0 336V16Q1\
+ -18 23 -41Q46 -\
+63 80 -64H400Q43\
+4 -63 457 -41Q47\
+9 -18 480 16V128\
+Q480 142 471 151\
+Q462 160 448 160\
+Q434 160 425 151\
+Q416 142 416 128\
+V16Q415 1 400 0H\
+80Q65 1 64 16V33\
+6Q65 351 80 352H\
+192Q206 352 215 \
+361Q224 370 224 \
+384Q224 398 215 \
+407Q206 416 192 \
+416H80Z\x22 fill=\x22#\
+222020\x22 transfor\
+m=\x22translate(1.3\
+2, 55.01) scale(\
+0.11985, -0.1198\
+5)\x22/>\x0a</svg>\x0a\
+\x00\x00\x07\xdf\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-text fill=\x22#dedc\
-dc\x22 fill-opacity\
-=\x221\x22 stroke=\x22non\
-e\x22 xml:space=\x22pr\
-eserve\x22 x=\x224\x22 y=\
-\x2253.1563\x22 font-f\
-amily=\x22Material \
-Design Icons\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a >\xf3\xb0\x95\xa5</text\
->\x0a</g>\x0a\x0a<g fill=\
-\x22none\x22 stroke=\x22#\
-000000\x22 stroke-o\
-pacity=\x221\x22 strok\
-e-width=\x221\x22 stro\
-ke-linecap=\x22squa\
-re\x22 stroke-linej\
-oin=\x22bevel\x22 tran\
-sform=\x22matrix(1,\
-0,0,1,0,0)\x22\x0afont\
--family=\x22Cabin\x22 \
-font-size=\x2213\x22 f\
-ont-weight=\x22400\x22\
- font-style=\x22nor\
-mal\x22 \x0a>\x0a</g>\x0a</g\
+ 64\x22>\x0a  <path d=\
+\x22M144 288Q189 28\
+9 213 328Q235 36\
+8 213 408Q189 44\
+7 144 448Q99 447\
+ 75 408Q53 368 7\
+5 328Q99 289 144\
+ 288ZM512 288Q55\
+7 289 581 328Q60\
+3 368 581 408Q55\
+7 447 512 448Q46\
+7 447 443 408Q42\
+1 368 443 328Q46\
+7 289 512 288ZM0\
+ 149Q2 130 21 12\
+8H235Q235 128 23\
+5 128Q235 128 23\
+5 128Q194 165 19\
+2 224Q192 235 19\
+4 246Q173 256 14\
+9 256H107Q61 255\
+ 31 225Q1 195 0 \
+149ZM320 128Q357\
+ 129 383 151Q386\
+ 157 391 162Q395\
+ 167 400 170Q416\
+ 194 416 224Q415\
+ 265 388 292Q361\
+ 319 320 320Q279\
+ 319 252 292Q225\
+ 265 224 224Q225\
+ 183 252 156Q279\
+ 129 320 128ZM38\
+5 68Q369 77 365 \
+96H261Q205 95 16\
+7 57Q129 19 128 \
+-37Q130 -62 155 \
+-64H455Q452 -56 \
+452 -48V-45Q450 \
+-44 448 -42L445 \
+-44Q432 -51 417 \
+-49Q402 -47 391 \
+-34Q384 -26 378 \
+-17V-16L376 -12Q\
+370 -2 367 8Q361\
+ 24 367 38Q373 5\
+2 386 60L388 62Q\
+388 63 388 64Q38\
+8 65 388 66L386 \
+68ZM533 256H491H\
+533H491Q467 256 \
+446 246Q448 235 \
+448 224Q448 198 \
+438 175Q442 174 \
+445 172L448 170Q\
+450 171 452 172V\
+175Q452 191 461 \
+203Q471 215 488 \
+218Q500 220 512 \
+220Q524 220 536 \
+218Q553 215 562 \
+203Q572 191 572 \
+175V172Q574 171 \
+576 170L578 172Q\
+592 179 607 177Q\
+622 175 633 162Q\
+637 158 640 153Q\
+637 197 607 226Q\
+577 255 533 256Z\
+M625 92Q635 99 6\
+31 110Q628 118 6\
+24 126L622 130Q6\
+17 138 611 144Q6\
+03 153 592 147L5\
+90 146Q575 138 5\
+60 147Q545 156 5\
+44 172V176Q543 1\
+88 532 190Q522 1\
+92 512 192Q502 1\
+92 492 190Q481 1\
+88 480 176V172Q4\
+79 156 464 147Q4\
+49 138 434 146L4\
+31 147Q421 153 4\
+12 144Q407 138 4\
+02 130L400 126Q3\
+96 118 392 110Q3\
+89 99 399 92L402\
+ 90Q416 81 416 6\
+4Q416 47 402 38L\
+399 36Q389 29 39\
+2 18Q395 10 400 \
+2L402 -2Q407 -9 \
+412 -16Q420 -25 \
+431 -19L434 -18Q\
+449 -10 464 -19Q\
+479 -27 480 -44V\
+-47Q480 -59 492 \
+-62Q502 -64 512 \
+-64Q522 -64 532 \
+-62Q543 -59 544 \
+-47V-44Q545 -27 \
+560 -19Q575 -10 \
+589 -18L592 -19Q\
+603 -25 611 -16Q\
+617 -9 621 -2L62\
+4 2Q628 10 631 1\
+8Q635 30 625 36L\
+622 38Q608 47 60\
+8 64Q608 81 622 \
+91L625 92ZM472 6\
+4Q473 87 492 99Q\
+512 109 532 99Q5\
+51 87 552 64Q551\
+ 41 532 29Q512 1\
+9 492 29Q473 41 \
+472 64Z\x22 fill=\x22#\
+222020\x22 transfor\
+m=\x22translate(-6.\
+35, 55.01) scale\
+(0.11985, -0.119\
+85)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xaa\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M448 352V224V35\
+2V224H288V352H44\
+8ZM448 160V32V16\
+0V32H288V160H448\
+ZM224 224H64H224\
+H64V352H224V224Z\
+M64 160H224H64H2\
+24V32H64V160ZM64\
+ 416Q37 415 19 3\
+97Q1 379 0 352V3\
+2Q1 5 19 -13Q37 \
+-31 64 -32H448Q4\
+75 -31 493 -13Q5\
+11 5 512 32V352Q\
+511 379 493 397Q\
+475 415 448 416H\
+64Z\x22 fill=\x22#DEDC\
+DC\x22 transform=\x22t\
+ranslate(1.32, 5\
+5.01) scale(0.11\
+985, -0.11985)\x22/\
 >\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x8b\xb9</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x81\x9a</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05:\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-text fill=\x22#dedc\
-dc\x22 fill-opacity\
-=\x221\x22 stroke=\x22non\
-e\x22 xml:space=\x22pr\
-eserve\x22 x=\x224\x22 y=\
-\x2253.1563\x22 font-f\
-amily=\x22Material \
-Design Icons\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a >\xf3\xb0\x96\xb5</text\
->\x0a</g>\x0a\x0a<g fill=\
-\x22none\x22 stroke=\x22#\
-000000\x22 stroke-o\
-pacity=\x221\x22 strok\
-e-width=\x221\x22 stro\
-ke-linecap=\x22squa\
-re\x22 stroke-linej\
-oin=\x22bevel\x22 tran\
-sform=\x22matrix(1,\
-0,0,1,0,0)\x22\x0afont\
--family=\x22Cabin\x22 \
-font-size=\x2213\x22 f\
-ont-weight=\x22400\x22\
- font-style=\x22nor\
-mal\x22 \x0a>\x0a</g>\x0a</g\
->\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x87\x80</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x82\x8e</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x01\xf2\
-(\
-\xb5/\xfd`1\x06E\x0f\x00f\x99R+\x80m\x0e\
-30\x0330\x0f\x04>6A\xbe\x94Z\x139\xc5\
-\x0a6&$\xddg\xc3\xa1\xe1\xc16\xb1F\x01\x04A\
-\xd1C\xbaIC;=\x02F\x00G\x00F\x00\x15\xa1\
-h\xd8\xd0\xe3g%\xde\xcf\xae\xab\xfc\xd9\xe6\x7f\xda9\
-\x8e\xb1X$\x0a\xd7\xe5\xf1\x93\xb5\xe9\xf5\xd6\xe1G\x85\
-A\xdcV\x8f_-\x95Z\x95\x19\xb73\x08\x15\xcd\xc6\
-\xe3V\xa7f\xb3\xfa\xed\xb0`\xf0X\xed\xc4\xf7\xbb\xa6\
-\xdc\x07y\x04^k\x9f\xe5\xfd\xfa\x16,\xc3\xafY\x8f\
-\x5c\x9f#e\x96\xd2\x16N\xa63\x06{\x9ag~T\
-\x98\x97\xea\xcc\x1e\x9fN\x8f\xbd\x97\xc7\xb2\xd3~\xb9\xd5\
-h4\x0c\xa1:\xe9\xe7p\x0bBxY\xdb\xb5\x85\x83\
-W\xf0<\xcf\xb2\x1c\xa2\x9c?\x1eq\xb9ZO\xe5\x02\
-80\x04\xbey\xb3\xe4<r\xd7zp\x957\x97\xf2\
-\xcc\xa4\xc8B@\x85\xb5\xd3\x8e\xc7:-\xe8\xaf$\x8d\
-\xb0G\x91\xcc^\xd3l\xfd\xeeI\x97\xe0\x06B(\x93\
-\xb4\xe3\xf1C\xf6f\xdc\xfe\x95\xf6fa\x0f\xa6?y\
-\x06\x15\xb6u\xd8z\x9cP)\xacK\xed\x07\x82\xc7\xee\
->\xfe+\xc2\x0e\xca}\xf9\xfb\xacHh\x93\xdaL\xff\
-\xdfJ+\xfa9\x8b\xdf\x8bt\xe5\x82\xd7umU;\
-\x95\xdc\xa5\xa5\x0c!\xc2;\x18<\xbei\xe2\xf6:;\
-rB''=\x84=  \xc4\x18\xe6\xea\xb6\x01\x98\
-\x19(3I\x0a.rI\x81\xef\xd5V\x17\x13\x88\x00\
-\x18\x00\x0c\x16\x18\x0d\x80\xd0@9\x22B\xfd\x04\xf1\x02\
-[\x04\xe8QFFP\xf1~\x0e\x06\x03\xdc\x00\x94\xa6\
-#XX\xaf\x1dEb\x10!\xb3A\xf9\x8a\xc9\x0f\xad\
-A;|\xf8\x0a3\xc0\xebD\xe0\xf8\x0cz\x03\xf3[\
-\x80^8\x1f\xd4\x96\x80Y\x8f\x14\x1a\x00d\x99Hb\
-<\xb9\x08Bf\x05\x09<4\x10 \x03\xdcdL\x1c\
-\xda\xcfV+\x1c\x04X\x08\xe0\xfaU\x84g\x11n5\
-\x0b-3\xec\x0e\x12\x18\x9c\x80a\x00\xa1\x01K\x19\x87\
-\xcd\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\x89</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05=\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x85\x9c</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x82\x90</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x86\x85</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x01\xf4\
-(\
-\xb5/\xfd`1\x06U\x0f\x00v\x19S+\x80m\x0e\
-30\x03\xf3\xc0\x88f@7A\xbe\x94Z\x139\xc5\
-\x0a6J\x11R\x93:'\x84\x07\xdb\xc4\x1a\x05\x00D\
-\xe8\x17\xa3\xc9a;c\x04F\x00H\x00F\x00\x15\xa1\
-h\xac1\x87\x9f\x95x?\xbb\xae\xf2g\x9b\xffi\xe7\
-8\xc6b\x91 \x18\x0c\x0e?YN\xaf\xb7\x0e?\xaa\
-\x0c\xe2\xb6:\xfcji\x945f\xdc\xce\xb0*\x9a\x8d\
-\xc3\xadNi\xb5\xfa\xed\x18\xa1\xe0\xb0\xda\x89\xefwM\
-\xb9\x0f\xf2\x08^\xcb\xcf\xf1~}K\xa6\xe1\x97\xd7#\
-\xd7\xe7H\x9a\xa5\xb4\x85\x93\xe9\x8c\xc9\x9e\xe6\x99\x1fU\
-\xe6\xa5:\xb3\xc3\xa7\xd3c\xef\xe5q\xec\xb4\x1b\xfcj\
-4\x1a\x85P\x9d\xf4s\xf8\x85a\x98\xe1\xda\xae%\x1c\
-<\x82\xe7y\xd7\xe5\x10\xe5\xfcq\x88\x03\xb9ZO\xe5\
-\x02lP\x08|\xf3\xe6\xc89\xe4\xae\xf5\xe0\x1ao.\
-\xe5\xa9E\x91\xc5\x00U\xd6N;\x0e\xeb\xb4\xa0\xbf\x91\
-4\xc2\x0eEQ{)m\xfd\xeeI\xd7\xf2\x82\x15\xd2\
-\x22\xed8\xfc\x90\xbd\x19\xb7\x7f\xa5\xbd]\xd8\x83\xe9O\
-\x9e\x01U\xb6u\xf8z\xa0N\xa9\xac\x13\xed\x07\xcba\
-w\x1f\xff\x15a\x07\xe5\xbe\xfc}V$\xe4\xa46\xd3\
-\xff\xb7\xd2\x89~\xce\xe2\xf7\x22]\xd1\xa4&_nU\
-;\x8d\xdc\xa5\xa5\x8ca\x08\xefPp\xf8\xa6\x89\xdb\xeb\
-\xec\xc4\x09\x9d\x5c\xf4X\x01=  \xc4\x18\xe6\xea\xb6\
-\x01\x98\x19(3I\x0a.rI\x81\xef\xd5V\x17\x13\
-\x88\xc0\x9d\x83\x82\x05F\x03 4P\x8e\x88P?A\
-\xbc\xc0\x16\x01z\x94\x91\x11T\xbc\x9f\x83\xc1\x00\x17\x00\
-U\xe9\x88\x1b\xd6\xcbD\x91\x18D\xc8lP\xbeb\xf2\
-Ck\xd0\x0e\x1f\xbe\xc2\x0c\xf0:\x118>\x83\xde\xc0\
-\xfc\x16\xa0\x17\xce\x07\xb5%`\xd6#\x85\x06\x00Y&\
-\x92\x18O.\x82\x90YA\x02\x0f\x0d\x04\xc8\x007\x19\
-\x13\x87\xf6\xb3\xd5\x0a\x07\x01\x16\x02\xb8~\x15\xe1Y\x84\
-[\xcdB\xcb\x0c\xbb\x83\x04\x06'`\x18@h\xc0R\
-\xc6a3\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x83\x86</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x94\xaf</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05H\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons 5.9.55\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a<text fill\
-=\x22#222020\x22 fill-\
-opacity=\x221\x22 stro\
-ke=\x22none\x22 xml:sp\
-ace=\x22preserve\x22 x\
-=\x224\x22 y=\x2253.1563\x22\
- font-family=\x22Ma\
-terial Design Ic\
-ons 5.9.55\x22 font\
--size=\x2256\x22 font-\
-weight=\x22400\x22 fon\
-t-style=\x22normal\x22\
- \x0a >\xf3\xb0\xb3\xa6</text>\x0a\
-</g>\x0a\x0a<g fill=\x22n\
-one\x22 stroke=\x22#00\
-0000\x22 stroke-opa\
-city=\x221\x22 stroke-\
-width=\x221\x22 stroke\
--linecap=\x22square\
-\x22 stroke-linejoi\
-n=\x22bevel\x22 transf\
-orm=\x22matrix(1,0,\
-0,1,0,0)\x22\x0afont-f\
-amily=\x22Cabin\x22 fo\
-nt-size=\x2213\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a</g>\x0a</g>\x0a\
-</svg>\x0a\
-\x00\x00\x05=\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x91\xac</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x220\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x84\x9c</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x81\xb8</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x84\xbe</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\x90</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x80\xa3</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x80\x87</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x8b\xaa</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x86\x87</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x01\xf2\
-(\
-\xb5/\xfd`1\x06E\x0f\x00f\x99R+\x80m\x0e\
-30\x03\xf3\xc0\x88f@7A\xbe\x94Z\x139\xc5\
-\x0a6&$\xddg\xc3\xa1\xe1\xc16\xb1F\x01\x04A\
-\xd1C\xbaIC;=\x02F\x00G\x00F\x00\x15\xa1\
-h\xd8\xd0\xe3g%\xde\xcf\xae\xab\xfc\xd9\xe6\x7f\xda9\
-\x8e\xb1X$\x0a\xd7\xe5\xf1\x93\xb5\xe9\xf5\xd6\xe1G\x85\
-A\xdcV\x8f_-\x95Z\x95\x19\xb73\x08\x15\xcd\xc6\
-\xe3V\xa7f\xb3\xfa\xed\xb0`\xf0X\xed\xc4\xf7\xbb\xa6\
-\xdc\x07y\x04^k\x9f\xe5\xfd\xfa\x16,\xc3\xafY\x8f\
-\x5c\x9f#e\x96\xd2\x16N\xa63\x06{\x9ag~T\
-\x98\x97\xea\xcc\x1e\x9fN\x8f\xbd\x97\xc7\xb2\xd3~\xb9\xd5\
-h4\x0c\xa1:\xe9\xe7p\x0bBxY\xdb\xb5\x85\x83\
-W\xf0<\xcf\xb2\x1c\xa2\x9c?\x1eq\xb9ZO\xe5\x02\
-80\x04\xbey\xb3\xe4<r\xd7zp\x957\x97\xf2\
-\xcc\xa4\xc8B@\x85\xb5\xd3\x8e\xc7:-\xe8\xaf$\x8d\
-\xb0G\x91\xcc^\xd3l\xfd\xeeI\x97\xe0\x06B(\x93\
-\xb4\xe3\xf1C\xf6f\xdc\xfe\x95\xf6fa\x0f\xa6?y\
-\x06\x15\xb6u\xd8z\xa0N)\xac\x13\xed\x07\x82\xc7\xee\
->\xfe+\xc2\x0e\xca}\xf9\xfb\xacHh\x93\xdaL\xff\
-\xdfJ'\xfa9\x8b\xdf\x8bt\xe5\x82\xd7umU;\
-\x95\xdc\xa5\xa5\x0c!\xc2;\x18<\xbei\xe2\xf6:;\
-rB''=\x84=  \xc4\x18\xe6\xea\xb6\x01\x98\
-\x19(3I\x0a.rI\x81\xef\xd5V\x17\x13\x88\xc0\
-\x9d\x83\x82\x05F\x03 4P\x8e\x88P?A\xbc\xc0\
-\x16\x01z\x94\x91\x11T\xbc\x9f\x83\xc1\x007\x00\xa5\xe9\
-\x08\x16\xd6kG\x91\x18D\xc8lP\xbeb\xf2Ck\
-\xd0\x0e\x1f\xbe\xc2\x0c\xf0:\x118>\x83\xde\xc0\xfc\x16\
-\xa0\x17\xce\x07\xb5%`\xd6#\x85\x06\x00Y&\x92\x18\
-O.\x82\x90YA\x02\x0f\x0d\x04\xc8\x007\x19\x13\x87\
-\xf6\xb3\xd5\x0a\x07\x01\x16\x02\xb8~\x15\xe1Y\x84[\xcd\
-B\xcb\x0c\xbb\x83\x04\x06'`\x18@h\xc0R\xc6a\
-3\
-\x00\x00\x05?\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-4.5\x22 y=\x2253\x22 font\
--family=\x22Font Aw\
-esome 6 Free Sol\
-id\x22 font-size=\x225\
-6\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a >\xef\x81\x94<\
-/text>\x0a</g>\x0a\x0a<g \
-fill=\x22none\x22 stro\
-ke=\x22#000000\x22 str\
-oke-opacity=\x221\x22 \
-stroke-width=\x221\x22\
- stroke-linecap=\
-\x22square\x22 stroke-\
-linejoin=\x22bevel\x22\
- transform=\x22matr\
-ix(1,0,0,1,0,0)\x22\
-\x0afont-family=\x22Ca\
-bin\x22 font-size=\x22\
-13\x22 font-weight=\
-\x22400\x22 font-style\
-=\x22normal\x22 \x0a>\x0a</g\
->\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x220\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x8e\x90</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >+</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x81\xa5</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\x8e</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x81\xa5</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05?\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-4.5\x22 y=\x2253\x22 font\
--family=\x22Font Aw\
-esome 6 Free Sol\
-id\x22 font-size=\x225\
-6\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a >\xef\x81\x94<\
-/text>\x0a</g>\x0a\x0a<g \
-fill=\x22none\x22 stro\
-ke=\x22#000000\x22 str\
-oke-opacity=\x221\x22 \
-stroke-width=\x221\x22\
- stroke-linecap=\
-\x22square\x22 stroke-\
-linejoin=\x22bevel\x22\
- transform=\x22matr\
-ix(1,0,0,1,0,0)\x22\
-\x0afont-family=\x22Ca\
-bin\x22 font-size=\x22\
-13\x22 font-weight=\
-\x22400\x22 font-style\
-=\x22normal\x22 \x0a>\x0a</g\
->\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05H\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons 5.9.55\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a<text fill\
-=\x22#dedcdc\x22 fill-\
-opacity=\x221\x22 stro\
-ke=\x22none\x22 xml:sp\
-ace=\x22preserve\x22 x\
-=\x224\x22 y=\x2253.1563\x22\
- font-family=\x22Ma\
-terial Design Ic\
-ons 5.9.55\x22 font\
--size=\x2256\x22 font-\
-weight=\x22400\x22 fon\
-t-style=\x22normal\x22\
- \x0a >\xf3\xb0\xb3\x88</text>\x0a\
-</g>\x0a\x0a<g fill=\x22n\
-one\x22 stroke=\x22#00\
-0000\x22 stroke-opa\
-city=\x221\x22 stroke-\
-width=\x221\x22 stroke\
--linecap=\x22square\
-\x22 stroke-linejoi\
-n=\x22bevel\x22 transf\
-orm=\x22matrix(1,0,\
-0,1,0,0)\x22\x0afont-f\
-amily=\x22Cabin\x22 fo\
-nt-size=\x2213\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a</g>\x0a</g>\x0a\
-</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x83\x83</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x82\xad</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x8c\x84</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\x89</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\xac</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x87\x81</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x87\x81</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x220\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x8f\x81</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05?\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-4.5\x22 y=\x2253\x22 font\
--family=\x22Font Aw\
-esome 6 Free Sol\
-id\x22 font-size=\x225\
-6\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a >\xef\x81\x93<\
-/text>\x0a</g>\x0a\x0a<g \
-fill=\x22none\x22 stro\
-ke=\x22#000000\x22 str\
-oke-opacity=\x221\x22 \
-stroke-width=\x221\x22\
- stroke-linecap=\
-\x22square\x22 stroke-\
-linejoin=\x22bevel\x22\
- transform=\x22matr\
-ix(1,0,0,1,0,0)\x22\
-\x0afont-family=\x22Ca\
-bin\x22 font-size=\x22\
-13\x22 font-weight=\
-\x22400\x22 font-style\
-=\x22normal\x22 \x0a>\x0a</g\
->\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\x90</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05?\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-4.5\x22 y=\x2253\x22 font\
--family=\x22Font Aw\
-esome 6 Free Sol\
-id\x22 font-size=\x225\
-6\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a >\xef\x81\x93<\
-/text>\x0a</g>\x0a\x0a<g \
-fill=\x22none\x22 stro\
-ke=\x22#000000\x22 str\
-oke-opacity=\x221\x22 \
-stroke-width=\x221\x22\
- stroke-linecap=\
-\x22square\x22 stroke-\
-linejoin=\x22bevel\x22\
- transform=\x22matr\
-ix(1,0,0,1,0,0)\x22\
-\x0afont-family=\x22Ca\
-bin\x22 font-size=\x22\
-13\x22 font-weight=\
-\x22400\x22 font-style\
-=\x22normal\x22 \x0a>\x0a</g\
->\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x82\x90</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05=\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x80\x8d</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x82\x8e</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x220\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x84\x9c</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05=\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x81\x8d</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05H\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons 5.9.55\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a<text fill\
-=\x22#dedcdc\x22 fill-\
-opacity=\x221\x22 stro\
-ke=\x22none\x22 xml:sp\
-ace=\x22preserve\x22 x\
-=\x224\x22 y=\x2253.1563\x22\
- font-family=\x22Ma\
-terial Design Ic\
-ons 5.9.55\x22 font\
--size=\x2256\x22 font-\
-weight=\x22400\x22 fon\
-t-style=\x22normal\x22\
- \x0a >\xf3\xb0\x8c\xb9</text>\x0a\
-</g>\x0a\x0a<g fill=\x22n\
-one\x22 stroke=\x22#00\
-0000\x22 stroke-opa\
-city=\x221\x22 stroke-\
-width=\x221\x22 stroke\
--linecap=\x22square\
-\x22 stroke-linejoi\
-n=\x22bevel\x22 transf\
-orm=\x22matrix(1,0,\
-0,1,0,0)\x22\x0afont-f\
-amily=\x22Cabin\x22 fo\
-nt-size=\x2213\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a</g>\x0a</g>\x0a\
-</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x220\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x8e\x90</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x81\xb8</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x94\xaf</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x82\x84</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x94\x88</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05H\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons 5.9.55\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a<text fill\
-=\x22#222020\x22 fill-\
-opacity=\x221\x22 stro\
-ke=\x22none\x22 xml:sp\
-ace=\x22preserve\x22 x\
-=\x224\x22 y=\x2253.1563\x22\
- font-family=\x22Ma\
-terial Design Ic\
-ons 5.9.55\x22 font\
--size=\x2256\x22 font-\
-weight=\x22400\x22 fon\
-t-style=\x22normal\x22\
- \x0a >\xf3\xb0\x8c\xb9</text>\x0a\
-</g>\x0a\x0a<g fill=\x22n\
-one\x22 stroke=\x22#00\
-0000\x22 stroke-opa\
-city=\x221\x22 stroke-\
-width=\x221\x22 stroke\
--linecap=\x22square\
-\x22 stroke-linejoi\
-n=\x22bevel\x22 transf\
-orm=\x22matrix(1,0,\
-0,1,0,0)\x22\x0afont-f\
-amily=\x22Cabin\x22 fo\
-nt-size=\x2213\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a</g>\x0a</g>\x0a\
-</svg>\x0a\
-\x00\x00\x05=\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 5 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 5 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x89\x92</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 5 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x220\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 5 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x81\xb1</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x82\x8b</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x01\xf4\
-(\
-\xb5/\xfd`1\x06U\x0f\x00v\x19S+\x80m\x0e\
-30\x0330\x0f':~\xb7\xa3\x94Z\x139\xc5\
-\x0a6J\x11R\x93:'\x84\x07\xdb\xc4\x1a\x05\x00D\
-\xe8\x17\xa3\xc9a;c\x04F\x00H\x00F\x00\x15\xa1\
-h\xac1\x87\x9f\x95x?\xbb\xae\xf2g\x9b\xffi\xe7\
-8\xc6b\x91 \x18\x0c\x0e?YN\xaf\xb7\x0e?\xaa\
-\x0c\xe2\xb6:\xfcji\x945f\xdc\xce\xb0*\x9a\x8d\
-\xc3\xadNi\xb5\xfa\xed\x18\xa1\xe0\xb0\xda\x89\xefwM\
-\xb9\x0f\xf2\x08^\xcb\xcf\xf1~}K\xa6\xe1\x97\xd7#\
-\xd7\xe7H\x9a\xa5\xb4\x85\x93\xe9\x8c\xc9\x9e\xe6\x99\x1fU\
-\xe6\xa5:\xb3\xc3\xa7\xd3c\xef\xe5q\xec\xb4\x1b\xfcj\
-4\x1a\x85P\x9d\xf4s\xf8\x85a\x98\xe1\xda\xae%\x1c\
-<\x82\xe7y\xd7\xe5\x10\xe5\xfcq\x88\x03\xb9ZO\xe5\
-\x02lP\x08|\xf3\xe6\xc89\xe4\xae\xf5\xe0\x1ao.\
-\xe5\xa9E\x91\xc5\x00U\xd6N;\x0e\xeb\xb4\xa0\xbf\x91\
-4\xc2\x0eEQ{)m\xfd\xeeI\xd7\xf2\x82\x15\xd2\
-\x22\xed8\xfc\x90\xbd\x19\xb7\x7f\xa5\xbd]\xd8\x83\xe9O\
-\x9e\x01U\xb6u\xf8z\x9cP\xa9\xac\x13\xed\x07\xcba\
-w\x1f\xff\x15a\x07\xe5\xbe\xfc}V$\xe4\xa46\xd3\
-\xff\xb7\xd2\x8a~\xce\xe2\xf7\x22]\xd1\xa4&_nU\
-;\x8d\xdc\xa5\xa5\x8ca\x08\xefPp\xf8\xa6\x89\xdb\xeb\
-\xec\xc4\x09\x9d\x5c\xf4X\x01=  \xc4\x18\xe6\xea\xb6\
-\x01\x98\x19(3I\x0a.rI\x81\xef\xd5V\x17\x13\
-\x88\xc0\x9d\x83\x82\x05F\x03 4P\x8e\x88P?A\
-\xbc\xc0\x16\x01z\x94\x91\x11T\xbc\x9f\x83\xc1\x00\x17\x00\
-U\xe9\x88\x1b\xd6\xcbD\x91\x18D\xc8lP\xbeb\xf2\
-Ck\xd0\x0e\x1f\xbe\xc2\x0c\xf0:\x118>\x83\xde\xc0\
-\xfc\x16\xa0\x17\xce\x07\xb5%`\xd6#\x85\x06\x00Y&\
-\x92\x18O.\x82\x90YA\x02\x0f\x0d\x04\xc8\x007\x19\
-\x13\x87\xf6\xb3\xd5\x0a\x07\x01\x16\x02\xb8~\x15\xe1Y\x84\
-[\xcdB\xcb\x0c\xbb\x83\x04\x06'`\x18@h\xc0R\
-\xc6a3\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x87\x80</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x83\x86</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05@\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Regular\x22 fon\
-t-size=\x2256\x22 font\
--weight=\x22400\x22 fo\
-nt-style=\x22normal\
-\x22 \x0a>\x0a<text fill=\
-\x22#222020\x22 fill-o\
-pacity=\x221\x22 strok\
-e=\x22none\x22 xml:spa\
-ce=\x22preserve\x22 x=\
-\x224\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Regu\
-lar\x22 font-size=\x22\
-56\x22 font-weight=\
-\x22400\x22 font-style\
-=\x22normal\x22 \x0a >\xef\x80\x97\
-</text>\x0a</g>\x0a\x0a<g\
- fill=\x22none\x22 str\
-oke=\x22#000000\x22 st\
-roke-opacity=\x221\x22\
- stroke-width=\x221\
-\x22 stroke-linecap\
-=\x22square\x22 stroke\
--linejoin=\x22bevel\
-\x22 transform=\x22mat\
-rix(1,0,0,1,0,0)\
-\x22\x0afont-family=\x22C\
-abin\x22 font-size=\
-\x2213\x22 font-weight\
-=\x22400\x22 font-styl\
-e=\x22normal\x22 \x0a>\x0a</\
-g>\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05=\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x86\x86</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05=\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x91\xac</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05:\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-text fill=\x22#2220\
-20\x22 fill-opacity\
-=\x221\x22 stroke=\x22non\
-e\x22 xml:space=\x22pr\
-eserve\x22 x=\x224\x22 y=\
-\x2253.1563\x22 font-f\
-amily=\x22Material \
-Design Icons\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a >\xf3\xb0\x9f\xa5</text\
->\x0a</g>\x0a\x0a<g fill=\
-\x22none\x22 stroke=\x22#\
-000000\x22 stroke-o\
-pacity=\x221\x22 strok\
-e-width=\x221\x22 stro\
-ke-linecap=\x22squa\
-re\x22 stroke-linej\
-oin=\x22bevel\x22 tran\
-sform=\x22matrix(1,\
-0,0,1,0,0)\x22\x0afont\
--family=\x22Cabin\x22 \
-font-size=\x2213\x22 f\
-ont-weight=\x22400\x22\
- font-style=\x22nor\
-mal\x22 \x0a>\x0a</g>\x0a</g\
->\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xee\x94\xa2</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x83\x87</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x01\xf2\
-(\
-\xb5/\xfd`1\x06E\x0f\x00f\x99R+\x80m\x0e\
-30\x03\x9d\x91\xa4&\xdbp\xd9_J\xad\x89\x9cb\
-\x05\x1b\x13\x92\xee\xb3\xe1\xd0\xf0`\x9bX\xa3\x00\x82\xa0\
-\xe8!\xdd\xa4\xa1\x9d\x1e\x01F\x00G\x00F\x00\x15\xa1\
-h\xd8\xd0\xe3g%\xde\xcf\xae\xab\xfc\xd9\xe6\x7f\xda9\
-\x8e\xb1X$\x0a\xd7\xe5\xf1\x93\xb5\xe9\xf5\xd6\xe1G\x85\
-A\xdcV\x8f_-\x95Z\x95\x19\xb73\x08\x15\xcd\xc6\
-\xe3V\xa7f\xb3\xfa\xed\xb0`\xf0X\xed\xc4\xf7\xbb\xa6\
-\xdc\x07y\x04^k\x9f\xe5\xfd\xfa\x16,\xc3\xafY\x8f\
-\x5c\x9f#e\x96\xd2\x16N\xa63\x06{\x9ag~T\
-\x98\x97\xea\xcc\x1e\x9fN\x8f\xbd\x97\xc7\xb2\xd3~\xb9\xd5\
-h4\x0c\xa1:\xe9\xe7p\x0bBxY\xdb\xb5\x85\x83\
-W\xf0<\xcf\xb2\x1c\xa2\x9c?\x1eq\xb9ZO\xe5\x02\
-80\x04\xbey\xb3\xe4<r\xd7zp\x957\x97\xf2\
-\xcc\xa4\xc8B@\x85\xb5\xd3\x8e\xc7:-\xe8\xaf$\x8d\
-\xb0G\x91\xcc^\xd3l\xfd\xeeI\x97\xe0\x06B(\x93\
-\xb4\xe3\xf1C\xf6f\xdc\xfe\x95\xf6fa\x0f\xa6?y\
-\x06\x15\xb6u\xd8z\xa0N)\xacK\xed\x07\x82\xc7\xee\
->\xfe+\xc2\x0e\xca}\xf9\xfb\xacHh\x93\xdaL\xff\
-\xdfJ+\xfa9\x8b\xdf\x8bt\xe5\x82\xd7umU;\
-\x95\xdc\xa5\xa5\x0c!\xc2;\x18<\xbei\xe2\xf6:;\
-rB''=\x84=  \xc4\x18\xe6\xea\xb6\x01\x98\
-\x19(3I\x0a.rI\x81\xef\xd5V\x17\x13\x88\x00\
-\x18\x00\x0c\x16\x18\x0d\x80\xd0@9\x22B\xfd\x04\xf1\x02\
-[\x04\xe8QFFP\xf1~\x0e\x06\x03\xdc\x00\x94\xa6\
-#XX\xaf\x1dEb\x10!\xb3A\xf9\x8a\xc9\x0f\xad\
-A;|\xf8\x0a3\xc0\xebD\xe0\xf8\x0cz\x03\xf3[\
-\x80^8\x1f\xd4\x96\x80Y\x8f\x14\x1a\x00d\x99Hb\
-<\xb9\x08Bf\x05\x09<4\x10 \x03\xdcdL\x1c\
-\xda\xcfV+\x1c\x04X\x08\xe0\xfaU\x84g\x11n5\
-\x0b-3\xec\x0e\x12\x18\x9c\x80a\x00\xa1\x01K\x19\x87\
-\xcd\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x80\x87</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05:\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a>\x0a<\
-text fill=\x22#dedc\
-dc\x22 fill-opacity\
-=\x221\x22 stroke=\x22non\
-e\x22 xml:space=\x22pr\
-eserve\x22 x=\x224\x22 y=\
-\x2253.1563\x22 font-f\
-amily=\x22Material \
-Design Icons\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a >\xf3\xb0\x86\x94</text\
->\x0a</g>\x0a\x0a<g fill=\
-\x22none\x22 stroke=\x22#\
-000000\x22 stroke-o\
-pacity=\x221\x22 strok\
-e-width=\x221\x22 stro\
-ke-linecap=\x22squa\
-re\x22 stroke-linej\
-oin=\x22bevel\x22 tran\
-sform=\x22matrix(1,\
-0,0,1,0,0)\x22\x0afont\
--family=\x22Cabin\x22 \
-font-size=\x2213\x22 f\
-ont-weight=\x22400\x22\
- font-style=\x22nor\
-mal\x22 \x0a>\x0a</g>\x0a</g\
->\x0a</svg>\x0a\
-\x00\x00\x05H\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Material Design \
-Icons 5.9.55\x22 fo\
-nt-size=\x2256\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a<text fill\
-=\x22#222020\x22 fill-\
-opacity=\x221\x22 stro\
-ke=\x22none\x22 xml:sp\
-ace=\x22preserve\x22 x\
-=\x224\x22 y=\x2253.1563\x22\
- font-family=\x22Ma\
-terial Design Ic\
-ons 5.9.55\x22 font\
--size=\x2256\x22 font-\
-weight=\x22400\x22 fon\
-t-style=\x22normal\x22\
- \x0a >\xf3\xb0\xb3\x88</text>\x0a\
-</g>\x0a\x0a<g fill=\x22n\
-one\x22 stroke=\x22#00\
-0000\x22 stroke-opa\
-city=\x221\x22 stroke-\
-width=\x221\x22 stroke\
--linecap=\x22square\
-\x22 stroke-linejoi\
-n=\x22bevel\x22 transf\
-orm=\x22matrix(1,0,\
-0,1,0,0)\x22\x0afont-f\
-amily=\x22Cabin\x22 fo\
-nt-size=\x2213\x22 fon\
-t-weight=\x22400\x22 f\
-ont-style=\x22norma\
-l\x22 \x0a>\x0a</g>\x0a</g>\x0a\
-</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x8b\xad</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\x93</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05@\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 5 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-2.75\x22 y=\x2253\x22 fon\
-t-family=\x22Font A\
-wesome 5 Free So\
-lid\x22 font-size=\x22\
-56\x22 font-weight=\
-\x22400\x22 font-style\
-=\x22normal\x22 \x0a >\xef\x80\x8d\
-</text>\x0a</g>\x0a\x0a<g\
- fill=\x22none\x22 str\
-oke=\x22#000000\x22 st\
-roke-opacity=\x221\x22\
- stroke-width=\x221\
-\x22 stroke-linecap\
-=\x22square\x22 stroke\
--linejoin=\x22bevel\
-\x22 transform=\x22mat\
-rix(1,0,0,1,0,0)\
-\x22\x0afont-family=\x22C\
-abin\x22 font-size=\
-\x2213\x22 font-weight\
-=\x22400\x22 font-styl\
-e=\x22normal\x22 \x0a>\x0a</\
-g>\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05?\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-4.5\x22 y=\x2253\x22 font\
--family=\x22Font Aw\
-esome 6 Free Sol\
-id\x22 font-size=\x225\
-6\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a >\xef\x81\x8c<\
-/text>\x0a</g>\x0a\x0a<g \
-fill=\x22none\x22 stro\
-ke=\x22#000000\x22 str\
-oke-opacity=\x221\x22 \
-stroke-width=\x221\x22\
- stroke-linecap=\
-\x22square\x22 stroke-\
-linejoin=\x22bevel\x22\
- transform=\x22matr\
-ix(1,0,0,1,0,0)\x22\
-\x0afont-family=\x22Ca\
-bin\x22 font-size=\x22\
-13\x22 font-weight=\
-\x22400\x22 font-style\
-=\x22normal\x22 \x0a>\x0a</g\
->\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05=\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x81\x8b</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x82\x8b</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05=\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 5 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 5 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x89\x92</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05=\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x81\x8b</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\xaf</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x01\xf2\
-(\
-\xb5/\xfd`1\x06E\x0f\x00f\x99R+\x80m\x0e\
-30C\x88\x91x\x0c6\x22A\xbe\x94Z\x139\xc5\
-\x0a6&$\xddg\xc3\xa1\xe1\xc16\xb1F\x01\x04A\
-\xd1C\xbaIC;=\x02F\x00G\x00F\x00\x15\xa1\
-h\xd8\xd0\xe3g%\xde\xcf\xae\xab\xfc\xd9\xe6\x7f\xda9\
-\x8e\xb1X$\x0a\xd7\xe5\xf1\x93\xb5\xe9\xf5\xd6\xe1G\x85\
-A\xdcV\x8f_-\x95Z\x95\x19\xb73\x08\x15\xcd\xc6\
-\xe3V\xa7f\xb3\xfa\xed\xb0`\xf0X\xed\xc4\xf7\xbb\xa6\
-\xdc\x07y\x04^k\x9f\xe5\xfd\xfa\x16,\xc3\xafY\x8f\
-\x5c\x9f#e\x96\xd2\x16N\xa63\x06{\x9ag~T\
-\x98\x97\xea\xcc\x1e\x9fN\x8f\xbd\x97\xc7\xb2\xd3~\xb9\xd5\
-h4\x0c\xa1:\xe9\xe7p\x0bBxY\xdb\xb5\x85\x83\
-W\xf0<\xcf\xb2\x1c\xa2\x9c?\x1eq\xb9ZO\xe5\x02\
-80\x04\xbey\xb3\xe4<r\xd7zp\x957\x97\xf2\
-\xcc\xa4\xc8B@\x85\xb5\xd3\x8e\xc7:-\xe8\xaf$\x8d\
-\xb0G\x91\xcc^\xd3l\xfd\xeeI\x97\xe0\x06B(\x93\
-\xb4\xe3\xf1C\xf6f\xdc\xfe\x95\xf6fa\x0f\xa6?y\
-\x06\x15\xb6u\xd8z\xa0N)\xacK\xed\x07\x82\xc7\xee\
->\xfe+\xc2\x0e\xca}\xf9\xfb\xacHh\x93\xdaL\xff\
-\xdfJ+\xfa9\x8b\xdf\x8bt\xe5\x82\xd7umU;\
-\x95\xdc\xa5\xa5\x0c!\xc2;\x18<\xbei\xe2\xf6:;\
-rB''=\x84=  \xc4\x18\xe6\xea\xb6\x01\x98\
-\x19(3I\x0a.rI\x81\xef\xd5V\x17\x13\x88\x00\
-\x18\x00\x0c\x16\x18\x0d\x80\xd0@9\x22B\xfd\x04\xf1\x02\
-[\x04\xe8QFFP\xf1~\x0e\x06\x03\xdc\x00\x94\xa6\
-#XX\xaf\x1dEb\x10!\xb3A\xf9\x8a\xc9\x0f\xad\
-A;|\xf8\x0a3\xc0\xebD\xe0\xf8\x0cz\x03\xf3[\
-\x80^8\x1f\xd4\x96\x80Y\x8f\x14\x1a\x00d\x99Hb\
-<\xb9\x08Bf\x05\x09<4\x10 \x03\xdcdL\x1c\
-\xda\xcfV+\x1c\x04X\x08\xe0\xfaU\x84g\x11n5\
-\x0b-3\xec\x0e\x12\x18\x9c\x80a\x00\xa1\x01K\x19\x87\
-\xcd\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x8b\xb9</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05=\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x81\x8d</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x94\xbf</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x220\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x8f\x81</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x87\x98</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x220\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xee\x95\x9d</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x01\xf5\
-(\
-\xb5/\xfd`9\x06]\x0f\x00\x96YS+\x80m\x0e\
-30\x03\xcb\xc4H$h7A\xbe\x94Z\x139\xc5\
-\x0a6&$\xdd'-?\xd7\x07\xdb\xc4\x1a\x05\x80H\
-\xd0/F\x93\xc3v\xc6\x08G\x00H\x00G\x00\xb8\x1e\
-\x12\x8d5\xe61\xb4\x11\xf0\xe7\xd7U\xfet\xf3?\xed\
-\x9e\xb7P(\x10\x84B\xc1\xe3's\x13\xec\xee\xc3\x8e\
-J{\xb8\xad\x1e\xbfZ*\xb9*3n_X\x14\xcd\
-\xc6cW'g\xb7\xfa\xed\x18!\xf3X\xed\xc4\xf7\xbf\
-\xa6^\xf8p\x04y\x82\xcd}\x96\xf7\xebW\xb4\x0d?\
-w9r}\x8f\xb4\xd9IW8\x99\xce\x17\xedi\x9e\
-\xd9Qi^\xaa3{|:=\xf6Z\x1e\xcbN{\
-\xc1/\x06\x83\x91\x85\xea\xa4a\xc3/\x0c\xc3\x0aWw\
--\xc1\x00\x12@\x10\xbc\xae\x86(\xe7\x8f\xc7\xd2c\xe5\
-j=\x95\x0b\xb0A\x16\x08\xe7\xcd\xd2\xf3\xe8]\xeb\xc1\
-U\xde\x5c\xcas\x93\x22\x8b\x01*\xad\x9dv<\xd6i\
-A\x7f%i\x84=\x8a\xe4\xf6\x1cg\xeb\x7fO\xba\x96\
-gVh\x93\xb4\xe3\xf1C\xf6f\xdc\xfe\x95vwa\
-\xcf\xa5?\x01\x95\xd6}\xf8r\xa0N)\xad\x11\xed\x06\
-\xcb\xe3w\x1f\xff\x15\xe1\x06\xf5\xc2\x1c~N \xae\xa4\
-\xa4\xee1\xfd\x7f)\x9d\xe8\xf7,~\x10\xd2\x94\x8d\xdb\
-\xb8\xe7\xba\xaa\x9dJ\xef\xd2R\xc6\xb0\x03h\xc8<\xbe\
-i\xe2\xf6:;RB\xa7\x17=  \xc4\x18\xe6\xea\
-\xb6\x01\x98\x19(CI\x0a2~I\x01\xf0\xd5\x9a\x17\
-\x13\x88\xc0\x9d\x83\x82\x05F\x03 4P\x8f\x88`?\
-A\xbc\xe0\x16\x01|\x94\x91\x12T\xfc\x9f\xa3\xc1\x00\x17\
-\x00U\xe9\x88\x1b\xd6\xcbD\x91\x18D\xc8lP\xbeb\
-\xf2Ck\xd0\x0e\x1f\xbe\xc2\x0c\xf0:\x118>\x83\xde\
-\xc0\xfc\x16\xa0\x17\xce\x07\xb5%`\xd6#\x85\x06\x00Y\
-&\x92\x18O.\x82\x90YA\x02\x0f\x0d\x04\xc8\x007\
-\x19\x13\x87\xf6\xb3\xd5\x0a\x07\x01\x16\x02\xb8~\x15\xe1Y\
-\x84[\xcdB\xcb\x0c\xbb\x83\x04\x06'`\x18@h\xc0\
-R\xc6a3\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x82\xb0</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x220\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xee\x95\x9d</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05B\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Regular\x22 fon\
-t-size=\x2256\x22 font\
--weight=\x22400\x22 fo\
-nt-style=\x22normal\
-\x22 \x0a>\x0a<text fill=\
-\x22#222020\x22 fill-o\
-pacity=\x221\x22 strok\
-e=\x22none\x22 xml:spa\
-ce=\x22preserve\x22 x=\
-\x220.5\x22 y=\x2253\x22 fon\
-t-family=\x22Font A\
-wesome 6 Free Re\
-gular\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a >\xef\
-\x80\xa2</text>\x0a</g>\x0a\x0a\
-<g fill=\x22none\x22 s\
-troke=\x22#000000\x22 \
-stroke-opacity=\x22\
-1\x22 stroke-width=\
-\x221\x22 stroke-linec\
-ap=\x22square\x22 stro\
-ke-linejoin=\x22bev\
-el\x22 transform=\x22m\
-atrix(1,0,0,1,0,\
-0)\x22\x0afont-family=\
-\x22Cabin\x22 font-siz\
-e=\x2213\x22 font-weig\
-ht=\x22400\x22 font-st\
-yle=\x22normal\x22 \x0a>\x0a\
-</g>\x0a</g>\x0a</svg>\
+\x00\x00\x02O\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M64 448Q37 447 \
+19 429Q1 411 0 3\
+84V0Q1 -27 19 -4\
+5Q37 -63 64 -64H\
+320Q347 -63 365 \
+-45Q383 -27 384 \
+0V288H256Q242 28\
+8 233 297Q224 30\
+6 224 320V448H64\
+ZM256 448V320V44\
+8V320H384L256 44\
+8ZM112 192H272H1\
+12H272Q287 191 2\
+88 176Q287 161 2\
+72 160H112Q97 16\
+1 96 176Q97 191 \
+112 192ZM112 128\
+H272H112H272Q287\
+ 127 288 112Q287\
+ 97 272 96H112Q9\
+7 97 96 112Q97 1\
+27 112 128ZM112 \
+64H272H112H272Q2\
+87 63 288 48Q287\
+ 33 272 32H112Q9\
+7 33 96 48Q97 63\
+ 112 64Z\x22 fill=\x22\
+#DEDCDC\x22 transfo\
+rm=\x22translate(8.\
+99, 55.01) scale\
+(0.11985, -0.119\
+85)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\xbe\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M352 352H416H35\
+2H416Q430 352 43\
+9 343Q448 334 44\
+8 320V64Q448 50 \
+439 41Q430 32 41\
+6 32H352Q338 32 \
+329 23Q320 14 32\
+0 0Q320 -14 329 \
+-23Q338 -32 352 \
+-32H416Q457 -31 \
+484 -4Q511 23 51\
+2 64V320Q511 361\
+ 484 388Q457 415\
+ 416 416H352Q338\
+ 416 329 407Q320\
+ 398 320 384Q320\
+ 370 329 361Q338\
+ 352 352 352ZM34\
+3 169Q352 179 35\
+2 192Q352 205 34\
+3 215L215 343Q20\
+5 352 192 352Q17\
+9 352 169 343Q16\
+0 333 160 320Q16\
+0 307 169 297L24\
+3 224H32Q18 224 \
+9 215Q0 206 0 19\
+2Q0 178 9 169Q18\
+ 160 32 160H243L\
+169 87Q160 77 16\
+0 64Q160 51 169 \
+41Q179 32 192 32\
+Q205 32 215 41L3\
+43 169Z\x22 fill=\x22#\
+222020\x22 transfor\
+m=\x22translate(1.3\
+2, 55.01) scale(\
+0.11985, -0.1198\
+5)\x22/>\x0a</svg>\x0a\
+\x00\x00\x03\x9c\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M362 447Q369 44\
+3 371 435L391 32\
+7L499 307Q507 30\
+5 511 298Q514 29\
+0 509 282L447 19\
+2L509 102Q514 94\
+ 511 86Q507 79 4\
+99 77L391 57L371\
+ -51Q369 -59 362\
+ -63Q354 -66 346\
+ -61L256 1L166 -\
+61Q158 -66 151 -\
+63Q143 -59 141 -\
+51L121 57L13 77Q\
+5 79 1 86Q-2 94 \
+3 102L65 192L3 2\
+82Q-2 290 1 297Q\
+5 305 13 307L121\
+ 327L141 435Q143\
+ 443 151 447Q158\
+ 450 166 445L256\
+ 383L346 445Q354\
+ 450 362 447ZM16\
+0 192Q160 218 17\
+3 240Q186 262 20\
+8 275Q231 288 25\
+6 288Q281 288 30\
+4 275Q326 262 33\
+9 240Q352 218 35\
+2 192Q352 166 33\
+9 144Q326 122 30\
+4 109Q281 96 256\
+ 96Q231 96 208 1\
+09Q186 122 173 1\
+44Q160 166 160 1\
+92ZM384 192Q384 \
+227 367 256Q350 \
+285 320 303Q290 \
+320 256 320Q222 \
+320 192 303Q162 \
+285 145 256Q128 \
+227 128 192Q128 \
+157 145 128Q162 \
+99 192 81Q222 64\
+ 256 64Q290 64 3\
+20 81Q350 99 367\
+ 128Q384 157 384\
+ 192Z\x22 fill=\x22#22\
+2020\x22 transform=\
+\x22translate(1.32,\
+ 55.01) scale(0.\
+11985, -0.11985)\
+\x22/>\x0a</svg>\x0a\
+\x00\x00\x03\xb4\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M152 212 163 17\
+4H125L136 212L14\
+4 245Q149 224 15\
+2 212ZM616 352Q6\
+26 352 633.0 345\
+.0Q640 338 640 3\
+28V56Q640 46 633\
+.0 39.0Q626 32 6\
+16 32H336V352ZM5\
+92 232V248Q592 2\
+60 580 260H516V2\
+76Q516 288 504 2\
+88H488Q476 288 4\
+76 276V260H412Q4\
+00 260 400 248V2\
+32Q400 220 412 2\
+20H526Q517 199 4\
+96 177Q487 187 4\
+79 198Q472 207 4\
+63 201L456 197L4\
+49 193Q438 186 4\
+45 176Q455 163 4\
+66 150Q454 141 4\
+40 132Q430 126 4\
+36 116L444 102Q4\
+50 91 461 98Q479\
+ 109 496 123Q512\
+ 110 532 98Q542 \
+91 548 102L556 1\
+16Q562 126 552 1\
+32Q539 140 526 1\
+50Q558 185 569 2\
+20H580Q592 220 5\
+92 232ZM0 328Q0 \
+338 7.0 345.0Q14\
+ 352 24 352H304V\
+32H24Q14 32 7.0 \
+39.0Q0 46 0 56ZM\
+59 112Q57 106 60\
+.5 101.0Q64 96 7\
+0 96H93Q102 96 1\
+05 105L114 136H1\
+74L183 105Q186 9\
+6 195 96H218Q224\
+ 96 227.5 101.0Q\
+231 106 229 112L\
+172 281Q169 289 \
+160 289H128Q119 \
+289 116 281Z\x22 fi\
+ll=\x22#DEDCDC\x22 tra\
+nsform=\x22translat\
+e(-8.00, 56.00) \
+scale(0.12500, -\
+0.12500)\x22/>\x0a</sv\
+g>\x0a\
+\x00\x00\x02\xb6\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M364 364Q345 38\
+3 320 382Q295 38\
+2 276 364L92 180\
+Q60 147 60 104Q6\
+0 61 92 28Q125 -\
+4 168 -4Q211 -4 \
+244 28L396 180Q4\
+05 188 416 188Q4\
+27 188 436 180Q4\
+44 171 444 160Q4\
+44 149 436 140L2\
+84 -12Q233 -60 1\
+68 -60Q103 -60 5\
+2 -12Q4 39 4 104\
+Q4 169 52 220L23\
+6 404Q273 439 32\
+0 439Q367 439 40\
+4 404Q439 367 43\
+9 320Q439 273 40\
+4 236L228 60Q205\
+ 39 176 39Q147 3\
+9 124 60Q103 83 \
+103 112Q103 141 \
+124 164L268 308Q\
+277 316 288 316Q\
+299 316 308 308Q\
+316 299 316 288Q\
+316 277 308 268L\
+164 124Q154 112 \
+164 100Q176 90 1\
+88 100L364 276Q3\
+83 295 383 320Q3\
+83 345 364 364Z\x22\
+ fill=\x22#DEDCDC\x22 \
+transform=\x22trans\
+late(5.15, 55.01\
+) scale(0.11985,\
+ -0.11985)\x22/>\x0a</\
+svg>\x0a\
+\x00\x00\x02\xdc\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M32 384Q33 411 \
+51 429Q69 447 96\
+ 448H256Q283 447\
+ 301 429Q319 411\
+ 320 384V192H328\
+Q365 191 390 166\
+Q415 141 416 104\
+V72Q418 50 440 4\
+8Q462 50 464 72V\
+226Q443 232 430 \
+248Q416 265 416 \
+288V352L384 384Q\
+371 400 384 416Q\
+400 429 416 416L\
+493 339Q512 320 \
+512 293V280V256V\
+224V72Q511 41 49\
+1 21Q471 1 440 0\
+Q409 1 389 21Q36\
+9 41 368 72V104Q\
+368 121 356 132Q\
+345 143 328 144H\
+320V0Q334 0 343 \
+-9Q352 -18 352 -\
+32Q352 -46 343 -\
+55Q334 -64 320 -\
+64H32Q18 -64 9 -\
+55Q0 -46 0 -32Q0\
+ -18 9 -9Q18 0 3\
+2 0V384ZM96 368V\
+272V368V272Q97 2\
+57 112 256H240Q2\
+55 257 256 272V3\
+68Q255 383 240 3\
+84H112Q97 383 96\
+ 368Z\x22 fill=\x22#DE\
+DCDC\x22 transform=\
+\x22translate(1.32,\
+ 55.01) scale(0.\
+11985, -0.11985)\
+\x22/>\x0a</svg>\x0a\
+\x00\x00\x013\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M176 384 64 272\
+V112L176 0H336L4\
+48 112V272L336 3\
+84ZM194 341H318L\
+405 254V130L318 \
+43H194L107 130V2\
+54ZM235 128H277V\
+85H235ZM235 299H\
+277V171H235Z\x22 fi\
+ll=\x22#222020\x22 tra\
+nsform=\x22translat\
+e(0.00, 56.00) s\
+cale(0.12500, -0\
+.12500)\x22/>\x0a</svg\
+>\x0a\
+\x00\x00\x02~\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M192 448Q160 44\
+7 136 430Q112 41\
+2 102 384H64Q37 \
+383 19 365Q1 347\
+ 0 320V0Q1 -27 1\
+9 -45Q37 -63 64 \
+-64H320Q347 -63 \
+365 -45Q383 -27 \
+384 0V320Q383 34\
+7 365 365Q347 38\
+3 320 384H283Q27\
+2 412 248 430Q22\
+4 447 192 448ZM1\
+92 384Q206 384 2\
+15 375Q224 366 2\
+24 352Q224 338 2\
+15 329Q206 320 1\
+92 320Q178 320 1\
+69 329Q160 338 1\
+60 352Q160 366 1\
+69 375Q178 384 1\
+92 384ZM305 175 \
+177 47 305 175 1\
+77 47Q160 33 143\
+ 47L79 111Q65 12\
+8 79 145Q96 159 \
+113 145L160 98L2\
+71 209Q288 223 3\
+05 209Q319 192 3\
+05 175Z\x22 fill=\x22#\
+DEDCDC\x22 transfor\
+m=\x22translate(8.9\
+9, 55.01) scale(\
+0.11985, -0.1198\
+5)\x22/>\x0a</svg>\x0a\
+\x00\x00\x05\xc3\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M64 384Q37 383 \
+19 365Q1 347 0 3\
+20V64Q1 37 19 19\
+Q37 1 64 0H512Q5\
+39 1 557 19Q575 \
+37 576 64V320Q57\
+5 347 557 365Q53\
+9 383 512 384H64\
+ZM80 320H112H80H\
+112Q127 319 128 \
+304V272Q127 257 \
+112 256H80Q65 25\
+7 64 272V304Q65 \
+319 80 320ZM64 2\
+08Q65 223 80 224\
+H112Q127 223 128\
+ 208V176Q127 161\
+ 112 160H80Q65 1\
+61 64 176V208ZM8\
+0 128H112H80H112\
+Q127 127 128 112\
+V80Q127 65 112 6\
+4H80Q65 65 64 80\
+V112Q65 127 80 1\
+28ZM160 304Q161 \
+319 176 320H208Q\
+223 319 224 304V\
+272Q223 257 208 \
+256H176Q161 257 \
+160 272V304ZM176\
+ 224H208H176H208\
+Q223 223 224 208\
+V176Q223 161 208\
+ 160H176Q161 161\
+ 160 176V208Q161\
+ 223 176 224ZM16\
+0 112Q161 127 17\
+6 128H400Q415 12\
+7 416 112V80Q415\
+ 65 400 64H176Q1\
+61 65 160 80V112\
+ZM272 320H304H27\
+2H304Q319 319 32\
+0 304V272Q319 25\
+7 304 256H272Q25\
+7 257 256 272V30\
+4Q257 319 272 32\
+0ZM256 208Q257 2\
+23 272 224H304Q3\
+19 223 320 208V1\
+76Q319 161 304 1\
+60H272Q257 161 2\
+56 176V208ZM368 \
+320H400H368H400Q\
+415 319 416 304V\
+272Q415 257 400 \
+256H368Q353 257 \
+352 272V304Q353 \
+319 368 320ZM352\
+ 208Q353 223 368\
+ 224H400Q415 223\
+ 416 208V176Q415\
+ 161 400 160H368\
+Q353 161 352 176\
+V208ZM464 320H49\
+6H464H496Q511 31\
+9 512 304V272Q51\
+1 257 496 256H46\
+4Q449 257 448 27\
+2V304Q449 319 46\
+4 320ZM448 208Q4\
+49 223 464 224H4\
+96Q511 223 512 2\
+08V176Q511 161 4\
+96 160H464Q449 1\
+61 448 176V208ZM\
+464 128H496H464H\
+496Q511 127 512 \
+112V80Q511 65 49\
+6 64H464Q449 65 \
+448 80V112Q449 1\
+27 464 128Z\x22 fil\
+l=\x22#222020\x22 tran\
+sform=\x22translate\
+(-2.52, 55.01) s\
+cale(0.11985, -0\
+.11985)\x22/>\x0a</svg\
+>\x0a\
+\x00\x00\x01b\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M233 41Q243 32 \
+256 32Q269 32 27\
+9 41L471 233Q480\
+ 243 480 256Q480\
+ 269 471 279Q461\
+ 288 448 288Q435\
+ 288 425 279L256\
+ 109L87 279Q77 2\
+88 64 288Q51 288\
+ 41 279Q32 269 3\
+2 256Q32 243 41 \
+233L233 41Z\x22 fil\
+l=\x22#222020\x22 tran\
+sform=\x22translate\
+(1.32, 55.01) sc\
+ale(0.11985, -0.\
+11985)\x22/>\x0a</svg>\
 \x0a\
-\x00\x00\x05<\
+\x00\x00\x02\x82\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x81\x99</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x80\x99</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05=\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-1\x22 y=\x2253\x22 font-f\
-amily=\x22Font Awes\
-ome 6 Free Solid\
-\x22 font-size=\x2256\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a >\xef\x85\x9b</t\
-ext>\x0a</g>\x0a\x0a<g fi\
-ll=\x22none\x22 stroke\
-=\x22#000000\x22 strok\
-e-opacity=\x221\x22 st\
-roke-width=\x221\x22 s\
-troke-linecap=\x22s\
-quare\x22 stroke-li\
-nejoin=\x22bevel\x22 t\
-ransform=\x22matrix\
-(1,0,0,1,0,0)\x22\x0af\
-ont-family=\x22Cabi\
-n\x22 font-size=\x2213\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a>\x0a</g>\x0a\
-</g>\x0a</svg>\x0a\
-\x00\x00\x05?\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x221\
-4.5\x22 y=\x2253\x22 font\
--family=\x22Font Aw\
-esome 6 Free Sol\
-id\x22 font-size=\x225\
-6\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a >\xef\x81\x8c<\
-/text>\x0a</g>\x0a\x0a<g \
-fill=\x22none\x22 stro\
-ke=\x22#000000\x22 str\
-oke-opacity=\x221\x22 \
-stroke-width=\x221\x22\
- stroke-linecap=\
-\x22square\x22 stroke-\
-linejoin=\x22bevel\x22\
- transform=\x22matr\
-ix(1,0,0,1,0,0)\x22\
-\x0afont-family=\x22Ca\
-bin\x22 font-size=\x22\
-13\x22 font-weight=\
-\x22400\x22 font-style\
-=\x22normal\x22 \x0a>\x0a</g\
->\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x82\x84</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x8b\xad</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x01\xf4\
-(\
-\xb5/\xfd`9\x06U\x0f\x00\x86\x19S+\x80O\x07\
-30\x03\x8b\xc1\x0c0\x1bK\xb6\x91\x94\x08\x91rB\
-\xc8l\x92\xb6\x19\x85\x98\x85\x1b\xb8\x90A\xc7\x03\xf1&\
-\x1a\x11\xae\xc9Q/l\x04F\x00G\x00F\x00\x15\xa1\
-h\xd8\xd0\xa3\xc9J\xbe\x9f^[\x19\xc4\xcd\x07\xb5w\
-\x1dc\xb1H\x140\xcc#(o\xf3k\xce\xc3\x0f+\
-\x83\xb8\xad\x1e\xbfZ*\xb7*3ng\x10*\x1b\x8e\
-G\xae\xce\xcdj\xf5\xdba\xc1\xe0\xb1\xda\x89\xef{M\
-;\x13\xe4\x11_o\x9f\xe5\xfd\xfa\x96L\xc3\xbf]\x8f\
-\x5c\xbf+i\x96\xd2\x96\x8e\xa63&{\x9ag~X\
-\x99\x9f\xea\xcc\x1e\x9f\xce\x8f\xbd\x97\xc7\xd2\xd3\x8e\xf9\xd5\
-h4\x0c\xa2:\xa9\xc9\xe1\x17\x84\x10\xbb\xb8k\x0b\x87\
-\xaf\xf0}\xdfu9F9\x83<\xe2\xb9\xda\x8f\xe5\x02\
-80\x04L\xf3f\xd9y\xec\xae\xfd\xe0*o>\xe5\
-\xa9\xc9\x91\x85\x00+k\xa7\x1e\x8fu\xda\xd0_Y\x22\
-a\x8f#\xa9\xfd\xb6\xd9\xfa\xde\x97.\xc1\x0d\x04\x91&\
-\xa9\xc7\xe3\x8b\xec\xcd\xb8\xfd+m\xee\xc2\x1fL\x83\xf2\
-\x0cV\xc6y\xf8z\xa8R\xab\xacO\xed\x07\x82G\xef\
->\xfe;\xc2\x0e\xda\x99\xb2\xe9\xb3\x22q%-q\x9f\
-\xe9\xff[iE\x7fg\xf1\x7f\x91\xae`\x10\xc30\xce\
-j\xa7\xb2\xbb\xf4\x94!D|\x07\x83\xc7GM\xdc^\
-\xa7GN\xe8\xec\xe4\x87\x10=  \xc4\x18\xe6\xea\xb6\
-\x01\x98\x19(CI\x0a2~I\x01\xf0\xd5\x9a\x17\x13\
-\x88\x00\x18\x00\x0c\x16\x18\x0d\x80\xd0@=\x22\x82\xfd\x04\
-\xf1\x82[\x04\xf0QFJP\xf1\x7f\x8e\x06\x03\xdc\x00\
-\x94\xa6#XX\xaf\x1dEb\x10!\xb3A\xf9\x8a\xc9\
-\x0f\xadA;|\xf8\x0a3\xc0\xebD\xe0\xf8\x0cz\x03\
-\xf3[\x80^8\x1f\xd4\x96\x80Y\x8f\x14\x1a\x00d\x99\
-Hb<\xb9\x08Bf\x05\x09<4\x10 \x03\xdcd\
-L\x1c\xda\xcfV+\x1c\x04X\x08\xe0\xfaU\x84g\x11\
-n5\x0b-3\xec\x0e\x12\x18\x9c\x80a\x00\xa1\x01K\
-\x19\x87\xcd\
-\x00\x00\x05>\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#222020\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-222020\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x82\x9c</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05B\
-<\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
- viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Regular\x22 fon\
-t-size=\x2256\x22 font\
--weight=\x22400\x22 fo\
-nt-style=\x22normal\
-\x22 \x0a>\x0a<text fill=\
-\x22#dedcdc\x22 fill-o\
-pacity=\x221\x22 strok\
-e=\x22none\x22 xml:spa\
-ce=\x22preserve\x22 x=\
-\x220.5\x22 y=\x2253\x22 fon\
-t-family=\x22Font A\
-wesome 6 Free Re\
-gular\x22 font-size\
-=\x2256\x22 font-weigh\
-t=\x22400\x22 font-sty\
-le=\x22normal\x22 \x0a >\xef\
-\x81\xae</text>\x0a</g>\x0a\x0a\
-<g fill=\x22none\x22 s\
-troke=\x22#000000\x22 \
-stroke-opacity=\x22\
-1\x22 stroke-width=\
-\x221\x22 stroke-linec\
-ap=\x22square\x22 stro\
-ke-linejoin=\x22bev\
-el\x22 transform=\x22m\
-atrix(1,0,0,1,0,\
-0)\x22\x0afont-family=\
-\x22Cabin\x22 font-siz\
-e=\x2213\x22 font-weig\
-ht=\x22400\x22 font-st\
-yle=\x22normal\x22 \x0a>\x0a\
-</g>\x0a</g>\x0a</svg>\
+ 64\x22>\x0a  <path d=\
+\x22M224 384Q190 38\
+3 167 361Q145 33\
+8 144 304V256H38\
+4Q411 255 429 23\
+7Q447 219 448 19\
+2V0Q447 -27 429 \
+-45Q411 -63 384 \
+-64H64Q37 -63 19\
+ -45Q1 -27 0 0V1\
+92Q1 219 19 237Q\
+37 255 64 256H80\
+V304Q82 365 122 \
+406Q163 446 224 \
+448Q268 447 302 \
+425Q336 403 354 \
+366Q360 353 355 \
+341Q351 329 339 \
+323Q326 318 314 \
+322Q302 326 296 \
+338Q286 359 267 \
+371Q248 384 224 \
+384ZM256 64Q270 \
+64 279 73Q288 82\
+ 288 96Q288 110 \
+279 119Q270 128 \
+256 128H192Q178 \
+128 169 119Q160 \
+110 160 96Q160 8\
+2 169 73Q178 64 \
+192 64H256Z\x22 fil\
+l=\x22#222020\x22 tran\
+sform=\x22translate\
+(5.15, 55.01) sc\
+ale(0.11985, -0.\
+11985)\x22/>\x0a</svg>\
 \x0a\
-\x00\x00\x05>\
+\x00\x00\x01\xc4\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x227\
-.5\x22 y=\x2253\x22 font-\
-family=\x22Font Awe\
-some 6 Free Soli\
-d\x22 font-size=\x2256\
-\x22 font-weight=\x224\
-00\x22 font-style=\x22\
-normal\x22 \x0a >\xef\x83\x83</\
-text>\x0a</g>\x0a\x0a<g f\
-ill=\x22none\x22 strok\
-e=\x22#000000\x22 stro\
-ke-opacity=\x221\x22 s\
-troke-width=\x221\x22 \
-stroke-linecap=\x22\
-square\x22 stroke-l\
-inejoin=\x22bevel\x22 \
-transform=\x22matri\
-x(1,0,0,1,0,0)\x22\x0a\
-font-family=\x22Cab\
-in\x22 font-size=\x221\
-3\x22 font-weight=\x22\
-400\x22 font-style=\
-\x22normal\x22 \x0a>\x0a</g>\
-\x0a</g>\x0a</svg>\x0a\
-\x00\x00\x05<\
+ 64\x22>\x0a  <path d=\
+\x22M416 240Q415 17\
+0 376 117L503 -9\
+Q512 -19 512 -32\
+Q512 -45 503 -55\
+Q493 -64 480 -64\
+Q467 -64 457 -55\
+L331 72Q278 33 2\
+08 32Q120 34 61 \
+93Q2 152 0 240Q2\
+ 328 61 387Q120 \
+446 208 448Q296 \
+446 355 387Q414 \
+328 416 240ZM136\
+ 264Q114 262 112\
+ 240Q114 218 136\
+ 216H280Q302 218\
+ 304 240Q302 262\
+ 280 264H136Z\x22 f\
+ill=\x22#222020\x22 tr\
+ansform=\x22transla\
+te(1.32, 55.01) \
+scale(0.11985, -\
+0.11985)\x22/>\x0a</sv\
+g>\x0a\
+\x00\x00\x01\xdf\
 <\
-?xml version=\x221.\
-0\x22 encoding=\x22UTF\
--8\x22 standalone=\x22\
-no\x22?>\x0a<svg width\
-=\x2222.5778mm\x22 hei\
-ght=\x2222.5778mm\x22\x0a\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
  viewBox=\x220 0 64\
- 64\x22\x0a xmlns=\x22htt\
-p://www.w3.org/2\
-000/svg\x22 xmlns:x\
-link=\x22http://www\
-.w3.org/1999/xli\
-nk\x22 version=\x221.2\
-\x22 baseProfile=\x22t\
-iny\x22>\x0a<title>Qt \
-SVG Document</ti\
-tle>\x0a<desc>Gener\
-ated with Qt</de\
-sc>\x0a<defs>\x0a</def\
-s>\x0a<g fill=\x22none\
-\x22 stroke=\x22black\x22\
- stroke-width=\x221\
-\x22 fill-rule=\x22eve\
-nodd\x22 stroke-lin\
-ecap=\x22square\x22 st\
-roke-linejoin=\x22b\
-evel\x22 >\x0a\x0a<g fill\
-=\x22none\x22 stroke=\x22\
-#000000\x22 stroke-\
-opacity=\x221\x22 stro\
-ke-width=\x221\x22 str\
-oke-linecap=\x22squ\
-are\x22 stroke-line\
-join=\x22bevel\x22 tra\
-nsform=\x22matrix(1\
-,0,0,1,0,0)\x22\x0afon\
-t-family=\x22Cabin\x22\
- font-size=\x2213\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a>\x0a</g>\x0a\x0a<\
-g fill=\x22none\x22 st\
-roke=\x22#dedcdc\x22 s\
-troke-opacity=\x221\
-\x22 stroke-width=\x22\
-1\x22 stroke-lineca\
-p=\x22square\x22 strok\
-e-linejoin=\x22beve\
-l\x22 transform=\x22ma\
-trix(1,0,0,1,0,0\
-)\x22\x0afont-family=\x22\
-Font Awesome 6 F\
-ree Solid\x22 font-\
-size=\x2256\x22 font-w\
-eight=\x22400\x22 font\
--style=\x22normal\x22 \
-\x0a>\x0a<text fill=\x22#\
-dedcdc\x22 fill-opa\
-city=\x221\x22 stroke=\
-\x22none\x22 xml:space\
-=\x22preserve\x22 x=\x224\
-\x22 y=\x2253\x22 font-fa\
-mily=\x22Font Aweso\
-me 6 Free Solid\x22\
- font-size=\x2256\x22 \
-font-weight=\x22400\
-\x22 font-style=\x22no\
-rmal\x22 \x0a >\xef\x8f\xad</te\
-xt>\x0a</g>\x0a\x0a<g fil\
-l=\x22none\x22 stroke=\
-\x22#000000\x22 stroke\
--opacity=\x221\x22 str\
-oke-width=\x221\x22 st\
-roke-linecap=\x22sq\
-uare\x22 stroke-lin\
-ejoin=\x22bevel\x22 tr\
-ansform=\x22matrix(\
-1,0,0,1,0,0)\x22\x0afo\
-nt-family=\x22Cabin\
-\x22 font-size=\x2213\x22\
- font-weight=\x2240\
-0\x22 font-style=\x22n\
-ormal\x22 \x0a>\x0a</g>\x0a<\
-/g>\x0a</svg>\x0a\
+ 64\x22>\x0a  <path d=\
+\x22M144 304V256V30\
+4V256H304V304Q30\
+3 338 281 361Q25\
+8 383 224 384Q19\
+0 383 167 361Q14\
+5 338 144 304ZM8\
+0 256V304V256V30\
+4Q82 365 122 406\
+Q163 446 224 448\
+Q285 446 326 406\
+Q366 365 368 304\
+V256H384Q411 255\
+ 429 237Q447 219\
+ 448 192V0Q447 -\
+27 429 -45Q411 -\
+63 384 -64H64Q37\
+ -63 19 -45Q1 -2\
+7 0 0V192Q1 219 \
+19 237Q37 255 64\
+ 256H80Z\x22 fill=\x22\
+#222020\x22 transfo\
+rm=\x22translate(5.\
+15, 55.01) scale\
+(0.11985, -0.119\
+85)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xf0\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M224 192Q259 19\
+2 288 209Q317 22\
+6 335 256Q352 28\
+6 352 320Q352 35\
+4 335 384Q317 41\
+4 288 431Q259 44\
+8 224 448Q189 44\
+8 160 431Q131 41\
+4 113 384Q96 354\
+ 96 320Q96 286 1\
+13 256Q131 226 1\
+60 209Q189 192 2\
+24 192ZM178 144Q\
+103 142 52 92Q2 \
+41 0 -34Q0 -47 9\
+ -55Q17 -64 30 -\
+64H418Q431 -64 4\
+39 -55Q448 -47 4\
+48 -34Q446 41 39\
+6 92Q345 142 270\
+ 144H178Z\x22 fill=\
+\x22#222020\x22 transf\
+orm=\x22translate(5\
+.15, 55.01) scal\
+e(0.11985, -0.11\
+985)\x22/>\x0a</svg>\x0a\
+\x00\x00\x025\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M49 224H40H49H4\
+0Q18 226 16 248V\
+376Q17 392 31 39\
+8Q45 404 57 393L\
+99 351Q143 395 2\
+00 409Q257 423 3\
+13 409Q370 394 4\
+14 350Q458 306 4\
+73 249Q487 192 4\
+73 135Q458 78 41\
+4 34Q370 -10 313\
+ -25Q256 -39 199\
+ -25Q142 -10 98 \
+34Q88 43 88 56Q8\
+8 69 98 79Q107 8\
+8 120 88Q133 88 \
+143 79Q192 32 25\
+6 32Q320 32 369 \
+79Q416 128 416 1\
+92Q416 256 369 3\
+05Q320 352 257 3\
+52Q193 352 144 3\
+06L185 265Q196 2\
+53 190 239Q184 2\
+25 168 224H49Z\x22 \
+fill=\x22#DEDCDC\x22 t\
+ransform=\x22transl\
+ate(1.32, 55.01)\
+ scale(0.11985, \
+-0.11985)\x22/>\x0a</s\
+vg>\x0a\
+\x00\x00\x01\xde\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M32 416H480H32H\
+480Q494 416 503 \
+407Q512 398 512 \
+384V352Q512 338 \
+503 329Q494 320 \
+480 320H32Q18 32\
+0 9 329Q0 338 0 \
+352V384Q0 398 9 \
+407Q18 416 32 41\
+6ZM32 288H480H32\
+H480V32Q479 5 46\
+1 -13Q443 -31 41\
+6 -32H96Q69 -31 \
+51 -13Q33 5 32 3\
+2V288ZM160 208Q1\
+61 193 176 192H3\
+36Q351 193 352 2\
+08Q351 223 336 2\
+24H176Q161 223 1\
+60 208Z\x22 fill=\x22#\
+222020\x22 transfor\
+m=\x22translate(1.3\
+2, 55.01) scale(\
+0.11985, -0.1198\
+5)\x22/>\x0a</svg>\x0a\
+\x00\x00\x03\xb4\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M152 212 163 17\
+4H125L136 212L14\
+4 245Q149 224 15\
+2 212ZM616 352Q6\
+26 352 633.0 345\
+.0Q640 338 640 3\
+28V56Q640 46 633\
+.0 39.0Q626 32 6\
+16 32H336V352ZM5\
+92 232V248Q592 2\
+60 580 260H516V2\
+76Q516 288 504 2\
+88H488Q476 288 4\
+76 276V260H412Q4\
+00 260 400 248V2\
+32Q400 220 412 2\
+20H526Q517 199 4\
+96 177Q487 187 4\
+79 198Q472 207 4\
+63 201L456 197L4\
+49 193Q438 186 4\
+45 176Q455 163 4\
+66 150Q454 141 4\
+40 132Q430 126 4\
+36 116L444 102Q4\
+50 91 461 98Q479\
+ 109 496 123Q512\
+ 110 532 98Q542 \
+91 548 102L556 1\
+16Q562 126 552 1\
+32Q539 140 526 1\
+50Q558 185 569 2\
+20H580Q592 220 5\
+92 232ZM0 328Q0 \
+338 7.0 345.0Q14\
+ 352 24 352H304V\
+32H24Q14 32 7.0 \
+39.0Q0 46 0 56ZM\
+59 112Q57 106 60\
+.5 101.0Q64 96 7\
+0 96H93Q102 96 1\
+05 105L114 136H1\
+74L183 105Q186 9\
+6 195 96H218Q224\
+ 96 227.5 101.0Q\
+231 106 229 112L\
+172 281Q169 289 \
+160 289H128Q119 \
+289 116 281Z\x22 fi\
+ll=\x22#222020\x22 tra\
+nsform=\x22translat\
+e(-8.00, 56.00) \
+scale(0.12500, -\
+0.12500)\x22/>\x0a</sv\
+g>\x0a\
+\x00\x00\x01`\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M311 215Q320 20\
+5 320 192Q320 17\
+9 311 169L119 -2\
+3Q109 -32 96 -32\
+Q83 -32 73 -23Q6\
+4 -13 64 0Q64 13\
+ 73 23L243 192L7\
+3 361Q64 371 64 \
+384Q64 397 73 40\
+7Q83 416 96 416Q\
+109 416 119 407L\
+311 215Z\x22 fill=\x22\
+#DEDCDC\x22 transfo\
+rm=\x22translate(12\
+.82, 55.01) scal\
+e(0.11985, -0.11\
+985)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xe1\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M64 448Q37 447 \
+19 429Q1 411 0 3\
+84V96Q1 69 19 51\
+Q37 33 64 32H240\
+L229 0H160Q146 0\
+ 137 -9Q128 -18 \
+128 -32Q128 -46 \
+137 -55Q146 -64 \
+160 -64H416Q430 \
+-64 439 -55Q448 \
+-46 448 -32Q448 \
+-18 439 -9Q430 0\
+ 416 0H347L336 3\
+2H512Q539 33 557\
+ 51Q575 69 576 9\
+6V384Q575 411 55\
+7 429Q539 447 51\
+2 448H64ZM512 38\
+4V160V384V160H64\
+V384H512Z\x22 fill=\
+\x22#DEDCDC\x22 transf\
+orm=\x22translate(-\
+2.52, 55.01) sca\
+le(0.11985, -0.1\
+1985)\x22/>\x0a</svg>\x0a\
+\
+\x00\x00\x01\xc0\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M256 368Q256 38\
+2 247 391Q238 40\
+0 224 400Q210 40\
+0 201 391Q192 38\
+2 192 368V224H48\
+Q34 224 25 215Q1\
+6 206 16 192Q16 \
+178 25 169Q34 16\
+0 48 160H192V16Q\
+192 2 201 -7Q210\
+ -16 224 -16Q238\
+ -16 247 -7Q256 \
+2 256 16V160H400\
+Q414 160 423 169\
+Q432 178 432 192\
+Q432 206 423 215\
+Q414 224 400 224\
+H256V368Z\x22 fill=\
+\x22#222020\x22 transf\
+orm=\x22translate(5\
+.15, 55.01) scal\
+e(0.11985, -0.11\
+985)\x22/>\x0a</svg>\x0a\
+\x00\x00\x03P\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M32 416Q18 416 \
+9 407Q0 398 0 38\
+4V288Q0 274 9 26\
+5Q18 256 32 256Q\
+46 256 55 265Q64\
+ 274 64 288V352H\
+128Q142 352 151 \
+361Q160 370 160 \
+384Q160 398 151 \
+407Q142 416 128 \
+416H32ZM64 96Q64\
+ 110 55 119Q46 1\
+28 32 128Q18 128\
+ 9 119Q0 110 0 9\
+6V0Q0 -14 9 -23Q\
+18 -32 32 -32H12\
+8Q142 -32 151 -2\
+3Q160 -14 160 0Q\
+160 14 151 23Q14\
+2 32 128 32H64V9\
+6ZM320 416Q306 4\
+16 297 407Q288 3\
+98 288 384Q288 3\
+70 297 361Q306 3\
+52 320 352H384V2\
+88Q384 274 393 2\
+65Q402 256 416 2\
+56Q430 256 439 2\
+65Q448 274 448 2\
+88V384Q448 398 4\
+39 407Q430 416 4\
+16 416H320ZM448 \
+96Q448 110 439 1\
+19Q430 128 416 1\
+28Q402 128 393 1\
+19Q384 110 384 9\
+6V32H320Q306 32 \
+297 23Q288 14 28\
+8 0Q288 -14 297 \
+-23Q306 -32 320 \
+-32H416Q430 -32 \
+439 -23Q448 -14 \
+448 0V96Z\x22 fill=\
+\x22#DEDCDC\x22 transf\
+orm=\x22translate(5\
+.15, 55.01) scal\
+e(0.11985, -0.11\
+985)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\x19\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M416 240Q415 17\
+0 376 117L503 -9\
+Q512 -19 512 -32\
+Q512 -45 503 -55\
+Q493 -64 480 -64\
+Q467 -64 457 -55\
+L331 72Q278 33 2\
+08 32Q120 34 61 \
+93Q2 152 0 240Q2\
+ 328 61 387Q120 \
+446 208 448Q296 \
+446 355 387Q414 \
+328 416 240ZM184\
+ 152Q186 130 208\
+ 128Q230 130 232\
+ 152V216H296Q318\
+ 218 320 240Q318\
+ 262 296 264H232\
+V328Q230 350 208\
+ 352Q186 350 184\
+ 328V264H120Q98 \
+262 96 240Q98 21\
+8 120 216H184V15\
+2Z\x22 fill=\x22#22202\
+0\x22 transform=\x22tr\
+anslate(1.32, 55\
+.01) scale(0.119\
+85, -0.11985)\x22/>\
+\x0a</svg>\x0a\
+\x00\x00\x03P\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M32 416Q18 416 \
+9 407Q0 398 0 38\
+4V288Q0 274 9 26\
+5Q18 256 32 256Q\
+46 256 55 265Q64\
+ 274 64 288V352H\
+128Q142 352 151 \
+361Q160 370 160 \
+384Q160 398 151 \
+407Q142 416 128 \
+416H32ZM64 96Q64\
+ 110 55 119Q46 1\
+28 32 128Q18 128\
+ 9 119Q0 110 0 9\
+6V0Q0 -14 9 -23Q\
+18 -32 32 -32H12\
+8Q142 -32 151 -2\
+3Q160 -14 160 0Q\
+160 14 151 23Q14\
+2 32 128 32H64V9\
+6ZM320 416Q306 4\
+16 297 407Q288 3\
+98 288 384Q288 3\
+70 297 361Q306 3\
+52 320 352H384V2\
+88Q384 274 393 2\
+65Q402 256 416 2\
+56Q430 256 439 2\
+65Q448 274 448 2\
+88V384Q448 398 4\
+39 407Q430 416 4\
+16 416H320ZM448 \
+96Q448 110 439 1\
+19Q430 128 416 1\
+28Q402 128 393 1\
+19Q384 110 384 9\
+6V32H320Q306 32 \
+297 23Q288 14 28\
+8 0Q288 -14 297 \
+-23Q306 -32 320 \
+-32H416Q430 -32 \
+439 -23Q448 -14 \
+448 0V96Z\x22 fill=\
+\x22#222020\x22 transf\
+orm=\x22translate(5\
+.15, 55.01) scal\
+e(0.11985, -0.11\
+985)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01`\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M311 215Q320 20\
+5 320 192Q320 17\
+9 311 169L119 -2\
+3Q109 -32 96 -32\
+Q83 -32 73 -23Q6\
+4 -13 64 0Q64 13\
+ 73 23L243 192L7\
+3 361Q64 371 64 \
+384Q64 397 73 40\
+7Q83 416 96 416Q\
+109 416 119 407L\
+311 215Z\x22 fill=\x22\
+#222020\x22 transfo\
+rm=\x22translate(12\
+.82, 55.01) scal\
+e(0.11985, -0.11\
+985)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xe3\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M448 213Q448 15\
+5 423.0 101.0Q39\
+8 47 354.0 9.0Q3\
+10 -29 256 -43Q2\
+02 -29 158.0 9.0\
+Q114 47 89.0 101\
+.0Q64 155 64 213\
+V341L256 427L448\
+ 341ZM256 0Q295 \
+11 329.5 43.0Q36\
+4 75 384.5 119.0\
+Q405 163 405 209\
+V314L256 380L107\
+ 314V209Q107 163\
+ 127.5 119.0Q148\
+ 75 182.5 43.0Q2\
+17 11 256 0ZM213\
+ 85 128 171 158 \
+201 213 146 354 \
+286 384 256Z\x22 fi\
+ll=\x22#DEDCDC\x22 tra\
+nsform=\x22translat\
+e(0.00, 56.00) s\
+cale(0.12500, -0\
+.12500)\x22/>\x0a</svg\
+>\x0a\
+\x00\x00\x02\x19\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M288 448H160H28\
+8H128Q114 448 10\
+5 439Q96 430 96 \
+416Q96 402 105 3\
+93Q114 384 128 3\
+84V251Q128 233 1\
+19 218L10 42Q0 2\
+5 0 5Q1 -24 20 -\
+44Q40 -63 69 -64\
+H379Q408 -63 428\
+ -44Q447 -24 448\
+ 5Q448 25 438 42\
+L330 218Q320 233\
+ 320 251V384Q334\
+ 384 343 393Q352\
+ 402 352 416Q352\
+ 430 343 439Q334\
+ 448 320 448H288\
+ZM192 251V384V25\
+1V384H256V251Q25\
+6 215 275 184L31\
+0 128H139L173 18\
+4Q192 215 192 25\
+1Z\x22 fill=\x22#22202\
+0\x22 transform=\x22tr\
+anslate(5.15, 55\
+.01) scale(0.119\
+85, -0.11985)\x22/>\
+\x0a</svg>\x0a\
+\x00\x00\x024\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M352 128Q420 13\
+0 465 175Q510 22\
+0 512 288Q512 31\
+1 506 332Q503 34\
+0 495 342Q488 34\
+3 482 337L405 26\
+1Q400 256 393 25\
+6H336Q321 257 32\
+0 272V329Q320 33\
+6 325 341L402 41\
+8Q407 424 406 43\
+1Q404 439 396 44\
+2Q375 448 352 44\
+8Q284 446 239 40\
+1Q194 356 192 28\
+8Q192 259 202 23\
+3L20 52Q0 32 0 4\
+Q1 -25 20 -44Q39\
+ -63 68 -64Q96 -\
+64 116 -44L298 1\
+37Q323 128 352 1\
+28ZM80 40Q102 38\
+ 104 16Q102 -6 8\
+0 -8Q58 -6 56 16\
+Q58 38 80 40Z\x22 f\
+ill=\x22#DEDCDC\x22 tr\
+ansform=\x22transla\
+te(1.32, 55.01) \
+scale(0.11985, -\
+0.11985)\x22/>\x0a</sv\
+g>\x0a\
+\x00\x00\x01\x95\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M363 429 314 38\
+0 363 429 314 38\
+0 444 250 493 29\
+9Q511 318 511 34\
+4Q511 369 493 38\
+9L453 429Q434 44\
+7 408 447Q383 44\
+7 363 429ZM292 3\
+58 59 124 292 35\
+8 59 124Q43 109 \
+36 87L1 -33Q-3 -\
+47 7 -57Q17 -67 \
+31 -63L151 -28Q1\
+72 -21 188 -6L42\
+2 228L292 358Z\x22 \
+fill=\x22#222020\x22 t\
+ransform=\x22transl\
+ate(1.32, 55.01)\
+ scale(0.11985, \
+-0.11985)\x22/>\x0a</s\
+vg>\x0a\
+\x00\x00\x01\xaa\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M448 352V224V35\
+2V224H288V352H44\
+8ZM448 160V32V16\
+0V32H288V160H448\
+ZM224 224H64H224\
+H64V352H224V224Z\
+M64 160H224H64H2\
+24V32H64V160ZM64\
+ 416Q37 415 19 3\
+97Q1 379 0 352V3\
+2Q1 5 19 -13Q37 \
+-31 64 -32H448Q4\
+75 -31 493 -13Q5\
+11 5 512 32V352Q\
+511 379 493 397Q\
+475 415 448 416H\
+64Z\x22 fill=\x22#2220\
+20\x22 transform=\x22t\
+ranslate(1.32, 5\
+5.01) scale(0.11\
+985, -0.11985)\x22/\
+>\x0a</svg>\x0a\
+\x00\x00\x02\x80\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M345 409 473 28\
+0 345 409 473 28\
+0Q512 238 512 18\
+4Q512 130 473 88\
+L361 -25Q344 -39\
+ 327 -25Q313 -8 \
+327 9L439 122Q46\
+4 149 464 184Q46\
+4 219 439 246L31\
+1 375Q297 392 31\
+1 409Q328 423 34\
+5 409ZM0 218V368\
+V218V368Q1 388 1\
+4 402Q28 415 48 \
+416H198Q224 416 \
+243 397L411 229Q\
+430 210 430 184Q\
+430 159 411 139L\
+277 5Q258 -13 23\
+2 -13Q207 -13 18\
+7 5L19 173Q0 192\
+ 0 218ZM144 304Q\
+144 318 135 327Q\
+126 336 112 336Q\
+98 336 89 327Q80\
+ 318 80 304Q80 2\
+90 89 281Q98 272\
+ 112 272Q126 272\
+ 135 281Q144 290\
+ 144 304Z\x22 fill=\
+\x22#DEDCDC\x22 transf\
+orm=\x22translate(1\
+.32, 55.01) scal\
+e(0.11985, -0.11\
+985)\x22/>\x0a</svg>\x0a\
+\x00\x00\x03P\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M0 384Q1 411 19\
+ 429Q37 447 64 4\
+48H224V320Q224 3\
+06 233 297Q242 2\
+88 256 288H384V1\
+44H176Q149 143 1\
+31 125Q113 107 1\
+12 80V-64H64Q37 \
+-63 19 -45Q1 -27\
+ 0 0V384ZM384 32\
+0H256H384H256V44\
+8L384 320ZM176 9\
+6H208H176H208Q23\
+2 95 248 80Q263 \
+64 264 40Q263 16\
+ 248 0Q232 -15 2\
+08 -16H192V-48Q1\
+91 -63 176 -64Q1\
+61 -63 160 -48V0\
+V80Q161 95 176 9\
+6ZM208 16Q230 18\
+ 232 40Q230 62 2\
+08 64H192V16H208\
+ZM304 96H336H304\
+H336Q356 95 370 \
+82Q383 68 384 48\
+V-16Q383 -36 370\
+ -50Q356 -63 336\
+ -64H304Q289 -63\
+ 288 -48V80Q289 \
+95 304 96ZM336 -\
+32Q351 -31 352 -\
+16V48Q351 63 336\
+ 64H320V-32H336Z\
+M416 80Q417 95 4\
+32 96H480Q495 95\
+ 496 80Q495 65 4\
+80 64H448V32H480\
+Q495 31 496 16Q4\
+95 1 480 0H448V-\
+48Q447 -63 432 -\
+64Q417 -63 416 -\
+48V16V80Z\x22 fill=\
+\x22#DEDCDC\x22 transf\
+orm=\x22translate(1\
+.32, 55.01) scal\
+e(0.11985, -0.11\
+985)\x22/>\x0a</svg>\x0a\
+\x00\x00\x03P\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M0 384Q1 411 19\
+ 429Q37 447 64 4\
+48H224V320Q224 3\
+06 233 297Q242 2\
+88 256 288H384V1\
+44H176Q149 143 1\
+31 125Q113 107 1\
+12 80V-64H64Q37 \
+-63 19 -45Q1 -27\
+ 0 0V384ZM384 32\
+0H256H384H256V44\
+8L384 320ZM176 9\
+6H208H176H208Q23\
+2 95 248 80Q263 \
+64 264 40Q263 16\
+ 248 0Q232 -15 2\
+08 -16H192V-48Q1\
+91 -63 176 -64Q1\
+61 -63 160 -48V0\
+V80Q161 95 176 9\
+6ZM208 16Q230 18\
+ 232 40Q230 62 2\
+08 64H192V16H208\
+ZM304 96H336H304\
+H336Q356 95 370 \
+82Q383 68 384 48\
+V-16Q383 -36 370\
+ -50Q356 -63 336\
+ -64H304Q289 -63\
+ 288 -48V80Q289 \
+95 304 96ZM336 -\
+32Q351 -31 352 -\
+16V48Q351 63 336\
+ 64H320V-32H336Z\
+M416 80Q417 95 4\
+32 96H480Q495 95\
+ 496 80Q495 65 4\
+80 64H448V32H480\
+Q495 31 496 16Q4\
+95 1 480 0H448V-\
+48Q447 -63 432 -\
+64Q417 -63 416 -\
+48V16V80Z\x22 fill=\
+\x22#222020\x22 transf\
+orm=\x22translate(1\
+.32, 55.01) scal\
+e(0.11985, -0.11\
+985)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\x06\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M352 304Q353 33\
+8 375 361Q398 38\
+3 432 384Q466 38\
+3 489 361Q511 33\
+8 512 304V256Q51\
+2 242 521 233Q53\
+0 224 544 224Q55\
+8 224 567 233Q57\
+6 242 576 256V30\
+4Q574 365 534 40\
+6Q493 446 432 44\
+8Q371 446 330 40\
+6Q290 365 288 30\
+4V256H64Q37 255 \
+19 237Q1 219 0 1\
+92V0Q1 -27 19 -4\
+5Q37 -63 64 -64H\
+384Q411 -63 429 \
+-45Q447 -27 448 \
+0V192Q447 219 42\
+9 237Q411 255 38\
+4 256H352V304Z\x22 \
+fill=\x22#DEDCDC\x22 t\
+ransform=\x22transl\
+ate(-2.52, 55.01\
+) scale(0.11985,\
+ -0.11985)\x22/>\x0a</\
+svg>\x0a\
+\x00\x00\x01a\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M9 215Q0 205 0 \
+192Q0 179 9 169L\
+201 -23Q211 -32 \
+224 -32Q237 -32 \
+247 -23Q256 -13 \
+256 0Q256 13 247\
+ 23L77 192L247 3\
+61Q256 371 256 3\
+84Q256 397 247 4\
+07Q237 416 224 4\
+16Q211 416 201 4\
+07L9 215Z\x22 fill=\
+\x22#DEDCDC\x22 transf\
+orm=\x22translate(1\
+2.82, 55.01) sca\
+le(0.11985, -0.1\
+1985)\x22/>\x0a</svg>\x0a\
+\
+\x00\x00\x01\xc4\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M416 240Q415 17\
+0 376 117L503 -9\
+Q512 -19 512 -32\
+Q512 -45 503 -55\
+Q493 -64 480 -64\
+Q467 -64 457 -55\
+L331 72Q278 33 2\
+08 32Q120 34 61 \
+93Q2 152 0 240Q2\
+ 328 61 387Q120 \
+446 208 448Q296 \
+446 355 387Q414 \
+328 416 240ZM136\
+ 264Q114 262 112\
+ 240Q114 218 136\
+ 216H280Q302 218\
+ 304 240Q302 262\
+ 280 264H136Z\x22 f\
+ill=\x22#DEDCDC\x22 tr\
+ansform=\x22transla\
+te(1.32, 55.01) \
+scale(0.11985, -\
+0.11985)\x22/>\x0a</sv\
+g>\x0a\
+\x00\x00\x01a\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M9 215Q0 205 0 \
+192Q0 179 9 169L\
+201 -23Q211 -32 \
+224 -32Q237 -32 \
+247 -23Q256 -13 \
+256 0Q256 13 247\
+ 23L77 192L247 3\
+61Q256 371 256 3\
+84Q256 397 247 4\
+07Q237 416 224 4\
+16Q211 416 201 4\
+07L9 215Z\x22 fill=\
+\x22#222020\x22 transf\
+orm=\x22translate(1\
+2.82, 55.01) sca\
+le(0.11985, -0.1\
+1985)\x22/>\x0a</svg>\x0a\
+\
+\x00\x00\x02\xbe\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M352 352H416H35\
+2H416Q430 352 43\
+9 343Q448 334 44\
+8 320V64Q448 50 \
+439 41Q430 32 41\
+6 32H352Q338 32 \
+329 23Q320 14 32\
+0 0Q320 -14 329 \
+-23Q338 -32 352 \
+-32H416Q457 -31 \
+484 -4Q511 23 51\
+2 64V320Q511 361\
+ 484 388Q457 415\
+ 416 416H352Q338\
+ 416 329 407Q320\
+ 398 320 384Q320\
+ 370 329 361Q338\
+ 352 352 352ZM34\
+3 169Q352 179 35\
+2 192Q352 205 34\
+3 215L215 343Q20\
+5 352 192 352Q17\
+9 352 169 343Q16\
+0 333 160 320Q16\
+0 307 169 297L24\
+3 224H32Q18 224 \
+9 215Q0 206 0 19\
+2Q0 178 9 169Q18\
+ 160 32 160H243L\
+169 87Q160 77 16\
+0 64Q160 51 169 \
+41Q179 32 192 32\
+Q205 32 215 41L3\
+43 169Z\x22 fill=\x22#\
+DEDCDC\x22 transfor\
+m=\x22translate(1.3\
+2, 55.01) scale(\
+0.11985, -0.1198\
+5)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xcd\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M343 297Q352 30\
+7 352 320Q352 33\
+3 343 343Q333 35\
+2 320 352Q307 35\
+2 297 343L192 23\
+7L87 343Q77 352 \
+64 352Q51 352 41\
+ 343Q32 333 32 3\
+20Q32 307 41 297\
+L147 192L41 87Q3\
+2 77 32 64Q32 51\
+ 41 41Q51 32 64 \
+32Q77 32 87 41L1\
+92 147L297 41Q30\
+7 32 320 32Q333 \
+32 343 41Q352 51\
+ 352 64Q352 77 3\
+43 87L237 192L34\
+3 297Z\x22 fill=\x22#D\
+EDCDC\x22 transform\
+=\x22translate(8.99\
+, 55.01) scale(0\
+.11985, -0.11985\
+)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\xce\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M320 448Q306 44\
+8 297 439Q288 43\
+0 288 416Q288 40\
+2 297 393Q306 38\
+4 320 384H403L20\
+1 183Q192 173 19\
+2 160Q192 147 20\
+1 137Q211 128 22\
+4 128Q237 128 24\
+7 137L448 339V25\
+6Q448 242 457 23\
+3Q466 224 480 22\
+4Q494 224 503 23\
+3Q512 242 512 25\
+6V416Q512 430 50\
+3 439Q494 448 48\
+0 448H320ZM80 41\
+6Q46 415 23 393Q\
+1 370 0 336V16Q1\
+ -18 23 -41Q46 -\
+63 80 -64H400Q43\
+4 -63 457 -41Q47\
+9 -18 480 16V128\
+Q480 142 471 151\
+Q462 160 448 160\
+Q434 160 425 151\
+Q416 142 416 128\
+V16Q415 1 400 0H\
+80Q65 1 64 16V33\
+6Q65 351 80 352H\
+192Q206 352 215 \
+361Q224 370 224 \
+384Q224 398 215 \
+407Q206 416 192 \
+416H80Z\x22 fill=\x22#\
+DEDCDC\x22 transfor\
+m=\x22translate(1.3\
+2, 55.01) scale(\
+0.11985, -0.1198\
+5)\x22/>\x0a</svg>\x0a\
+\x00\x00\x05\xc3\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M64 384Q37 383 \
+19 365Q1 347 0 3\
+20V64Q1 37 19 19\
+Q37 1 64 0H512Q5\
+39 1 557 19Q575 \
+37 576 64V320Q57\
+5 347 557 365Q53\
+9 383 512 384H64\
+ZM80 320H112H80H\
+112Q127 319 128 \
+304V272Q127 257 \
+112 256H80Q65 25\
+7 64 272V304Q65 \
+319 80 320ZM64 2\
+08Q65 223 80 224\
+H112Q127 223 128\
+ 208V176Q127 161\
+ 112 160H80Q65 1\
+61 64 176V208ZM8\
+0 128H112H80H112\
+Q127 127 128 112\
+V80Q127 65 112 6\
+4H80Q65 65 64 80\
+V112Q65 127 80 1\
+28ZM160 304Q161 \
+319 176 320H208Q\
+223 319 224 304V\
+272Q223 257 208 \
+256H176Q161 257 \
+160 272V304ZM176\
+ 224H208H176H208\
+Q223 223 224 208\
+V176Q223 161 208\
+ 160H176Q161 161\
+ 160 176V208Q161\
+ 223 176 224ZM16\
+0 112Q161 127 17\
+6 128H400Q415 12\
+7 416 112V80Q415\
+ 65 400 64H176Q1\
+61 65 160 80V112\
+ZM272 320H304H27\
+2H304Q319 319 32\
+0 304V272Q319 25\
+7 304 256H272Q25\
+7 257 256 272V30\
+4Q257 319 272 32\
+0ZM256 208Q257 2\
+23 272 224H304Q3\
+19 223 320 208V1\
+76Q319 161 304 1\
+60H272Q257 161 2\
+56 176V208ZM368 \
+320H400H368H400Q\
+415 319 416 304V\
+272Q415 257 400 \
+256H368Q353 257 \
+352 272V304Q353 \
+319 368 320ZM352\
+ 208Q353 223 368\
+ 224H400Q415 223\
+ 416 208V176Q415\
+ 161 400 160H368\
+Q353 161 352 176\
+V208ZM464 320H49\
+6H464H496Q511 31\
+9 512 304V272Q51\
+1 257 496 256H46\
+4Q449 257 448 27\
+2V304Q449 319 46\
+4 320ZM448 208Q4\
+49 223 464 224H4\
+96Q511 223 512 2\
+08V176Q511 161 4\
+96 160H464Q449 1\
+61 448 176V208ZM\
+464 128H496H464H\
+496Q511 127 512 \
+112V80Q511 65 49\
+6 64H464Q449 65 \
+448 80V112Q449 1\
+27 464 128Z\x22 fil\
+l=\x22#DEDCDC\x22 tran\
+sform=\x22translate\
+(-2.52, 55.01) s\
+cale(0.11985, -0\
+.11985)\x22/>\x0a</svg\
+>\x0a\
+\x00\x00\x01'\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M0 320Q1 347 19\
+ 365Q37 383 64 3\
+84H320Q347 383 3\
+65 365Q383 347 3\
+84 320V64Q383 37\
+ 365 19Q347 1 32\
+0 0H64Q37 1 19 1\
+9Q1 37 0 64V320Z\
+\x22 fill=\x22#222020\x22\
+ transform=\x22tran\
+slate(8.99, 55.0\
+1) scale(0.11985\
+, -0.11985)\x22/>\x0a<\
+/svg>\x0a\
+\x00\x00\x03\xce\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M226 162Q232 15\
+6 232.0 147.0Q23\
+2 138 226.0 131.\
+5Q220 125 211.0 \
+125.0Q202 125 19\
+6 132Q175 152 16\
+8.0 179.5Q161 20\
+7 168.0 234.5Q17\
+5 262 196 282L27\
+1 358Q292 378 31\
+9.5 385.5Q347 39\
+3 374.5 385.5Q40\
+2 378 422.0 358.\
+0Q442 338 449.5 \
+310.5Q457 283 44\
+9.5 255.5Q442 22\
+8 422 207L390 17\
+5Q391 202 382 22\
+7L392 237Q411 25\
+6 411.0 282.5Q41\
+1 309 392.0 328.\
+0Q373 347 346.5 \
+347.0Q320 347 30\
+1 328L226 252Q20\
+7 234 207.0 207.\
+5Q207 181 226 16\
+2ZM286 252Q292 2\
+59 301.0 259.0Q3\
+10 259 316 252Q3\
+37 232 344.0 204\
+.5Q351 177 344.0\
+ 149.5Q337 122 3\
+16 102L241 26Q22\
+0 6 192.5 -1.5Q1\
+65 -9 137.5 -1.5\
+Q110 6 90.0 26.0\
+Q70 46 62.5 73.5\
+Q55 101 62.5 128\
+.5Q70 156 90 177\
+L122 209Q121 182\
+ 130 157L120 147\
+Q101 128 101.0 1\
+01.5Q101 75 120.\
+0 56.0Q139 37 16\
+5.5 37.0Q192 37 \
+211 56L286 132Q3\
+05 150 305.0 176\
+.5Q305 203 286 2\
+22Q280 228 280.0\
+ 237.0Q280 246 2\
+86 252Z\x22 fill=\x22#\
+DEDCDC\x22 transfor\
+m=\x22translate(0.0\
+0, 56.00) scale(\
+0.12500, -0.1250\
+0)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xe1\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M64 448Q37 447 \
+19 429Q1 411 0 3\
+84V96Q1 69 19 51\
+Q37 33 64 32H240\
+L229 0H160Q146 0\
+ 137 -9Q128 -18 \
+128 -32Q128 -46 \
+137 -55Q146 -64 \
+160 -64H416Q430 \
+-64 439 -55Q448 \
+-46 448 -32Q448 \
+-18 439 -9Q430 0\
+ 416 0H347L336 3\
+2H512Q539 33 557\
+ 51Q575 69 576 9\
+6V384Q575 411 55\
+7 429Q539 447 51\
+2 448H64ZM512 38\
+4V160V384V160H64\
+V384H512Z\x22 fill=\
+\x22#222020\x22 transf\
+orm=\x22translate(-\
+2.52, 55.01) sca\
+le(0.11985, -0.1\
+1985)\x22/>\x0a</svg>\x0a\
+\
+\x00\x00\x01b\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M233 41Q243 32 \
+256 32Q269 32 27\
+9 41L471 233Q480\
+ 243 480 256Q480\
+ 269 471 279Q461\
+ 288 448 288Q435\
+ 288 425 279L256\
+ 109L87 279Q77 2\
+88 64 288Q51 288\
+ 41 279Q32 269 3\
+2 256Q32 243 41 \
+233L233 41Z\x22 fil\
+l=\x22#DEDCDC\x22 tran\
+sform=\x22translate\
+(1.32, 55.01) sc\
+ale(0.11985, -0.\
+11985)\x22/>\x0a</svg>\
+\x0a\
+\x00\x00\x02\xdc\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M32 384Q33 411 \
+51 429Q69 447 96\
+ 448H256Q283 447\
+ 301 429Q319 411\
+ 320 384V192H328\
+Q365 191 390 166\
+Q415 141 416 104\
+V72Q418 50 440 4\
+8Q462 50 464 72V\
+226Q443 232 430 \
+248Q416 265 416 \
+288V352L384 384Q\
+371 400 384 416Q\
+400 429 416 416L\
+493 339Q512 320 \
+512 293V280V256V\
+224V72Q511 41 49\
+1 21Q471 1 440 0\
+Q409 1 389 21Q36\
+9 41 368 72V104Q\
+368 121 356 132Q\
+345 143 328 144H\
+320V0Q334 0 343 \
+-9Q352 -18 352 -\
+32Q352 -46 343 -\
+55Q334 -64 320 -\
+64H32Q18 -64 9 -\
+55Q0 -46 0 -32Q0\
+ -18 9 -9Q18 0 3\
+2 0V384ZM96 368V\
+272V368V272Q97 2\
+57 112 256H240Q2\
+55 257 256 272V3\
+68Q255 383 240 3\
+84H112Q97 383 96\
+ 368Z\x22 fill=\x22#22\
+2020\x22 transform=\
+\x22translate(1.32,\
+ 55.01) scale(0.\
+11985, -0.11985)\
+\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xfa\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M336 96Q411 98 \
+460 148Q510 197 \
+512 272Q510 347 \
+460 396Q411 446 \
+336 448Q261 446 \
+212 396Q162 347 \
+160 272Q160 244 \
+168 218L7 57Q0 5\
+0 0 40V-40Q2 -62\
+ 24 -64H104Q126 \
+-62 128 -40V0H16\
+8Q190 2 192 24V6\
+4H232Q242 64 249\
+ 71L282 104Q308 \
+96 336 96ZM376 3\
+52Q399 351 411 3\
+32Q421 312 411 2\
+92Q399 273 376 2\
+72Q353 273 341 2\
+92Q331 312 341 3\
+32Q353 351 376 3\
+52Z\x22 fill=\x22#2220\
+20\x22 transform=\x22t\
+ranslate(1.32, 5\
+5.01) scale(0.11\
+985, -0.11985)\x22/\
+>\x0a</svg>\x0a\
+\x00\x00\x02\xdb\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M96 320Q96 285 \
+113 256Q130 227 \
+160 209Q190 192 \
+224 192Q258 192 \
+288 209Q318 227 \
+335 256Q352 285 \
+352 320Q352 355 \
+335 384Q318 413 \
+288 431Q258 448 \
+224 448Q190 448 \
+160 431Q130 413 \
+113 384Q96 355 9\
+6 320ZM191 120 2\
+09 89 191 120 20\
+9 89 176 -35 140\
+ 112Q135 125 122\
+ 123Q68 109 35 6\
+7Q1 24 0 -33Q0 -\
+46 9 -55Q18 -64 \
+31 -64H162Q162 -\
+64 162 -64Q162 -\
+64 163 -64H168H2\
+86Q285 -64 286 -\
+64Q286 -64 286 -\
+64H417Q430 -64 4\
+39 -55Q448 -46 4\
+48 -33Q447 24 41\
+3 67Q380 109 326\
+ 123Q313 125 308\
+ 112L272 -35L239\
+ 89L258 120Q262 \
+128 258 136Q253 \
+143 244 144H224H\
+204Q195 143 190 \
+136Q186 128 191 \
+120Z\x22 fill=\x22#DED\
+CDC\x22 transform=\x22\
+translate(5.15, \
+55.01) scale(0.1\
+1985, -0.11985)\x22\
+/>\x0a</svg>\x0a\
+\x00\x00\x03\xce\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M226 162Q232 15\
+6 232.0 147.0Q23\
+2 138 226.0 131.\
+5Q220 125 211.0 \
+125.0Q202 125 19\
+6 132Q175 152 16\
+8.0 179.5Q161 20\
+7 168.0 234.5Q17\
+5 262 196 282L27\
+1 358Q292 378 31\
+9.5 385.5Q347 39\
+3 374.5 385.5Q40\
+2 378 422.0 358.\
+0Q442 338 449.5 \
+310.5Q457 283 44\
+9.5 255.5Q442 22\
+8 422 207L390 17\
+5Q391 202 382 22\
+7L392 237Q411 25\
+6 411.0 282.5Q41\
+1 309 392.0 328.\
+0Q373 347 346.5 \
+347.0Q320 347 30\
+1 328L226 252Q20\
+7 234 207.0 207.\
+5Q207 181 226 16\
+2ZM286 252Q292 2\
+59 301.0 259.0Q3\
+10 259 316 252Q3\
+37 232 344.0 204\
+.5Q351 177 344.0\
+ 149.5Q337 122 3\
+16 102L241 26Q22\
+0 6 192.5 -1.5Q1\
+65 -9 137.5 -1.5\
+Q110 6 90.0 26.0\
+Q70 46 62.5 73.5\
+Q55 101 62.5 128\
+.5Q70 156 90 177\
+L122 209Q121 182\
+ 130 157L120 147\
+Q101 128 101.0 1\
+01.5Q101 75 120.\
+0 56.0Q139 37 16\
+5.5 37.0Q192 37 \
+211 56L286 132Q3\
+05 150 305.0 176\
+.5Q305 203 286 2\
+22Q280 228 280.0\
+ 237.0Q280 246 2\
+86 252Z\x22 fill=\x22#\
+222020\x22 transfor\
+m=\x22translate(0.0\
+0, 56.00) scale(\
+0.12500, -0.1250\
+0)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\xc3\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M360 448Q370 44\
+8 377.0 441.0Q38\
+4 434 384 424V40\
+8Q384 398 377.0 \
+391.0Q370 384 36\
+0 384Q360 317 32\
+6.0 263.5Q292 21\
+0 239 192Q292 17\
+4 326.0 120.5Q36\
+0 67 360 0Q370 0\
+ 377.0 -7.0Q384 \
+-14 384 -24V-40Q\
+384 -50 377.0 -5\
+7.0Q370 -64 360 \
+-64H24Q14 -64 7.\
+0 -57.0Q0 -50 0 \
+-40V-24Q0 -14 7.\
+0 -7.0Q14 0 24 0\
+Q24 67 58.0 120.\
+5Q92 174 145 192\
+Q92 210 58.0 263\
+.5Q24 317 24 384\
+Q14 384 7.0 391.\
+0Q0 398 0 408V42\
+4Q0 434 7.0 441.\
+0Q14 448 24 448Z\
+M285 64Q272 100 \
+247.0 122.0Q222 \
+144 192.0 144.0Q\
+162 144 137.0 12\
+2.0Q112 100 99 6\
+4ZM285 320Q296 3\
+50 296 384H88Q88\
+ 350 99 320Z\x22 fi\
+ll=\x22#DEDCDC\x22 tra\
+nsform=\x22translat\
+e(8.00, 56.00) s\
+cale(0.12500, -0\
+.12500)\x22/>\x0a</svg\
+>\x0a\
+\x00\x00\x02A\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M571 8Q584 -16 \
+570.5 -40.0Q557 \
+-64 529 -64H49Q2\
+1 -64 7.5 -40.0Q\
+-6 -16 7 8L247 4\
+24Q261 448 289.0\
+ 448.0Q317 448 3\
+31 424ZM321.5 80\
+.5Q308 94 289.0 \
+94.0Q270 94 256.\
+5 80.5Q243 67 24\
+3.0 48.0Q243 29 \
+256.5 15.5Q270 2\
+ 289.0 2.0Q308 2\
+ 321.5 15.5Q335 \
+29 335.0 48.0Q33\
+5 67 321.5 80.5Z\
+M245 259 253 123\
+Q253 112 265 112\
+H313Q325 112 325\
+ 123L333 259Q333\
+ 265 329.5 268.5\
+Q326 272 321 272\
+H257Q252 272 248\
+.5 268.5Q245 265\
+ 245 259Z\x22 fill=\
+\x22#222020\x22 transf\
+orm=\x22translate(-\
+4.00, 56.00) sca\
+le(0.12500, -0.1\
+2500)\x22/>\x0a</svg>\x0a\
+\
+\x00\x00\x02\xaf\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M503 169Q512 17\
+9 512 192Q512 20\
+5 503 215L375 34\
+3Q365 352 352 35\
+2Q339 352 329 34\
+3Q320 333 320 32\
+0Q320 307 329 29\
+7L403 224H192Q17\
+8 224 169 215Q16\
+0 206 160 192Q16\
+0 178 169 169Q17\
+8 160 192 160H40\
+3L329 87Q320 77 \
+320 64Q320 51 32\
+9 41Q339 32 352 \
+32Q365 32 375 41\
+L503 169ZM160 35\
+2Q174 352 183 36\
+1Q192 370 192 38\
+4Q192 398 183 40\
+7Q174 416 160 41\
+6H96Q55 415 28 3\
+88Q1 361 0 320V6\
+4Q1 23 28 -4Q55 \
+-31 96 -32H160Q1\
+74 -32 183 -23Q1\
+92 -14 192 0Q192\
+ 14 183 23Q174 3\
+2 160 32H96Q82 3\
+2 73 41Q64 50 64\
+ 64V320Q64 334 7\
+3 343Q82 352 96 \
+352H160Z\x22 fill=\x22\
+#222020\x22 transfo\
+rm=\x22translate(1.\
+32, 55.01) scale\
+(0.11985, -0.119\
+85)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xc2\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M39 443Q20 455 \
+5 439Q-7 420 9 4\
+05L601 -59Q620 -\
+71 635 -55Q647 -\
+36 631 -21L353 1\
+96Q395 208 421 2\
+41Q447 275 448 3\
+20Q447 374 411 4\
+11Q374 447 320 4\
+48Q266 447 230 4\
+11Q194 376 192 3\
+23L39 443ZM264 1\
+44Q192 138 145 8\
+8Q98 39 96 -34Q9\
+6 -47 105 -55Q11\
+3 -64 126 -64H51\
+4Q520 -64 525 -6\
+2L264 144Z\x22 fill\
+=\x22#DEDCDC\x22 trans\
+form=\x22translate(\
+-6.35, 55.01) sc\
+ale(0.11985, -0.\
+11985)\x22/>\x0a</svg>\
+\x0a\
+\x00\x00\x02?\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M448 368V320V36\
+8V320Q446 286 38\
+2 263Q319 241 22\
+4 240Q129 241 66\
+ 263Q2 286 0 320\
+V368Q2 402 66 42\
+5Q129 447 224 44\
+8Q319 447 382 42\
+5Q446 402 448 36\
+8ZM393 233Q425 2\
+44 448 262V160Q4\
+46 126 382 103Q3\
+19 81 224 80Q129\
+ 81 66 103Q2 126\
+ 0 160V262Q23 24\
+4 55 233Q125 209\
+ 224 208Q323 209\
+ 393 233ZM0 102Q\
+23 84 55 73Q125 \
+49 224 48Q323 49\
+ 393 73Q425 84 4\
+48 102V16Q446 -1\
+8 382 -41Q319 -6\
+3 224 -64Q129 -6\
+3 66 -41Q2 -18 0\
+ 16V102Z\x22 fill=\x22\
+#DEDCDC\x22 transfo\
+rm=\x22translate(5.\
+15, 55.01) scale\
+(0.11985, -0.119\
+85)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\xb6\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M364 364Q345 38\
+3 320 382Q295 38\
+2 276 364L92 180\
+Q60 147 60 104Q6\
+0 61 92 28Q125 -\
+4 168 -4Q211 -4 \
+244 28L396 180Q4\
+05 188 416 188Q4\
+27 188 436 180Q4\
+44 171 444 160Q4\
+44 149 436 140L2\
+84 -12Q233 -60 1\
+68 -60Q103 -60 5\
+2 -12Q4 39 4 104\
+Q4 169 52 220L23\
+6 404Q273 439 32\
+0 439Q367 439 40\
+4 404Q439 367 43\
+9 320Q439 273 40\
+4 236L228 60Q205\
+ 39 176 39Q147 3\
+9 124 60Q103 83 \
+103 112Q103 141 \
+124 164L268 308Q\
+277 316 288 316Q\
+299 316 308 308Q\
+316 299 316 288Q\
+316 277 308 268L\
+164 124Q154 112 \
+164 100Q176 90 1\
+88 100L364 276Q3\
+83 295 383 320Q3\
+83 345 364 364Z\x22\
+ fill=\x22#222020\x22 \
+transform=\x22trans\
+late(5.15, 55.01\
+) scale(0.11985,\
+ -0.11985)\x22/>\x0a</\
+svg>\x0a\
+\x00\x00\x02\x95\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M464 192Q464 13\
+5 436 88Q409 41 \
+360 12Q311 -16 2\
+56 -16Q201 -16 1\
+52 12Q103 41 76 \
+88Q48 135 48 192\
+Q48 249 76 296Q1\
+03 343 152 372Q2\
+01 400 256 400Q3\
+11 400 360 372Q4\
+09 343 436 296Q4\
+64 249 464 192ZM\
+0 192Q1 122 34 6\
+4Q68 6 128 -30Q1\
+89 -64 256 -64Q3\
+23 -64 384 -30Q4\
+44 6 478 64Q511 \
+122 512 192Q511 \
+262 478 320Q444 \
+378 384 414Q323 \
+448 256 448Q189 \
+448 128 414Q68 3\
+78 34 320Q1 262 \
+0 192ZM232 328V1\
+92V328V192Q232 1\
+79 243 172L339 1\
+08Q358 97 372 11\
+5Q383 134 365 14\
+8L280 205V328Q27\
+8 350 256 352Q23\
+4 350 232 328Z\x22 \
+fill=\x22#222020\x22 t\
+ransform=\x22transl\
+ate(0.97, 55.27)\
+ scale(0.12121, \
+-0.12121)\x22/>\x0a</s\
+vg>\x0a\
+\x00\x00\x01\xac\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M224 416Q161 41\
+5 111 385Q60 356\
+ 30 305Q1 255 0 \
+192Q1 129 31 79Q\
+60 28 111 -1Q161\
+ -31 224 -32Q317\
+ -30 379 31Q387 \
+40 382 50Q377 60\
+ 365 59Q351 56 3\
+35 56Q261 58 211\
+ 108Q162 157 160\
+ 232Q160 282 184\
+ 322Q209 362 249\
+ 385Q259 391 257\
+ 403Q254 413 242\
+ 415Q233 416 223\
+ 416Z\x22 fill=\x22#22\
+2020\x22 transform=\
+\x22translate(8.99,\
+ 55.01) scale(0.\
+11985, -0.11985)\
+\x22/>\x0a</svg>\x0a\
+\x00\x00\x02~\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M192 448Q160 44\
+7 136 430Q112 41\
+2 102 384H64Q37 \
+383 19 365Q1 347\
+ 0 320V0Q1 -27 1\
+9 -45Q37 -63 64 \
+-64H320Q347 -63 \
+365 -45Q383 -27 \
+384 0V320Q383 34\
+7 365 365Q347 38\
+3 320 384H283Q27\
+2 412 248 430Q22\
+4 447 192 448ZM1\
+92 384Q206 384 2\
+15 375Q224 366 2\
+24 352Q224 338 2\
+15 329Q206 320 1\
+92 320Q178 320 1\
+69 329Q160 338 1\
+60 352Q160 366 1\
+69 375Q178 384 1\
+92 384ZM305 175 \
+177 47 305 175 1\
+77 47Q160 33 143\
+ 47L79 111Q65 12\
+8 79 145Q96 159 \
+113 145L160 98L2\
+71 209Q288 223 3\
+05 209Q319 192 3\
+05 175Z\x22 fill=\x22#\
+222020\x22 transfor\
+m=\x22translate(8.9\
+9, 55.01) scale(\
+0.11985, -0.1198\
+5)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01M\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M469 149H427V10\
+7H299V171H341V21\
+3H299V320Q299 33\
+8 286.5 350.5Q27\
+4 363 256 363H85\
+V405H43V235H85V2\
+77H213V213H171V1\
+71H213V64Q213 46\
+ 225.5 33.5Q238 \
+21 256 21H427V-2\
+1H469Z\x22 fill=\x22#2\
+22020\x22 transform\
+=\x22translate(0.00\
+, 56.00) scale(0\
+.12500, -0.12500\
+)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02~\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M416 240Q415 17\
+0 376 117L503 -9\
+Q512 -19 512 -32\
+Q512 -45 503 -55\
+Q493 -64 480 -64\
+Q467 -64 457 -55\
+L331 72Q278 33 2\
+08 32Q120 34 61 \
+93Q2 152 0 240Q2\
+ 328 61 387Q120 \
+446 208 448Q296 \
+446 355 387Q414 \
+328 416 240ZM104\
+ 232V168V232V168\
+Q106 146 128 144\
+Q150 146 152 168\
+V232Q150 254 128\
+ 256Q106 254 104\
+ 232ZM184 328V16\
+8V328V168Q186 14\
+6 208 144Q230 14\
+6 232 168V328Q23\
+0 350 208 352Q18\
+6 350 184 328ZM2\
+64 264V168V264V1\
+68Q266 146 288 1\
+44Q310 146 312 1\
+68V264Q310 286 2\
+88 288Q266 286 2\
+64 264Z\x22 fill=\x22#\
+222020\x22 transfor\
+m=\x22translate(1.3\
+2, 55.01) scale(\
+0.11985, -0.1198\
+5)\x22/>\x0a</svg>\x0a\
+\x00\x00\x03\x1e\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M224 188H225Q24\
+8 187 264.5 171.\
+0Q281 155 281.0 \
+131.5Q281 108 26\
+4.5 91.5Q248 75 \
+225 75H188V94H22\
+5Q240 94 250.5 1\
+05.0Q261 116 261\
+.0 131.0Q261 146\
+ 250.5 157.0Q240\
+ 168 225 169H208\
+L206 185Q204 200\
+ 192.5 211.0Q181\
+ 222 165.5 224.5\
+Q150 227 136.5 2\
+19.0Q123 211 117\
+ 197L111 183L95 \
+186Q90 187 85 18\
+8Q65 187 52 174Q\
+42 164 39.0 150.\
+0Q36 136 41.5 12\
+3.0Q47 110 59.0 \
+102.0Q71 94 85 9\
+4H132V75H85Q71 7\
+5 58.0 80.5Q45 8\
+6 36 97Q21 113 1\
+9.0 134.5Q17 156\
+ 28 174Q35 186 4\
+6.5 194.5Q58 203\
+ 72.0 205.5Q86 2\
+08 100 204Q109 2\
+24 128.0 235.0Q1\
+47 246 168.5 243\
+.0Q190 240 205.5\
+ 224.5Q221 209 2\
+24 187ZM193 115 \
+168 140V38H150V1\
+39L126 115L113 1\
+29L153 169H166L2\
+06 129Z\x22 fill=\x22#\
+222020\x22 transfor\
+m=\x22translate(0.0\
+0, 64.00) scale(\
+0.21333, -0.2133\
+3)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02'\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M64 416Q37 415 \
+19 397Q1 379 0 3\
+52V32Q1 5 19 -13\
+Q37 -31 64 -32H3\
+84Q411 -31 429 -\
+13Q447 5 448 32V\
+275Q448 301 429 \
+320L352 397Q333 \
+416 307 416H64ZM\
+64 320Q64 334 73\
+ 343Q82 352 96 3\
+52H288Q302 352 3\
+11 343Q320 334 3\
+20 320V256Q320 2\
+42 311 233Q302 2\
+24 288 224H96Q82\
+ 224 73 233Q64 2\
+42 64 256V320ZM2\
+24 160Q260 159 2\
+79 128Q297 96 27\
+9 64Q260 33 224 \
+32Q188 33 169 64\
+Q151 96 169 128Q\
+188 159 224 160Z\
+\x22 fill=\x22#222020\x22\
+ transform=\x22tran\
+slate(5.15, 55.0\
+1) scale(0.11985\
+, -0.11985)\x22/>\x0a<\
+/svg>\x0a\
+\x00\x00\x04\xd0\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M72 360Q73 392 \
+100 408Q128 424 \
+156 408Q183 392 \
+184 360Q183 328 \
+156 312Q128 296 \
+100 312Q73 328 7\
+2 360ZM64 202Q49\
+ 185 48 160Q49 1\
+35 64 118V202ZM2\
+08 252Q162 210 1\
+60 144Q161 92 19\
+2 53V32Q192 18 1\
+83 9Q174 0 160 0\
+H96Q82 0 73 9Q64\
+ 18 64 32V59Q35 \
+73 18 99Q0 126 0\
+ 160Q1 208 33 23\
+9Q64 271 112 272\
+H144Q181 271 208\
+ 252ZM448 32V53V\
+32V53Q479 92 480\
+ 144Q478 210 432\
+ 252Q459 271 496\
+ 272H528Q576 271\
+ 607 239Q639 208\
+ 640 160Q640 126\
+ 622 99Q605 73 5\
+76 59V32Q576 18 \
+567 9Q558 0 544 \
+0H480Q466 0 457 \
+9Q448 18 448 32Z\
+M456 360Q457 392\
+ 484 408Q512 424\
+ 540 408Q567 392\
+ 568 360Q567 328\
+ 540 312Q512 296\
+ 484 312Q457 328\
+ 456 360ZM576 20\
+2V118V202V118Q59\
+2 135 592 160Q59\
+2 185 576 202ZM3\
+20 416Q356 415 3\
+75 384Q393 352 3\
+75 320Q356 289 3\
+20 288Q284 289 2\
+65 320Q247 352 2\
+65 384Q284 415 3\
+20 416ZM240 144Q\
+241 119 256 102V\
+186Q241 169 240 \
+144ZM384 186V102\
+V186V102Q400 119\
+ 400 144Q400 169\
+ 384 186ZM448 14\
+4Q448 110 430 83\
+Q413 57 384 43V0\
+Q384 -14 375 -23\
+Q366 -32 352 -32\
+H288Q274 -32 265\
+ -23Q256 -14 256\
+ 0V43Q227 57 210\
+ 83Q192 110 192 \
+144Q193 192 225 \
+223Q256 255 304 \
+256H336Q384 255 \
+415 223Q447 192 \
+448 144Z\x22 fill=\x22\
+#222020\x22 transfo\
+rm=\x22translate(-6\
+.35, 55.01) scal\
+e(0.11985, -0.11\
+985)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xf0\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M224 192Q259 19\
+2 288 209Q317 22\
+6 335 256Q352 28\
+6 352 320Q352 35\
+4 335 384Q317 41\
+4 288 431Q259 44\
+8 224 448Q189 44\
+8 160 431Q131 41\
+4 113 384Q96 354\
+ 96 320Q96 286 1\
+13 256Q131 226 1\
+60 209Q189 192 2\
+24 192ZM178 144Q\
+103 142 52 92Q2 \
+41 0 -34Q0 -47 9\
+ -55Q17 -64 30 -\
+64H418Q431 -64 4\
+39 -55Q448 -47 4\
+48 -34Q446 41 39\
+6 92Q345 142 270\
+ 144H178Z\x22 fill=\
+\x22#DEDCDC\x22 transf\
+orm=\x22translate(5\
+.15, 55.01) scal\
+e(0.11985, -0.11\
+985)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\x14\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M363 299V384H14\
+9V299ZM299 85Q32\
+5 85 344.0 104.0\
+Q363 123 363.0 1\
+49.5Q363 176 344\
+.0 194.5Q325 213\
+ 298.5 213.0Q272\
+ 213 253.5 194.5\
+Q235 176 235.0 1\
+49.5Q235 123 253\
+.5 104.0Q272 85 \
+299 85ZM405 427 \
+491 341V85Q491 6\
+8 478.5 55.5Q466\
+ 43 448 43H149Q1\
+32 43 119.5 55.5\
+Q107 68 107 85V3\
+84Q107 402 119.5\
+ 414.5Q132 427 1\
+49 427ZM21 299H6\
+4V0H363V-43H64Q4\
+6 -43 33.5 -30.5\
+Q21 -18 21 0Z\x22 f\
+ill=\x22#DEDCDC\x22 tr\
+ansform=\x22transla\
+te(0.00, 56.00) \
+scale(0.12500, -\
+0.12500)\x22/>\x0a</sv\
+g>\x0a\
+\x00\x00\x01\xe3\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M448 213Q448 15\
+5 423.0 101.0Q39\
+8 47 354.0 9.0Q3\
+10 -29 256 -43Q2\
+02 -29 158.0 9.0\
+Q114 47 89.0 101\
+.0Q64 155 64 213\
+V341L256 427L448\
+ 341ZM256 0Q295 \
+11 329.5 43.0Q36\
+4 75 384.5 119.0\
+Q405 163 405 209\
+V314L256 380L107\
+ 314V209Q107 163\
+ 127.5 119.0Q148\
+ 75 182.5 43.0Q2\
+17 11 256 0ZM213\
+ 85 128 171 158 \
+201 213 146 354 \
+286 384 256Z\x22 fi\
+ll=\x22#222020\x22 tra\
+nsform=\x22translat\
+e(0.00, 56.00) s\
+cale(0.12500, -0\
+.12500)\x22/>\x0a</svg\
+>\x0a\
+\x00\x00\x02\x94\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M135 430Q144 44\
+7 164 448H284Q30\
+4 447 313 430L32\
+0 416H416Q430 41\
+6 439 407Q448 39\
+8 448 384Q448 37\
+0 439 361Q430 35\
+2 416 352H32Q18 \
+352 9 361Q0 370 \
+0 384Q0 398 9 40\
+7Q18 416 32 416H\
+128L135 430ZM32 \
+320H416H32H416V0\
+Q415 -27 397 -45\
+Q379 -63 352 -64\
+H96Q69 -63 51 -4\
+5Q33 -27 32 0V32\
+0ZM128 256Q113 2\
+55 112 240V16Q11\
+3 1 128 0Q143 1 \
+144 16V240Q143 2\
+55 128 256ZM224 \
+256Q209 255 208 \
+240V16Q209 1 224\
+ 0Q239 1 240 16V\
+240Q239 255 224 \
+256ZM320 256Q305\
+ 255 304 240V16Q\
+305 1 320 0Q335 \
+1 336 16V240Q335\
+ 255 320 256Z\x22 f\
+ill=\x22#DEDCDC\x22 tr\
+ansform=\x22transla\
+te(5.15, 55.01) \
+scale(0.11985, -\
+0.11985)\x22/>\x0a</sv\
+g>\x0a\
+\x00\x00\x03m\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M496 281Q500 26\
+7 490 257L446 21\
+7Q448 205 448 19\
+2Q448 179 446 16\
+7L490 127Q500 11\
+7 496 103Q489 85\
+ 480 68L475 60Q4\
+65 44 453 29Q443\
+ 18 429 22L373 4\
+0Q353 24 329 15L\
+317 -43Q313 -57 \
+298 -60Q278 -64 \
+256 -64Q234 -64 \
+213 -60Q199 -57 \
+195 -43L183 15Q1\
+59 24 139 40L83 \
+22Q69 18 59 29Q4\
+6 44 37 60L32 68\
+Q23 85 16 102Q12\
+ 117 22 127L66 1\
+66Q64 179 64 192\
+Q64 205 66 217L2\
+2 257Q12 267 16 \
+281Q23 299 32 31\
+6L37 324Q46 340 \
+59 355Q69 366 83\
+ 362L139 344Q159\
+ 360 183 370L195\
+ 427Q199 441 214\
+ 444Q234 448 256\
+ 448Q278 448 299\
+ 444Q313 441 317\
+ 427L329 370Q353\
+ 360 373 344L429\
+ 362Q443 366 453\
+ 355Q466 340 476\
+ 324L480 316Q489\
+ 299 496 281ZM25\
+6 112Q301 113 32\
+5 152Q347 192 32\
+5 232Q301 271 25\
+6 272Q211 271 18\
+7 232Q165 192 18\
+7 152Q211 113 25\
+6 112Z\x22 fill=\x22#2\
+22020\x22 transform\
+=\x22translate(1.32\
+, 55.01) scale(0\
+.11985, -0.11985\
+)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xfc\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M244 192 344 92\
+Q353 83 353.0 70\
+.0Q353 57 344 47\
+L322 25Q312 16 2\
+99.0 16.0Q286 16\
+ 277 25L177 125L\
+77 25Q68 16 55.0\
+ 16.0Q42 16 32 2\
+5L10 47Q1 57 1.0\
+ 70.0Q1 83 10 92\
+L110 192L10 292Q\
+1 301 1.0 314.0Q\
+1 327 10 337L32 \
+359Q42 368 55.0 \
+368.0Q68 368 77 \
+359L177 259L277 \
+359Q286 368 299.\
+0 368.0Q312 368 \
+322 359L344 337Q\
+353 327 353.0 31\
+4.0Q353 301 344 \
+292Z\x22 fill=\x22#222\
+020\x22 transform=\x22\
+translate(10.00,\
+ 56.00) scale(0.\
+12500, -0.12500)\
+\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xb4\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M48 384Q28 383 \
+14 370Q1 356 0 3\
+36V48Q1 28 14 14\
+Q28 1 48 0H80Q10\
+0 1 114 14Q127 2\
+8 128 48V336Q127\
+ 356 114 370Q100\
+ 383 80 384H48ZM\
+240 384Q220 383 \
+206 370Q193 356 \
+192 336V48Q193 2\
+8 206 14Q220 1 2\
+40 0H272Q292 1 3\
+06 14Q319 28 320\
+ 48V336Q319 356 \
+306 370Q292 383 \
+272 384H240Z\x22 fi\
+ll=\x22#222020\x22 tra\
+nsform=\x22translat\
+e(12.82, 55.01) \
+scale(0.11985, -\
+0.11985)\x22/>\x0a</sv\
+g>\x0a\
+\x00\x00\x01\x17\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M73 409Q49 423 \
+25 410Q1 396 0 3\
+68V16Q1 -12 25 -\
+26Q49 -39 73 -25\
+L361 151Q383 165\
+ 384 192Q383 218\
+ 361 233L73 409Z\
+\x22 fill=\x22#DEDCDC\x22\
+ transform=\x22tran\
+slate(8.99, 55.0\
+1) scale(0.11985\
+, -0.11985)\x22/>\x0a<\
+/svg>\x0a\
+\x00\x00\x02\xaf\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M503 169Q512 17\
+9 512 192Q512 20\
+5 503 215L375 34\
+3Q365 352 352 35\
+2Q339 352 329 34\
+3Q320 333 320 32\
+0Q320 307 329 29\
+7L403 224H192Q17\
+8 224 169 215Q16\
+0 206 160 192Q16\
+0 178 169 169Q17\
+8 160 192 160H40\
+3L329 87Q320 77 \
+320 64Q320 51 32\
+9 41Q339 32 352 \
+32Q365 32 375 41\
+L503 169ZM160 35\
+2Q174 352 183 36\
+1Q192 370 192 38\
+4Q192 398 183 40\
+7Q174 416 160 41\
+6H96Q55 415 28 3\
+88Q1 361 0 320V6\
+4Q1 23 28 -4Q55 \
+-31 96 -32H160Q1\
+74 -32 183 -23Q1\
+92 -14 192 0Q192\
+ 14 183 23Q174 3\
+2 160 32H96Q82 3\
+2 73 41Q64 50 64\
+ 64V320Q64 334 7\
+3 343Q82 352 96 \
+352H160Z\x22 fill=\x22\
+#DEDCDC\x22 transfo\
+rm=\x22translate(1.\
+32, 55.01) scale\
+(0.11985, -0.119\
+85)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\xc3\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M360 448Q370 44\
+8 377.0 441.0Q38\
+4 434 384 424V40\
+8Q384 398 377.0 \
+391.0Q370 384 36\
+0 384Q360 317 32\
+6.0 263.5Q292 21\
+0 239 192Q292 17\
+4 326.0 120.5Q36\
+0 67 360 0Q370 0\
+ 377.0 -7.0Q384 \
+-14 384 -24V-40Q\
+384 -50 377.0 -5\
+7.0Q370 -64 360 \
+-64H24Q14 -64 7.\
+0 -57.0Q0 -50 0 \
+-40V-24Q0 -14 7.\
+0 -7.0Q14 0 24 0\
+Q24 67 58.0 120.\
+5Q92 174 145 192\
+Q92 210 58.0 263\
+.5Q24 317 24 384\
+Q14 384 7.0 391.\
+0Q0 398 0 408V42\
+4Q0 434 7.0 441.\
+0Q14 448 24 448Z\
+M285 64Q272 100 \
+247.0 122.0Q222 \
+144 192.0 144.0Q\
+162 144 137.0 12\
+2.0Q112 100 99 6\
+4ZM285 320Q296 3\
+50 296 384H88Q88\
+ 350 99 320Z\x22 fi\
+ll=\x22#222020\x22 tra\
+nsform=\x22translat\
+e(8.00, 56.00) s\
+cale(0.12500, -0\
+.12500)\x22/>\x0a</svg\
+>\x0a\
+\x00\x00\x01\x17\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M73 409Q49 423 \
+25 410Q1 396 0 3\
+68V16Q1 -12 25 -\
+26Q49 -39 73 -25\
+L361 151Q383 165\
+ 384 192Q383 218\
+ 361 233L73 409Z\
+\x22 fill=\x22#222020\x22\
+ transform=\x22tran\
+slate(8.99, 55.0\
+1) scale(0.11985\
+, -0.11985)\x22/>\x0a<\
+/svg>\x0a\
+\x00\x00\x02]\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M128 448Q101 44\
+7 83 429Q65 411 \
+64 384V288H128V3\
+84H355L384 355V2\
+88H448V355Q448 3\
+81 429 400L400 4\
+29Q381 448 355 4\
+48H128ZM384 96V6\
+4V96V64V0H128V64\
+V80V96H384ZM448 \
+64H480H448H480Q4\
+94 64 503 73Q512\
+ 82 512 96V192Q5\
+11 219 493 237Q4\
+75 255 448 256H6\
+4Q37 255 19 237Q\
+1 219 0 192V96Q0\
+ 82 9 73Q18 64 3\
+2 64H64V0Q65 -27\
+ 83 -45Q101 -63 \
+128 -64H384Q411 \
+-63 429 -45Q447 \
+-27 448 0V64ZM43\
+2 200Q454 198 45\
+6 176Q454 154 43\
+2 152Q410 154 40\
+8 176Q410 198 43\
+2 200Z\x22 fill=\x22#2\
+22020\x22 transform\
+=\x22translate(1.32\
+, 55.01) scale(0\
+.11985, -0.11985\
+)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02w\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M96 320Q96 355 \
+113 384Q130 413 \
+160 431Q190 448 \
+224 448Q258 448 \
+288 431Q318 413 \
+335 384Q352 355 \
+352 320Q352 285 \
+335 256Q318 227 \
+288 209Q258 192 \
+224 192Q190 192 \
+160 209Q130 227 \
+113 256Q96 285 9\
+6 320ZM0 -34Q2 4\
+1 52 92Q103 142 \
+178 144H270Q345 \
+142 396 92Q446 4\
+1 448 -34Q448 -4\
+7 439 -55Q431 -6\
+4 418 -64H30Q17 \
+-64 9 -55Q0 -47 \
+0 -34ZM625 271 4\
+97 143 625 271 4\
+97 143Q480 129 4\
+63 143L399 207Q3\
+85 224 399 241Q4\
+16 255 433 241L4\
+80 194L591 305Q6\
+08 319 625 305Q6\
+39 288 625 271Z\x22\
+ fill=\x22#222020\x22 \
+transform=\x22trans\
+late(-6.35, 55.0\
+1) scale(0.11985\
+, -0.11985)\x22/>\x0a<\
+/svg>\x0a\
+\x00\x00\x02<\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M464 224H472H46\
+4H472Q494 226 49\
+6 248V376Q495 39\
+2 481 398Q467 40\
+4 455 393L413 35\
+1Q369 395 312 40\
+9Q255 423 199 40\
+9Q142 394 98 350\
+Q54 306 39 249Q2\
+5 192 39 135Q54 \
+78 98 34Q142 -10\
+ 199 -25Q256 -39\
+ 313 -25Q370 -10\
+ 414 34Q424 43 4\
+24 56Q424 69 414\
+ 79Q405 88 392 8\
+8Q379 88 369 79Q\
+320 32 256 32Q19\
+2 32 143 79Q96 1\
+28 96 192Q96 256\
+ 143 305Q192 352\
+ 255 352Q319 352\
+ 368 306L327 265\
+Q316 253 322 239\
+Q328 225 344 224\
+H464Z\x22 fill=\x22#DE\
+DCDC\x22 transform=\
+\x22translate(1.32,\
+ 55.01) scale(0.\
+11985, -0.11985)\
+\x22/>\x0a</svg>\x0a\
+\x00\x00\x01'\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M0 320Q1 347 19\
+ 365Q37 383 64 3\
+84H320Q347 383 3\
+65 365Q383 347 3\
+84 320V64Q383 37\
+ 365 19Q347 1 32\
+0 0H64Q37 1 19 1\
+9Q1 37 0 64V320Z\
+\x22 fill=\x22#DEDCDC\x22\
+ transform=\x22tran\
+slate(8.99, 55.0\
+1) scale(0.11985\
+, -0.11985)\x22/>\x0a<\
+/svg>\x0a\
+\x00\x00\x04\x17\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M512 192Q512 19\
+1 512 191Q512 19\
+0 512 189Q511 16\
+2 490 145Q470 12\
+8 442 128H344Q32\
+4 127 310 114Q29\
+7 100 296 80Q296\
+ 75 297 70Q300 5\
+6 307 42Q307 41 \
+308 40Q318 20 32\
+0 -2Q320 -26 305\
+ -44Q291 -62 267\
+ -64Q261 -64 256\
+ -64Q184 -63 127\
+ -29Q69 5 35 63Q\
+1 120 0 192Q1 26\
+4 35 321Q69 379 \
+127 413Q184 447 \
+256 448Q328 447 \
+385 413Q443 379 \
+477 321Q511 264 \
+512 192ZM128 160\
+Q128 174 119 183\
+Q110 192 96 192Q\
+82 192 73 183Q64\
+ 174 64 160Q64 1\
+46 73 137Q82 128\
+ 96 128Q110 128 \
+119 137Q128 146 \
+128 160ZM128 256\
+Q142 256 151 265\
+Q160 274 160 288\
+Q160 302 151 311\
+Q142 320 128 320\
+Q114 320 105 311\
+Q96 302 96 288Q9\
+6 274 105 265Q11\
+4 256 128 256ZM2\
+88 352Q288 366 2\
+79 375Q270 384 2\
+56 384Q242 384 2\
+33 375Q224 366 2\
+24 352Q224 338 2\
+33 329Q242 320 2\
+56 320Q270 320 2\
+79 329Q288 338 2\
+88 352ZM384 256Q\
+398 256 407 265Q\
+416 274 416 288Q\
+416 302 407 311Q\
+398 320 384 320Q\
+370 320 361 311Q\
+352 302 352 288Q\
+352 274 361 265Q\
+370 256 384 256Z\
+\x22 fill=\x22#222020\x22\
+ transform=\x22tran\
+slate(1.32, 55.0\
+1) scale(0.11985\
+, -0.11985)\x22/>\x0a<\
+/svg>\x0a\
+\x00\x00\x02\x06\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M352 304Q353 33\
+8 375 361Q398 38\
+3 432 384Q466 38\
+3 489 361Q511 33\
+8 512 304V256Q51\
+2 242 521 233Q53\
+0 224 544 224Q55\
+8 224 567 233Q57\
+6 242 576 256V30\
+4Q574 365 534 40\
+6Q493 446 432 44\
+8Q371 446 330 40\
+6Q290 365 288 30\
+4V256H64Q37 255 \
+19 237Q1 219 0 1\
+92V0Q1 -27 19 -4\
+5Q37 -63 64 -64H\
+384Q411 -63 429 \
+-45Q447 -27 448 \
+0V192Q447 219 42\
+9 237Q411 255 38\
+4 256H352V304Z\x22 \
+fill=\x22#222020\x22 t\
+ransform=\x22transl\
+ate(-2.52, 55.01\
+) scale(0.11985,\
+ -0.11985)\x22/>\x0a</\
+svg>\x0a\
+\x00\x00\x01\x8f\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M498 442Q514 43\
+1 512 411L448 -5\
+Q445 -20 432 -28\
+Q418 -35 404 -29\
+L284 20L216 -54Q\
+200 -69 180 -62Q\
+161 -53 160 -32V\
+52Q160 58 164 62\
+L332 245Q340 256\
+ 331 267Q321 276\
+ 309 268L106 87L\
+18 131Q1 140 0 1\
+59Q0 178 16 188L\
+464 444Q482 453 \
+498 442Z\x22 fill=\x22\
+#222020\x22 transfo\
+rm=\x22translate(1.\
+32, 55.01) scale\
+(0.11985, -0.119\
+85)\x22/>\x0a</svg>\x0a\
+\x00\x00\x03\xab\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M96 448Q82 448 \
+73 439Q64 430 64\
+ 416V320H128V416\
+Q128 430 119 439\
+Q110 448 96 448Z\
+M288 448Q274 448\
+ 265 439Q256 430\
+ 256 416V320H320\
+V416Q320 430 311\
+ 439Q302 448 288\
+ 448ZM32 288Q18 \
+288 9 279Q0 270 \
+0 256Q0 242 9 23\
+3Q18 224 32 224V\
+192Q33 133 69 90\
+Q104 47 160 35V-\
+32Q160 -46 169 -\
+55Q178 -64 192 -\
+64Q206 -64 215 -\
+55Q224 -46 224 -\
+32V35Q243 39 259\
+ 47Q256 63 256 8\
+0Q257 141 292 18\
+7Q327 232 383 24\
+9Q384 253 384 25\
+6Q384 270 375 27\
+9Q366 288 352 28\
+8H32ZM432 -64Q47\
+1 -64 504 -45Q53\
+7 -26 557 8Q576 \
+42 576 80Q576 11\
+8 557 152Q537 18\
+6 504 205Q471 22\
+4 432 224Q393 22\
+4 360 205Q327 18\
+6 307 152Q288 11\
+8 288 80Q288 42 \
+307 8Q327 -26 36\
+0 -45Q393 -64 43\
+2 -64ZM432 32Q45\
+4 30 456 8Q454 -\
+14 432 -16Q410 -\
+14 408 8Q410 30 \
+432 32ZM432 176Q\
+447 175 448 160V\
+80Q447 65 432 64\
+Q417 65 416 80V1\
+60Q417 175 432 1\
+76Z\x22 fill=\x22#2220\
+20\x22 transform=\x22t\
+ranslate(-2.52, \
+55.01) scale(0.1\
+1985, -0.11985)\x22\
+/>\x0a</svg>\x0a\
+\x00\x00\x04\x0e\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M39 443Q20 455 \
+5 439Q-7 420 9 4\
+05L601 -59Q620 -\
+71 635 -55Q647 -\
+36 631 -21L526 6\
+1Q555 92 575 124\
+Q595 155 606 180\
+Q610 192 606 204\
+Q594 232 571 267\
+Q548 302 513 335\
+Q477 369 429 392\
+Q381 415 320 416\
+Q269 415 226 399\
+Q184 382 151 355\
+L39 443ZM190 325\
+Q244 366 320 368\
+Q369 367 409 348\
+Q449 330 480 300\
+Q509 273 529 244\
+Q548 215 559 192\
+Q549 171 531 144\
+Q513 117 488 91L\
+434 133Q448 160 \
+448 192Q447 246 \
+411 283Q374 319 \
+320 320Q271 319 \
+236 289L190 325Z\
+M395 164 313 228\
+ 395 164 313 228\
+Q320 241 320 256\
+Q320 264 318 272\
+Q319 272 320 272\
+Q354 271 377 249\
+Q399 226 400 192\
+Q400 177 395 164\
+ZM404 33Q366 17 \
+320 16Q271 17 23\
+1 36Q191 54 160 \
+84Q131 111 111 1\
+40Q92 169 81 192\
+Q94 221 121 257L\
+83 286Q49 240 35\
+ 204Q30 192 35 1\
+80Q46 152 69 117\
+Q92 82 128 49Q16\
+3 15 211 -8Q259 \
+-31 320 -32Q392 \
+-30 446 0L404 33\
+ZM192 192Q193 13\
+8 229 101Q266 65\
+ 320 64Q340 64 3\
+58 70L302 114Q26\
+5 123 248 156L19\
+2 200Q192 196 19\
+2 192Z\x22 fill=\x22#D\
+EDCDC\x22 transform\
+=\x22translate(-6.7\
+9, 55.27) scale(\
+0.12121, -0.1212\
+1)\x22/>\x0a</svg>\x0a\
+\x00\x00\x017\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M4 393Q15 415 4\
+0 416H472Q497 41\
+5 508 393Q518 37\
+0 503 351L320 12\
+7V0Q319 -19 302 \
+-29Q285 -37 269 \
+-26L205 22Q192 3\
+2 192 48V127L9 3\
+51Q-6 370 4 393Z\
+\x22 fill=\x22#222020\x22\
+ transform=\x22tran\
+slate(1.32, 55.0\
+1) scale(0.11985\
+, -0.11985)\x22/>\x0a<\
+/svg>\x0a\
+\x00\x00\x03\xab\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M96 448Q82 448 \
+73 439Q64 430 64\
+ 416V320H128V416\
+Q128 430 119 439\
+Q110 448 96 448Z\
+M288 448Q274 448\
+ 265 439Q256 430\
+ 256 416V320H320\
+V416Q320 430 311\
+ 439Q302 448 288\
+ 448ZM32 288Q18 \
+288 9 279Q0 270 \
+0 256Q0 242 9 23\
+3Q18 224 32 224V\
+192Q33 133 69 90\
+Q104 47 160 35V-\
+32Q160 -46 169 -\
+55Q178 -64 192 -\
+64Q206 -64 215 -\
+55Q224 -46 224 -\
+32V35Q243 39 259\
+ 47Q256 63 256 8\
+0Q257 141 292 18\
+7Q327 232 383 24\
+9Q384 253 384 25\
+6Q384 270 375 27\
+9Q366 288 352 28\
+8H32ZM432 -64Q47\
+1 -64 504 -45Q53\
+7 -26 557 8Q576 \
+42 576 80Q576 11\
+8 557 152Q537 18\
+6 504 205Q471 22\
+4 432 224Q393 22\
+4 360 205Q327 18\
+6 307 152Q288 11\
+8 288 80Q288 42 \
+307 8Q327 -26 36\
+0 -45Q393 -64 43\
+2 -64ZM432 32Q45\
+4 30 456 8Q454 -\
+14 432 -16Q410 -\
+14 408 8Q410 30 \
+432 32ZM432 176Q\
+447 175 448 160V\
+80Q447 65 432 64\
+Q417 65 416 80V1\
+60Q417 175 432 1\
+76Z\x22 fill=\x22#DEDC\
+DC\x22 transform=\x22t\
+ranslate(-2.52, \
+55.01) scale(0.1\
+1985, -0.11985)\x22\
+/>\x0a</svg>\x0a\
+\x00\x00\x03\xef\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M64 368Q49 367 \
+48 352V32Q49 17 \
+64 16H512Q527 17\
+ 528 32V352Q527 \
+367 512 368H64ZM\
+0 352Q1 379 19 3\
+97Q37 415 64 416\
+H512Q539 415 557\
+ 397Q575 379 576\
+ 352V32Q575 5 55\
+7 -13Q539 -31 51\
+2 -32H64Q37 -31 \
+19 -13Q1 5 0 32V\
+352ZM96 288Q96 3\
+02 105 311Q114 3\
+20 128 320Q142 3\
+20 151 311Q160 3\
+02 160 288Q160 2\
+74 151 265Q142 2\
+56 128 256Q114 2\
+56 105 265Q96 27\
+4 96 288ZM200 28\
+8Q202 310 224 31\
+2H448Q470 310 47\
+2 288Q470 266 44\
+8 264H224Q202 26\
+6 200 288ZM200 1\
+92Q202 214 224 2\
+16H448Q470 214 4\
+72 192Q470 170 4\
+48 168H224Q202 1\
+70 200 192ZM200 \
+96Q202 118 224 1\
+20H448Q470 118 4\
+72 96Q470 74 448\
+ 72H224Q202 74 2\
+00 96ZM128 160Q1\
+14 160 105 169Q9\
+6 178 96 192Q96 \
+206 105 215Q114 \
+224 128 224Q142 \
+224 151 215Q160 \
+206 160 192Q160 \
+178 151 169Q142 \
+160 128 160ZM96 \
+96Q96 110 105 11\
+9Q114 128 128 12\
+8Q142 128 151 11\
+9Q160 110 160 96\
+Q160 82 151 73Q1\
+42 64 128 64Q114\
+ 64 105 73Q96 82\
+ 96 96Z\x22 fill=\x22#\
+222020\x22 transfor\
+m=\x22translate(-2.\
+91, 55.27) scale\
+(0.12121, -0.121\
+21)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\xe1\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M256 -64Q326 -6\
+3 384 -30Q442 4 \
+478 64Q512 125 5\
+12 192Q512 259 4\
+78 320Q442 380 3\
+84 414Q326 447 2\
+56 448Q186 447 1\
+28 414Q70 380 34\
+ 320Q0 259 0 192\
+Q0 125 34 64Q70 \
+4 128 -30Q186 -6\
+3 256 -64ZM170 2\
+83Q176 300 190 3\
+10Q204 320 223 3\
+20H281Q308 319 3\
+26 301Q343 284 3\
+44 257Q343 221 3\
+12 202L280 184Q2\
+78 162 256 160Q2\
+34 162 232 184V1\
+97Q232 211 244 2\
+18L288 244Q296 2\
+48 296 257Q295 2\
+71 281 272H223Q2\
+17 272 215 267V2\
+65Q205 245 184 2\
+51Q164 260 169 2\
+81L170 283ZM224 \
+96Q224 110 233 1\
+19Q242 128 256 1\
+28Q270 128 279 1\
+19Q288 110 288 9\
+6Q288 82 279 73Q\
+270 64 256 64Q24\
+2 64 233 73Q224 \
+82 224 96Z\x22 fill\
+=\x22#222020\x22 trans\
+form=\x22translate(\
+1.32, 55.01) sca\
+le(0.11985, -0.1\
+1985)\x22/>\x0a</svg>\x0a\
+\
+\x00\x00\x03\x0f\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M224 188H225Q24\
+8 187 264.5 171.\
+0Q281 155 281.0 \
+131.5Q281 108 26\
+4.5 91.5Q248 75 \
+225 75V94Q240 94\
+ 250.5 105.0Q261\
+ 116 261.0 131.0\
+Q261 146 250.5 1\
+57.0Q240 168 225\
+ 169H208L206 185\
+Q204 200 192.5 2\
+11.0Q181 222 165\
+.5 224.5Q150 227\
+ 136.5 219.0Q123\
+ 211 117 197L111\
+ 183L95 186Q90 1\
+87 85 188Q65 188\
+ 52 174Q42 164 3\
+9.0 150.0Q36 136\
+ 41.5 123.0Q47 1\
+10 59.0 102.0Q71\
+ 94 85 94H94V75H\
+85Q71 75 58.0 80\
+.5Q45 86 36 97Q2\
+4 110 20.5 127.5\
+Q17 145 22.5 162\
+.0Q28 179 41.5 1\
+90.5Q55 202 72 2\
+05Q86 208 100 20\
+4Q109 224 128.0 \
+235.0Q147 246 16\
+8.5 243.0Q190 24\
+0 205.5 224.5Q22\
+1 209 224 188ZM1\
+26 91 150 67V169\
+H169V68L193 91L2\
+06 78L166 38H153\
+L113 78Z\x22 fill=\x22\
+#DEDCDC\x22 transfo\
+rm=\x22translate(0.\
+00, 64.00) scale\
+(0.21333, -0.213\
+33)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01X\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M0 384Q1 411 19\
+ 429Q37 447 64 4\
+48H224V320Q224 3\
+06 233 297Q242 2\
+88 256 288H384V0\
+Q383 -27 365 -45\
+Q347 -63 320 -64\
+H64Q37 -63 19 -4\
+5Q1 -27 0 0V384Z\
+M384 320H256H384\
+H256V448L384 320\
+Z\x22 fill=\x22#DEDCDC\
+\x22 transform=\x22tra\
+nslate(8.99, 55.\
+01) scale(0.1198\
+5, -0.11985)\x22/>\x0a\
+</svg>\x0a\
+\x00\x00\x01\xb4\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M48 384Q28 383 \
+14 370Q1 356 0 3\
+36V48Q1 28 14 14\
+Q28 1 48 0H80Q10\
+0 1 114 14Q127 2\
+8 128 48V336Q127\
+ 356 114 370Q100\
+ 383 80 384H48ZM\
+240 384Q220 383 \
+206 370Q193 356 \
+192 336V48Q193 2\
+8 206 14Q220 1 2\
+40 0H272Q292 1 3\
+06 14Q319 28 320\
+ 48V336Q319 356 \
+306 370Q292 383 \
+272 384H240Z\x22 fi\
+ll=\x22#DEDCDC\x22 tra\
+nsform=\x22translat\
+e(12.82, 55.01) \
+scale(0.11985, -\
+0.11985)\x22/>\x0a</sv\
+g>\x0a\
+\x00\x00\x01\xfa\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M336 96Q411 98 \
+460 148Q510 197 \
+512 272Q510 347 \
+460 396Q411 446 \
+336 448Q261 446 \
+212 396Q162 347 \
+160 272Q160 244 \
+168 218L7 57Q0 5\
+0 0 40V-40Q2 -62\
+ 24 -64H104Q126 \
+-62 128 -40V0H16\
+8Q190 2 192 24V6\
+4H232Q242 64 249\
+ 71L282 104Q308 \
+96 336 96ZM376 3\
+52Q399 351 411 3\
+32Q421 312 411 2\
+92Q399 273 376 2\
+72Q353 273 341 2\
+92Q331 312 341 3\
+32Q353 351 376 3\
+52Z\x22 fill=\x22#DEDC\
+DC\x22 transform=\x22t\
+ranslate(1.32, 5\
+5.01) scale(0.11\
+985, -0.11985)\x22/\
+>\x0a</svg>\x0a\
+\x00\x00\x02\x94\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M135 430Q144 44\
+7 164 448H284Q30\
+4 447 313 430L32\
+0 416H416Q430 41\
+6 439 407Q448 39\
+8 448 384Q448 37\
+0 439 361Q430 35\
+2 416 352H32Q18 \
+352 9 361Q0 370 \
+0 384Q0 398 9 40\
+7Q18 416 32 416H\
+128L135 430ZM32 \
+320H416H32H416V0\
+Q415 -27 397 -45\
+Q379 -63 352 -64\
+H96Q69 -63 51 -4\
+5Q33 -27 32 0V32\
+0ZM128 256Q113 2\
+55 112 240V16Q11\
+3 1 128 0Q143 1 \
+144 16V240Q143 2\
+55 128 256ZM224 \
+256Q209 255 208 \
+240V16Q209 1 224\
+ 0Q239 1 240 16V\
+240Q239 255 224 \
+256ZM320 256Q305\
+ 255 304 240V16Q\
+305 1 320 0Q335 \
+1 336 16V240Q335\
+ 255 320 256Z\x22 f\
+ill=\x22#222020\x22 tr\
+ansform=\x22transla\
+te(5.15, 55.01) \
+scale(0.11985, -\
+0.11985)\x22/>\x0a</sv\
+g>\x0a\
+\x00\x00\x04\x0e\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M39 443Q20 455 \
+5 439Q-7 420 9 4\
+05L601 -59Q620 -\
+71 635 -55Q647 -\
+36 631 -21L526 6\
+1Q555 92 575 124\
+Q595 155 606 180\
+Q610 192 606 204\
+Q594 232 571 267\
+Q548 302 513 335\
+Q477 369 429 392\
+Q381 415 320 416\
+Q269 415 226 399\
+Q184 382 151 355\
+L39 443ZM190 325\
+Q244 366 320 368\
+Q369 367 409 348\
+Q449 330 480 300\
+Q509 273 529 244\
+Q548 215 559 192\
+Q549 171 531 144\
+Q513 117 488 91L\
+434 133Q448 160 \
+448 192Q447 246 \
+411 283Q374 319 \
+320 320Q271 319 \
+236 289L190 325Z\
+M395 164 313 228\
+ 395 164 313 228\
+Q320 241 320 256\
+Q320 264 318 272\
+Q319 272 320 272\
+Q354 271 377 249\
+Q399 226 400 192\
+Q400 177 395 164\
+ZM404 33Q366 17 \
+320 16Q271 17 23\
+1 36Q191 54 160 \
+84Q131 111 111 1\
+40Q92 169 81 192\
+Q94 221 121 257L\
+83 286Q49 240 35\
+ 204Q30 192 35 1\
+80Q46 152 69 117\
+Q92 82 128 49Q16\
+3 15 211 -8Q259 \
+-31 320 -32Q392 \
+-30 446 0L404 33\
+ZM192 192Q193 13\
+8 229 101Q266 65\
+ 320 64Q340 64 3\
+58 70L302 114Q26\
+5 123 248 156L19\
+2 200Q192 196 19\
+2 192Z\x22 fill=\x22#2\
+22020\x22 transform\
+=\x22translate(-6.7\
+9, 55.27) scale(\
+0.12121, -0.1212\
+1)\x22/>\x0a</svg>\x0a\
+\x00\x00\x01\xfb\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M144 304Q145 33\
+8 167 361Q190 38\
+3 224 384Q248 38\
+4 267 371Q286 35\
+9 296 338Q302 32\
+6 314 322Q327 31\
+8 339 323Q351 32\
+9 355 341Q360 35\
+3 354 366Q336 40\
+3 302 425Q268 44\
+7 224 448Q163 44\
+6 122 406Q82 365\
+ 80 304V256H64Q3\
+7 255 19 237Q1 2\
+19 0 192V0Q1 -27\
+ 19 -45Q37 -63 6\
+4 -64H384Q411 -6\
+3 429 -45Q447 -2\
+7 448 0V192Q447 \
+219 429 237Q411 \
+255 384 256H144V\
+304Z\x22 fill=\x22#222\
+020\x22 transform=\x22\
+translate(5.15, \
+55.01) scale(0.1\
+1985, -0.11985)\x22\
+/>\x0a</svg>\x0a\
+\x00\x00\x04`\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M288 368Q239 36\
+7 199 348Q159 33\
+0 128 300Q99 273\
+ 79 244Q60 215 4\
+9 192Q60 169 79 \
+140Q99 111 128 8\
+4Q159 54 199 36Q\
+239 17 288 16Q33\
+7 17 377 36Q417 \
+54 448 84Q477 11\
+1 497 140Q516 16\
+9 527 192Q516 21\
+5 497 244Q477 27\
+3 448 300Q417 33\
+0 377 348Q337 36\
+7 288 368ZM95 33\
+5Q131 369 179 39\
+2Q227 415 288 41\
+6Q349 415 397 39\
+2Q445 369 481 33\
+5Q516 302 539 26\
+7Q562 232 574 20\
+4Q579 192 574 18\
+0Q562 152 539 11\
+7Q516 82 481 49Q\
+445 15 397 -8Q34\
+9 -31 288 -32Q22\
+7 -31 179 -8Q131\
+ 15 95 49Q60 82 \
+37 117Q14 152 3 \
+180Q-2 192 3 204\
+Q14 232 37 267Q6\
+0 302 95 335ZM28\
+8 112Q322 113 34\
+5 135Q367 158 36\
+8 192Q367 226 34\
+5 249Q322 271 28\
+8 272Q287 272 28\
+7 272Q287 272 28\
+6 272Q288 264 28\
+8 256Q287 229 26\
+9 211Q251 193 22\
+4 192Q216 192 20\
+8 194Q208 193 20\
+8 193Q208 193 20\
+8 192Q209 158 23\
+1 135Q254 113 28\
+8 112ZM288 320Q3\
+23 320 352 303Q3\
+81 286 399 256Q4\
+16 226 416 192Q4\
+16 158 399 128Q3\
+81 98 352 81Q323\
+ 64 288 64Q253 6\
+4 224 81Q195 98 \
+177 128Q160 158 \
+160 192Q160 226 \
+177 256Q195 286 \
+224 303Q253 320 \
+288 320Z\x22 fill=\x22\
+#DEDCDC\x22 transfo\
+rm=\x22translate(-2\
+.91, 55.27) scal\
+e(0.12121, -0.12\
+121)\x22/>\x0a</svg>\x0a\
+\x00\x00\x02\x19\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M288 448H160H28\
+8H128Q114 448 10\
+5 439Q96 430 96 \
+416Q96 402 105 3\
+93Q114 384 128 3\
+84V251Q128 233 1\
+19 218L10 42Q0 2\
+5 0 5Q1 -24 20 -\
+44Q40 -63 69 -64\
+H379Q408 -63 428\
+ -44Q447 -24 448\
+ 5Q448 25 438 42\
+L330 218Q320 233\
+ 320 251V384Q334\
+ 384 343 393Q352\
+ 402 352 416Q352\
+ 430 343 439Q334\
+ 448 320 448H288\
+ZM192 251V384V25\
+1V384H256V251Q25\
+6 215 275 184L31\
+0 128H139L173 18\
+4Q192 215 192 25\
+1Z\x22 fill=\x22#DEDCD\
+C\x22 transform=\x22tr\
+anslate(5.15, 55\
+.01) scale(0.119\
+85, -0.11985)\x22/>\
+\x0a</svg>\x0a\
+\x00\x00\x01\xed\
+<\
+svg xmlns=\x22http:\
+//w3.org\x22 width=\
+\x2264\x22 height=\x2264\x22\
+ viewBox=\x220 0 64\
+ 64\x22>\x0a  <path d=\
+\x22M256 448Q263 44\
+8 269 445L458 36\
+5Q475 358 485 34\
+3Q496 328 496 30\
+8Q497 257 479 18\
+8Q461 119 414 54\
+Q368 -12 282 -55\
+Q256 -67 230 -55\
+Q144 -12 98 54Q5\
+1 119 33 188Q15 \
+257 16 308Q16 32\
+8 27 343Q37 358 \
+54 365L243 445Q2\
+49 448 256 448ZM\
+256 381V3V381V3Q\
+324 38 363 92Q40\
+1 146 417 203Q43\
+2 261 432 307L25\
+6 381Q256 381 25\
+6 381Q256 381 25\
+6 381Z\x22 fill=\x22#D\
+EDCDC\x22 transform\
+=\x22translate(1.32\
+, 55.01) scale(0\
+.11985, -0.11985\
+)\x22/>\x0a</svg>\x0a\
 "
 
 qt_resource_name = b"\
@@ -394790,6 +387758,10 @@ qt_resource_name = b"\
 \x0fy0\xe7\
 \x00d\
 \x00a\x00r\x00k\x00-\x00z\x00o\x00o\x00m\x00-\x00i\x00n\x00.\x00s\x00v\x00g\
+\x00\x0f\
+\x04\xbf~\x87\
+\x00d\
+\x00a\x00r\x00k\x00-\x00u\x00p\x00l\x00o\x00a\x00d\x00.\x00s\x00v\x00g\
 \x00\x11\
 \x05\x81\xb5\xa7\
 \x00l\
@@ -395335,6 +388307,10 @@ qt_resource_name = b"\
 \x00l\
 \x00i\x00g\x00h\x00t\x00-\x00u\x00n\x00d\x00e\x00r\x00-\x00r\x00e\x00v\x00i\x00e\
 \x00w\x00.\x00s\x00v\x00g\
+\x00\x10\
+\x0b\x82k\xc7\
+\x00l\
+\x00i\x00g\x00h\x00t\x00-\x00u\x00p\x00l\x00o\x00a\x00d\x00.\x00s\x00v\x00g\
 \x00\x15\
 \x0b\xae>\x87\
 \x00l\
@@ -395505,9 +388481,9 @@ qt_resource_name = b"\
 qt_resource_struct = b"\
 \x00\x00\x00\x00\x00\x02\x00\x00\x00\x03\x00\x00\x00\x01\
 \x00\x00\x00\x00\x00\x00\x00\x00\
-\x00\x00\x00 \x00\x02\x00\x00\x00\x03\x00\x00\x00\xbe\
+\x00\x00\x00 \x00\x02\x00\x00\x00\x03\x00\x00\x00\xc0\
 \x00\x00\x00\x00\x00\x00\x00\x00\
-\x00\x00\x00\x00\x00\x02\x00\x00\x00\xae\x00\x00\x00\x10\
+\x00\x00\x00\x00\x00\x02\x00\x00\x00\xb0\x00\x00\x00\x10\
 \x00\x00\x00\x00\x00\x00\x00\x00\
 \x00\x00\x00\x10\x00\x02\x00\x00\x00\x0c\x00\x00\x00\x04\
 \x00\x00\x00\x00\x00\x00\x00\x00\
@@ -395536,353 +388512,357 @@ qt_resource_struct = b"\
 \x00\x00\x02t\x00\x00\x00\x00\x00\x01\x00F\xebS\
 \x00\x00\x01\x9ec\x88\xd0}\
 \x00\x00\x02\x9c\x00\x00\x00\x00\x00\x01\x00\x5c\xd3\x99\
-\x00\x00\x01\xa2\x9d\x03\xad}\
-\x00\x00\x0a|\x00\x00\x00\x00\x00\x01\x00]\xc5\xde\
-\x00\x00\x01\xa2\x9d\x03\xadq\
-\x00\x00\x04\xb2\x00\x00\x00\x00\x00\x01\x00]\x12\xa6\
-\x00\x00\x01\xa2\x9d\x03\xadG\
-\x00\x00\x0e\x92\x00\x00\x00\x00\x00\x01\x00^;\x85\
-\x00\x00\x01\xa2\x9d\x03\xad\x8d\
-\x00\x00\x12\x02\x00\x00\x00\x00\x00\x01\x00^\x98\xc5\
-\x00\x00\x01\xa2\x9d\x03\xadk\
-\x00\x00\x0d\x8c\x00\x00\x00\x00\x00\x01\x00^\x1b\xf0\
-\x00\x00\x01\xa2\x9d\x03\xadD\
-\x00\x00\x0cx\x00\x00\x00\x00\x00\x01\x00]\xf7(\
-\x00\x00\x01\xa2\x9d\x03\xadx\
-\x00\x00\x15\x02\x00\x00\x00\x00\x00\x01\x00^\xf9Y\
-\x00\x00\x01\xa2\x9d\x03\xad\x94\
-\x00\x00\x1a:\x00\x00\x00\x00\x00\x01\x00_\x9a\xfe\
-\x00\x00\x01\xa2\x9d\x03\xad\x95\
-\x00\x00\x0c,\x00\x00\x00\x00\x00\x01\x00]\xf1\xea\
-\x00\x00\x01\xa2\x9d\x03\xadV\
-\x00\x00\x16x\x00\x00\x00\x00\x00\x01\x00_(\xa2\
-\x00\x00\x01\xa2\x9d\x03\xad\x83\
-\x00\x00\x09\x04\x00\x00\x00\x00\x00\x01\x00]\x96\x97\
-\x00\x00\x01\xa2\x9d\x03\xad`\
-\x00\x00\x1c\xf4\x00\x00\x00\x00\x00\x01\x00_\xf1\x0d\
-\x00\x00\x01\xa2\x9d\x03\xadC\
-\x00\x00\x18f\x00\x04\x00\x00\x00\x01\x00_g\xc4\
-\x00\x00\x01\xa2\x9d\x03\xad\x91\
-\x00\x00\x1f\x8c\x00\x00\x00\x00\x00\x01\x00`9X\
-\x00\x00\x01\xa2\x9d\x03\xad\x8a\
-\x00\x00\x0f\xe8\x00\x00\x00\x00\x00\x01\x00^\x5c\xf9\
-\x00\x00\x01\xa2\x9d\x03\xad\x95\
-\x00\x00\x09H\x00\x00\x00\x00\x00\x01\x00]\x9b\xd5\
-\x00\x00\x01\xa2\x9d\x03\xad\x84\
-\x00\x00\x0e\xc2\x00\x00\x00\x00\x00\x01\x00^@\xc3\
-\x00\x00\x01\xa2\x9d\x03\xadp\
-\x00\x00\x1a\xc6\x00\x00\x00\x00\x00\x01\x00_\xaa\xca\
-\x00\x00\x01\xa2\x9d\x03\xadO\
-\x00\x00\x03\x86\x00\x00\x00\x00\x00\x01\x00\x5c\xed\xda\
-\x00\x00\x01\xa2\x9d\x03\xad\x90\
-\x00\x00\x1d\x8c\x00\x00\x00\x00\x00\x01\x00_\xfd\x88\
-\x00\x00\x01\xa2\x9d\x03\xadt\
-\x00\x00\x0a\x5c\x00\x00\x00\x00\x00\x01\x00]\xc0\x9e\
-\x00\x00\x01\xa2\x9d\x03\xadt\
-\x00\x00\x1fL\x00\x00\x00\x00\x00\x01\x00`.\xd0\
-\x00\x00\x01\xa2\x9d\x03\xadp\
-\x00\x00\x17\xca\x00\x00\x00\x00\x00\x01\x00_X\x01\
-\x00\x00\x01\xa2\x9d\x03\xad|\
-\x00\x00\x13f\x00\x00\x00\x00\x00\x01\x00^\xc4\xc4\
-\x00\x00\x01\xa2\x9d\x03\xad\x93\
-\x00\x00\x06X\x00\x04\x00\x00\x00\x01\x00]Lk\
-\x00\x00\x01\xa2\x9d\x03\xad~\
-\x00\x00\x0a\xce\x00\x04\x00\x00\x00\x01\x00]\xd0^\
-\x00\x00\x01\xa2\x9d\x03\xad\x91\
-\x00\x00\x0d\xb0\x00\x00\x00\x00\x00\x01\x00^!2\
-\x00\x00\x01\xa2\x9d\x03\xad[\
-\x00\x00\x0e\x08\x00\x00\x00\x00\x00\x01\x00^+\xb9\
-\x00\x00\x01\xa2\x9d\x03\xadh\
-\x00\x00\x17\x80\x00\x00\x00\x00\x00\x01\x00_Ms\
-\x00\x00\x01\xa2\x9d\x03\xadw\
-\x00\x00\x15~\x00\x00\x00\x00\x00\x01\x00_\x09\x1b\
-\x00\x00\x01\xa2\x9d\x03\xad\x8e\
-\x00\x00\x14\xe2\x00\x00\x00\x00\x00\x01\x00^\xf4\x19\
-\x00\x00\x01\xa2\x9d\x03\xad\x81\
-\x00\x00\x0bf\x00\x00\x00\x00\x00\x01\x00]\xdc\xdd\
-\x00\x00\x01\xa2\x9d\x03\xad\x8a\
-\x00\x00\x0d\x12\x00\x00\x00\x00\x00\x01\x00^\x0c-\
-\x00\x00\x01\xa2\x9d\x03\xadc\
-\x00\x00\x0dl\x00\x00\x00\x00\x00\x01\x00^\x16\xae\
-\x00\x00\x01\xa2\x9d\x03\xadz\
-\x00\x00\x176\x00\x00\x00\x00\x00\x01\x00_B\xf3\
-\x00\x00\x01\xa2\x9d\x03\xadN\
-\x00\x00\x08\xe4\x00\x00\x00\x00\x00\x01\x00]\x91V\
-\x00\x00\x01\xa2\x9d\x03\xad\x85\
-\x00\x00\x03V\x00\x00\x00\x00\x00\x01\x00\x5c\xe8\x99\
-\x00\x00\x01\xa2\x9d\x03\xadm\
-\x00\x00\x1e\xd6\x00\x00\x00\x00\x00\x01\x00`\x22T\
-\x00\x00\x01\xa2\x9d\x03\xad>\
-\x00\x00\x14P\x00\x00\x00\x00\x00\x01\x00^\xdf\x17\
-\x00\x00\x01\xa2\x9d\x03\xadW\
-\x00\x00\x0f\x5c\x00\x00\x00\x00\x00\x01\x00^P\x81\
-\x00\x00\x01\xa2\x9d\x03\xadX\
-\x00\x00\x14\x98\x00\x00\x00\x00\x00\x01\x00^\xe9\x99\
-\x00\x00\x01\xa2\x9d\x03\xad6\
-\x00\x00\x1e@\x00\x00\x00\x00\x00\x01\x00`\x0dP\
-\x00\x00\x01\xa2\x9d\x03\xad\x84\
-\x00\x00\x1d\xd2\x00\x00\x00\x00\x00\x01\x00`\x02\xca\
-\x00\x00\x01\xa2\x9d\x03\xada\
-\x00\x00\x0b\xa8\x00\x00\x00\x00\x00\x01\x00]\xe2)\
-\x00\x00\x01\xa2\x9d\x03\xadP\
-\x00\x00\x0e\xf4\x00\x00\x00\x00\x00\x01\x00^F\x03\
-\x00\x00\x01\xa2\x9d\x03\xadY\
-\x00\x00\x08z\x00\x00\x00\x00\x00\x01\x00]\x86\xd8\
-\x00\x00\x01\xa2\x9d\x03\xad\x80\
-\x00\x00\x09j\x00\x00\x00\x00\x00\x01\x00]\xa1\x15\
-\x00\x00\x01\xa2\x9d\x03\xadX\
-\x00\x00\x17\xa8\x00\x00\x00\x00\x00\x01\x00_R\xb5\
-\x00\x00\x01\xa2\x9d\x03\xadK\
-\x00\x00\x1c\xcc\x00\x00\x00\x00\x00\x01\x00_\xeb\xcd\
-\x00\x00\x01\xa2\x9d\x03\xad>\
-\x00\x00\x11t\x00\x00\x00\x00\x00\x01\x00^\x89\x01\
-\x00\x00\x01\xa2\x9d\x03\xad[\
-\x00\x00\x17`\x00\x00\x00\x00\x00\x01\x00_H3\
-\x00\x00\x01\xa2\x9d\x03\xadj\
-\x00\x00\x1df\x00\x00\x00\x00\x00\x01\x00_\xf8H\
-\x00\x00\x01\xa2\x9d\x03\xadg\
-\x00\x00\x09\xf4\x00\x00\x00\x00\x00\x01\x00]\xb0\xd8\
-\x00\x00\x01\xa2\x9d\x03\xadx\
-\x00\x00\x14\xb8\x00\x00\x00\x00\x00\x01\x00^\xee\xd9\
-\x00\x00\x01\xa2\x9d\x03\xadn\
-\x00\x00\x07`\x00\x04\x00\x00\x00\x01\x00]h\xa1\
-\x00\x00\x01\xa2\x9d\x03\xadi\
-\x00\x00\x0a:\x00\x00\x00\x00\x00\x01\x00]\xbbZ\
-\x00\x00\x01\xa2\x9d\x03\xad|\
-\x00\x00\x10\xa8\x00\x00\x00\x00\x00\x01\x00^s\xf2\
-\x00\x00\x01\xa2\x9d\x03\xad\x8c\
-\x00\x00\x16\xe2\x00\x00\x00\x00\x00\x01\x00_8q\
-\x00\x00\x01\xa2\x9d\x03\xad^\
-\x00\x00\x16\xa0\x00\x00\x00\x00\x00\x01\x00_-\xe4\
-\x00\x00\x01\xa2\x9d\x03\xadB\
-\x00\x00\x1cx\x00\x00\x00\x00\x00\x01\x00_\xe1K\
-\x00\x00\x01\xa2\x9d\x03\xad^\
-\x00\x00\x0e.\x00\x00\x00\x00\x00\x01\x00^1\x05\
-\x00\x00\x01\xa2\x9d\x03\xad~\
-\x00\x00\x06\x84\x00\x00\x00\x00\x00\x01\x00]Nc\
-\x00\x00\x01\xa2\x9d\x03\xadn\
-\x00\x00\x1a\xf0\x00\x00\x00\x00\x00\x01\x00_\xb0\x0a\
-\x00\x00\x01\xa2\x9d\x03\xadA\
-\x00\x00\x14t\x00\x00\x00\x00\x00\x01\x00^\xe4Y\
-\x00\x00\x01\xa2\x9d\x03\xad\x89\
-\x00\x00\x19\xe8\x00\x04\x00\x00\x00\x01\x00_\x93\xc6\
-\x00\x00\x01\xa2\x9d\x03\xadM\
-\x00\x00\x06\xf6\x00\x00\x00\x00\x00\x01\x00]X\xe3\
-\x00\x00\x01\xa2\x9d\x03\xad\x8c\
-\x00\x00\x06\x12\x00\x00\x00\x00\x00\x01\x00]A\xed\
-\x00\x00\x01\xa2\x9d\x03\xado\
-\x00\x00\x03\xaa\x00\x00\x00\x00\x00\x01\x00\x5c\xf3&\
-\x00\x00\x01\xa2\x9d\x03\xadn\
-\x00\x00\x0a\xfa\x00\x00\x00\x00\x00\x01\x00]\xd2V\
-\x00\x00\x01\xa2\x9d\x03\xad~\
-\x00\x00\x0f\x86\x00\x00\x00\x00\x00\x01\x00^U\xc3\
-\x00\x00\x01\xa2\x9d\x03\xadm\
-\x00\x00\x19,\x00\x00\x00\x00\x00\x01\x00_~\xc5\
-\x00\x00\x01\xa2\x9d\x03\xadT\
-\x00\x00\x18\xba\x00\x00\x00\x00\x00\x01\x00_n\xfe\
-\x00\x00\x01\xa2\x9d\x03\xadb\
-\x00\x00\x16F\x00\x00\x00\x00\x00\x01\x00_#b\
-\x00\x00\x01\xa2\x9d\x03\xad\x93\
-\x00\x00\x10<\x00\x00\x00\x00\x00\x01\x00^gz\
-\x00\x00\x01\xa2\x9d\x03\xad_\
-\x00\x00\x08\xb2\x00\x00\x00\x00\x00\x01\x00]\x8c\x18\
-\x00\x00\x01\xa2\x9d\x03\xadc\
-\x00\x00\x02\xe6\x00\x00\x00\x00\x00\x01\x00\x5c\xde\x1d\
-\x00\x00\x01\xa2\x9d\x03\xad\x96\
-\x00\x00\x12N\x00\x00\x00\x00\x00\x01\x00^\xa3G\
-\x00\x00\x01\xa2\x9d\x03\xadE\
-\x00\x00\x07\xbe\x00\x00\x00\x00\x00\x01\x00]l\x8f\
-\x00\x00\x01\xa2\x9d\x03\xad\x83\
-\x00\x00\x10\xfa\x00\x00\x00\x00\x00\x01\x00^~t\
-\x00\x00\x01\xa2\x9d\x03\xada\
-\x00\x00\x0e^\x00\x00\x00\x00\x00\x01\x00^6E\
-\x00\x00\x01\xa2\x9d\x03\xada\
-\x00\x00\x13\x1e\x00\x00\x00\x00\x00\x01\x00^\xbaB\
-\x00\x00\x01\xa2\x9d\x03\xad\x85\
-\x00\x00\x1bZ\x00\x00\x00\x00\x00\x01\x00_\xbf\xd2\
-\x00\x00\x01\xa2\x9d\x03\xad\x87\
-\x00\x00\x1eh\x00\x00\x00\x00\x00\x01\x00`\x12\x90\
-\x00\x00\x01\xa2\x9d\x03\xad\x94\
-\x00\x00\x11>\x00\x00\x00\x00\x00\x01\x00^\x83\xc0\
-\x00\x00\x01\xa2\x9d\x03\xad\x7f\
-\x00\x00\x0c\xc6\x00\x00\x00\x00\x00\x01\x00^\x01\xac\
-\x00\x00\x01\xa2\x9d\x03\xad\x86\
-\x00\x00\x0c\xec\x00\x00\x00\x00\x00\x01\x00^\x06\xec\
-\x00\x00\x01\xa2\x9d\x03\xadf\
-\x00\x00\x0f\xba\x00\x04\x00\x00\x00\x01\x00^[\x03\
-\x00\x00\x01\xa2\x9d\x03\xadQ\
-\x00\x00\x1b\xfa\x00\x04\x00\x00\x00\x01\x00_\xd4\xd4\
-\x00\x00\x01\xa2\x9d\x03\xadi\
-\x00\x00\x14\x10\x00\x00\x00\x00\x00\x01\x00^\xd9\xcb\
-\x00\x00\x01\xa2\x9d\x03\xad~\
-\x00\x00\x1b\x16\x00\x00\x00\x00\x00\x01\x00_\xb5N\
-\x00\x00\x01\xa2\x9d\x03\xadC\
-\x00\x00\x15\xd2\x00\x00\x00\x00\x00\x01\x00_\x13\x9e\
-\x00\x00\x01\xa2\x9d\x03\xadd\
-\x00\x00\x1b~\x00\x00\x00\x00\x00\x01\x00_\xc5\x12\
-\x00\x00\x01\xa2\x9d\x03\xadO\
-\x00\x00\x1b:\x00\x00\x00\x00\x00\x01\x00_\xba\x91\
-\x00\x00\x01\xa2\x9d\x03\xadr\
-\x00\x00\x09\x98\x00\x00\x00\x00\x00\x01\x00]\xa6V\
-\x00\x00\x01\xa2\x9d\x03\xad\x82\
-\x00\x00\x1b\xd6\x00\x00\x00\x00\x00\x01\x00_\xcf\x94\
-\x00\x00\x01\xa2\x9d\x03\xad\x5c\
-\x00\x00\x03\x0c\x00\x00\x00\x00\x00\x01\x00\x5c\xe3[\
-\x00\x00\x01\xa2\x9d\x03\xad\x80\
-\x00\x00\x05\xac\x00\x00\x00\x00\x00\x01\x00]2+\
-\x00\x00\x01\xa2\x9d\x03\xad\x85\
-\x00\x00\x18@\x00\x00\x00\x00\x00\x01\x00_b\x84\
-\x00\x00\x01\xa2\x9d\x03\xad_\
-\x00\x00\x0a\x18\x00\x00\x00\x00\x00\x01\x00]\xb6\x1a\
-\x00\x00\x01\xa2\x9d\x03\xadW\
-\x00\x00\x16\x22\x00\x00\x00\x00\x00\x01\x00_\x1e!\
-\x00\x00\x01\xa2\x9d\x03\xad\x8f\
-\x00\x00\x0b\xd0\x00\x00\x00\x00\x00\x01\x00]\xe7i\
-\x00\x00\x01\xa2\x9d\x03\xad\x83\
-\x00\x00\x13\xe0\x00\x00\x00\x00\x00\x01\x00^\xd4\x88\
-\x00\x00\x01\xa2\x9d\x03\xadd\
-\x00\x00\x05\x8c\x00\x00\x00\x00\x00\x01\x00],\xe5\
-\x00\x00\x01\xa2\x9d\x03\xad;\
-\x00\x00\x0d<\x00\x00\x00\x00\x00\x01\x00^\x11n\
-\x00\x00\x01\xa2\x9d\x03\xado\
-\x00\x00\x07\x16\x00\x00\x00\x00\x00\x01\x00]^!\
-\x00\x00\x01\xa2\x9d\x03\xadh\
-\x00\x00\x0c\x98\x00\x00\x00\x00\x00\x01\x00]\xfcj\
-\x00\x00\x01\xa2\x9d\x03\xad\x94\
-\x00\x00\x1fj\x00\x00\x00\x00\x00\x01\x00`4\x16\
-\x00\x00\x01\xa2\x9d\x03\xad\x80\
-\x00\x00\x1a\xa4\x00\x00\x00\x00\x00\x01\x00_\xa5\x88\
-\x00\x00\x01\xa2\x9d\x03\xadq\
-\x00\x00\x0d\xd4\x00\x00\x00\x00\x00\x01\x00^&s\
-\x00\x00\x01\xa2\x9d\x03\xad\x8b\
-\x00\x00\x17\xfe\x00\x00\x00\x00\x00\x01\x00_]B\
-\x00\x00\x01\xa2\x9d\x03\xadQ\
-\x00\x00\x12,\x00\x00\x00\x00\x00\x01\x00^\x9e\x05\
-\x00\x00\x01\xa2\x9d\x03\xadI\
-\x00\x00\x0a\xa2\x00\x00\x00\x00\x00\x01\x00]\xcb\x1e\
-\x00\x00\x01\xa2\x9d\x03\xadl\
-\x00\x00\x0b\xf2\x00\x00\x00\x00\x00\x01\x00]\xec\xaa\
-\x00\x00\x01\xa2\x9d\x03\xadU\
-\x00\x00\x04\x8c\x00\x00\x00\x00\x00\x01\x00]\x0df\
-\x00\x00\x01\xa2\x9d\x03\xada\
-\x00\x00\x02\xc2\x00\x00\x00\x00\x00\x01\x00\x5c\xd8\xd9\
-\x00\x00\x01\xa2\x9d\x03\xads\
-\x00\x00\x08.\x00\x00\x00\x00\x00\x01\x00]|Q\
-\x00\x00\x01\xa2\x9d\x03\xadu\
-\x00\x00\x1e\xfa\x00\x04\x00\x00\x00\x01\x00`'\x96\
-\x00\x00\x01\xa2\x9d\x03\xad=\
-\x00\x00\x19\x86\x00\x00\x00\x00\x00\x01\x00_\x89D\
-\x00\x00\x01\xa2\x9d\x03\xadR\
-\x00\x00\x1ab\x00\x00\x00\x00\x00\x01\x00_\xa0<\
-\x00\x00\x01\xa2\x9d\x03\xadR\
-\x00\x00\x11\x9e\x00\x00\x00\x00\x00\x01\x00^\x8eC\
-\x00\x00\x01\xa2\x9d\x03\xade\
-\x00\x00\x1e\x08\x00\x00\x00\x00\x00\x01\x00`\x08\x10\
-\x00\x00\x01\xa2\x9d\x03\xadZ\
-\x00\x00\x15T\x00\x00\x00\x00\x00\x01\x00_\x03\xd9\
-\x00\x00\x01\xa2\x9d\x03\xady\
-\x00\x00\x06\xb4\x00\x00\x00\x00\x00\x01\x00]S\xa5\
-\x00\x00\x01\xa2\x9d\x03\xad\x89\
-\x00\x00\x05f\x00\x00\x00\x00\x00\x01\x00]'\xa5\
-\x00\x00\x01\xa2\x9d\x03\xad\x90\
-\x00\x00\x03\xd4\x00\x00\x00\x00\x00\x01\x00\x5c\xf8d\
-\x00\x00\x01\xa2\x9d\x03\xad\x8f\
-\x00\x00\x04\xec\x00\x00\x00\x00\x00\x01\x00]\x17\xe4\
-\x00\x00\x01\xa2\x9d\x03\xad\x92\
-\x00\x00\x07>\x00\x00\x00\x00\x00\x01\x00]ca\
-\x00\x00\x01\xa2\x9d\x03\xadD\
-\x00\x00\x07\x8e\x00\x04\x00\x00\x00\x01\x00]j\x97\
-\x00\x00\x01\xa2\x9d\x03\xad{\
-\x00\x00\x12\xc6\x00\x04\x00\x00\x00\x01\x00^\xb3\x09\
-\x00\x00\x01\xa2\x9d\x03\xad_\
-\x00\x00\x1f&\x00\x00\x00\x00\x00\x01\x00`)\x8e\
-\x00\x00\x01\xa2\x9d\x03\xadI\
-\x00\x00\x0f$\x00\x00\x00\x00\x00\x01\x00^KC\
-\x00\x00\x01\xa2\x9d\x03\xadv\
-\x00\x00\x19\xb8\x00\x00\x00\x00\x00\x01\x00_\x8e\x84\
-\x00\x00\x01\xa2\x9d\x03\xadg\
-\x00\x00\x1d<\x00\x04\x00\x00\x00\x01\x00_\xf6O\
-\x00\x00\x01\xa2\x9d\x03\xadq\
-\x00\x00\x1c\xa0\x00\x00\x00\x00\x00\x01\x00_\xe6\x8b\
-\x00\x00\x01\xa2\x9d\x03\xadJ\
-\x00\x00\x06:\x00\x00\x00\x00\x00\x01\x00]G+\
-\x00\x00\x01\xa2\x9d\x03\xadp\
-\x00\x00\x03\xf8\x00\x00\x00\x00\x00\x01\x00\x5c\xfd\xa4\
-\x00\x00\x01\xa2\x9d\x03\xad\x82\
-\x00\x00\x04.\x00\x00\x00\x00\x00\x01\x00]\x02\xe4\
-\x00\x00\x01\xa2\x9d\x03\xady\
-\x00\x00\x05\x16\x00\x00\x00\x00\x00\x01\x00]\x1d$\
-\x00\x00\x01\xa2\x9d\x03\xad}\
-\x00\x00\x13D\x00\x00\x00\x00\x00\x01\x00^\xbf\x84\
-\x00\x00\x01\xa2\x9d\x03\xadZ\
-\x00\x00\x1e\xb8\x00\x00\x00\x00\x00\x01\x00`\x1d\x14\
-\x00\x00\x01\xa2\x9d\x03\xad\x91\
-\x00\x00\x13\x8e\x00\x00\x00\x00\x00\x01\x00^\xca\x06\
-\x00\x00\x01\xa2\x9d\x03\xadk\
-\x00\x00\x07\xde\x00\x00\x00\x00\x00\x01\x00]q\xcf\
-\x00\x00\x01\xa2\x9d\x03\xadr\
-\x00\x00\x13\xb6\x00\x00\x00\x00\x00\x01\x00^\xcfF\
-\x00\x00\x01\xa2\x9d\x03\xadl\
-\x00\x00\x1a\x1a\x00\x00\x00\x00\x00\x01\x00_\x95\xbc\
-\x00\x00\x01\xa2\x9d\x03\xadv\
-\x00\x00\x08P\x00\x00\x00\x00\x00\x01\x00]\x81\x93\
-\x00\x00\x01\xa2\x9d\x03\xad\x7f\
-\x00\x00\x12p\x00\x00\x00\x00\x00\x01\x00^\xa8\x89\
-\x00\x00\x01\xa2\x9d\x03\xad\x96\
-\x00\x00\x12\xf0\x00\x00\x00\x00\x00\x01\x00^\xb4\xff\
-\x00\x00\x01\xa2\x9d\x03\xad\x8e\
-\x00\x00\x16\x00\x00\x00\x00\x00\x00\x01\x00_\x18\xe1\
-\x00\x00\x01\xa2\x9d\x03\xad\x88\
-\x00\x00\x1b\xb4\x00\x00\x00\x00\x00\x01\x00_\xcaS\
-\x00\x00\x01\xa2\x9d\x03\xad?\
-\x00\x00\x15\xaa\x00\x00\x00\x00\x00\x01\x00_\x0e^\
-\x00\x00\x01\xa2\x9d\x03\xad\x92\
-\x00\x00\x16\xc2\x00\x00\x00\x00\x00\x01\x00_3%\
-\x00\x00\x01\xa2\x9d\x03\xadz\
-\x00\x00\x05\xca\x00\x00\x00\x00\x00\x01\x00]7k\
-\x00\x00\x01\xa2\x9d\x03\xadM\
-\x00\x00\x0b:\x00\x00\x00\x00\x00\x01\x00]\xd7\x98\
-\x00\x00\x01\xa2\x9d\x03\xadT\
-\x00\x00\x1e\x96\x00\x00\x00\x00\x00\x01\x00`\x17\xd1\
-\x00\x00\x01\xa2\x9d\x03\xads\
-\x00\x00\x15*\x00\x00\x00\x00\x00\x01\x00^\xfe\x99\
-\x00\x00\x01\xa2\x9d\x03\xadm\
-\x00\x00\x05>\x00\x00\x00\x00\x00\x01\x00]\x22d\
-\x00\x00\x01\xa2\x9d\x03\xad\x8d\
-\x00\x00\x19\x0a\x00\x00\x00\x00\x00\x01\x00_y\x84\
-\x00\x00\x01\xa2\x9d\x03\xad]\
-\x00\x00\x10\x80\x00\x04\x00\x00\x00\x01\x00^q\xfa\
-\x00\x00\x01\xa2\x9d\x03\xad\x88\
-\x00\x00\x09\xc6\x00\x00\x00\x00\x00\x01\x00]\xab\x96\
-\x00\x00\x01\xa2\x9d\x03\xad\x8f\
-\x00\x00\x11\xcc\x00\x00\x00\x00\x00\x01\x00^\x93\x83\
-\x00\x00\x01\xa2\x9d\x03\xadJ\
-\x00\x00\x10\xd2\x00\x00\x00\x00\x00\x01\x00^y4\
-\x00\x00\x01\xa2\x9d\x03\xad{\
-\x00\x00\x18\x92\x00\x00\x00\x00\x00\x01\x00_i\xbc\
-\x00\x00\x01\xa2\x9d\x03\xad\x82\
-\x00\x00\x1cX\x00\x00\x00\x00\x00\x01\x00_\xdc\x0a\
-\x00\x00\x01\xa2\x9d\x03\xads\
-\x00\x00\x18\xe6\x00\x00\x00\x00\x00\x01\x00_t@\
-\x00\x00\x01\xa2\x9d\x03\xadN\
-\x00\x00\x04b\x00\x00\x00\x00\x00\x01\x00]\x08&\
-\x00\x00\x01\xa2\x9d\x03\xad\x5c\
-\x00\x00\x10\x10\x00\x00\x00\x00\x00\x01\x00^b9\
-\x00\x00\x01\xa2\x9d\x03\xad\x81\
-\x00\x00\x1c(\x00\x00\x00\x00\x00\x01\x00_\xd6\xca\
-\x00\x00\x01\xa2\x9d\x03\xad\x97\
-\x00\x00\x05\xec\x00\x00\x00\x00\x00\x01\x00]<\xad\
-\x00\x00\x01\xa2\x9d\x03\xad\x92\
-\x00\x00\x10`\x00\x00\x00\x00\x00\x01\x00^l\xba\
-\x00\x00\x01\xa2\x9d\x03\xad^\
-\x00\x00\x12\x9e\x00\x00\x00\x00\x00\x01\x00^\xad\xc9\
-\x00\x00\x01\xa2\x9d\x03\xad?\
-\x00\x00\x19d\x00\x00\x00\x00\x00\x01\x00_\x84\x06\
-\x00\x00\x01\xa2\x9d\x03\xadb\
-\x00\x00\x08\x04\x00\x00\x00\x00\x00\x01\x00]w\x0f\
-\x00\x00\x01\xa2\x9d\x03\xadH\
-\x00\x00\x17\x0a\x00\x00\x00\x00\x00\x01\x00_=\xb3\
-\x00\x00\x01\xa2\x9d\x03\xad\x8e\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xec\
+\x00\x00\x0a\xa0\x00\x00\x00\x00\x00\x01\x00]KA\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe0\
+\x00\x00\x04\xb2\x00\x00\x00\x00\x00\x01\x00\x5c\xef~\
+\x00\x00\x01\xa2\x9f\xcc\x1d\x97\
+\x00\x00\x0e\xb6\x00\x00\x00\x00\x00\x01\x00]\x80`\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x08\
+\x00\x00\x12&\x00\x00\x00\x00\x00\x01\x00]\xb7$\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd9\
+\x00\x00\x0d\xb0\x00\x00\x00\x00\x00\x01\x00]p\xdd\
+\x00\x00\x01\xa2\x9f\xcc\x1dx\
+\x00\x00\x0c\x9c\x00\x00\x00\x00\x00\x01\x00]`\x0c\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe6\
+\x00\x00\x15&\x00\x00\x00\x00\x00\x01\x00]\xdf\xd3\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x11\
+\x00\x00\x1a\x84\x00\x00\x00\x00\x00\x01\x00^3O\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x12\
+\x00\x00\x0cP\x00\x00\x00\x00\x00\x01\x00]]A\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xbd\
+\x00\x00\x16\x9c\x00\x00\x00\x00\x00\x01\x00]\xf4|\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xfa\
+\x00\x00\x09(\x00\x00\x00\x00\x00\x01\x00]6\xf1\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xce\
+\x00\x00\x1d>\x00\x00\x00\x00\x00\x01\x00^X\xbe\
+\x00\x00\x01\xa2\x9f\xcc\x1dw\
+\x00\x00\x18\x8a\x00\x00\x00\x00\x00\x01\x00^\x15\xd9\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x0d\
+\x00\x00\x1f\xd6\x00\x00\x00\x00\x00\x01\x00^\x83\x90\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x04\
+\x00\x00\x10\x0c\x00\x00\x00\x00\x00\x01\x00]\x96\x03\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x12\
+\x00\x00\x09l\x00\x00\x00\x00\x00\x01\x00]8^\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xfc\
+\x00\x00\x0e\xe6\x00\x00\x00\x00\x00\x01\x00]\x81\xbc\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xde\
+\x00\x00\x1b\x10\x00\x00\x00\x00\x00\x01\x00^9\xe6\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xb7\
+\x00\x00\x03\x86\x00\x00\x00\x00\x00\x01\x00\x5c\xdd\xe3\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x0c\
+\x00\x00\x1d\xd6\x00\x00\x00\x00\x00\x01\x00^a\xba\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe3\
+\x00\x00\x0a\x80\x00\x00\x00\x00\x00\x01\x00]H\xdf\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe4\
+\x00\x00\x1f\x96\x00\x00\x00\x00\x00\x01\x00^}\x0f\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xdf\
+\x00\x00\x17\xee\x00\x00\x00\x00\x00\x01\x00^\x0e\x1a\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xeb\
+\x00\x00\x13\x8a\x00\x00\x00\x00\x00\x01\x00]\xc9\xa3\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x0f\
+\x00\x00\x06|\x00\x00\x00\x00\x00\x01\x00]\x0e\xd5\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xee\
+\x00\x00\x0a\xf2\x00\x00\x00\x00\x00\x01\x00]Nm\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x0d\
+\x00\x00\x0d\xd4\x00\x00\x00\x00\x00\x01\x00]r?\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xc3\
+\x00\x00\x0e,\x00\x00\x00\x00\x00\x01\x00]x[\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd6\
+\x00\x00\x17\xa4\x00\x00\x00\x00\x00\x01\x00^\x07i\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe6\
+\x00\x00\x15\xa2\x00\x00\x00\x00\x00\x01\x00]\xe8\x85\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x09\
+\x00\x00\x15\x06\x00\x00\x00\x00\x00\x01\x00]\xddO\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xf4\
+\x00\x00\x0b\x8a\x00\x00\x00\x00\x00\x01\x00]Uj\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x03\
+\x00\x00\x0d6\x00\x00\x00\x00\x00\x01\x00]jI\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd2\
+\x00\x00\x0d\x90\x00\x00\x00\x00\x00\x01\x00]m\xcc\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe8\
+\x00\x00\x17Z\x00\x00\x00\x00\x00\x01\x00^\x02\x8b\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xb5\
+\x00\x00\x09\x08\x00\x00\x00\x00\x00\x01\x00]5A\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xfd\
+\x00\x00\x03V\x00\x00\x00\x00\x00\x01\x00\x5c\xdc\x87\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xdc\
+\x00\x00\x1f \x00\x00\x00\x00\x00\x01\x00^tf\
+\x00\x00\x01\xa2\x9f\xcc\x1do\
+\x00\x00\x14t\x00\x00\x00\x00\x00\x01\x00]\xd5\xb3\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xbd\
+\x00\x00\x0f\x80\x00\x00\x00\x00\x00\x01\x00]\x89\x0b\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xbf\
+\x00\x00\x14\xbc\x00\x00\x00\x00\x00\x01\x00]\xda\x08\
+\x00\x00\x01\xa2\x9f\xcc\x1df\
+\x00\x00\x1e\x8a\x00\x00\x00\x00\x00\x01\x00^lA\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xfb\
+\x00\x00\x1e\x1c\x00\x00\x00\x00\x00\x01\x00^ei\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd0\
+\x00\x00\x0b\xcc\x00\x00\x00\x00\x00\x01\x00]V\xa1\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xb8\
+\x00\x00\x0f\x18\x00\x00\x00\x00\x00\x01\x00]\x83\xfc\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xbf\
+\x00\x00\x08\x9e\x00\x00\x00\x00\x00\x01\x00]1\xae\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xf2\
+\x00\x00\x09\x8e\x00\x00\x00\x00\x00\x01\x00]:\xbf\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xbe\
+\x00\x00\x17\xcc\x00\x00\x00\x00\x00\x01\x00^\x0aH\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xb1\
+\x00\x00\x1d\x16\x00\x00\x00\x00\x00\x01\x00^W+\
+\x00\x00\x01\xa2\x9f\xcc\x1dn\
+\x00\x00\x11\x98\x00\x00\x00\x00\x00\x01\x00]\xadq\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xc2\
+\x00\x00\x17\x84\x00\x00\x00\x00\x00\x01\x00^\x05k\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd8\
+\x00\x00\x1d\xb0\x00\x00\x00\x00\x00\x01\x00^`\x7f\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd5\
+\x00\x00\x0a\x18\x00\x00\x00\x00\x00\x01\x00]A\xc3\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe7\
+\x00\x00\x14\xdc\x00\x00\x00\x00\x00\x01\x00]\xdb\xa1\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xdd\
+\x00\x00\x07\x84\x00\x00\x00\x00\x00\x01\x00] \xf0\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd7\
+\x00\x00\x0a^\x00\x00\x00\x00\x00\x01\x00]FF\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xea\
+\x00\x00\x10\xcc\x00\x00\x00\x00\x00\x01\x00]\xa4\x1e\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x06\
+\x00\x00\x06\x12\x00\x00\x00\x00\x00\x01\x00]\x087\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xfc\
+\x00\x00\x17\x06\x00\x00\x00\x00\x00\x01\x00]\xff@\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xcb\
+\x00\x00\x16\xc4\x00\x00\x00\x00\x00\x01\x00]\xfaC\
+\x00\x00\x01\xa2\x9f\xcc\x1du\
+\x00\x00\x1c\xc2\x00\x00\x00\x00\x00\x01\x00^Q\x06\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xcc\
+\x00\x00\x0eR\x00\x00\x00\x00\x00\x01\x00]{\xed\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xf0\
+\x00\x00\x06\xa8\x00\x00\x00\x00\x00\x01\x00]\x16\xb8\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xdc\
+\x00\x00\x1b:\x00\x00\x00\x00\x00\x01\x00^=W\
+\x00\x00\x01\xa2\x9f\xcc\x1du\
+\x00\x00\x14\x98\x00\x00\x00\x00\x00\x01\x00]\xd7\xd0\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x03\
+\x00\x00\x1a2\x00\x00\x00\x00\x00\x01\x00^,\x87\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xb4\
+\x00\x00\x07\x1a\x00\x00\x00\x00\x00\x01\x00]\x1a\x93\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x07\
+\x00\x00\x066\x00\x00\x00\x00\x00\x01\x00]\x0bY\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xdd\
+\x00\x00\x03\xaa\x00\x00\x00\x00\x00\x01\x00\x5c\xe1u\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xdd\
+\x00\x00\x0b\x1e\x00\x00\x00\x00\x00\x01\x00]P\xe8\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xee\
+\x00\x00\x0f\xaa\x00\x00\x00\x00\x00\x01\x00]\x8bN\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xda\
+\x00\x00\x19P\x00\x00\x00\x00\x00\x01\x00^ \xe5\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xbb\
+\x00\x00\x18\xde\x00\x00\x00\x00\x00\x01\x00^\x19\xe2\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd1\
+\x00\x00\x16j\x00\x00\x00\x00\x00\x01\x00]\xf1\xaa\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x10\
+\x00\x00\x10`\x00\x00\x00\x00\x00\x01\x00]\x9a\x04\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xcd\
+\x00\x00\x08\xd6\x00\x00\x00\x00\x00\x01\x00]3\xe5\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd2\
+\x00\x00\x02\xe6\x00\x00\x00\x00\x00\x01\x00\x5c\xd7\xd9\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x13\
+\x00\x00\x12r\x00\x00\x00\x00\x00\x01\x00]\xba\xcf\
+\x00\x00\x01\xa2\x9f\xcc\x1dx\
+\x00\x00\x07\xe2\x00\x00\x00\x00\x00\x01\x00]'\x8a\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xf8\
+\x00\x00\x11\x1e\x00\x00\x00\x00\x00\x01\x00]\xa9\xb8\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xcf\
+\x00\x00\x0e\x82\x00\x00\x00\x00\x00\x01\x00]~o\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xcf\
+\x00\x00\x13B\x00\x00\x00\x00\x00\x01\x00]\xc5\xfa\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xfe\
+\x00\x00\x1b\xa4\x00\x00\x00\x00\x00\x01\x00^B*\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x00\
+\x00\x00\x1e\xb2\x00\x00\x00\x00\x00\x01\x00^oT\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x11\
+\x00\x00\x11b\x00\x00\x00\x00\x00\x01\x00]\xaa\xef\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xf0\
+\x00\x00\x0c\xea\x00\x00\x00\x00\x00\x01\x00]d]\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xff\
+\x00\x00\x0d\x10\x00\x00\x00\x00\x00\x01\x00]hx\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd4\
+\x00\x00\x0f\xde\x00\x00\x00\x00\x00\x01\x00]\x8e \
+\x00\x00\x01\xa2\x9f\xcc\x1d\xb9\
+\x00\x00\x1cD\x00\x00\x00\x00\x00\x01\x00^K \
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd7\
+\x00\x00\x144\x00\x00\x00\x00\x00\x01\x00]\xd3\xcc\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xef\
+\x00\x00\x1b`\x00\x00\x00\x00\x00\x01\x00^?W\
+\x00\x00\x01\xa2\x9f\xcc\x1dv\
+\x00\x00\x15\xf6\x00\x00\x00\x00\x00\x01\x00]\xeb\xb2\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd3\
+\x00\x00\x1b\xc8\x00\x00\x00\x00\x00\x01\x00^D\xdd\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xb6\
+\x00\x00\x1b\x84\x00\x00\x00\x00\x00\x01\x00^A\x0f\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe2\
+\x00\x00\x09\xbc\x00\x00\x00\x00\x00\x01\x00]=\x12\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xf7\
+\x00\x00\x1c \x00\x00\x00\x00\x00\x01\x00^H\xbf\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xc9\
+\x00\x00\x03\x0c\x00\x00\x00\x00\x00\x01\x00\x5c\xd9\xbc\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xf2\
+\x00\x00\x05\xac\x00\x00\x00\x00\x00\x01\x00\x5c\xffi\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xfe\
+\x00\x00\x18d\x00\x00\x00\x00\x00\x01\x00^\x13&\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xcc\
+\x00\x00\x0a<\x00\x00\x00\x00\x00\x01\x00]C\xc2\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xbe\
+\x00\x00\x16F\x00\x00\x00\x00\x00\x01\x00]\xef\xd9\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x0a\
+\x00\x00\x0b\xf4\x00\x00\x00\x00\x00\x01\x00]X\xe1\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xfa\
+\x00\x00\x14\x04\x00\x00\x00\x00\x00\x01\x00]\xd2h\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd3\
+\x00\x00\x05\x8c\x00\x00\x00\x00\x00\x01\x00\x5c\xfb\x05\
+\x00\x00\x01\xa2\x9f\xcc\x1dm\
+\x00\x00\x0d`\x00\x00\x00\x00\x00\x01\x00]k\x93\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xde\
+\x00\x00\x07:\x00\x00\x00\x00\x00\x01\x00]\x1b\xe4\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd6\
+\x00\x00\x0c\xbc\x00\x00\x00\x00\x00\x01\x00]a\xef\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x11\
+\x00\x00\x1f\xb4\x00\x00\x00\x00\x00\x01\x00^\x81s\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xf3\
+\x00\x00\x1a\xee\x00\x00\x00\x00\x00\x01\x00^7N\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe1\
+\x00\x00\x0d\xf8\x00\x00\x00\x00\x00\x01\x00]th\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x05\
+\x00\x00\x18\x22\x00\x00\x00\x00\x00\x01\x00^\x10\xe1\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xb9\
+\x00\x00\x12P\x00\x00\x00\x00\x00\x01\x00]\xb8\xec\
+\x00\x00\x01\xa2\x9f\xcc\x1d\x98\
+\x00\x00\x0a\xc6\x00\x00\x00\x00\x00\x01\x00]L\xd4\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd9\
+\x00\x00\x0c\x16\x00\x00\x00\x00\x00\x01\x00][\x0a\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xbc\
+\x00\x00\x04\x8c\x00\x00\x00\x00\x00\x01\x00\x5c\xedF\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xcf\
+\x00\x00\x02\xc2\x00\x00\x00\x00\x00\x01\x00\x5c\xd5\xd9\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe2\
+\x00\x00\x08R\x00\x00\x00\x00\x00\x01\x00].\x0f\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe4\
+\x00\x00\x1fD\x00\x00\x00\x00\x00\x01\x00^v\xfe\
+\x00\x00\x01\xa2\x9f\xcc\x1dm\
+\x00\x00\x19\xaa\x00\x00\x00\x00\x00\x01\x00^$\xb8\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xba\
+\x00\x00\x1a\xac\x00\x00\x00\x00\x00\x01\x00^5g\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xba\
+\x00\x00\x11\xc2\x00\x00\x00\x00\x00\x01\x00]\xb38\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd4\
+\x00\x00\x1eR\x00\x00\x00\x00\x00\x01\x00^i\x5c\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xc0\
+\x00\x00\x15x\x00\x00\x00\x00\x00\x01\x00]\xe6{\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe8\
+\x00\x00\x06\xd8\x00\x00\x00\x00\x00\x01\x00]\x19&\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x02\
+\x00\x00\x05f\x00\x00\x00\x00\x00\x01\x00\x5c\xf8[\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x0c\
+\x00\x00\x03\xd4\x00\x00\x00\x00\x00\x01\x00\x5c\xe3\x8d\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x0b\
+\x00\x00\x04\xec\x00\x00\x00\x00\x00\x01\x00\x5c\xf2\x07\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x0f\
+\x00\x00\x07b\x00\x00\x00\x00\x00\x01\x00]\x1e\x8e\
+\x00\x00\x01\xa2\x9f\xcc\x1dw\
+\x00\x00\x07\xb2\x00\x00\x00\x00\x00\x01\x00]\x22\xb6\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe9\
+\x00\x00\x12\xea\x00\x00\x00\x00\x00\x01\x00]\xc0\xde\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xce\
+\x00\x00\x1fp\x00\x00\x00\x00\x00\x01\x00^{\x10\
+\x00\x00\x01\xa2\x9f\xcc\x1d\x99\
+\x00\x00\x19\xdc\x00\x00\x00\x00\x00\x01\x00^':\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xc9\
+\x00\x00\x0fH\x00\x00\x00\x00\x00\x01\x00]\x86\x82\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe5\
+\x00\x00\x1a\x02\x00\x00\x00\x00\x00\x01\x00^*\x5c\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd5\
+\x00\x00\x1d\x86\x00\x00\x00\x00\x00\x01\x00^\x5cm\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe0\
+\x00\x00\x1c\xea\x00\x00\x00\x00\x00\x01\x00^U!\
+\x00\x00\x01\xa2\x9f\xcc\x1d\x9a\
+\x00\x00\x06^\x00\x00\x00\x00\x00\x01\x00]\x0d<\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xdf\
+\x00\x00\x03\xf8\x00\x00\x00\x00\x00\x01\x00\x5c\xe4\xc8\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xf8\
+\x00\x00\x04.\x00\x00\x00\x00\x00\x01\x00\x5c\xe7\xad\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe7\
+\x00\x00\x05\x16\x00\x00\x00\x00\x00\x01\x00\x5c\xf3\xa0\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xec\
+\x00\x00\x13h\x00\x00\x00\x00\x00\x01\x00]\xc7\xdf\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xc1\
+\x00\x00\x1f\x02\x00\x00\x00\x00\x00\x01\x00^rh\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x0e\
+\x00\x00\x13\xb2\x00\x00\x00\x00\x00\x01\x00]\xcc\xf7\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd8\
+\x00\x00\x08\x02\x00\x00\x00\x00\x00\x01\x00])N\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe1\
+\x00\x00\x13\xda\x00\x00\x00\x00\x00\x01\x00]\xcf\x14\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xda\
+\x00\x00\x1ad\x00\x00\x00\x00\x00\x01\x00^1[\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe5\
+\x00\x00\x08t\x00\x00\x00\x00\x00\x01\x00]/q\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xf1\
+\x00\x00\x12\x94\x00\x00\x00\x00\x00\x01\x00]\xbc\xc3\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x13\
+\x00\x00\x13\x14\x00\x00\x00\x00\x00\x01\x00]\xc4\x96\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x09\
+\x00\x00\x16$\x00\x00\x00\x00\x00\x01\x00]\xed\x17\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x01\
+\x00\x00\x1b\xfe\x00\x00\x00\x00\x00\x01\x00^G\xa4\
+\x00\x00\x01\xa2\x9f\xcc\x1dp\
+\x00\x00\x15\xce\x00\x00\x00\x00\x00\x01\x00]\xe9\xea\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x0e\
+\x00\x00\x16\xe6\x00\x00\x00\x00\x00\x01\x00]\xfbn\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe8\
+\x00\x00\x05\xca\x00\x00\x00\x00\x00\x01\x00]\x03\x09\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xb2\
+\x00\x00\x0b^\x00\x00\x00\x00\x00\x01\x00]S-\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xbb\
+\x00\x00\x1e\xe0\x00\x00\x00\x00\x00\x01\x00^p\xb0\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe3\
+\x00\x00\x15N\x00\x00\x00\x00\x00\x01\x00]\xe3'\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xdb\
+\x00\x00\x05>\x00\x00\x00\x00\x00\x01\x00\x5c\xf7\x11\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x08\
+\x00\x00\x19.\x00\x00\x00\x00\x00\x01\x00^\x1f5\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xca\
+\x00\x00\x10\xa4\x00\x00\x00\x00\x00\x01\x00]\xa0f\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x01\
+\x00\x00\x09\xea\x00\x00\x00\x00\x00\x01\x00]?\x98\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x0b\
+\x00\x00\x11\xf0\x00\x00\x00\x00\x00\x01\x00]\xb4\x9e\
+\x00\x00\x01\xa2\x9f\xcc\x1d\x9a\
+\x00\x00\x10\xf6\x00\x00\x00\x00\x00\x01\x00]\xa6\xd8\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xea\
+\x00\x00\x18\xb6\x00\x00\x00\x00\x00\x01\x00^\x17\x9f\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xf6\
+\x00\x00\x1c\xa2\x00\x00\x00\x00\x00\x01\x00^O\xdb\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xe2\
+\x00\x00\x19\x0a\x00\x00\x00\x00\x00\x01\x00^\x1c\x9c\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xb6\
+\x00\x00\x04b\x00\x00\x00\x00\x00\x01\x00\x5c\xea3\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xc8\
+\x00\x00\x104\x00\x00\x00\x00\x00\x01\x00]\x97\xb1\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xf5\
+\x00\x00\x1cr\x00\x00\x00\x00\x00\x01\x00^M\x9b\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x14\
+\x00\x00\x05\xec\x00\x00\x00\x00\x00\x01\x00]\x06\x1a\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x0e\
+\x00\x00\x10\x84\x00\x00\x00\x00\x00\x01\x00]\x9c\xc6\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xcb\
+\x00\x00\x12\xc2\x00\x00\x00\x00\x00\x01\x00]\xbe\xfc\
+\x00\x00\x01\xa2\x9f\xcc\x1do\
+\x00\x00\x19\x88\x00\x00\x00\x00\x00\x01\x00^#g\
+\x00\x00\x01\xa2\x9f\xcc\x1d\xd1\
+\x00\x00\x08(\x00\x00\x00\x00\x00\x01\x00]+0\
+\x00\x00\x01\xa2\x9f\xcc\x1d\x98\
+\x00\x00\x17.\x00\x00\x00\x00\x00\x01\x00^\x01%\
+\x00\x00\x01\xa2\x9f\xcc\x1e\x0a\
 \x00\x00\x00\x5c\x00\x00\x00\x00\x00\x01\x00\x00\xb7\x84\
 \x00\x00\x01\x9f\xfa\x91R\x96\
 \x00\x00\x000\x00\x00\x00\x00\x00\x01\x00\x00\x00\x00\

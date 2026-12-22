@@ -81,7 +81,6 @@ def apply_layout(app):
     """
     from PyQt6.QtCore import Qt
     from PyQt6.QtGui import QFontDatabase, QFont
-    from helper.utils import resource_path
 
     global _ORIGINAL_FONT, _ARABIC_FONT_FAMILY
 
@@ -95,8 +94,8 @@ def apply_layout(app):
         return
 
     if _ARABIC_FONT_FAMILY is None:
-        fontId = QFontDatabase.addApplicationFont(resource_path('fonts/NotoNaskhArabic/NotoNaskhArabic-Regular.ttf'))
-        QFontDatabase.addApplicationFont(resource_path('fonts/NotoNaskhArabic/NotoNaskhArabic-Bold.ttf'))
+        fontId = QFontDatabase.addApplicationFont(':/fonts/NotoNaskhArabic-Regular.ttf')
+        QFontDatabase.addApplicationFont(':/fonts/NotoNaskhArabic-Bold.ttf')
         families = QFontDatabase.applicationFontFamilies(fontId)
         _ARABIC_FONT_FAMILY = families[0] if families else None
         if not _ARABIC_FONT_FAMILY:

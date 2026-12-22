@@ -73,6 +73,14 @@ QToolTip {
 
 
 
+DragAndDrop {
+    border: 2px dashed;
+    border-radius: 8px;
+    padding: 24px 24px;
+}
+
+
+
 *[class='icon-only'] {
     background: transparent;
     background-color: transparent; 

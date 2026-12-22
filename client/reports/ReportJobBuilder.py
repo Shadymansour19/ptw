@@ -25,7 +25,6 @@ from PyQt6.QtPrintSupport import QPrintDialog, QPrintPreviewDialog, QPrinter
 from GlobalData import globalData
 from models.PTW import PTW, RiskAssessment
 from models.Isolation import IC
-from helper.utils import resource_path
 from reports.ArabicText import isRtlBase
 from reports.ReportHelpers import ReportHelpers
 

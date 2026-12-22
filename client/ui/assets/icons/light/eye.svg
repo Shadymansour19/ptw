@@ -1,28 +1,3 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg width="22.5778mm" height="22.5778mm"
- viewBox="0 0 64 64"
- xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny">
-<title>Qt SVG Document</title>
-<desc>Generated with Qt</desc>
-<defs>
-</defs>
-<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
-
-<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Cabin" font-size="13" font-weight="400" font-style="normal" 
->
-</g>
-
-<g fill="none" stroke="#222020" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Font Awesome 6 Free Regular" font-size="56" font-weight="400" font-style="normal" 
->
-<text fill="#222020" fill-opacity="1" stroke="none" xml:space="preserve" x="0.5" y="53" font-family="Font Awesome 6 Free Regular" font-size="56" font-weight="400" font-style="normal" 
- ></text>
-</g>
-
-<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Cabin" font-size="13" font-weight="400" font-style="normal" 
->
-</g>
-</g>
+<svg xmlns="http://w3.org" width="64" height="64" viewBox="0 0 64 64">
+  <path d="M288 368Q239 367 199 348Q159 330 128 300Q99 273 79 244Q60 215 49 192Q60 169 79 140Q99 111 128 84Q159 54 199 36Q239 17 288 16Q337 17 377 36Q417 54 448 84Q477 111 497 140Q516 169 527 192Q516 215 497 244Q477 273 448 300Q417 330 377 348Q337 367 288 368ZM95 335Q131 369 179 392Q227 415 288 416Q349 415 397 392Q445 369 481 335Q516 302 539 267Q562 232 574 204Q579 192 574 180Q562 152 539 117Q516 82 481 49Q445 15 397 -8Q349 -31 288 -32Q227 -31 179 -8Q131 15 95 49Q60 82 37 117Q14 152 3 180Q-2 192 3 204Q14 232 37 267Q60 302 95 335ZM288 112Q322 113 345 135Q367 158 368 192Q367 226 345 249Q322 271 288 272Q287 272 287 272Q287 272 286 272Q288 264 288 256Q287 229 269 211Q251 193 224 192Q216 192 208 194Q208 193 208 193Q208 193 208 192Q209 158 231 135Q254 113 288 112ZM288 320Q323 320 352 303Q381 286 399 256Q416 226 416 192Q416 158 399 128Q381 98 352 81Q323 64 288 64Q253 64 224 81Q195 98 177 128Q160 158 160 192Q160 226 177 256Q195 286 224 303Q253 320 288 320Z" fill="#222020" transform="translate(-2.91, 55.27) scale(0.12121, -0.12121)"/>
 </svg>

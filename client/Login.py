@@ -18,7 +18,6 @@ import qtawesome as qta
 from ui.widgets.SearchableComboBox import SearchableComboBox
 from ui.widgets.RefreshOverlay import RefreshOverlay
 from ui.ThemeManager import ThemeManager
-from helper.utils import resource_path
 import helper.i18n as i18n
 from helper.i18n import t
 

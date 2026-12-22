@@ -62,7 +62,6 @@ from models.User import User, UserRoles
 from ui.widgets.DonutChart import DonutChart
 from functools import partial
 import qtawesome as qta
-from helper.utils import resource_path
 import helper.i18n as i18n
 from helper.i18n import t
 from ui.ThemeManager import ThemeManager
@@ -120,7 +119,7 @@ class MainWindow(QMainWindow):
         self.loggedUser = loggedUser
         self.themeManager = themeManager
         self.setWindowTitle(t("PTW (Permit To Work)"))
-        self.setWindowIcon(QIcon(resource_path('ui/assets/logos/ptw-logo-icon.png')))
+        self.setWindowIcon(QIcon(':/logos/ptw-logo-icon.png'))
         self.setMinimumSize(1200, 900)
 
         frame = self.frameGeometry()
@@ -487,7 +486,7 @@ class MainWindow(QMainWindow):
 
         self._forceClose = False
 
-        self._trayIcon = QSystemTrayIcon(QIcon(resource_path("ui/assets/logos/ptw-logo-icon.png")), self)
+        self._trayIcon = QSystemTrayIcon(QIcon(":/logos/ptw-logo-icon.png"), self)
         trayMenu = QMenu(self)
         trayMenu.addAction(t("Open PTW")).triggered.connect(self._restoreFromTray)
         trayMenu.addSeparator()

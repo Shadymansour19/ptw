@@ -1,28 +1,3 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg width="22.5778mm" height="22.5778mm"
- viewBox="0 0 64 64"
- xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny">
-<title>Qt SVG Document</title>
-<desc>Generated with Qt</desc>
-<defs>
-</defs>
-<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
-
-<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Cabin" font-size="13" font-weight="400" font-style="normal" 
->
-</g>
-
-<g fill="none" stroke="#222020" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Font Awesome 6 Free Regular" font-size="56" font-weight="400" font-style="normal" 
->
-<text fill="#222020" fill-opacity="1" stroke="none" xml:space="preserve" x="4" y="53" font-family="Font Awesome 6 Free Regular" font-size="56" font-weight="400" font-style="normal" 
- ></text>
-</g>
-
-<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
-font-family="Cabin" font-size="13" font-weight="400" font-style="normal" 
->
-</g>
-</g>
+<svg xmlns="http://w3.org" width="64" height="64" viewBox="0 0 64 64">
+  <path d="M464 192Q464 135 436 88Q409 41 360 12Q311 -16 256 -16Q201 -16 152 12Q103 41 76 88Q48 135 48 192Q48 249 76 296Q103 343 152 372Q201 400 256 400Q311 400 360 372Q409 343 436 296Q464 249 464 192ZM0 192Q1 122 34 64Q68 6 128 -30Q189 -64 256 -64Q323 -64 384 -30Q444 6 478 64Q511 122 512 192Q511 262 478 320Q444 378 384 414Q323 448 256 448Q189 448 128 414Q68 378 34 320Q1 262 0 192ZM232 328V192V328V192Q232 179 243 172L339 108Q358 97 372 115Q383 134 365 148L280 205V328Q278 350 256 352Q234 350 232 328Z" fill="#222020" transform="translate(0.97, 55.27) scale(0.12121, -0.12121)"/>
 </svg>

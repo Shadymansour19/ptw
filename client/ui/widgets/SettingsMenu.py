@@ -1,7 +1,6 @@
 from PyQt6.QtCore import Qt, pyqtSignal, QPoint
 from PyQt6.QtWidgets import (QPushButton, QMenu)
 from PyQt6.QtGui import QAction, QActionGroup
-from helper.utils import resource_path
 from helper.i18n import t
 from ui.ThemeManager import ThemeManager
 
