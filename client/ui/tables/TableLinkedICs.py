@@ -47,13 +47,14 @@ class TableLinkedICs(QWidget):
             self.btnNewIcLinkFAB.triggered.connect(self._linkNewIC)
 
 
-    def addLinkedIcRow(self, icId):
+    def addLinkedIcRow(self, icId: str):
+        icId = str(icId)
         self.icsId.append(icId)
         self._lytIcRows.addWidget(self._icLinkRow(icId))
 
-    def removeLinkedIcRow(self, icId):
+    def removeLinkedIcRow(self, icId: str):
         try:
-            idx = self.icsId.index(icId)
+            idx = self.icsId.index(str(icId))
             self.icsId.pop(idx)
             self._lytIcRows.takeAt(idx).widget().deleteLater()
         except:

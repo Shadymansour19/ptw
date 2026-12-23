@@ -423,8 +423,8 @@ border-color: '#49689e';
 }
 
 QWidget[class='dialog-tab-container'][mainColor='yellow'] {
-background: '#998511';
-border-color: '#f9dc5a';
+background: '#978314';
+border-color: '#ebcd45';
 }
 
 QWidget[class='dialog-tab-container'][mainColor='black'] {
@@ -482,7 +482,7 @@ background: '#405679';
 }
 
 QWidget[class='dialog-tab-container'][mainColor='yellow'] QToolButton[class='dialog-tab-btn']{
-color: '#040106';
+color: '#e6e8e9';
 }
 QWidget[class='dialog-tab-container'][mainColor='yellow'] QToolButton[class='dialog-tab-btn']:hover {
 background: '#40765818';

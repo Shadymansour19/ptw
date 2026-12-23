@@ -124,15 +124,6 @@ class DialogSaveAs(QDialog):
         self.adjustSize()
         self._updateBtnFinishState()
 
-        QShortcut(QKeySequence("F12"), self, activated=self._inspect)
-
-    def _inspect(self):
-        w = QApplication.widgetAt(QCursor.pos())
-        while w:
-            print(type(w).__name__, w.objectName(), w.property("class"),
-                w.geometry(), w.graphicsEffect())
-            w = w.parentWidget()
-
     def _errInName(self, name: str, index: int) -> str:
         """Check that `name` is non-empty, not in `invalidList`, and not used by any included row
         before `index` and doesn't contain special characters. Skipped rows are never invalid."""

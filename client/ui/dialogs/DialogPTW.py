@@ -457,14 +457,9 @@ class DialogPTW(TabbedDialog):
 
     
     def _linkNewIC(self, icId):
-        """Link the provided IC number to this PTW.
-
-        Slot for the "Link New IC" button click. 
-        on success, closes this dialog (the caller must reopen
-        it to see the updated linkage).
-        """
+        """Link the provided IC number to this PTW."""
         def on_done(err, _):
-            """Handle the link-request result: warn on failure, else confirm and close."""
+            """Handle the link-request result: warn on failure"""
             self._refreshOverlay.hideBusy()
             if err:
                 QMessageBox.warning(self, t("Link Failed"), err)
@@ -475,11 +470,7 @@ class DialogPTW(TabbedDialog):
 
 
     def _unlinkIC(self, icId):
-        """Unlink the IC identified by icId from this PTW, after confirmation.
-
-        Slot for an IC Linkage row's Unlink button click. On success, closes
-        this dialog (the caller must reopen it to see the updated linkage).
-        """
+        """Unlink the IC identified by icId from this PTW, after confirmation."""
         icsById = {str(ic.id): ic for ic in globalData.ics.values()}
         ic = icsById.get(str(icId))
         if ic is None or not ic.canUnlinkPTW(self.ptw):

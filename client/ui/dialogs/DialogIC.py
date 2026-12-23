@@ -202,8 +202,7 @@ class DialogIC(TabbedDialog):
 
     def _unlinkPTW(self, ptwId: int):
         """Handle TableLinkedPTWs.unlinkTriggered: after confirmation, request the server
-        unlink ptwId from this IC, then close this dialog so the caller can reopen it with
-        the updated linkage."""
+        unlink ptwId from this IC."""
         reply = QMessageBox.question(
             self, t("Unlink PTW"), t("Unlink PTW #{0} from this IC?").format(ptwId),
             QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No, QMessageBox.StandardButton.No
@@ -216,21 +215,18 @@ class DialogIC(TabbedDialog):
             if err:
                 QMessageBox.warning(self, t("Unlink Failed"), err)
                 return
-            QMessageBox.information(self, t("Unlinked"), t("PTW #{0} has been unlinked. Reopen this IC to see the updated linkage.").format(ptwId))
-            self.reject()
+            self.tabLinkage.removeLinkedPtwRow(ptwId)
         self._refreshOverlay.showBusy()
         ClientRequests.unlinkPTWFromIC(self.loggedUser, self.ic.id, str(ptwId), callback=on_done)
 
     def _linkPTW(self, ptwId: int):
-        """Handle TableLinkedPTWs.newLinkTriggered: request the server link ptwId to this IC,
-        then close this dialog so the caller can reopen it with the updated linkage."""
+        """Handle TableLinkedPTWs.newLinkTriggered: request the server link ptwId to this IC"""
         def on_done(err, _):
             self._refreshOverlay.hideBusy()
             if err:
                 QMessageBox.warning(self, t("Link Failed"), err)
                 return
-            QMessageBox.information(self, t("Linked"), t("PTW #{0} has been linked. Reopen this IC to see the updated linkage.").format(ptwId))
-            self.reject()
+            self.tabLinkage.addLinkedPtwRow(ptwId)
         self._refreshOverlay.showBusy()
         ClientRequests.linkPTWToIC(self.loggedUser, self.ic.id, str(ptwId), callback=on_done)
 

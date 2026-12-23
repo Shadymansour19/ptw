@@ -44,6 +44,18 @@ class DialogUser(QDialog):
         lyt.setFieldGrowthPolicy(QFormLayout.FieldGrowthPolicy.AllNonFixedFieldsGrow)
         self.setLayout(lyt)
 
+        self.btnFinish = QPushButton(t('Finish'))
+        self.btnCancel = QPushButton(t('Cancel'))
+
+        self.btnFinish.setProperty('iconName', 'check')
+        self.btnCancel.setProperty('iconName', 'cancel')
+
+        self.btnFinish.setProperty('class', 'primary')
+        self.btnCancel.setProperty('class', 'danger')
+
+        self.btnCancel.clicked.connect(self.reject)
+        self.btnFinish.clicked.connect(self.collectData)
+
         self.txtUsername = ValidatedLineEdit(
             validatorFn=lambda username: (
                 '' if username == self.toEditUser.getUsername() or username not in globalData.allUsers else
@@ -65,6 +77,7 @@ class DialogUser(QDialog):
         self._validatedFields: list[ValidatedLineEdit] = [self.txtUsername, self.txtEmail, self.txtExt]
         for field in self._validatedFields:
             field.validityChanged.connect(self.validateAll)
+        self.txtEmail.setMinimumWidth(240)
 
         for role in UserRoles:
             self.txtRole.addItem(t(role), role.value)
@@ -92,18 +105,6 @@ class DialogUser(QDialog):
             self.txtDepartment.setEnabled(False)
             self.txtEmail.setReadOnly(True)
             self.txtExt.setReadOnly(True)
-
-        self.btnFinish = QPushButton(t('Finish'))
-        self.btnCancel = QPushButton(t('Cancel'))
-
-        self.btnFinish.setProperty('iconName', 'check')
-        self.btnCancel.setProperty('iconName', 'cancel')
-
-        self.btnFinish.setProperty('class', 'primary')
-        self.btnCancel.setProperty('class', 'danger')
-
-        self.btnCancel.clicked.connect(self.reject)
-        self.btnFinish.clicked.connect(self.collectData)
 
         lytBtns = QHBoxLayout()
         lytBtns.setContentsMargins(8, 8, 8, 8)

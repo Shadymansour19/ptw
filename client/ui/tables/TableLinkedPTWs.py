@@ -51,9 +51,18 @@ class TableLinkedPTWs(QWidget):
             self.btnNewPtwLinkFAB.setToolTip(t('Link New PTW'))
             self.btnNewPtwLinkFAB.triggered.connect(self._linkNewPTW)
 
-    def addLinkedPtwRow(self, ptwId):
+    def addLinkedPtwRow(self, ptwId: str):
+        ptwId = str(ptwId)
         self.ptwsId.append(ptwId)
         self._lytPtwRows.addWidget(self._ptwLinkRow(ptwId))
+
+    def removeLinkedPtwRow(self, ptwId: str):
+        try:
+            idx = self.ptwsId.index(str(ptwId))
+            self.ptwsId.pop(idx)
+            self._lytPtwRows.takeAt(idx).widget().deleteLater()
+        except:
+            print(f'PTW# {ptwId} not found.')
 
     def _linkNewPTW(self):
         """Prompt for an PTW number and link it to this IC.
