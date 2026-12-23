@@ -51,13 +51,13 @@ class PasswordLineEdit(QLineEdit):
     # anything but masking dots, so their exact value doesn't matter.
     _SENTINEL = '•' * 10
 
-    def __init__(self, parent=None, theme: ThemeManager.Types = ThemeManager.Types.SYSTEM):
+    def __init__(self, parent=None):
         """Build the line edit in password-echo mode with the show/hide toggle button overlaid."""
         super().__init__(parent)
 
         self._visible = False
         self._realValue = ''
-        self._icons = [ThemeManager.getIcon(theme, 'eye'), ThemeManager.getIcon(theme, 'eye-slash')]
+        self._icons = [ThemeManager.instance().getThemedIcon('eye'), ThemeManager.instance().getThemedIcon('eye-slash')]
 
         self._btn = QToolButton(self)
         self._btn.setFocusPolicy(Qt.FocusPolicy.NoFocus)
@@ -290,7 +290,7 @@ class LoginWindow(QMainWindow):
 
     on_login_success = pyqtSignal(object)
     
-    def __init__(self, parent=None, theme: ThemeManager.Types = ThemeManager.Types.SYSTEM):
+    def __init__(self, parent=None):
         """Build the login window's UI (username/password fields, remember-me checkbox,
         forgot-password link, Login/Guest/Cancel buttons) and load any remembered usernames
         into the username combo."""
@@ -347,7 +347,7 @@ class LoginWindow(QMainWindow):
         outerLayout.addWidget(card, 1, 1, Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignBottom)
 
         self.boxUsername = SearchableComboBox()
-        self.boxPassword = PasswordLineEdit(theme=theme)
+        self.boxPassword = PasswordLineEdit()
         self.btnRememberMe = QCheckBox(t('Remember me'))
         self.btnForgotPassword = QPushButton(t('Forgot Password?'))
         lblUsername = QLabel(t("Username"))
@@ -365,9 +365,9 @@ class LoginWindow(QMainWindow):
         self.boxPassword.returnPressed.connect(self.login)
         self.btnForgotPassword.clicked.connect(self.forgotPassword)
 
-        self.btnCancel = QPushButton(ThemeManager.getIcon(theme, 'cancel'), t("&Cancel"))
-        self.btnLogin = QPushButton(ThemeManager.getIcon(theme, 'login'), t("&Login"))
-        self.btnGuest = QPushButton(ThemeManager.getIcon(theme, 'user'), t("Login as a &Guest"))
+        self.btnCancel = QPushButton(ThemeManager.instance().getThemedIcon('cancel'), t("&Cancel"))
+        self.btnLogin = QPushButton(ThemeManager.instance().getThemedIcon('login'), t("&Login"))
+        self.btnGuest = QPushButton(ThemeManager.instance().getThemedIcon('user'), t("Login as a &Guest"))
         
         self.btnLogin.setProperty('class', 'primary')
 

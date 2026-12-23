@@ -8,9 +8,7 @@ shows the login window; a successful login routes to the role-appropriate main w
 import sys
 import copy
 import logging
-import tempfile
 import traceback
-import qtawesome as qta
 from PyQt6.QtWidgets import QApplication, QDialog, QMessageBox
 from PyQt6.QtCore import QLocale
 from PyQt6.QtGui import QIcon
@@ -26,14 +24,12 @@ from ui.windows.ManagerMainWindow import ManagerMainWindow
 from ui.windows.AdminMainWindow import AdminMainWindow
 from ui.windows.IsolatorMainWindow import IsolatorMainWindow
 from models.User import UserRoles
-from qdarktheme import load_palette, load_stylesheet
 from helper.OcrConfig import configureTesseract
 import helper.i18n as i18n
 from helper.i18n import t
-from pathlib import Path
 from ui.ThemeManager import ThemeManager
 from ui.widgets.PopupRounderHelper import PopupRounder
-
+import ui.assets.resources_rc 
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("client")
@@ -61,7 +57,7 @@ def on_login_success(user):
     the role-appropriate main window is only opened once that's resolved
     (or immediately, if the flag isn't set).
     """
-    themeManager.setUsername(user.getUsername())
+    ThemeManager.instance().setUsername(user.getUsername())
     if user.getMustChangePassword():
         _forcePasswordChange(user)
     else:
@@ -125,31 +121,31 @@ def _showMainWindow(user):
         # hidden itself, so there's nothing left running to visibly desync.
         mainWindow = None
         if user.getRole() == UserRoles.GUEST:
-            mainWindow = GuestMainWindow(user, themeManager)
+            mainWindow = GuestMainWindow(user)
         elif user.getRole() == UserRoles.USER:
-            mainWindow = UserMainWindow(user, themeManager)
+            mainWindow = UserMainWindow(user)
         elif user.getRole() == UserRoles.COORDINATOR:
-            mainWindow = CoordinatorMainWindow(user, themeManager)
+            mainWindow = CoordinatorMainWindow(user)
         elif user.getRole() == UserRoles.ISSUING:
-            mainWindow = IssuingMainWindow(user, themeManager)
+            mainWindow = IssuingMainWindow(user)
         elif user.getRole() == UserRoles.HSE_ENGINEER:
-            mainWindow = HSEMainWindow(user, themeManager)
+            mainWindow = HSEMainWindow(user)
         elif user.getRole() == UserRoles.GAS_TESTER:
-            mainWindow = GasTesterMainWindow(user, themeManager)
+            mainWindow = GasTesterMainWindow(user)
         elif user.getRole() == UserRoles.PGM:
-            mainWindow = ManagerMainWindow(user, themeManager, "PGM")
+            mainWindow = ManagerMainWindow(user, "PGM")
         elif user.getRole() == UserRoles.PDH:
-            mainWindow = ManagerMainWindow(user, themeManager, "PDH")
+            mainWindow = ManagerMainWindow(user, "PDH")
         elif user.getRole() == UserRoles.SOD:
-            mainWindow = ManagerMainWindow(user, themeManager, "SOD")
+            mainWindow = ManagerMainWindow(user, "SOD")
         elif user.getRole() == UserRoles.DFGM:
-            mainWindow = ManagerMainWindow(user, themeManager, "DFGM")
+            mainWindow = ManagerMainWindow(user, "DFGM")
         elif user.getRole() == UserRoles.ADMIN:
-            mainWindow = AdminMainWindow(user, themeManager)
+            mainWindow = AdminMainWindow(user)
         elif user.getRole() == UserRoles.ISOLATOR:
-            mainWindow = IsolatorMainWindow(user, themeManager)
+            mainWindow = IsolatorMainWindow(user)
         else:
-            mainWindow = MainWindow(user, themeManager)
+            mainWindow = MainWindow(user)
 
         if not mainWindow:
             QMessageBox.warning("Error", "Your user role is not recognized. Please contact the administrator.")
@@ -203,7 +199,7 @@ app.setApplicationName("PTW")
 app.setDesktopFileName("PTW")
 app.setWindowIcon(QIcon(':/logos/ptw-logo-icon.png'))
 
-loginWindow = LoginWindow(theme=themeManager.current_theme)
+loginWindow = LoginWindow()
 loginWindow.on_login_success.connect(on_login_success)
 loginWindow.show()
 app.exec()

@@ -103,7 +103,6 @@ class ExcelReports:
         headers = ['PTW#', 'Type', 'Status', 'Date', 'Department', 'Requestor', 'PA', 'Location', 'Area Class', 'Equipment', 'Description']
         col_widths = [8, 20, 15, 14, 18, 22, 22, 20, 12, 25, 50]
 
-        theme = ThemeManager()
         records = []
         for ptw in ptws:
             requestor = globalData.allUsers[ptw.requestor].getName() if ptw.requestor in globalData.allUsers else str(ptw.requestor or '')
@@ -124,8 +123,8 @@ class ExcelReports:
                     str(ptw.equipment or ''),
                     str(ptw.description or ''),
                 ],
-                theme.getGeneralColorCode(ptw.backgroundColor()),
-                theme.getGeneralColorCode(ptw.foregroundColor()),
+                ThemeManager.instance().getGeneralColorCode(ptw.backgroundColor()),
+                ThemeManager.instance().getGeneralColorCode(ptw.foregroundColor()),
             ))
 
         return ExcelReports._writeWorkbook('PTWs', headers, col_widths, records, 'ptws-export')
@@ -142,7 +141,6 @@ class ExcelReports:
         headers = ['IC#', 'Type', 'Status', 'L.T.', 'Request Time', 'Location', 'Requestor', 'Requestor Department', 'Execution Department', 'Equipment', 'Reason']
         col_widths = [8, 15, 20, 10, 18, 18, 26, 20, 20, 20, 50]
 
-        theme = ThemeManager()
         records = []
         for ic in ics:
             requestor = globalData.allUsers[ic.requestor].getName() if ic.requestor in globalData.allUsers else str(ic.requestor or '')
@@ -161,8 +159,8 @@ class ExcelReports:
                     str(ic.equipment or ''),
                     str(ic.reason or ''),
                 ],
-                theme.getGeneralColorCode(ic.backgroundColor()),
-                theme.getGeneralColorCode(ic.foregroundColor()),
+                ThemeManager.isinstance().getGeneralColorCode(ic.backgroundColor()),
+                ThemeManager.isinstance().getGeneralColorCode(ic.foregroundColor()),
             ))
 
         return ExcelReports._writeWorkbook('ICs', headers, col_widths, records, 'ics-export')

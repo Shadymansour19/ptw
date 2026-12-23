@@ -12,7 +12,6 @@ from PyQt6.QtGui import QFont, QAction, QColor
 from PyQt6.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QTableWidget, QTableWidgetItem,
                               QAbstractItemView, QHeaderView, QLabel, QPushButton, QMenu,
                               QMessageBox, QFileDialog)
-import qtawesome as qta
 
 from network.clientRequests import ClientRequests
 from helper.i18n import t
@@ -60,11 +59,10 @@ class TableBackups(QWidget):
     through `ClientRequests` calls to the `/backups` endpoint.
     """
 
-    def __init__(self, parent, loggedUser, title: str, themeManager: ThemeManager):
+    def __init__(self, parent, loggedUser, title: str):
         """Build the header (status label, Backup Now/Refresh buttons) and backups table."""
         super().__init__(parent)
         self.loggedUser = loggedUser
-        self.themeManager = themeManager
 
         self.backups: list[dict] = []
         self.retentionDays = 14
@@ -214,8 +212,8 @@ class TableBackups(QWidget):
         name = self.tbl.item(index.row(), 0).data(Qt.ItemDataRole.UserRole)
 
         menu = QMenu(self.tbl)
-        actionDownload = QAction(self.themeManager.getThemedIcon('download'), t('Download…'), self.tbl)
-        actionDelete = QAction(self.themeManager.getThemedIcon('trash'), t('Delete'), self.tbl)
+        actionDownload = QAction(ThemeManager.instance().getThemedIcon('download'), t('Download…'), self.tbl)
+        actionDelete = QAction(ThemeManager.instance().getThemedIcon('trash'), t('Delete'), self.tbl)
         actionDownload.triggered.connect(lambda: self._downloadBackup(name))
         actionDelete.triggered.connect(lambda: self._deleteBackup(name))
         menu.addAction(actionDownload)

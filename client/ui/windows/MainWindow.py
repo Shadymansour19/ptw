@@ -47,7 +47,6 @@ from ui.tables.TableBackups import TableBackups
 from ui.dialogs.DialogSettings import DialogSettings
 from ui.widgets.RefreshOverlay import RefreshOverlay
 from ui.widgets.SkeletonOverlay import SkeletonOverlay
-from ui.assets import resources_rc
 from network.clientRequests import ClientRequests
 from network.requestConfig import SERVER_URL, VERIFY
 from GlobalData import globalData
@@ -59,9 +58,7 @@ from reports.ReportHelpers import ReportHelpers
 from network.SSEListener import SSEListener
 from models.SSE import SSEObject, SSEAction
 from models.User import User, UserRoles
-from ui.widgets.DonutChart import DonutChart
 from functools import partial
-import qtawesome as qta
 import helper.i18n as i18n
 from helper.i18n import t
 from ui.ThemeManager import ThemeManager
@@ -110,14 +107,13 @@ class MainWindow(QMainWindow):
     _PTW_ALARM_CHECK_INTERVAL_MS = 60 * 1000
     _PTW_ALARM_REPEAT_MINUTES = 5
 
-    def __init__(self, loggedUser: User, themeManager: ThemeManager):
+    def __init__(self, loggedUser: User):
         """Build the base window for `loggedUser`: PTW/IC action menu options, the
         stacked tab widgets, sidebar/topbar button maps, the home page welcome
         banner, the floating action button, the status bar, the system tray icon,
         the SSE listener, and the PTW alarm-check timer."""
         super().__init__()
         self.loggedUser = loggedUser
-        self.themeManager = themeManager
         self.setWindowTitle(t("PTW (Permit To Work)"))
         self.setWindowIcon(QIcon(':/logos/ptw-logo-icon.png'))
         self.setMinimumSize(1200, 900)
@@ -199,35 +195,35 @@ class MainWindow(QMainWindow):
         self.stack = QStackedWidget()
         self.stack.setAutoFillBackground(False)
         self.tabWelcome = HomePageWidget(self.loggedUser.getName(), self.loggedUser.getRole())
-        self.tabRegisteredPTWs = TablePTWs(self.stack, self.loggedUser, t("Template PTWs"), themeManager)
-        self.tabRequestedPTWs = TablePTWs(self.stack, self.loggedUser, t("Requested PTWs"), themeManager)
-        self.tabUnderReviewPTWs = TablePTWs(self.stack, self.loggedUser, t("Under Review PTWs"), themeManager)
-        self.tabMeetingPTWs = TablePTWs(self.stack, self.loggedUser, t("PTW in Meeting"), themeManager)
-        self.tabGasTestPTWs = TablePTWs(self.stack, self.loggedUser, t("Gas Test"), themeManager)
-        self.tabReturnedPTWs = TablePTWs(self.stack, self.loggedUser, t("Returned PTWs"), themeManager)
-        self.tabApprovedPTWs = TablePTWs(self.stack, self.loggedUser, t("Approved PTWs"), themeManager)
-        self.tabWaitingRunConfirmationPTWs = TablePTWs(self.stack, self.loggedUser, t("Waiting Run Confirmation PTWs"), themeManager)
-        self.tabRunningPTWs = TablePTWs(self.stack, self.loggedUser, t("Running PTWs"), themeManager)
-        self.tabWaitingHldConfirmationPTWs = TablePTWs(self.stack, self.loggedUser, t("Waiting Hold Confirmation PTWs"), themeManager)
-        self.tabHeldPTWs = TablePTWs(self.stack, self.loggedUser, t("Held PTWs"), themeManager)
-        self.tabWaitingClsConfirmationPTWs = TablePTWs(self.stack, self.loggedUser, t("Waiting Close Confirmation PTWs"), themeManager)
-        self.tabClosedPTWs = TablePTWs(self.stack, self.loggedUser, t("Closed PTWs"), themeManager)
-        self.tabArchivedPTWs = TablePTWs(self.stack, self.loggedUser, t("Archived PTWs"), themeManager)
-        self.tabAllUsers = TableUsers(self.stack, self.loggedUser, t("All Users"), themeManager)
+        self.tabRegisteredPTWs = TablePTWs(self.stack, self.loggedUser, t("Template PTWs"))
+        self.tabRequestedPTWs = TablePTWs(self.stack, self.loggedUser, t("Requested PTWs"))
+        self.tabUnderReviewPTWs = TablePTWs(self.stack, self.loggedUser, t("Under Review PTWs"))
+        self.tabMeetingPTWs = TablePTWs(self.stack, self.loggedUser, t("PTW in Meeting"))
+        self.tabGasTestPTWs = TablePTWs(self.stack, self.loggedUser, t("Gas Test"))
+        self.tabReturnedPTWs = TablePTWs(self.stack, self.loggedUser, t("Returned PTWs"))
+        self.tabApprovedPTWs = TablePTWs(self.stack, self.loggedUser, t("Approved PTWs"))
+        self.tabWaitingRunConfirmationPTWs = TablePTWs(self.stack, self.loggedUser, t("Waiting Run Confirmation PTWs"))
+        self.tabRunningPTWs = TablePTWs(self.stack, self.loggedUser, t("Running PTWs"))
+        self.tabWaitingHldConfirmationPTWs = TablePTWs(self.stack, self.loggedUser, t("Waiting Hold Confirmation PTWs"))
+        self.tabHeldPTWs = TablePTWs(self.stack, self.loggedUser, t("Held PTWs"))
+        self.tabWaitingClsConfirmationPTWs = TablePTWs(self.stack, self.loggedUser, t("Waiting Close Confirmation PTWs"))
+        self.tabClosedPTWs = TablePTWs(self.stack, self.loggedUser, t("Closed PTWs"))
+        self.tabArchivedPTWs = TablePTWs(self.stack, self.loggedUser, t("Archived PTWs"))
+        self.tabAllUsers = TableUsers(self.stack, self.loggedUser, t("All Users"))
         self.tabRisks = TableRisks(self.stack, self.loggedUser, t("All Risks"), readonly=False, selectable=False)
-        self.tabRequestedICs = TableICs(self.stack, self.loggedUser, t("Requested ICs"), themeManager)
-        self.tabUnderReviewICs = TableICs(self.stack, self.loggedUser, t("Under Review ICs"), themeManager)
-        self.tabApprovedICs = TableICs(self.stack, self.loggedUser, t("Approved ICs"), themeManager)
-        self.tabIsolateConfirmingICs = TableICs(self.stack, self.loggedUser, t("Isolate Confirming ICs"), themeManager)
-        self.tabPendingICs = TableICs(self.stack, self.loggedUser, t("Pending ICs"), themeManager)
-        self.tabActiveICs = TableICs(self.stack, self.loggedUser, t("Active ICs"), themeManager)
-        self.tabDeisolateConfirmingICs = TableICs(self.stack, self.loggedUser, t("Deisolate Confirming ICs"), themeManager)
-        self.tabClosingICs = TableICs(self.stack, self.loggedUser, t("Closing ICs"), themeManager)
-        self.tabSanctionedICs = TableICs(self.stack, self.loggedUser, t("Sanctioned ICs"), themeManager)
-        self.tabClosedICs = TableICs(self.stack, self.loggedUser, t("Closed ICs"), themeManager)
+        self.tabRequestedICs = TableICs(self.stack, self.loggedUser, t("Requested ICs"))
+        self.tabUnderReviewICs = TableICs(self.stack, self.loggedUser, t("Under Review ICs"))
+        self.tabApprovedICs = TableICs(self.stack, self.loggedUser, t("Approved ICs"))
+        self.tabIsolateConfirmingICs = TableICs(self.stack, self.loggedUser, t("Isolate Confirming ICs"))
+        self.tabPendingICs = TableICs(self.stack, self.loggedUser, t("Pending ICs"))
+        self.tabActiveICs = TableICs(self.stack, self.loggedUser, t("Active ICs"))
+        self.tabDeisolateConfirmingICs = TableICs(self.stack, self.loggedUser, t("Deisolate Confirming ICs"))
+        self.tabClosingICs = TableICs(self.stack, self.loggedUser, t("Closing ICs"))
+        self.tabSanctionedICs = TableICs(self.stack, self.loggedUser, t("Sanctioned ICs"))
+        self.tabClosedICs = TableICs(self.stack, self.loggedUser, t("Closed ICs"))
         self.tabEquipmentStatus = TableEquipmentStatus(self.stack, self.loggedUser, t("Equipment Status"))
         self.tabServerLogs = TabServerLogs(self.stack, self.loggedUser, t("Server Logs"))
-        self.tabBackups = TableBackups(self.stack, self.loggedUser, t("Backups"), themeManager)
+        self.tabBackups = TableBackups(self.stack, self.loggedUser, t("Backups"))
 
         self._homeApprovalIdx: int | None = None
         self._homeRunningIdx: int | None = None
@@ -432,7 +428,7 @@ class MainWindow(QMainWindow):
         self.btnRefresh.clicked.connect(lambda: self.refreshGUI(refreshArchivedPTWs=True))
         self.menuSettings = SettingsMenu(self.btnSettings)
 
-        self.menuSettings.setTheme(themeManager.current_theme)
+        self.menuSettings.updateTheme(ThemeManager.instance().current_theme)
         self.menuSettings.profileSettingsRequest.connect(self.dlgProfileSettings)
         self.menuSettings.themeChangeRequest.connect(self.updateTheme)
         self.menuSettings.languageChangeRequest.connect(self.updateLanguage)
@@ -518,7 +514,7 @@ class MainWindow(QMainWindow):
     def toggleTheme(self):
         """Handle a click of the theme button: flip between light and dark theme via
         `_applyThemeChange`."""
-        self.themeManager.toggle_theme()
+        ThemeManager.instance().toggle_theme()
         return
         hints = QApplication.styleHints()
         is_dark = hints.colorScheme() == Qt.ColorScheme.Dark
@@ -1394,9 +1390,9 @@ class MainWindow(QMainWindow):
         self.viewUser(ptw.getIssuing(), 'IA')
 
     def updateTheme(self, newTheme):
-        self.menuSettings.setTheme(newTheme)
-        self.themeManager.load_theme(newTheme)
-        self.themeManager.save_as_default_theme()
+        ThemeManager.instance().load_theme(newTheme)
+        self.menuSettings.updateTheme(newTheme)
+        ThemeManager.instance().save_as_default_theme()
     
     def updateLanguage(self, new_language: str | None):
         """Apply a pending switch to `new_language` ('en'/'ar', or None for the OS-locale
@@ -1647,9 +1643,9 @@ class MainWindow(QMainWindow):
         viewItems = group_widgets.pop("View", [])
         group_widgets["View"] = [sidebarToggle, *sidebarDockActions] + ([None] + viewItems if viewItems else [])
 
-        aboutAction = QAction(self.themeManager.getThemedIcon('circle-info'), t("About PTW"), self)
+        aboutAction = QAction(ThemeManager.instance().getThemedIcon('circle-info'), t("About PTW"), self)
         aboutAction.triggered.connect(self._showAboutPTW)
-        aboutQtAction = QAction(self.themeManager.getThemedIcon('circle-question'), t("About Qt"), self)
+        aboutQtAction = QAction(ThemeManager.instance().getThemedIcon('circle-question'), t("About Qt"), self)
         aboutQtAction.triggered.connect(lambda: QMessageBox.aboutQt(self, t("About Qt")))
 
         helpItems = group_widgets.pop("Help", [])

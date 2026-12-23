@@ -16,10 +16,10 @@ class ManagerMainWindow(MainWindow):
     only ever involved in a PSIC's approval chain (after Issuing). The FAB prints/exports
     the PTWs/ICs in whichever tab is currently open."""
 
-    def __init__(self, loggedUser: User, themeManager, role: str):
+    def __init__(self, loggedUser: User, role: str):
         """Build the manager window for the given `role` label, wiring PTW/IC tab
         options and the print-current-tab FAB."""
-        super().__init__(loggedUser, themeManager)
+        super().__init__(loggedUser)
         self.setWindowTitle(t("PTW (Permit To Work) - {0} Window").format(role))
 
         self.tabUnderReviewPTWs.addOptions([self.optionViewPTW, self.optionViewRequestorPTW, self.optionRequestEditsPTW, self.optionAcceptPTW, self.optionPrintPTW, self.optionExportPTW])

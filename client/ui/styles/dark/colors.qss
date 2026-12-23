@@ -113,18 +113,15 @@ image: url(:/icons/dark-check.svg);
 
 
 QPushButton[class='danger'], QPushButton[class='error'] {
-background-color: '#901d17';
-color: '#c5c0c0';
+background-color: '#601915';
 }
 
 QPushButton[class='warning'], QPushButton[class='risk'] {
 background-color: '#915924';
-color: '#e3dede';
 }
 
 QPushButton[class='success']:enabled, QPushButton[class='primary']:enabled {
-background-color: '#1a630a';
-color: '#d7d3d3';
+background-color: '#154a09';
 }
 
 QRadioButton[class='in-group'] {
@@ -294,7 +291,7 @@ QFrame[class='timeline-dot'][state='pending'] {
 background-color: '#6c7086';
 }
 
-QLineEdit[error='true'] {
+QLineEdit[invalid='true'] {
 border-color: '#f38ba8';
 color: '#f38ba8';
 }

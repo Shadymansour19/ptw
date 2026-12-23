@@ -113,18 +113,15 @@ image: url(:/icons/light-check.svg);
 
 
 QPushButton[class='danger'], QPushButton[class='error'] {
-background-color: '#6a1410';
-color: '#ddd9d9';
+background-color: '#e4635c';
 }
 
 QPushButton[class='warning'], QPushButton[class='risk'] {
 background-color: '#ef9b4c';
-color: '#232222';
 }
 
 QPushButton[class='success']:enabled, QPushButton[class='primary']:enabled {
-background-color: '#1a630a';
-color: '#d7d3d3';
+background-color: '#65bf50';
 }
 
 QRadioButton[class='in-group'] {
@@ -296,7 +293,7 @@ QFrame[class='timeline-dot'][state='pending'] {
 background-color: '#9ca0b0';
 }
 
-QLineEdit[error='true'] {
+QLineEdit[invalid='true'] {
 border-color: '#d20f39';
 color: '#d20f39';
 }

@@ -57,13 +57,12 @@ class _NumericItem(QTableWidgetItem):
 class TableICs(QWidget):
     """Reusable per-tab browsing widget for ICs, mirroring TablePTWs."""
 
-    def __init__(self, parent, loggedUser, label: str, themeManager: ThemeManager):
+    def __init__(self, parent, loggedUser, label: str):
         """Build the labeled table, filter bar, and header/context-menu wiring
         for one IC status tab."""
         super().__init__(parent)
 
         self.loggedUser = loggedUser
-        self.themeManager = themeManager
 
         lyt = QVBoxLayout()
         lyt.setContentsMargins(0, 0, 0, 0)
@@ -294,8 +293,8 @@ class TableICs(QWidget):
             cell = self._makeCell(i, d)
             if i == 0:
                 cell.setData(Qt.ItemDataRole.UserRole, ic.id)
-            cell.setBackground(QColor(self.themeManager.getGeneralColorCode(ic.backgroundColor())))
-            cell.setForeground(QColor(self.themeManager.getGeneralColorCode(ic.foregroundColor())))
+            cell.setBackground(QColor(ThemeManager.instance().getGeneralColorCode(ic.backgroundColor())))
+            cell.setForeground(QColor(ThemeManager.instance().getGeneralColorCode(ic.foregroundColor())))
             self.tbl.setItem(row, i, cell)
             if i == self._ltCol:
                 self.tbl.setCellWidget(row, i, self._longTermIconWidget(ic.long_term))
@@ -315,8 +314,8 @@ class TableICs(QWidget):
             cell = self._makeCell(i, d)
             if i == 0:
                 cell.setData(Qt.ItemDataRole.UserRole, ic.id)
-            cell.setBackground(QColor(self.themeManager.getGeneralColorCode(ic.backgroundColor())))
-            cell.setForeground(QColor(self.themeManager.getGeneralColorCode(ic.foregroundColor())))
+            cell.setBackground(QColor(ThemeManager.instance().getGeneralColorCode(ic.backgroundColor())))
+            cell.setForeground(QColor(ThemeManager.instance().getGeneralColorCode(ic.foregroundColor())))
             self.tbl.setItem(row, i, cell)
             if i == self._ltCol:
                 self.tbl.setCellWidget(row, i, self._longTermIconWidget(ic.long_term))
@@ -409,7 +408,7 @@ class TableICs(QWidget):
         for option in self.options:
             if option.visibleFor is not None and not option.visibleFor(ic):
                 continue
-            action = QAction(self.themeManager.getThemedIcon(option.icn), option.lbl, self.tbl)
+            action = QAction(ThemeManager.instance().getThemedIcon(option.icn), option.lbl, self.tbl)
             menu.addAction(action)
             action.triggered.connect(partial(self.optionDoForAllSelected, option.fun, option.allAtOnce, option.visibleFor))
         menu.exec(self.tbl.mapToGlobal(pos))

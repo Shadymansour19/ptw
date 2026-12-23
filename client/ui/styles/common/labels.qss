@@ -33,7 +33,9 @@ QLabel[class='logo'] {
 }
 
 
-/* QTableWidget { 
-    background-color: transparent; 
-    border: none; 
-} */
+QLabel[class="floating-err"] {
+    qproperty-bubbleColor: #FCA5A5;
+    background: transparent;
+    color: #450A0A;
+    font-weight: 500;
+}

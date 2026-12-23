@@ -11,32 +11,32 @@ class SettingsMenu(QMenu):
     languageChangeRequest = pyqtSignal(str)
     logoutRequest = pyqtSignal()
 
-    def __init__(self, btn: QPushButton, currentTheme: ThemeManager.Types = ThemeManager.Types.SYSTEM, currentLanguage: str = 'en'):
+    def __init__(self, btn: QPushButton, currentLanguage: str = 'en'):
         super().__init__(btn)
         self.setProperty('class', 'settings')
 
         self.btn = btn
         btn.clicked.connect(self.showMenu)
-        self.buildMenu(currentTheme, currentLanguage)
+        self.buildMenu(currentLanguage)
 
 
-    def buildMenu(self, currentTheme: ThemeManager.Types = ThemeManager.Types.SYSTEM, currentLanguage: str = 'en'):
-        profile = QAction(ThemeManager.getIcon(currentTheme, 'user'), t("My Profile"), self)
+    def buildMenu(self, currentLanguage: str = 'en'):
+        profile = QAction(ThemeManager.instance().getThemedIcon('user'), t("My Profile"), self)
         profile.triggered.connect(lambda: self.profileSettingsRequest.emit())
         self.addAction(profile)
 
         self.addSeparator()
 
-        appearance = self.addMenu(ThemeManager.getIcon(currentTheme, 'palette'), t("Appearance"))
+        appearance = self.addMenu(ThemeManager.instance().getThemedIcon('palette'), t("Appearance"))
 
-        self.dark = QAction(ThemeManager.getIcon(currentTheme, 'moon'), t("Dark Theme"), self)
-        self.light = QAction(ThemeManager.getIcon(currentTheme, 'sun'), t("Light Theme"), self)
-        self.system = QAction(ThemeManager.getIcon(currentTheme, 'desktop'), t("System Default"), self)
+        self.dark = QAction(ThemeManager.instance().getThemedIcon('moon'), t("Dark Theme"), self)
+        self.light = QAction(ThemeManager.instance().getThemedIcon('sun'), t("Light Theme"), self)
+        self.system = QAction(ThemeManager.instance().getThemedIcon('desktop'), t("System Default"), self)
 
         self.dark.setCheckable(True)
         self.light.setCheckable(True)
         self.system.setCheckable(True)
-        self._selectTheme(currentTheme)
+        self._selectTheme(ThemeManager.instance().current_theme)
 
         appearanceGroup = QActionGroup(self)
         appearanceGroup.setExclusive(True)
@@ -52,7 +52,7 @@ class SettingsMenu(QMenu):
         appearance.addAction(self.light)
         appearance.addAction(self.system)
 
-        language = self.addMenu(ThemeManager.getIcon(currentTheme, 'language'), t("Language"))
+        language = self.addMenu(ThemeManager.instance().getThemedIcon('language'), t("Language"))
 
         self.english = QAction(t("English"), self)
         self.arabic = QAction(t("Arabic"), self)
@@ -75,7 +75,7 @@ class SettingsMenu(QMenu):
 
         self.addSeparator()
 
-        logout = QAction(ThemeManager.getIcon(currentTheme, 'logout'), "Logout", self)
+        logout = QAction(ThemeManager.instance().getThemedIcon('logout'), "Logout", self)
         logout.triggered.connect(lambda: self.logoutRequest.emit())
 
         self.addAction(logout)
@@ -104,10 +104,10 @@ class SettingsMenu(QMenu):
             self.system.setChecked(True)
 
         
-    def setTheme(self, theme: ThemeManager.Types):
+    def updateTheme(self, theme: ThemeManager.Types):
         currentLanguage = 'ar' if self.arabic.isChecked() else 'en'
         self.clear()
-        self.buildMenu(theme, currentLanguage)
+        self.buildMenu(currentLanguage)
         self._selectTheme(theme)
 
 

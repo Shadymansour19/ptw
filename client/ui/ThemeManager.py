@@ -10,6 +10,8 @@ import enum
 
 
 class ThemeManager:
+    _instance = None
+
     class Types(enum.StrEnum):
         LIGHT = 'light'
         DARK = 'dark'
@@ -43,11 +45,20 @@ class ThemeManager:
     }
 
     def __init__(self, app: QApplication = None, username: str = ''):
+        if ThemeManager._instance is not None:
+            raise RuntimeError("ThemeManager already created, use ThemeManager.instance()")
+        ThemeManager._instance = self
         self.app = app
         self.username = username
         self.settings = QSettings("PTW", "PTW")
         self.current_theme = ThemeManager.Types.SYSTEM
         self.enable_hot_reload()
+
+    @classmethod
+    def instance(cls):
+        if cls._instance is None:
+            raise RuntimeError("Create ThemeManager in main() first")
+        return cls._instance
 
     @staticmethod
     def resolve_system_theme() -> ThemeManager.Types:

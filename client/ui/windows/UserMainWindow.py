@@ -16,10 +16,10 @@ class UserMainWindow(MainWindow):
     IC lifecycle tabs except Under Review, which never gets populated for this role.
     The FAB creates a new PTW/IC."""
 
-    def __init__(self, loggedUser, themeManager):
+    def __init__(self, loggedUser):
         """Build the User window: wire PTW/IC tab options, sidebar/topbar, and the
         new-PTW/new-IC FAB"""
-        super().__init__(loggedUser, themeManager)
+        super().__init__(loggedUser)
         self.setWindowTitle(t("PTW (Permit To Work) - User Window"))
 
         self.tabRegisteredPTWs.addOptions([self.optionViewPTW, self.optionEditPTW, self.optionRequestPTW, self.optionViewRequestorPTW, self.optionDltPTW, self.optionExportPTW])

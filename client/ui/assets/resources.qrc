@@ -10,6 +10,7 @@
         <file alias="light-bookmark.svg">icons/light/bookmark.svg</file>
         <file alias="light-cancel.svg">icons/light/cancel.svg</file>
         <file alias="light-check.svg">icons/light/check.svg</file>
+        <file alias="light-circle-exclamation.svg">icons/light/circle-exclamation.svg</file>
         <file alias="light-circle-info.svg">icons/light/circle-info.svg</file>
         <file alias="light-circle-question.svg">icons/light/circle-question.svg</file>
         <file alias="light-clipboard-check.svg">icons/light/clipboard-check.svg</file>
@@ -98,6 +99,7 @@
         <file alias="dark-bookmark.svg">icons/dark/bookmark.svg</file>
         <file alias="dark-cancel.svg">icons/dark/cancel.svg</file>
         <file alias="dark-check.svg">icons/dark/check.svg</file>
+        <file alias="dark-circle-exclamation.svg">icons/dark/circle-exclamation.svg</file>
         <file alias="dark-circle-info.svg">icons/dark/circle-info.svg</file>
         <file alias="dark-circle-question.svg">icons/dark/circle-question.svg</file>
         <file alias="dark-clipboard-check.svg">icons/dark/clipboard-check.svg</file>

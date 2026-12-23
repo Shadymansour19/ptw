@@ -74,13 +74,12 @@ class TablePTWs(QWidget):
             self.allAtOnce = allAtOnce
             self.visibleFor = visibleFor
 
-    def __init__(self, parent, loggedUser, label: str, themeManager : ThemeManager):
+    def __init__(self, parent, loggedUser, label: str):
         """Build the labeled table, filter bar, and header/context-menu wiring
         for one PTW status tab."""
         super().__init__(parent)
 
         self.loggedUser = loggedUser
-        self.themeManager = themeManager
 
         lyt = QVBoxLayout()
         lyt.setContentsMargins(0, 0, 0, 0)
@@ -326,8 +325,8 @@ class TablePTWs(QWidget):
         self.tbl.insertRow(row)
         for i, d in enumerate(data):
             cell = self._makeCell(i, d)
-            cell.setBackground(QColor(self.themeManager.getGeneralColorCode(ptw.backgroundColor())))
-            cell.setForeground(QColor(self.themeManager.getGeneralColorCode(ptw.foregroundColor())))
+            cell.setBackground(QColor(ThemeManager.instance().getGeneralColorCode(ptw.backgroundColor())))
+            cell.setForeground(QColor(ThemeManager.instance().getGeneralColorCode(ptw.foregroundColor())))
             self._applyFastTrackStyle(cell, ptw.fast_track)
             self.tbl.setItem(row, i, cell)
             if i == self._ftCol:
@@ -354,8 +353,8 @@ class TablePTWs(QWidget):
         self.tbl.setSortingEnabled(False)
         for i, d in enumerate(data):
             cell = self._makeCell(i, d)
-            cell.setBackground(QColor(self.themeManager.getGeneralColorCode(ptw.backgroundColor())))
-            cell.setForeground(QColor(self.themeManager.getGeneralColorCode(ptw.foregroundColor())))
+            cell.setBackground(QColor(ThemeManager.instance().getGeneralColorCode(ptw.backgroundColor())))
+            cell.setForeground(QColor(ThemeManager.instance().getGeneralColorCode(ptw.foregroundColor())))
             self._applyFastTrackStyle(cell, ptw.fast_track)
             self.tbl.setItem(row, i, cell)
             if i == self._ftCol:
@@ -474,7 +473,7 @@ class TablePTWs(QWidget):
         for option in self.options:
             if option.visibleFor is not None and not option.visibleFor(ptw):
                 continue
-            action = QAction(self.themeManager.getThemedIcon(option.icn), option.lbl, self.tbl)
+            action = QAction(ThemeManager.instance().getThemedIcon(option.icn), option.lbl, self.tbl)
             menu.addAction(action)
             action.triggered.connect(partial(self.optionDoForAllSelected, option.fun, option.allAtOnce, option.visibleFor))
 

@@ -12,10 +12,10 @@ class GuestMainWindow(MainWindow):
     a view/request/print/export option set), no IC tabs at all. The FAB 
     opens the new-PTW/IC dialog."""
 
-    def __init__(self, loggedUser, themeManager):
+    def __init__(self, loggedUser):
         """Build the Guest window: wire PTW tab options, sidebar/topbar, and the
         new-PTW/IC FAB"""
-        super().__init__(loggedUser, themeManager)
+        super().__init__(loggedUser)
         self.setWindowTitle(t("PTW (Permit To Work) - Guest Window"))
 
         self.tabRequestedPTWs.addOptions([self.optionViewPTW, self.optionViewRequestorPTW, self.optionRequestPTW, self.optionPrintPTW, self.optionExportPTW])

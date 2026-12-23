@@ -29,7 +29,7 @@ class TableUsers(QWidget):
     import from Excel/CSV.
     """
 
-    def __init__(self, parent, loggedUser, label: str, themeManager: ThemeManager):
+    def __init__(self, parent, loggedUser, label: str):
         """Build the table, header/filter bar, and per-column filter combos."""
         super().__init__(parent)
         lyt = QVBoxLayout()
@@ -38,7 +38,6 @@ class TableUsers(QWidget):
         self.tbl = QTableWidget()
         self.loggedUser = loggedUser
         self.users = []
-        self.themeManager = themeManager
 
         self.summeryLabels = [t('Username'), t('Name'), t('Role'), t('Department'), t('Email'), t('EXT'), t('Status')]
         self.summeryFields = ['username',    'name',    'role',    'department',    'email',    'ext',    'is_active']
@@ -295,14 +294,14 @@ class TableUsers(QWidget):
         user = self.users[row]
         menu = QMenu(self.tbl)
 
-        actionView = QAction(self.themeManager.getThemedIcon('eye'), t('View'), self.tbl)
-        actionEdit = QAction(self.themeManager.getThemedIcon('pen'), t('Edit'), self.tbl)
-        # actionDelete = QAction(self.themeManager.getThemedIcon('trash'), 'Delete', self.tbl)
+        actionView = QAction(ThemeManager.instance().getThemedIcon('eye'), t('View'), self.tbl)
+        actionEdit = QAction(ThemeManager.instance().getThemedIcon('pen'), t('Edit'), self.tbl)
+        # actionDelete = QAction(ThemeManager.instance().getThemedIcon('trash'), 'Delete', self.tbl)
         if user.getIsActive():
-            actionToggleActive = QAction(self.themeManager.getThemedIcon('user-slash'), t('Inactivate'), self.tbl)
+            actionToggleActive = QAction(ThemeManager.instance().getThemedIcon('user-slash'), t('Inactivate'), self.tbl)
         else:
-            actionToggleActive = QAction(self.themeManager.getThemedIcon('user-check'), t('Activate'), self.tbl)
-        actionForcePasswordChange = QAction(self.themeManager.getThemedIcon('key'), t('Force Password Change'), self.tbl)
+            actionToggleActive = QAction(ThemeManager.instance().getThemedIcon('user-check'), t('Activate'), self.tbl)
+        actionForcePasswordChange = QAction(ThemeManager.instance().getThemedIcon('key'), t('Force Password Change'), self.tbl)
 
         actionView.triggered.connect(lambda: self.viewUser(row))
         actionEdit.triggered.connect(lambda: self.updateUser(row))
@@ -321,7 +320,7 @@ class TableUsers(QWidget):
     def viewUser(self, row: int):
         """Open the read-only user dialog for the given row."""
         user = self.users[row]
-        DialogUser(self, True, False, self.loggedUser, user, t("Edit User - User {0}").format(user.getUsername())).exec()
+        DialogUser(self, True, False, self.loggedUser, user, t("View Mode - User {0}").format(user.getUsername())).exec()
         
     def updateUser(self, row: int):
         """Open the edit dialog for a row and submit changes to the server if accepted."""

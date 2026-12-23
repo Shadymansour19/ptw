@@ -25,6 +25,7 @@ ICONS = {
     'stop': 'fa6s.stop', 
     'pause': 'fa6s.pause', 
     'plug-circle-exclamation': 'fa6s.plug-circle-exclamation', 
+    'circle-exclamation': 'fa6s.circle-exclamation', 
     'undo': 'fa5s.undo', 
     'check': 'fa6s.check', 
     'user': 'fa6s.user', 

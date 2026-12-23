@@ -13,10 +13,10 @@ class HSEMainWindow(MainWindow):
     accept/request-edits options) plus a Risks tab for managing risk assessments. No IC
     tabs. The FAB opens the risk-assessment new-dialog."""
 
-    def __init__(self, loggedUser, themeManager):
+    def __init__(self, loggedUser):
         """Build the HSE window: wire PTW tab options, sidebar/topbar, and the
         new-risk-assessment FAB."""
-        super().__init__(loggedUser, themeManager)
+        super().__init__(loggedUser)
         self.setWindowTitle(t("PTW (Permit To Work) - HSE Window"))
 
         self.tabUnderReviewPTWs.addOptions([self.optionViewPTW, self.optionViewRequestorPTW, self.optionRequestEditsPTW, self.optionAcceptPTW])

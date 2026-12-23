@@ -1,12 +1,14 @@
 """Create/edit/view dialog for a user account, used by admins to manage other users."""
 
 from PyQt6.QtCore import Qt
-from PyQt6.QtWidgets import QDialog, QFormLayout, QLineEdit, QComboBox, QLabel, QDialogButtonBox, QMessageBox
+from PyQt6.QtWidgets import QDialog, QFormLayout, QLineEdit, QComboBox, QHBoxLayout, QDialogButtonBox, QMessageBox, QPushButton
 import secrets
 
 from models.User import User, SecuredUser, UserRoles, UserDepartments
 from GlobalData import globalData
 from helper.i18n import t
+from ui.widgets.ValidatedLineEdit import ValidatedLineEdit
+import re
 
 
 class DialogUser(QDialog):
@@ -39,18 +41,26 @@ class DialogUser(QDialog):
 
         lyt = QFormLayout()
         lyt.setLabelAlignment(Qt.AlignmentFlag.AlignRight)
+        lyt.setFieldGrowthPolicy(QFormLayout.FieldGrowthPolicy.AllNonFixedFieldsGrow)
         self.setLayout(lyt)
 
-        self.txtUsername = QLineEdit()
+        self.txtUsername = ValidatedLineEdit(
+            validatorFn=lambda username: username == self.toEditUser.getUsername() or username not in globalData.allUsers, 
+            errorMsg='Username already exists.'
+        )
         self.txtPassword = QLineEdit()
         self.txtName = QLineEdit()
         self.txtRole = QComboBox()
         self.txtDepartment = QComboBox()
-        self.txtEmail = QLineEdit()
-        self.txtExt = QLineEdit()
-        self.lblUserExists = QLabel()
-        self.lblUserExists.setStyleSheet('QLabel { border: none; color: red; }')
-        self.lblUserExists.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        self.txtEmail = ValidatedLineEdit(
+            validatorFn=lambda email: bool(re.compile(r"^[\w\.-]+@[\w\.-]+\.\w+$").match(email)), 
+            errorMsg='Enter a valid email address (e.g., user@domain.com)'
+        )
+        self.txtExt = ValidatedLineEdit(validatorFn=lambda ext: ext.isdigit(), errorMsg='EXT must be a number')
+
+        self._validatedFields: list[ValidatedLineEdit] = [self.txtUsername, self.txtEmail, self.txtExt]
+        for field in self._validatedFields:
+            field.validityChanged.connect(self.validateAll)
 
         for role in UserRoles:
             self.txtRole.addItem(t(role), role.value)
@@ -63,7 +73,11 @@ class DialogUser(QDialog):
         self.txtDepartment.setCurrentIndex(max(0, self.txtDepartment.findData(self.toEditUser.getDepartment())))
         self.txtEmail.setText(self.toEditUser.getEmail())
         self.txtExt.setText(self.toEditUser.getExt())
+        if isNew:
+            password = secrets.token_urlsafe(12)
+            self.txtPassword.setText(password)
 
+        self.txtUsername.textChanged.connect(self.validateAll)
         self.txtUsername.setEnabled(isNew)
         self.txtPassword.setReadOnly(True)
 
@@ -75,39 +89,46 @@ class DialogUser(QDialog):
             self.txtEmail.setReadOnly(True)
             self.txtExt.setReadOnly(True)
 
+        self.btnFinish = QPushButton(t('Finish'))
+        self.btnCancel = QPushButton(t('Cancel'))
+
+        self.btnFinish.setProperty('iconName', 'check')
+        self.btnCancel.setProperty('iconName', 'cancel')
+
+        self.btnFinish.setProperty('class', 'primary')
+        self.btnCancel.setProperty('class', 'danger')
+
+        self.btnCancel.clicked.connect(self.reject)
+        self.btnFinish.clicked.connect(self.collectData)
+
+        lytBtns = QHBoxLayout()
+        lytBtns.setContentsMargins(8, 8, 8, 8)
+        lytBtns.addStretch()
+        lytBtns.addWidget(self.btnFinish, stretch=0)
+        lytBtns.addWidget(self.btnCancel, stretch=0)
+
         lyt.addRow(t("Username:"), self.txtUsername)
         if isNew:
-            lyt.addRow(self.lblUserExists)
-            password = secrets.token_urlsafe(12)
             lyt.addRow(t("Password:"), self.txtPassword)
-            self.txtPassword.setText(password)
         lyt.addRow(t("Name:"), self.txtName)
         lyt.addRow(t("Role:"), self.txtRole)
         lyt.addRow(t("Department:"), self.txtDepartment)
         lyt.addRow(t("Email:"), self.txtEmail)
         lyt.addRow(t("EXT:"), self.txtExt)
+        lyt.addRow(lytBtns)
 
-        self.btns = QDialogButtonBox(QDialogButtonBox.StandardButton.Ok | QDialogButtonBox.StandardButton.Cancel)
-        self.btns.accepted.connect(self.collectData)
-        self.btns.rejected.connect(self.reject)
-        self.txtUsername.textChanged.connect(self.checkUsername)
-        lyt.addWidget(self.btns)
-        self.checkUsername()
+        self.validateAll()
 
-    def checkUsername(self):
-        """Flag the username field red and disable OK if it collides with an existing user.
+    def validateAll(self, _=True) -> bool:
+        """Enable/disable the finish button if any ValidatedLineEdit input is invalid.
 
-        Triggered by the username field's textChanged signal, and once directly
-        from __init__ to validate the initial value. A username unchanged from
-        the original (edit mode) is never considered a collision.
+        Triggered by any ValidatedLineEdit field's validityChanged signal, and once
+        directly from __init__ to validate the initial value. A username unchanged 
+        from the original (edit mode) is never considered a collision.
         """
-        username = self.txtUsername.text()
-        err = username != self.toEditUser.getUsername() and username in globalData.allUsers
-        self.btns.button(QDialogButtonBox.StandardButton.Ok).setEnabled(not err)
-        self.lblUserExists.setText(t("Username already exists") if err else "")
-        self.txtUsername.setProperty('error', str(err))
-        self.txtUsername.style().unpolish(self.txtUsername)
-        self.txtUsername.style().polish(self.txtUsername)
+        vld = all(field.isValid() for field in self._validatedFields)
+        self.btnFinish.setEnabled(vld)
+        return vld
 
     def collectData(self):
         """Copy the form fields onto `toEditUser` and accept, or show an error if invalid.

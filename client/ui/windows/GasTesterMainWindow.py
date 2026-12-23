@@ -10,9 +10,9 @@ class GasTesterMainWindow(MainWindow):
     (see PTW.needsGasTestNow) - populated regardless of whether that PTW's PA has actually
     requested to run this shift. No other PTW/IC tabs."""
 
-    def __init__(self, loggedUser, themeManager):
+    def __init__(self, loggedUser):
         """Build the Gas Tester window: wire the Gas Test tab's options, sidebar/topbar."""
-        super().__init__(loggedUser, themeManager)
+        super().__init__(loggedUser)
         self.setWindowTitle(t("PTW (Permit To Work) - Gas Tester Window"))
 
         self.tabGasTestPTWs.addOptions([self.optionViewPTW, self.optionViewRequestorPTW, self.optionRecordGasTestPTW])

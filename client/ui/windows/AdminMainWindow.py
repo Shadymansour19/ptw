@@ -12,7 +12,6 @@ from GlobalData import globalData
 from models.User import User
 from models.Statistics import Statistics
 from ui.windows.MainWindow import MainWindow
-from ui.widgets.FloatingActionButton import FloatingActionButton
 from helper.i18n import t
 
 
@@ -22,9 +21,9 @@ class AdminMainWindow(MainWindow):
     Users-by-Department donut instead of the base PTW donuts. The FAB
     adds new user(s), manually or via Excel import."""
 
-    def __init__(self, loggedUser: User, themeManager):
+    def __init__(self, loggedUser: User):
         """Build the Admin window: wire up Users/Server Logs/Backups tabs and the add-user FAB."""
-        super().__init__(loggedUser, themeManager)
+        super().__init__(loggedUser)
         self.setWindowTitle(t("PTW (Permit To Work) - Admin Window"))
 
         self.setAvailableTabs(

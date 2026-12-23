@@ -21,10 +21,10 @@ class CoordinatorMainWindow(MainWindow):
     all, so this tab stays empty for those, same as before. The FAB prints/exports
     the PTWs/ICs in whichever tab is currently open."""
 
-    def __init__(self, loggedUser: User, themeManager):
+    def __init__(self, loggedUser: User):
         """Build the Coordinator window: wire PTW/IC tab options and the
         print-current-tab FAB with its Ctrl+P shortcut."""
-        super().__init__(loggedUser, themeManager)
+        super().__init__(loggedUser)
         self.setWindowTitle(t("PTW (Permit To Work) - Coordinator Window"))
 
         self.tabUnderReviewPTWs.addOptions([self.optionViewPTW, self.optionViewRequestorPTW, self.optionRequestEditsPTW, self.optionAcceptPTW, self.optionPrintPTW, self.optionExportPTW])

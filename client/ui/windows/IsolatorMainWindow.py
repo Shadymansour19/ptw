@@ -12,9 +12,9 @@ class IsolatorMainWindow(MainWindow):
     """Isolator role window: no PTW tabs at all, only IC tabs - Pending (with Complete
     Isolation), Active (view-only), Closing (with Complete De-isolation), and Sanctioned."""
 
-    def __init__(self, loggedUser: User, themeManager):
+    def __init__(self, loggedUser: User):
         """Build the Isolator window: wire IC tab options, sidebar/topbar."""
-        super().__init__(loggedUser, themeManager)
+        super().__init__(loggedUser)
         self.setWindowTitle(t("PTW (Permit To Work) - Isolator Window"))
 
         self.tabPendingICs.addOptions([self.optionViewIC, self.optionPrintIC, self.optionExecuteIsolateIC])
