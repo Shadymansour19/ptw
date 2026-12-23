@@ -31,6 +31,7 @@ class FloatingActionButton(QPushButton):
         self.setFixedSize(size, size)
         self.setProperty('class', 'floating')
         self.setProperty('iconName', iconName)
+        self.setCursor(Qt.CursorShape.PointingHandCursor)
 
         self._effect = QGraphicsOpacityEffect(self)
         self._effect.setOpacity(self.MIN_OPACITY)
