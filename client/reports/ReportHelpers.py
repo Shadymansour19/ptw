@@ -21,31 +21,19 @@ from models.PTW import PTW
 from models.Isolation import IC
 from network.clientRequests import ClientRequests
 from helper.utils import resource_path
+from PyQt6.QtCore import Qt, QRect
+from PyQt6.QtGui import QImage, QPainter, QColor
 
 
 class ReportHelpers:
     """Namespace of static helpers shared by the report modules."""
 
+
+
     @staticmethod
-    def qrWithLogoFromRows(basicInfo: list, filePrefix: str):
-        """Build a QR code encoding basicInfo, with the app logo composited over
-        its center in a white rectangular badge, and save it to a temporary PNG.
-
-        Args:
-            basicInfo: list of [label, value] pairs, joined into 'label: value'
-                lines to form the QR payload.
-            filePrefix: prefix used for the temp file name.
-
-        Returns:
-            str: path to the generated PNG file.
-        """
+    def qrWithLogoFromRows(basicInfo: list, filePrefix: str) -> str:
         data = '\n'.join([': '.join(row) for row in basicInfo])
-        # ERROR_CORRECT_Q (more damage-resistant on a printed permit) is preferred, but a
-        # long location/equipment/description combination can overflow even the largest
-        # QR version at that level - fall back to the lower ERROR_CORRECT_L (more raw
-        # capacity) and, as a last resort, truncate the payload (by encoded bytes, since
-        # Arabic/other multi-byte text could otherwise still overflow even after a
-        # naive character-count truncation) rather than let the whole report fail.
+
         for errorCorrection, payload in [
             (qrcode.constants.ERROR_CORRECT_Q, data),
             (qrcode.constants.ERROR_CORRECT_L, data),
@@ -58,20 +46,49 @@ class ReportHelpers:
                 break
             except qrcode.exceptions.DataOverflowError:
                 continue
-        qrImg = qr.make_image(fill_color="black", back_color="white").convert("RGB")
-        qr_w, qr_h = qrImg.size
 
-        rawLogo = PILImage.open(":/logos/qr-logo.png").convert("RGB")
+        matrix = qr.get_matrix()
         module_size = qr.box_size
-        logo = rawLogo.resize((int(15.5 * module_size), int(13.5 * module_size)), PILImage.LANCZOS)
+        qrSize = len(matrix) * module_size
+
+        qrImg = QImage(qrSize, qrSize, QImage.Format.Format_RGB32)
+        qrImg.fill(Qt.GlobalColor.white)
+
+        painter = QPainter(qrImg)
+        painter.setPen(Qt.PenStyle.NoPen)
+        painter.setBrush(Qt.GlobalColor.black)
+
+        for r, row in enumerate(matrix):
+            for c, isBlack in enumerate(row):
+                if isBlack:
+                    painter.drawRect(c * module_size, r * module_size, module_size, module_size)
+
+        rawLogo = QImage(":/logos/qr-logo.png")
+        if rawLogo.isNull():
+            painter.end()
+            raise FileNotFoundError("Resource ':/logos/qr-logo.png' not found. Ensure resources_rc is imported.")
+
+        logo_w = int(15.5 * module_size)
+        logo_h = int(13.5 * module_size)
+        logo = rawLogo.scaled(
+            logo_w,
+            logo_h,
+            Qt.AspectRatioMode.IgnoreAspectRatio,
+            Qt.TransformationMode.SmoothTransformation,
+        )
 
         padding = module_size
-        total_w, total_h = logo.width + 2 * padding, logo.height + 2 * padding
-        bg = PILImage.new("RGB", (total_w, total_h), "white")
-        bg.paste(logo, (padding, padding))
-        qrImg.paste(bg, ((qr_w - total_w) // 2, (qr_h - total_h) // 2))
+        total_w = logo_w + 2 * padding
+        total_h = logo_h + 2 * padding
+        badge_x = (qrSize - total_w) // 2
+        badge_y = (qrSize - total_h) // 2
+
+        painter.fillRect(badge_x, badge_y, total_w, total_h, Qt.GlobalColor.white)
+        painter.drawImage(badge_x + padding, badge_y + padding, logo)
+        painter.end()
+
         with tempfile.NamedTemporaryFile(delete=False, prefix=f'qr-{filePrefix}-', suffix='.png') as qrFile:
-            qrImg.save(qrFile.name)
+            qrImg.save(qrFile.name, "PNG")
             return qrFile.name
 
     @staticmethod

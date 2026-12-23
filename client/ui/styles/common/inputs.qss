@@ -5,6 +5,23 @@ QLineEdit[window='login'], QComboBox[window='login'] {
     padding: 3px 4px;
 }
 
+QLineEdit[class='save-as-card-top'] {
+    height: 44px;
+    border-bottom-right-radius: 0px;
+    border-bottom-left-radius: 0px;
+    border-top-right-radius: 44px;
+    padding: 3px 4px;
+}
+
+QLineEdit[class='save-as-card-bottom'] {
+    height: 42px;
+    border-top-right-radius: 0px;
+    border-top-left-radius: 0px;
+    border-bottom-right-radius: 44px;
+    padding: 3px 4px;
+}
+
+
 QTextEdit[class='logsEditor'] { 
     font-size: 14px;
     font-family: "Courier New";

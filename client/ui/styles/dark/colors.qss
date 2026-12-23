@@ -42,12 +42,10 @@ selection-color: white;
 
 QComboBox QAbstractItemView::item:hover {
 background-color: '#34343b';
-color: '#ffffff';
 }
 
 QComboBox QAbstractItemView::item:selected {
 background-color: '#34343b';
-color: '#ffffff';
 }
 
 
@@ -94,7 +92,6 @@ background-color: '#313244';
 QRadioButton::indicator:checked {
 background-color: '#51ae3e';
 border-color: '#1f652d';
-image: url(:/icons/dark-check.svg);
 }
 
 QCheckBox::indicator {
@@ -106,9 +103,8 @@ background-color: '#313244';
 }
 
 QCheckBox::indicator:checked {
-background-color: '#51ae3e';
-border-color: '#1f652d';
-image: url(:/icons/dark-check.svg);
+background-color: '#13481d';
+border-color: '#1c602a';
 }
 
 
@@ -223,6 +219,10 @@ QWidget[class='card'] {
 background-color: '#96181825';
 }
 
+QWidget[class='save-as-card'] {
+background-color: '#96181825';
+}
+
 QWidget[class='timeline-card'] {
 background-color: '#96181825';
 }
@@ -323,7 +323,6 @@ color: '#0c2866';
 
 
 
-/* === DARK THEME === */
 QWidget[class='login-background'] {
     background-color: qradialgradient(
         cx: 1.0, cy: 1.0, radius: 1.2,

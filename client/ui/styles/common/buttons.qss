@@ -48,6 +48,15 @@ QCheckBox::indicator {
     border-style: solid;
     border-radius: 6px;
 }
+QCheckBox::indicator:checked {
+    image: url(:/icons/@theme-check.svg);
+}
+
+QCheckBox[class='save-as-card-check']::indicator {
+    width: 96px; height: 96px; 
+    border-top-left-radius: 48px;
+    border-bottom-left-radius: 48px;
+}
 
 
 

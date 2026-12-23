@@ -94,7 +94,6 @@ background-color: '#ccd0da';
 QRadioButton::indicator:checked {
 background-color: '#1e66f5';
 border-color: '#1e66f5';
-image: url(:/icons/light-check.svg);
 }
 
 QCheckBox::indicator {
@@ -106,9 +105,8 @@ background-color: '#ccd0da';
 }
 
 QCheckBox::indicator:checked {
-background-color: '#1e66f5';
-border-color: '#1e66f5';
-image: url(:/icons/light-check.svg);
+background-color: '#3975ee';
+border-color: '#265cc9';
 }
 
 
@@ -222,6 +220,10 @@ background-color: 'transparent';
 }
 
 QWidget[class='card'] {
+background-color: '#99ffffff';
+}
+
+QWidget[class='save-as-card'] {
 background-color: '#99ffffff';
 }
 

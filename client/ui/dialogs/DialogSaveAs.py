@@ -1,9 +1,10 @@
 import os
 
 from PyQt6.QtCore import Qt
+from PyQt6.QtGui import QShortcut, QKeySequence, QCursor
 from PyQt6.QtWidgets import (
     QDialog, QFormLayout, QDialogButtonBox, QLabel, QScrollArea, QWidget, 
-    QVBoxLayout, QFrame, QPushButton, QHBoxLayout, QCheckBox
+    QVBoxLayout, QFrame, QPushButton, QHBoxLayout, QCheckBox, QLineEdit, QApplication
 )
 from ui.widgets.ValidatedLineEdit import ValidatedLineEdit
 from ui.widgets.FilePreview import FilePreview
@@ -78,12 +79,16 @@ class DialogSaveAs(QDialog):
 
         for idx, (path, localName) in enumerate(zip(self.localPaths, fileNames)):
             card = QWidget()
-            card.setProperty('class', 'card')
             cardLyt = QHBoxLayout(card) 
             cardFormLyt = QFormLayout()
             card.setLayout(cardLyt)
 
-            lblLocalFileName = QLabel(text=localName)
+            cardLyt.setAlignment(Qt.AlignmentFlag.AlignCenter)
+            cardFormLyt.setFormAlignment(Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignVCenter)
+            cardFormLyt.setSpacing(4)
+
+            lblLocalFileName = QLineEdit(text=localName)
+            lblLocalFileName.setReadOnly(True)
 
             chk = QCheckBox()
             chk.setChecked(True)
@@ -97,11 +102,16 @@ class DialogSaveAs(QDialog):
 
             self.boxes.append(box)
 
+            card.setProperty('class', 'save-as-card')
+            chk.setProperty('class', 'save-as-card-check')
+            lblLocalFileName.setProperty('class', 'save-as-card-top')
+            box.setProperty('class', 'save-as-card-bottom')
+
             cardFormLyt.addRow(t("Local Filename:"), lblLocalFileName)
             cardFormLyt.addRow(t("Save on Server as:"), box)
 
             cardLyt.addWidget(chk)
-            cardLyt.addWidget(FilePreview(path))
+            cardLyt.addWidget(FilePreview(path, thumbSize=96))
             cardLyt.addLayout(cardFormLyt, stretch=1)
             formLyt.addRow(card)
 
@@ -112,6 +122,15 @@ class DialogSaveAs(QDialog):
         lyt.addLayout(lytBtns)
         self.adjustSize()
         self._updateBtnFinishState()
+
+        QShortcut(QKeySequence("F12"), self, activated=self._inspect)
+
+    def _inspect(self):
+        w = QApplication.widgetAt(QCursor.pos())
+        while w:
+            print(type(w).__name__, w.objectName(), w.property("class"),
+                w.geometry(), w.graphicsEffect())
+            w = w.parentWidget()
 
     def _errInName(self, name: str, index: int) -> str:
         """Check that `name` is non-empty, not in `invalidList`, and not used by any included row
