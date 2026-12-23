@@ -92,6 +92,7 @@ class DialogSaveAs(QDialog):
 
             chk = QCheckBox()
             chk.setChecked(True)
+            chk.setToolTip('Include/Discard File')
             chk.toggled.connect(lambda checked, i=idx: self._onToggled(i, checked))
             self.checks.append(chk)
 

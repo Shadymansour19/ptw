@@ -19,6 +19,7 @@ QLineEdit[class='save-as-card-bottom'] {
     border-top-left-radius: 0px;
     border-bottom-right-radius: 44px;
     padding: 3px 4px;
+    min-width: 320px;
 }
 
 
