@@ -45,18 +45,22 @@ class DialogUser(QDialog):
         self.setLayout(lyt)
 
         self.txtUsername = ValidatedLineEdit(
-            validatorFn=lambda username: username == self.toEditUser.getUsername() or username not in globalData.allUsers, 
-            errorMsg='Username already exists.'
+            validatorFn=lambda username: (
+                '' if username == self.toEditUser.getUsername() or username not in globalData.allUsers else
+                'Username already exists.'
+            )
         )
         self.txtPassword = QLineEdit()
         self.txtName = QLineEdit()
         self.txtRole = QComboBox()
         self.txtDepartment = QComboBox()
         self.txtEmail = ValidatedLineEdit(
-            validatorFn=lambda email: bool(re.compile(r"^[\w\.-]+@[\w\.-]+\.\w+$").match(email)), 
-            errorMsg='Enter a valid email address (e.g., user@domain.com)'
+            validatorFn=lambda email: (
+                '' if bool(re.compile(r"^[\w\.-]+@[\w\.-]+\.\w+$").match(email)) else
+                'Enter a valid email address (e.g., user@domain.com)'
+            )
         )
-        self.txtExt = ValidatedLineEdit(validatorFn=lambda ext: ext.isdigit(), errorMsg='EXT must be a number')
+        self.txtExt = ValidatedLineEdit(validatorFn=lambda ext: '' if ext.isdigit() else 'EXT must be a number')
 
         self._validatedFields: list[ValidatedLineEdit] = [self.txtUsername, self.txtEmail, self.txtExt]
         for field in self._validatedFields:

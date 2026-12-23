@@ -818,10 +818,10 @@ class DialogPTW(TabbedDialog):
             return
 
         miwiName = QFileInfo(filepath).fileName()
-        saveDialog = DialogSaveAs(self, initName=miwiName, title="Save MIWI as", invalidList=globalData.allMIWIs)
+        saveDialog = DialogSaveAs(self, localNames=[miwiName], title="Save MIWI as", invalidList=globalData.allMIWIs)
         resp = saveDialog.exec()
         if resp == QDialog.DialogCode.Accepted:
-            miwiName = saveDialog.savename
+            miwiName = saveDialog.saveNames[0]
         elif resp == QDialog.DialogCode.Rejected:
             return
 

@@ -221,6 +221,10 @@ background: 'transparent';
 background-color: 'transparent';
 }
 
+QWidget[class='card'] {
+background-color: '#99ffffff';
+}
+
 QWidget[class='timeline-card'] {
 background-color: '#99ffffff';
 }

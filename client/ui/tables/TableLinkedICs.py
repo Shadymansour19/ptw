@@ -7,7 +7,6 @@ import qtawesome as qta
 
 from helper.i18n import t
 from ui.widgets.FloatingActionButton import FloatingActionButton
-from ui.dialogs.DialogSaveAs import DialogSaveAs
 from functools import partial
 
 

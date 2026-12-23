@@ -1,12 +1,15 @@
 """Main window for the User role - creates PTWs and requests run/hold/close on its
 own permits."""
 
+from functools import partial
 from PyQt6.QtGui import QKeySequence, QShortcut
 import qtawesome as qta
 
 from GlobalData import globalData
 from ui.windows.MainWindow import MainWindow
 from helper.i18n import t
+from ui.dialogs.DialogMIWI import DialogMIWI, UploadBatch
+from network.clientRequests import ClientRequests
 
 
 class UserMainWindow(MainWindow):
@@ -75,8 +78,10 @@ class UserMainWindow(MainWindow):
         self.addFloatingSubAction(iconName='request', text=t("New PTW"), callback=self.addPTWDialog)
         self.addFloatingSubAction(iconName='unlock-keyhole', text=t("New IC"), callback=self.tabRequestedICs.addNewICDialog)
         
-        from ui.dialogs.DialogMIWI import DialogMIWI
-        self.addFloatingSubAction(iconName='upload', text=t("New MIWI"), callback=lambda: DialogMIWI().exec())
+        self.dlgMIWI = DialogMIWI()
+        self.dlgMIWI.uploadRequest.connect(self.uploadMIWIs)
+        self.addFloatingSubAction(iconName='upload', text=t("New MIWI"), callback=self.dlgMIWI.exec)
+
         
     def stackTabChanged(self):
         """lazily fetch archived PTWs the first time that tab is opened."""
@@ -88,3 +93,25 @@ class UserMainWindow(MainWindow):
     def refreshGUI(self, refreshArchivedPTWs: bool = False):
         """Reload PTW/user/IC data from the server and rebuild the PTW and IC tabs."""
         super().refreshPtwUserGUI(refreshArchivedPTWs=refreshArchivedPTWs)
+
+    def uploadMIWIs(self, uploads: UploadBatch):
+        errs: list[str] = []
+        pending = len(uploads)
+        if not pending:
+            return
+        
+        def on_done(miwiName, err, _):
+            """Handle one MIWI upload result; finish up after the last one."""
+            nonlocal pending
+            if err:
+                errs.append(f"{miwiName}: {err}")
+            else:
+                globalData.allMIWIs.append(miwiName)
+            pending -= 1
+            if pending == 0:
+                self.dlgMIWI.uploadDone(errs)
+
+        for upload in uploads:
+            path = upload[0]
+            saveName = upload[1]
+            ClientRequests.uploadMIWI(self.loggedUser, path, saveName, callback=partial(on_done, saveName))

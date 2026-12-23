@@ -1,3 +1,4 @@
+from collections.abc import Callable
 from PyQt6.QtCore import Qt, QPoint, QRectF, QEvent, QPropertyAnimation, pyqtSignal, pyqtProperty
 from PyQt6.QtGui import QColor, QIcon, QPainter, QPainterPath
 from PyQt6.QtWidgets import QWidget, QLineEdit, QLabel, QGraphicsOpacityEffect
@@ -85,24 +86,23 @@ class _FloatingErrorPopup(QLabel):
 
 
 class ValidatedLineEdit(QLineEdit):
-    """QLineEdit with live validation, QSS state styling, and floating error bubble."""
+    """QLineEdit with live validation, QSS state styling, and floating error bubble.
+    validatorFn should return error message if any, otherwise return  empty string"""
 
     validityChanged = pyqtSignal(bool)
 
-    def __init__(self, validatorFn, errorMsg: str = '', parent=None):
+    def __init__(self, validatorFn: Callable[[str], str], parent=None):
         super().__init__(parent)
         self._errorColor = QColor('#DC2626')  # overridden by QSS
         self._errAction = None
         self._hovered = False
         self.validatorFn = validatorFn
-        self.errorMsg = errorMsg
         self.errPopup = None
         self._wantPopup = False
-        if errorMsg:
-            self.errPopup = _FloatingErrorPopup()
-            self.errPopup.setText(errorMsg)
-            self.errPopup.hide()
-            self.destroyed.connect(self.errPopup.deleteLater)
+        self.errPopup = _FloatingErrorPopup()
+        self.errPopup.setText(validatorFn(self.text()))
+        self.errPopup.hide()
+        self.destroyed.connect(self.errPopup.deleteLater)
 
         self._errAction = self.addAction(QIcon(), QLineEdit.ActionPosition.TrailingPosition)
         self._errAction.setVisible(False)
@@ -131,18 +131,23 @@ class ValidatedLineEdit(QLineEdit):
     errorColor = pyqtProperty(QColor, _getErrorColor, _setErrorColor)
 
     def validateInput(self, text: str):
-        vld = (not text) or self.validatorFn(text)
+        err = self.validatorFn(text)
+        vld = (not text) or (not err)
 
         self.validityChanged.emit(vld)
         self.setProperty('invalid', not vld)
         self.style().unpolish(self)
         self.style().polish(self)
+        self.errPopup.setText(err)
         self._errAction.setVisible(not vld)
 
         if not vld and (self.hasFocus() or self._hovered):
             self._showError()
         else:
             self._hideError()
+
+    def triggerValidate(self):
+        self.validateInput(self.text())
 
     def _showError(self):
         if not self.errPopup:
@@ -193,7 +198,7 @@ class ValidatedLineEdit(QLineEdit):
         self._hideError()
 
     def isValid(self) -> bool:
-        return self.validatorFn(self.text())
+        return not self.validatorFn(self.text())
 
-    def setValidatorFn(self, validatorFn):
+    def setValidatorFn(self, validatorFn: Callable[[str], str]):
         self.validatorFn = validatorFn

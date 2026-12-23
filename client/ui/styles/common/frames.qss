@@ -28,6 +28,11 @@ QFrame[class='timeline-line'] {
 }
 
 
+QWidget[class='card'] {
+    border-radius: 16px;
+    border: none;
+}
+
 
 QWidget[class='timeline-card'] {
     border-radius: 14px;
