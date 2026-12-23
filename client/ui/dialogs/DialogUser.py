@@ -121,6 +121,7 @@ class DialogUser(QDialog):
         lyt.addRow(t("EXT:"), self.txtExt)
         lyt.addRow(lytBtns)
 
+        self.adjustSize()
         self.validateAll()
 
     def validateAll(self, _=True) -> bool:

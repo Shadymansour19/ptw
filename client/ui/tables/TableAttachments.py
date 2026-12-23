@@ -147,15 +147,16 @@ class TableAttachments(QWidget):
         if not filepath:
             return
 
-        filename = QFileInfo(filepath).fileName()
-        saveDialog = DialogSaveAs(self, localNames=[filename], title="Save Attachment as", invalidList=[a.remoteName for a in self.attachments])
+        saveDialog = DialogSaveAs(self, localPaths=filepath, title="Save Attachment as", invalidNames=[a.remoteName for a in self.attachments])
         resp = saveDialog.exec()
         if resp == QDialog.DialogCode.Accepted:
-            filename = saveDialog.saveNames[0]
+            saveName = saveDialog.saveNames[0]
+            if not saveName:
+                return
         elif resp == QDialog.DialogCode.Rejected:
             return
 
-        self.addAttachment(Attachment(filepath, filename, False))
+        self.addAttachment(Attachment(filepath, saveName, False))
 
 
     def expansionChanged(self):

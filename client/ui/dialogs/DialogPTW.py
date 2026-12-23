@@ -817,11 +817,12 @@ class DialogPTW(TabbedDialog):
         if not filepath:
             return
 
-        miwiName = QFileInfo(filepath).fileName()
-        saveDialog = DialogSaveAs(self, localNames=[miwiName], title="Save MIWI as", invalidList=globalData.allMIWIs)
+        saveDialog = DialogSaveAs(self, localPaths=filepath, title="Save MIWI as", invalidNames=globalData.allMIWIs)
         resp = saveDialog.exec()
         if resp == QDialog.DialogCode.Accepted:
-            miwiName = saveDialog.saveNames[0]
+            saveName = saveDialog.saveNames[0]
+            if not saveName: 
+                return
         elif resp == QDialog.DialogCode.Rejected:
             return
 
@@ -831,13 +832,13 @@ class DialogPTW(TabbedDialog):
             if err:
                 QMessageBox.warning(self, t("Error"), err)
                 return
-            globalData.allMIWIs.append(miwiName)
+            globalData.allMIWIs.append(saveName)
             # setItems (not addItem) so the completer's fuzzy-search model stays in sync
             self.boxMiwi.setItems(sorted(globalData.allMIWIs, key=str.casefold))
-            self.boxMiwi.setCurrentText(miwiName)
+            self.boxMiwi.setCurrentText(saveName)
 
         self._refreshOverlay.showBusy()
-        ClientRequests.uploadMIWI(self.loggedUser, filepath, miwiName, callback=on_done)
+        ClientRequests.uploadMIWI(self.loggedUser, filepath, saveName, callback=on_done)
     
     def collectData(self):
         """Write every editable form field back onto self.ptw. No-op if read-only.

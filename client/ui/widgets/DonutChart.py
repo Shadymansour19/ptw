@@ -49,7 +49,15 @@ class _Ring(QWidget):
 
     def skeletonPath(self) -> QPainterPath:
         rect, outerR, innerR = self._geometry()
-        return self._segmentPath(rect, outerR, innerR, 0, 359.99)
+        path = self._segmentPath(rect, outerR, innerR, 0, 359.99)
+
+        gap = outerR * 0.08
+        r = innerR - gap
+        c = rect.center()
+        disc = QPainterPath()
+        disc.addEllipse(c, r, r)
+        path.addPath(disc)
+        return path
 
     def setData(self, labels: list[str], counts: list[int], colors: list[QColor]):
         """Replace the drawn data (parallel lists), clear hover state, and repaint."""

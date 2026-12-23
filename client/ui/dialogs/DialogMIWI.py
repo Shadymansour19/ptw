@@ -34,14 +34,16 @@ class DialogMIWI(QDialog):
         self._refreshOverlay = RefreshOverlay(self)
         
     def _handleFiles(self, paths: list[str]):
-        localNames = []
-        for path in paths:
-            localNames.append(QFileInfo(path).fileName())
-        saveDialog = DialogSaveAs(self, localNames=localNames, title="Save MIWI as", invalidList=globalData.allMIWIs)
+        saveDialog = DialogSaveAs(self, localPaths=paths, title="Save MIWI as", invalidNames=globalData.allMIWIs)
         resp = saveDialog.exec()
         if resp == QDialog.DialogCode.Accepted:
+            uploads: UploadBatch = [
+                (path, saveName)
+                for path, saveName in zip(paths, saveDialog.saveNames)
+                if saveName
+            ]
             self._refreshOverlay.showBusy()
-            self.uploadRequest.emit(list(zip(paths, saveDialog.saveNames)))
+            self.uploadRequest.emit(uploads)
 
     def uploadDone(self, errs: list[str]):
         self._refreshOverlay.hideBusy()

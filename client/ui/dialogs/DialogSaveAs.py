@@ -1,9 +1,12 @@
+import os
+
 from PyQt6.QtCore import Qt
 from PyQt6.QtWidgets import (
     QDialog, QFormLayout, QDialogButtonBox, QLabel, QScrollArea, QWidget, 
-    QVBoxLayout, QFrame, QPushButton, QHBoxLayout
+    QVBoxLayout, QFrame, QPushButton, QHBoxLayout, QCheckBox
 )
 from ui.widgets.ValidatedLineEdit import ValidatedLineEdit
+from ui.widgets.FilePreview import FilePreview
 from helper.i18n import t
 
 
@@ -11,12 +14,13 @@ class DialogSaveAs(QDialog):
     """Prompt for one or more save-on-server filenames, validated against a list
     of names already in use and against preceding entries in the dialog."""
 
-    def __init__(self, parent, localNames: list[str] | str = None, invalidList: list[str] = [], title: str = "Save file as"):
+    def __init__(self, parent, localPaths: list[str] | str = [], invalidNames: list[str] = [], title: str = "Save file as"):
         """Build filename fields pre-filled with `localNames`, and Ok/Cancel buttons.
 
         Args:
-            localNames: A list of local filenames (or a single filename string).
-            invalidList: Names rejected as already in use on the server.
+            localPaths: A list of local file paths (or a single one).
+                        Full paths are needed for content previews.
+            invalidNames: Names rejected as already in use on the server.
             title: Dialog window title.
         """
         super().__init__(parent)
@@ -27,10 +31,13 @@ class DialogSaveAs(QDialog):
             & ~Qt.WindowType.WindowMinimizeButtonHint
         )
 
-        self.localNames = localNames
-        self.invalidList = set(invalidList)
+        if isinstance(localPaths, str):
+            localPaths = [localPaths]
+        self.localPaths = localPaths
+        self.invalidList = set(invalidNames)
         self.boxes: list[ValidatedLineEdit] = []
-        self.saveNames: list[str] = []
+        self.checks: list[QCheckBox] = []
+        self.saveNames: list[str | None] = []
 
         lyt = QVBoxLayout(self)
 
@@ -67,14 +74,21 @@ class DialogSaveAs(QDialog):
         scroll.setProperty('transparent', True)
 
         minWidth = (self.parent().width() // 3) if self.parent() else 300
+        fileNames = [os.path.basename(p) for p in self.localPaths]
 
-        for idx, localName in enumerate(self.localNames):
+        for idx, (path, localName) in enumerate(zip(self.localPaths, fileNames)):
             card = QWidget()
             card.setProperty('class', 'card')
-            cardLyt = QFormLayout(card) 
+            cardLyt = QHBoxLayout(card) 
+            cardFormLyt = QFormLayout()
             card.setLayout(cardLyt)
 
             lblLocalFileName = QLabel(text=localName)
+
+            chk = QCheckBox()
+            chk.setChecked(True)
+            chk.toggled.connect(lambda checked, i=idx: self._onToggled(i, checked))
+            self.checks.append(chk)
 
             box = ValidatedLineEdit(validatorFn=lambda name, i=idx: self._errInName(name, i))
             box.setMinimumWidth(minWidth)
@@ -83,23 +97,30 @@ class DialogSaveAs(QDialog):
 
             self.boxes.append(box)
 
-            cardLyt.addRow(t("Local Filename:"), lblLocalFileName)
-            cardLyt.addRow(t("Save on Server as:"), box)
+            cardFormLyt.addRow(t("Local Filename:"), lblLocalFileName)
+            cardFormLyt.addRow(t("Save on Server as:"), box)
+
+            cardLyt.addWidget(chk)
+            cardLyt.addWidget(FilePreview(path))
+            cardLyt.addLayout(cardFormLyt, stretch=1)
             formLyt.addRow(card)
 
-        for box, localName in zip(self.boxes, self.localNames):
+        for box, localName in zip(self.boxes, fileNames):
             box.setText(localName)
 
         lyt.addWidget(scroll)
         lyt.addLayout(lytBtns)
+        self.adjustSize()
         self._updateBtnFinishState()
 
     def _errInName(self, name: str, index: int) -> str:
-        """Check that `name` is non-empty, not in `invalidList`, and not used by any row before `index` 
-        and doesn't contain special characters."""
+        """Check that `name` is non-empty, not in `invalidList`, and not used by any included row
+        before `index` and doesn't contain special characters. Skipped rows are never invalid."""
+        if not self.checks[index].isChecked():
+            return ''
         name = name.strip()
         errs = []
-        prevNames = {self.boxes[j].text().strip() for j in range(index)}
+        prevNames = {self.boxes[j].text().strip() for j in range(index) if self.checks[j].isChecked()}
         specialChars = '/\\\'"'
         if not name:
             errs.append('Empty name') 
@@ -114,6 +135,13 @@ class DialogSaveAs(QDialog):
     def _isNameValid(self, name: str, index: int) -> bool:
         return not self._errInName(name, index)
 
+    def _onToggled(self, index: int, checked: bool):
+        """Enable/disable a row and revalidate it and the rows below."""
+        self.boxes[index].setEnabled(checked)
+        self.boxes[index].triggerValidate()
+        self._revalidateFollowing(index)
+        self._updateBtnFinishState()
+
     def _revalidateFollowing(self, changedIdx: int):
         """Re-trigger validation on rows below `changed_index` when an earlier name changes."""
         for j in range(changedIdx + 1, len(self.boxes)):
@@ -125,6 +153,10 @@ class DialogSaveAs(QDialog):
         self.btnFinish.setEnabled(all(box.isValid() for box in self.boxes))
 
     def collectData(self):
-        """Store the trimmed filenames in `self.saveNames` and accept the dialog."""
-        self.saveNames = [box.text().strip() for box in self.boxes]
+        """Store the trimmed filenames in `self.saveNames` (None for skipped files)
+        and accept the dialog."""
+        self.saveNames = [
+            box.text().strip() if chk.isChecked() else None
+            for box, chk in zip(self.boxes, self.checks)
+        ]
         self.accept()

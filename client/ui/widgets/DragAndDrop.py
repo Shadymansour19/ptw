@@ -20,7 +20,7 @@ class DragAndDrop(QWidget):
 
         self.setAcceptDrops(True)
         self.setProperty('dragging', False)
-        self.setMinimumHeight(160)
+        self.setMinimumHeight(360)
         self.setAttribute(Qt.WidgetAttribute.WA_StyledBackground, True)
 
         lyt = QVBoxLayout(self)
@@ -54,10 +54,13 @@ class DragAndDrop(QWidget):
         self.btnSelect.setCursor(Qt.CursorShape.PointingHandCursor)
         self.btnSelect.clicked.connect(self._dlgSelectFiles)
 
+        lyt.addSpacing(20)
+        lyt.addStretch()
         lyt.addWidget(icn, alignment=Qt.AlignmentFlag.AlignCenter)
         lyt.addWidget(self.lblDragAndDrop, alignment=Qt.AlignmentFlag.AlignCenter)
         lyt.addWidget(lblOr, alignment=Qt.AlignmentFlag.AlignCenter)
         lyt.addWidget(self.btnSelect, alignment=Qt.AlignmentFlag.AlignCenter)
+        lyt.addStretch()
 
         if showHint:
             hintParts = []
