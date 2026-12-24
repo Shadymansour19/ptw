@@ -1,3 +1,10 @@
+QTextEdit, QLineEdit {
+    padding: 6px 12px;
+    border-width: 1px; 
+    border-style: solid;
+    border-radius: 10px;
+}
+
 QLineEdit[window='login'], QComboBox[window='login'] {
     border-width: 1px; 
     border-style: solid;
@@ -10,7 +17,7 @@ QLineEdit[class='save-as-card-top'] {
     border-bottom-right-radius: 0px;
     border-bottom-left-radius: 0px;
     border-top-right-radius: 44px;
-    padding: 3px 4px;
+    padding: 3px 20px 3px 4px;
 }
 
 QLineEdit[class='save-as-card-bottom'] {
@@ -18,7 +25,7 @@ QLineEdit[class='save-as-card-bottom'] {
     border-top-right-radius: 0px;
     border-top-left-radius: 0px;
     border-bottom-right-radius: 44px;
-    padding: 3px 4px;
+    padding: 3px 20px 3px 4px;
     min-width: 320px;
 }
 

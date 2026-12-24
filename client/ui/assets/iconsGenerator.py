@@ -48,6 +48,8 @@ ICONS = {
     'exclamation-triangle': 'fa5s.exclamation-triangle', 
     'shield-check-outline': 'mdi.shield-check-outline', 
     'under-review': 'fa6s.magnifying-glass-chart', 
+    'copy': 'fa6s.copy', 
+    'clipboard': 'fa6s.clipboard', 
     'clipboard-check': 'fa6s.clipboard-check', 
     'hourglass': 'fa6.hourglass', 
     'magnifying-glass': 'fa6s.magnifying-glass', 

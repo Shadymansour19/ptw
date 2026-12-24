@@ -157,6 +157,12 @@ class ThemeManager:
     def getThemedIcon(self, iconName: str):
         return ThemeManager.getIcon(self.current_theme, iconName)
 
+    def setWidgetIcon(self, widget, iconName):
+        widget.setProperty('iconName', iconName)
+        widget.style().unpolish(widget)
+        widget.style().polish(widget)
+
+
     @staticmethod
     def getIcon(theme: ThemeManager.Types, iconName: str):
         if theme == ThemeManager.Types.SYSTEM:

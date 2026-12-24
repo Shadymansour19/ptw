@@ -8,7 +8,8 @@ import qtawesome as qta
 from GlobalData import globalData
 from ui.windows.MainWindow import MainWindow
 from helper.i18n import t
-from ui.dialogs.DialogMIWI import DialogMIWI, UploadBatch
+from ui.dialogs.DialogMIWI import DialogMIWI
+from ui.dialogs.DialogUpload import UploadBatch
 from network.clientRequests import ClientRequests
 
 
@@ -109,12 +110,12 @@ class UserMainWindow(MainWindow):
                 globalData.allMIWIs.append(miwiName)
             pending -= 1
             if pending == 0:
-                self.dlgMIWI.uploadDone(errs)
+                self.dlgMIWI.uploadFinished.emit(miwiName, err)
 
         for upload in uploads:
             path = upload[0]
             saveName = upload[1]
             ClientRequests.uploadMIWI(
                 self.loggedUser, path, saveName,
-                onProgress=partial(self.dlgMIWI.setUploadProgress, saveName),
+                onProgress=partial(self.dlgMIWI.uploadProgress.emit, saveName),
                 callback=partial(on_done, saveName))

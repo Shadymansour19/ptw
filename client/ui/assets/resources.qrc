@@ -14,7 +14,9 @@
         <file alias="light-circle-info.svg">icons/light/circle-info.svg</file>
         <file alias="light-circle-question.svg">icons/light/circle-question.svg</file>
         <file alias="light-clipboard-check.svg">icons/light/clipboard-check.svg</file>
+        <file alias="light-clipboard.svg">icons/light/clipboard.svg</file>
         <file alias="light-clock.svg">icons/light/clock.svg</file>
+        <file alias="light-copy.svg">icons/light/copy.svg</file>
         <file alias="light-database.svg">icons/light/database.svg</file>
         <file alias="light-desktop.svg">icons/light/desktop.svg</file>
         <file alias="light-download.svg">icons/light/download.svg</file>
@@ -103,7 +105,9 @@
         <file alias="dark-circle-info.svg">icons/dark/circle-info.svg</file>
         <file alias="dark-circle-question.svg">icons/dark/circle-question.svg</file>
         <file alias="dark-clipboard-check.svg">icons/dark/clipboard-check.svg</file>
+        <file alias="dark-clipboard.svg">icons/dark/clipboard.svg</file>
         <file alias="dark-clock.svg">icons/dark/clock.svg</file>
+        <file alias="dark-copy.svg">icons/dark/copy.svg</file>
         <file alias="dark-database.svg">icons/dark/database.svg</file>
         <file alias="dark-desktop.svg">icons/dark/desktop.svg</file>
         <file alias="dark-download.svg">icons/dark/download.svg</file>

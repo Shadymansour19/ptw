@@ -16,7 +16,7 @@ from models.PTW import Attachment
 from helper.i18n import t
 from ui.widgets.ExpandableWidget import ExpandableWidget
 from ui.widgets.FloatingActionButton import FloatingActionButton
-from ui.dialogs.DialogSaveAs import DialogSaveAs
+from ui.dialogs.DialogUpload import DialogUpload
 
 
 class TableAttachments(QWidget):
@@ -147,10 +147,10 @@ class TableAttachments(QWidget):
         if not filepath:
             return
 
-        saveDialog = DialogSaveAs(self, localPaths=filepath, title="Save Attachment as", invalidNames=[a.remoteName for a in self.attachments])
+        saveDialog = DialogUpload(self, localPaths=filepath, title="Save Attachment as", invalidNames=[a.remoteName for a in self.attachments])
         resp = saveDialog.exec()
         if resp == QDialog.DialogCode.Accepted:
-            saveName = saveDialog.saveNames[0]
+            saveName = saveDialog._saveNames[0]
             if not saveName:
                 return
         elif resp == QDialog.DialogCode.Rejected:

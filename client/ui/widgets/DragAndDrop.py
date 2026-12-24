@@ -1,14 +1,15 @@
 import os
 from PyQt6.QtCore import Qt, QFileInfo, pyqtSignal, QSize
 from PyQt6.QtGui import QIcon
-from PyQt6.QtWidgets import QFileDialog, QLabel, QPushButton, QVBoxLayout, QWidget
+from PyQt6.QtWidgets import QBoxLayout, QFileDialog, QLabel, QPushButton, QSizePolicy, QSpacerItem, QWidget
 from helper.i18n import t
 
 
 class DragAndDrop(QWidget):
     filesSelected = pyqtSignal(list)
 
-    def __init__(self, parent=None, extensions: list[str] = [], singleFile: bool = False, defaultDir: str = '', showHint: bool = True):
+    def __init__(self, parent=None, extensions: list[str] = [], singleFile: bool = False, defaultDir: str = '',
+                 showHint: bool = True, compact: bool = False):
         super().__init__(parent)
 
         self._extensions: tuple[str, ...] = tuple(
@@ -20,18 +21,16 @@ class DragAndDrop(QWidget):
 
         self.setAcceptDrops(True)
         self.setProperty('dragging', False)
-        self.setMinimumHeight(360)
         self.setAttribute(Qt.WidgetAttribute.WA_StyledBackground, True)
 
-        lyt = QVBoxLayout(self)
+        lyt = QBoxLayout(QBoxLayout.Direction.TopToBottom, self)
         lyt.setAlignment(Qt.AlignmentFlag.AlignCenter)
 
-        icn = QPushButton()
+        self.icn = icn = QPushButton()
         icn.setProperty('class', 'icon-only')
         icn.setProperty('iconName', 'upload')
         icn.setFocusPolicy(Qt.FocusPolicy.NoFocus)
         icn.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
-        icn.setIconSize(QSize(96, 96))
 
         self._idleText = 'Drag and drop a file here' if self._singleFile else 'Drag and drop files here'
         self._activeText = 'Drop file to upload' if self._singleFile else 'Drop files to upload'
@@ -43,18 +42,15 @@ class DragAndDrop(QWidget):
         for lbl in (icn, self.lblDragAndDrop, lblOr):
             lbl.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents, True)
 
-        self.lblDragAndDrop.setMargin(20)
-        self.lblDragAndDrop.setProperty('textSize', 'extra-large')
-        self.lblDragAndDrop.setMinimumWidth(420)
         self.lblDragAndDrop.setAlignment(Qt.AlignmentFlag.AlignCenter)
         lblOr.setProperty('textSize', 'large')
-        self.btnSelect.setProperty('textSize', 'extra-large')
 
         self.btnSelect.setProperty('class', 'primary')
         self.btnSelect.setCursor(Qt.CursorShape.PointingHandCursor)
         self.btnSelect.clicked.connect(self._dlgSelectFiles)
 
-        lyt.addSpacing(20)
+        self._topSpacer = QSpacerItem(0, 20, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Fixed)
+        lyt.addSpacerItem(self._topSpacer)
         lyt.addStretch()
         lyt.addWidget(icn, alignment=Qt.AlignmentFlag.AlignCenter)
         lyt.addWidget(self.lblDragAndDrop, alignment=Qt.AlignmentFlag.AlignCenter)
@@ -62,9 +58,10 @@ class DragAndDrop(QWidget):
         lyt.addWidget(self.btnSelect, alignment=Qt.AlignmentFlag.AlignCenter)
         lyt.addStretch()
 
+        self.lblHint = None
         if showHint:
             hintParts = []
-            
+
             if self._singleFile:
                 hintParts.append(t('Single file only'))
             else:
@@ -74,11 +71,38 @@ class DragAndDrop(QWidget):
                 formatted = ', '.join(ext.lstrip('.').upper() for ext in self._extensions)
                 hintParts.append(t('Accepts only') + f' ({formatted})')
 
-            lblHint = QLabel(' • '.join(hintParts))
-            lblHint.setProperty('class', 'drag-hint')
-            lblHint.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents, True)
+            self.lblHint = QLabel(' • '.join(hintParts))
+            self.lblHint.setProperty('class', 'drag-hint')
+            self.lblHint.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents, True)
             lyt.addSpacing(20)
-            lyt.addWidget(lblHint, alignment=Qt.AlignmentFlag.AlignCenter)
+            lyt.addWidget(self.lblHint, alignment=Qt.AlignmentFlag.AlignCenter)
+
+        self._compact = None
+        self.setCompact(compact)
+
+    def setCompact(self, compact: bool):
+        """Switch between the one-row and the full-size layout."""
+        if compact == self._compact:
+            return
+        self._compact = compact
+
+        self.layout().setDirection(
+            QBoxLayout.Direction.LeftToRight if compact else QBoxLayout.Direction.TopToBottom)
+        self._topSpacer.changeSize(0, 0 if compact else 20,
+                                   QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Fixed)
+        self.setMinimumHeight(96 if compact else 360)
+        self.icn.setIconSize(QSize(40, 40) if compact else QSize(96, 96))
+        self.lblDragAndDrop.setMargin(8 if compact else 20)
+        self.lblDragAndDrop.setMinimumWidth(0 if compact else 420)
+        if self.lblHint:
+            self.lblHint.setVisible(not compact)
+
+        for widget, size in ((self.lblDragAndDrop, 'large' if compact else 'extra-large'),
+                             (self.btnSelect, 'large' if compact else 'extra-large')):
+            widget.setProperty('textSize', size)
+            widget.style().unpolish(widget)
+            widget.style().polish(widget)
+        self.layout().invalidate()
 
     def _isValidPath(self, path: str) -> bool:
         info = QFileInfo(path)

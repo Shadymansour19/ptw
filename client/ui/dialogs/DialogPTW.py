@@ -30,7 +30,7 @@ from network.clientRequests import ClientRequests
 from ui.tables.TableIsolations import TablePTWIsolations
 from ui.widgets.RiskPreview import RiskAssessmentPreview
 from ui.widgets.Timeline import Timeline, TimelineEntry
-from ui.dialogs.DialogSaveAs import DialogSaveAs
+from ui.dialogs.DialogUpload import DialogUpload
 from ui.tables.TableLinkedICs import TableLinkedICs
 from ui.widgets.RefreshOverlay import RefreshOverlay
 from ui.widgets.SkeletonOverlay import SkeletonOverlay
@@ -808,10 +808,10 @@ class DialogPTW(TabbedDialog):
         if not filepath:
             return
 
-        saveDialog = DialogSaveAs(self, localPaths=filepath, title="Save MIWI as", invalidNames=globalData.allMIWIs)
+        saveDialog = DialogUpload(self, localPaths=filepath, title="Save MIWI as", invalidNames=globalData.allMIWIs)
         resp = saveDialog.exec()
         if resp == QDialog.DialogCode.Accepted:
-            saveName = saveDialog.saveNames[0]
+            saveName = saveDialog._saveNames[0]
             if not saveName: 
                 return
         elif resp == QDialog.DialogCode.Rejected:
