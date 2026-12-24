@@ -146,6 +146,15 @@ class SkeletonOverlay(QWidget):
         lineH = max(10, fm.ascent())
         step = max(20, fm.lineSpacing() + 8)
         ratios = (0.96, 0.82, 0.91, 0.68, 0.88, 0.66, 0.73, 0.45)
+
+        # real content height in px
+        doc = c.document()
+        size = doc.documentLayout().documentSize().height()
+        if isinstance(c, QPlainTextEdit):
+            size *= fm.lineSpacing()          # plain text edit reports height in lines
+        realH = int(size) if doc.characterCount() > 1 else 0
+        realSteps = max(1, -(-realH // step))  # ceil, at least 1 step
+
         bands, y, row = [], 0, 0
         while y < r.height():
             h = min(step, r.height() - y)
@@ -156,7 +165,9 @@ class SkeletonOverlay(QWidget):
                 w = int(availW * ratios[row % len(ratios)])
                 if w > 10:
                     bars.append(QRect(r.x() + padX, top + (step - lineH) // 2, w, lineH))
-            bands.append(_Band(top, partial(self._drawRow, band, bars)))
+            # bands past the real content share the last real line's step
+            stepTop = r.y() + min(row, realSteps - 1) * step
+            bands.append(_Band(stepTop, partial(self._drawRow, band, bars)))
             y += step
             row += 1
         return bands
@@ -181,14 +192,15 @@ class SkeletonOverlay(QWidget):
                 continue
             if ry >= vh:
                 break
-            spans.append((ry, rh))
+            spans.append((ry, rh, True))
             y = ry + rh
         while y < vh:
-            spans.append((y, self.FALLBACK_ROW_H))
+            spans.append((y, self.FALLBACK_ROW_H, False))
             y += self.FALLBACK_ROW_H
 
         bands = []
-        for i, (ry, rh) in enumerate(spans):
+        lastRealTop = None
+        for i, (ry, rh, real) in enumerate(spans):
             top, bottom = max(ry, 0), min(ry + rh, vh)
             if bottom <= top:
                 continue
@@ -204,7 +216,13 @@ class SkeletonOverlay(QWidget):
                     w = int(w * (0.5 + 0.5 * (((i * 7 + col * 3) % 5) / 4)))
                     if w > 10:
                         bars.append(QRect(o.x() + x + 10, o.y() + ry + (rh - barH) // 2, w, barH))
-            bands.append(_Band(band.top(), partial(self._drawRow, band, bars)))
+            absTop = o.y() + top
+            if real:
+                lastRealTop = absTop
+            # filler shares the last real row's step (or its own if the table is empty)
+            stepTop = lastRealTop if (not real and lastRealTop is not None) else absTop
+            b = _Band(stepTop, partial(self._drawRow, band, bars))
+            bands.append(b)
         return bands
 
     @staticmethod
