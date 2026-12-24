@@ -205,6 +205,7 @@ class DialogUpload(QDialog):
         chk = QCheckBox()
         chk.setChecked(True)
         chk.setToolTip('Include/Discard File')
+        chk.setCursor(Qt.CursorShape.PointingHandCursor)
         chk.toggled.connect(lambda checked, i=idx: self._onToggled(i, checked))
 
         box = ValidatedLineEdit(validatorFn=lambda name, i=idx: self._errInName(name, i))
@@ -316,8 +317,12 @@ class DialogUpload(QDialog):
         self._errors.clear()
         self._lock()
         self.btnCancel.setText(t('Hide'))
+        ThemeManager.instance().setWidgetIcon(self.btnCancel, 'eye-slash')
         self.btnCancel.setToolTip(t('Continue uploading in background'))
         self.btnErrors.hide()
+        self.btnFinish.hide()
+        self.btnFinish.clicked.disconnect()
+        self.btnFinish.clicked.connect(self.accept)
 
         for row in self._uploadRows:
             self._setRowState(row, 'uploading', 0, '0%')
@@ -358,10 +363,8 @@ class DialogUpload(QDialog):
     def _onUploadBatchDone(self):
         self.btnFinish.setText(t('Finish'))
         self.btnCancel.setText(t('Close'))
+        ThemeManager.instance().setWidgetIcon(self.btnCancel, 'cancel')
         self.btnCancel.setToolTip('')
-        self.btnFinish.hide()
-        self.btnFinish.clicked.disconnect()
-        self.btnFinish.clicked.connect(self.accept)
         if not self.isVisible():            # if was in background: bring it back
             self.show()
             self.raise_()
