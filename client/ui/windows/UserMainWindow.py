@@ -114,4 +114,7 @@ class UserMainWindow(MainWindow):
         for upload in uploads:
             path = upload[0]
             saveName = upload[1]
-            ClientRequests.uploadMIWI(self.loggedUser, path, saveName, callback=partial(on_done, saveName))
+            ClientRequests.uploadMIWI(
+                self.loggedUser, path, saveName,
+                onProgress=partial(self.dlgMIWI.setUploadProgress, saveName),
+                callback=partial(on_done, saveName))

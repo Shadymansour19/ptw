@@ -49,4 +49,7 @@ class DialogMIWI(QDialog):
         self._refreshOverlay.hideBusy()
         if errs:
             QMessageBox.warning(self, t("Error"), "\n\n".join(errs))
-        
+        self.accept()
+
+    def setUploadProgress(self, saveName: str, percent: int):
+        print(f'{saveName}: {percent}')

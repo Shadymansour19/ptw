@@ -10,6 +10,7 @@ import requests
 import tempfile
 from network.RequestWorker import async_request
 from models.User import User, UserDepartments
+from requests_toolbelt.multipart.encoder import MultipartEncoder, MultipartEncoderMonitor
 
 
 class DocumentRequests:
@@ -74,7 +75,7 @@ class DocumentRequests:
         return None, data["miwis"]
 
     @async_request
-    def uploadMIWI(loggedUser: User, filePath: str, savename: str = None) -> str:
+    def uploadMIWI(loggedUser: User, filePath: str, savename: str = None, onProgress=None) -> str:
         """Upload a new MIWI PDF via POST /miwi, into the logged-in user's own department.
 
         Returns an error string, or None on success.
@@ -86,12 +87,25 @@ class DocumentRequests:
         savename = savename or os.path.basename(filePath)
         try:
             with open(filePath, 'rb') as f:
-                files = {'miwi': (savename, f, 'application/pdf')}
+                encoder = MultipartEncoder(fields={
+                    'department': loggedUser.getDepartment(),
+                    'miwi': (savename, f, 'application/pdf'),
+                })
+                lastPercent = -1
+
+                def report(monitor):
+                    nonlocal lastPercent
+                    percent = monitor.bytes_read * 100 // monitor.len
+                    if onProgress and percent != lastPercent:
+                        lastPercent = percent
+                        onProgress(percent)
+
+                body = MultipartEncoderMonitor(encoder, report)
                 response = requests.post(
                     f'{SERVER_URL}/miwi',
                     auth=(loggedUser.getUsername(), loggedUser.getPassword()),
-                    files=files,
-                    data={'department': loggedUser.getDepartment()},
+                    data=body,
+                    headers={'Content-Type': body.content_type},
                     verify=VERIFY, timeout=FILE_TIMEOUT
                 )
                 response.raise_for_status()
