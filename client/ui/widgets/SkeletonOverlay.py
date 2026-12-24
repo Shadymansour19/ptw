@@ -1,20 +1,40 @@
-from PyQt6.QtCore import Qt, QTimer, QEvent, QPoint, QRect
+from functools import partial
+
+from PyQt6.QtCore import Qt, QTimer, QEvent, QPoint, QRect, QVariantAnimation
 from PyQt6.QtGui import QPainter, QColor, QLinearGradient, QBrush
-from PyQt6.QtWidgets import (QWidget, QLabel, QLineEdit, QPushButton, QComboBox, 
-                             QTextEdit, QPlainTextEdit, QAbstractItemView, QTableView, QHeaderView)
+from PyQt6.QtWidgets import (QWidget, QLineEdit, QComboBox, QTextEdit, QPlainTextEdit,
+                             QAbstractItemView, QTableView, QHeaderView)
+
+
+class _Band:
+    """One independently revealed slice of the skeleton (table row, text line, or whole widget)."""
+    __slots__ = ("top", "draw", "step")
+
+    def __init__(self, top, draw):
+        self.top = top
+        self.draw = draw      # draw(p, cover, shimmer)
+        self.step = 0
 
 
 class SkeletonOverlay(QWidget):
     TARGETS = set([QLineEdit, QComboBox, QTextEdit, QPlainTextEdit, QAbstractItemView])
+    FALLBACK_ROW_H = 34
+    STEP_BUCKET = 8          # tops within this many px reveal together
 
     def __init__(self, host: QWidget, targets=set(), extraTargets=set()):
         super().__init__(host)
-        self.host = host
+        self._host = host
         if targets:
-            self.targets = tuple(targets)
+            self._targets = tuple(targets)
         else:
-            self.targets = tuple(self.TARGETS | extraTargets)
+            self._targets = tuple(self.TARGETS | set(extraTargets))
         self._targetObjects: set[QWidget] = set()
+        self._revealing = False
+        self._revealAnim = None
+        self._bands: list[_Band] = []
+        self._elapsed = 0.0
+        self._per = 0.0
+        self._fade = 120.0
         self.phase = 0.0
         self.timer = QTimer(self, interval=33)
         self.timer.timeout.connect(self._tick)
@@ -22,20 +42,58 @@ class SkeletonOverlay(QWidget):
         self.hide()
 
     def start(self, targetObjects: list[QWidget] = []):
-        self.setGeometry(self.host.rect())
+        self._finish()
+        self.setGeometry(self._host.rect())
         self._targetObjects = set(targetObjects)
         self.raise_()
         self.show()
         self.timer.start()
 
-    def stop(self):
+    def stop(self, total=1200, maxPerStep=50, fade=200):
+        """Stop skeleton & reveal content row-by-row."""
+        if not self.isVisible() or self._revealing:
+            return
+        bands = self._buildBands()
+        if not bands:
+            self._finish()
+            return
+
+        keys = sorted({b.top // self.STEP_BUCKET for b in bands})
+        index = {k: i for i, k in enumerate(keys)}
+        for b in bands:
+            b.step = index[b.top // self.STEP_BUCKET]
+
+        n = len(keys)
+        self._per = min(float(maxPerStep), total / n)
+        self._fade = float(fade)
+        duration = int((n - 1) * self._per + self._fade)
+
+        self._bands = bands
+        self._elapsed = 0.0
+        self._revealing = True
+        self._revealAnim = QVariantAnimation(self, startValue=0.0, endValue=float(duration), duration=duration)
+        self._revealAnim.valueChanged.connect(self._onReveal)
+        self._revealAnim.finished.connect(self._finish)
+        self._revealAnim.start()
+
+    def _onReveal(self, v):
+        self._elapsed = float(v)
+        self.update()
+
+    def _finish(self):
+        if self._revealAnim:
+            self._revealAnim.stop()
+            self._revealAnim = None
+        self._revealing = False
+        self._bands = []
+        self._elapsed = 0.0
         self._targetObjects.clear()
         self.timer.stop()
         self.hide()
 
     def eventFilter(self, obj, ev):
-        if obj is self.host and ev.type() in (QEvent.Type.Resize, QEvent.Type.Show) and self.isVisible():
-            self.setGeometry(self.host.rect())
+        if obj is self._host and ev.type() in (QEvent.Type.Resize, QEvent.Type.Show) and self.isVisible():
+            self.setGeometry(self._host.rect())
             self.raise_()
         return False
 
@@ -43,104 +101,166 @@ class SkeletonOverlay(QWidget):
         self.phase = (self.phase + 0.01) % 1.0
         self.update()
 
-    def _paintTextEdit(self, p, r: QRect):
-        padX, padY = 12, 12
-        lineH, gap = 14, 8
-        availW = r.width() - padX * 2
-        if availW <= 10:
-            return
-        ratios = (0.96, 0.82, 0.91, 0.68, 0.88, 0.66, 0.73, 0.45)
-        y = r.y() + padY
-        row = 0
-        while y + lineH <= r.bottom() - padY:
-            w = int(availW * ratios[row % len(ratios)])
-            if w > 10:
-                p.drawRoundedRect(QRect(r.x() + padX, y, w, lineH), 5, 5)
-            y += lineH + gap
-            row += 1
-    
-    def _paintTable(self, p, tbl: QTableView):
-        vp = tbl.viewport()
-        o = vp.mapTo(self.host, QPoint(0, 0))
-        hdr = tbl.horizontalHeader()
-        rowH, row, y = 34, 0, 0
-        while y + rowH <= vp.height():
-            for col in range(tbl.model().columnCount()):
-                if hdr.isSectionHidden(col):
-                    continue
-                x = hdr.sectionViewportPosition(col)
-                w = hdr.sectionSize(col) - 20
-                w = int(w * (0.5 + 0.5 * (((row * 7 + col * 3) % 5) / 4)))
-                if w > 10:
-                    p.drawRoundedRect(QRect(o.x() + x + 10, o.y() + y + 10, w, 14), 6, 6)
-            y += rowH
-            row += 1
+    # ---------- targets ----------
 
     def _isTarget(self, c):
         return (
             c in self._targetObjects if self._targetObjects else
-            isinstance(c, self.targets) or c.property("skeleton") is True
+            isinstance(c, self._targets) or c.property("skeleton") is True
         )
 
     def _insideCovered(self, w):
         p = w.parentWidget()
-        while p is not None and p is not self.host:
+        while p is not None and p is not self._host:
             if (isinstance(p, QAbstractItemView) or p in self._targetObjects or p.property("skeleton") is True):
                 return True
             p = p.parentWidget()
         return False
 
+    def _paintedTargets(self):
+        return [c for c in self._host.findChildren(QWidget)
+                if not (c is self or not c.isVisible() or isinstance(c, QHeaderView)
+                        or c.property("skeletonSkip") is True
+                        or not self._isTarget(c) or self._insideCovered(c))]
+
+    def _buildBands(self) -> list[_Band]:
+        bands = []
+        for c in self._paintedTargets():
+            o = c.mapTo(self._host, QPoint(0, 0))
+            if hasattr(c, "skeletonPath"):
+                path = c.skeletonPath().translated(o.x(), o.y())
+                bands.append(_Band(o.y(), partial(self._drawPath, path)))
+            elif isinstance(c, (QPlainTextEdit, QTextEdit)):
+                bands += self._textBands(c, QRect(o, c.size()))
+            elif isinstance(c, QTableView):
+                bands += self._tableBands(c)
+            else:
+                r = QRect(o, c.size())
+                bands.append(_Band(r.top(), partial(self._drawBox, r)))
+        return bands
+
+    def _textBands(self, c, r: QRect) -> list[_Band]:
+        padX = 12
+        availW = r.width() - padX * 2
+        fm = c.fontMetrics()
+        lineH = max(10, fm.ascent())
+        step = max(20, fm.lineSpacing() + 8)
+        ratios = (0.96, 0.82, 0.91, 0.68, 0.88, 0.66, 0.73, 0.45)
+        bands, y, row = [], 0, 0
+        while y < r.height():
+            h = min(step, r.height() - y)
+            top = r.y() + y
+            band = QRect(r.x(), top, r.width(), h)
+            bars = []
+            if h == step and availW > 10:
+                w = int(availW * ratios[row % len(ratios)])
+                if w > 10:
+                    bars.append(QRect(r.x() + padX, top + (step - lineH) // 2, w, lineH))
+            bands.append(_Band(top, partial(self._drawRow, band, bars)))
+            y += step
+            row += 1
+        return bands
+
+    def _tableBands(self, tbl: QTableView) -> list[_Band]:
+        vp = tbl.viewport()
+        o = vp.mapTo(self._host, QPoint(0, 0))
+        hdr = tbl.horizontalHeader()
+        model = tbl.model()
+        cols = model.columnCount() if model else 0
+        rows = model.rowCount() if model else 0
+        vh = vp.height()
+
+        # (y, h) in viewport coords: real visible rows first, then fixed-height filler
+        spans = []
+        y = 0
+        for r in range(rows):
+            if tbl.isRowHidden(r):
+                continue
+            ry, rh = tbl.rowViewportPosition(r), tbl.rowHeight(r)
+            if ry + rh <= 0:
+                continue
+            if ry >= vh:
+                break
+            spans.append((ry, rh))
+            y = ry + rh
+        while y < vh:
+            spans.append((y, self.FALLBACK_ROW_H))
+            y += self.FALLBACK_ROW_H
+
+        bands = []
+        for i, (ry, rh) in enumerate(spans):
+            top, bottom = max(ry, 0), min(ry + rh, vh)
+            if bottom <= top:
+                continue
+            band = QRect(o.x(), o.y() + top, vp.width(), bottom - top)
+            bars = []
+            if ry >= 0 and ry + rh <= vh:
+                barH = 14
+                for col in range(cols):
+                    if hdr.isSectionHidden(col):
+                        continue
+                    x = hdr.sectionViewportPosition(col)
+                    w = hdr.sectionSize(col) - 20
+                    w = int(w * (0.5 + 0.5 * (((i * 7 + col * 3) % 5) / 4)))
+                    if w > 10:
+                        bars.append(QRect(o.x() + x + 10, o.y() + ry + (rh - barH) // 2, w, barH))
+            bands.append(_Band(band.top(), partial(self._drawRow, band, bars)))
+        return bands
+
+    @staticmethod
+    def _drawPath(path, p, cover, shimmer):
+        p.setBrush(shimmer)
+        p.drawPath(path)
+
+    @staticmethod
+    def _drawBox(r, p, cover, shimmer):
+        p.setBrush(cover)
+        p.drawRect(r)
+        p.setBrush(shimmer)
+        p.drawRoundedRect(r, 6, 6)
+
+    @staticmethod
+    def _drawRow(band, bars, p, cover, shimmer):
+        p.setBrush(cover)
+        p.drawRect(band)
+        p.setBrush(shimmer)
+        for b in bars:
+            p.drawRoundedRect(b, 6, 6)
+
+    def _bandOpacity(self, band: _Band) -> float:
+        t = (self._elapsed - band.step * self._per) / self._fade
+        return 1.0 - max(0.0, min(1.0, t))
+
     def paintEvent(self, _):
         p = QPainter(self)
         p.setRenderHint(QPainter.RenderHint.Antialiasing)
 
-        bg = self.host.palette().window().color()
+        bg = self._host.palette().window().color()
         dark = bg.lightness() < 128
         base = QColor(60, 60, 60) if dark else QColor(225, 225, 225)
         hi = QColor(85, 85, 85) if dark else QColor(245, 245, 245)
 
         w = self.width()
         x = self.phase * w * 2 - w * 0.5
-
         g = QLinearGradient(x, 0, x + w * 0.65, 0)
         g.setColorAt(0.0, base)
         g.setColorAt(0.35, base)
         g.setColorAt(0.5, hi)
         g.setColorAt(0.65, base)
         g.setColorAt(1.0, base)
-        
+
         shimmer = QBrush(g)
         cover = QBrush(bg)
         p.setPen(Qt.PenStyle.NoPen)
 
-        for c in self.host.findChildren(QWidget):
-            if (c is self or not c.isVisible() or isinstance(c, QHeaderView)
-                    or c.property("skeletonSkip") is True
-                    or not self._isTarget(c) or self._insideCovered(c)):
-                continue
-
-            if hasattr(c, "skeletonPath"):
-                o = c.mapTo(self.host, QPoint(0, 0))
-                path = c.skeletonPath().translated(o.x(), o.y())
-                p.setBrush(shimmer)
-                p.drawPath(path)
-            elif isinstance(c, (QPlainTextEdit, QTextEdit)):
-                r = QRect(c.mapTo(self.host, QPoint(0, 0)), c.size())
-                p.setBrush(cover)
-                p.drawRect(r)
-                p.setBrush(shimmer)
-                self._paintTextEdit(p, r)
-                continue
-            elif isinstance(c, QTableView):
-                vp = c.viewport()
-                r = QRect(vp.mapTo(self.host, QPoint(0, 0)), vp.size())
-                p.setBrush(cover)
-                p.drawRect(r)
-                p.setBrush(shimmer)
-                self._paintTable(p, c)
-            else:
-                r = QRect(c.mapTo(self.host, QPoint(0, 0)), c.size())
-                p.setBrush(cover)
-                p.drawRect(r)
-                p.setBrush(shimmer)
-                p.drawRoundedRect(r, 6, 6)
+        if self._revealing:
+            for b in self._bands:
+                op = self._bandOpacity(b)
+                if op <= 0:
+                    continue
+                p.setOpacity(op)
+                b.draw(p, cover, shimmer)
+            p.setOpacity(1.0)
+        else:
+            for b in self._buildBands():
+                b.draw(p, cover, shimmer)
