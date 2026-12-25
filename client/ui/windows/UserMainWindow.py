@@ -3,6 +3,7 @@ own permits."""
 
 from functools import partial
 from PyQt6.QtGui import QKeySequence, QShortcut
+from PyQt6.QtWidgets import QMessageBox
 import qtawesome as qta
 
 from GlobalData import globalData
@@ -10,6 +11,7 @@ from ui.windows.MainWindow import MainWindow
 from helper.i18n import t
 from ui.dialogs.DialogMIWI import DialogMIWI
 from ui.dialogs.DialogUpload import UploadBatch
+from reports.ReportHelpers import ReportHelpers
 from network.clientRequests import ClientRequests
 
 
@@ -78,10 +80,8 @@ class UserMainWindow(MainWindow):
 
         self.addFloatingSubAction(iconName='request', text=t("New PTW"), callback=self.addPTWDialog)
         self.addFloatingSubAction(iconName='unlock-keyhole', text=t("New IC"), callback=self.tabRequestedICs.addNewICDialog)
-        
-        self.dlgMIWI = DialogMIWI()
-        self.dlgMIWI.uploadRequest.connect(self.uploadMIWIs)
-        self.addFloatingSubAction(iconName='upload', text=t("New MIWI"), callback=self.dlgMIWI.exec)
+        self.addFloatingSubAction(iconName='upload', text=t("New MIWI"), callback=self._showDialogMIWI)
+        self._dlgMIWI = None
 
         
     def stackTabChanged(self):
@@ -95,7 +95,35 @@ class UserMainWindow(MainWindow):
         """Reload PTW/user/IC data from the server and rebuild the PTW and IC tabs."""
         super().refreshPtwUserGUI(refreshArchivedPTWs=refreshArchivedPTWs)
 
-    def uploadMIWIs(self, uploads: UploadBatch):
+    def _showDialogMIWI(self):
+        globalData.refresh(self.loggedUser, refreshMIWIs=True)
+        self._dlgMIWI = DialogMIWI(parent=self, remoteNames=globalData.allMIWIs)
+        self._dlgMIWI.viewRequest.connect(self._viewMIWI)
+        self._dlgMIWI.deleteRequest.connect(self._deleteMIWI)
+        self._dlgMIWI.uploadRequest.connect(self._uploadMIWIs)
+        self._dlgMIWI.exec()
+
+    def _viewMIWI(self, miwiName: str):
+        """Fetch and open the selected MIWI PDF. Slot for the "View" button click."""
+        def on_done(err, filepath):
+            """Handle the MIWI fetch result: warn on failure, else open the downloaded PDF."""
+            if err:
+                QMessageBox.warning(self, t("Download Error"), err)
+            else:
+                ReportHelpers.openPDF(filepath)
+        ClientRequests.getMIWI(self.loggedUser, miwiName, department=self.loggedUser.department, callback=on_done)
+
+    def _deleteMIWI(self, miwiName: str):
+        """Delete the selected MIWI PDF. Slot for the "Delete" button click."""
+        def on_done(err, filepath):
+            """Handle the MIWI delete result: forward to the open dialog."""
+            self._dlgMIWI.deleteFinished.emit(miwiName, err)
+        ClientRequests.deleteMIWI(self.loggedUser, miwiName, department=self.loggedUser.department, callback=on_done)
+
+    def _uploadMIWIs(self, uploads: UploadBatch):
+        if not self._dlgMIWI:
+            return
+
         errs: list[str] = []
         pending = len(uploads)
         if not pending:
@@ -110,12 +138,12 @@ class UserMainWindow(MainWindow):
                 globalData.allMIWIs.append(miwiName)
             pending -= 1
             if pending == 0:
-                self.dlgMIWI.uploadFinished.emit(miwiName, err)
+                self._dlgMIWI.uploadFinished.emit(miwiName, err)
 
         for upload in uploads:
             path = upload[0]
             saveName = upload[1]
             ClientRequests.uploadMIWI(
                 self.loggedUser, path, saveName,
-                onProgress=partial(self.dlgMIWI.uploadProgress.emit, saveName),
+                onProgress=partial(self._dlgMIWI.uploadProgress.emit, saveName),
                 callback=partial(on_done, saveName))

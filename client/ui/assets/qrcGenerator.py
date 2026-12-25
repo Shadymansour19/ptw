@@ -66,18 +66,13 @@ def generate_qrc():
     add_resource(root, "/icons", collect_icons())
 
     # Fonts: /fonts/NotoNaskhArabic-Regular.ttf
-    add_resource(
-        root,
-        "/fonts",
-        collect_files("fonts", {".ttf", ".otf"})
-    )
+    add_resource(root, "/fonts", collect_files("fonts", {".ttf", ".otf"}))
+
+    # Sounds: /sounds/alarm.wav
+    add_resource(root, "/sounds", collect_files("sounds"))
 
     # Logos: /logos/ptw-logo.png
-    add_resource(
-        root,
-        "/logos",
-        collect_files("logos")
-    )
+    add_resource(root, "/logos", collect_files("logos"))
 
     ET.indent(root, space="    ")
 
@@ -97,9 +92,10 @@ def generate_qrc():
 
     print(f"\nQRC generated successfully: {OUTPUT_QRC_FILE}")
     print(f"RC generated successfully: {OUTPUT_RC_FILE}")
-    print(f"Icons : {len(collect_icons())}")
-    print(f"Fonts : {len(collect_files('fonts', {'.ttf', '.otf'}))}")
-    print(f"Logos : {len(collect_files('logos'))}")
+    print(f"Icons  : {len(collect_icons())}")
+    print(f"Fonts  : {len(collect_files('fonts', {'.ttf', '.otf'}))}")
+    print(f"Sounds : {len(collect_files('sounds'))}")
+    print(f"Logos  : {len(collect_files('logos'))}")
 
 
 if __name__ == "__main__":

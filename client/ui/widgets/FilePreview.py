@@ -1,11 +1,7 @@
-from PyQt6.QtCore import Qt, QSize, QPoint, QFileInfo, QMimeDatabase, QRect
+from PyQt6.QtCore import Qt, QSize, QPoint, QFileInfo, QMimeDatabase, QRect, QTimer
 from PyQt6.QtGui import QPixmap, QImage, QImageReader, QPainter, QColor, QFont
 from PyQt6.QtWidgets import QLabel, QFrame, QFileIconProvider, QStyle
-
-try:
-    from PyQt6.QtPdf import QPdfDocument
-except ImportError:
-    QPdfDocument = None
+from PyQt6.QtPdf import QPdfDocument
 
 
 class FilePreview(QLabel):
@@ -20,6 +16,11 @@ class FilePreview(QLabel):
         self.path = path
         self.previewSize = previewSize
         self._popup: QLabel | None = None
+
+        self._hoverTimer = QTimer(self)
+        self._hoverTimer.setSingleShot(True)
+        self._hoverTimer.setInterval(1000)
+        self._hoverTimer.timeout.connect(self._showPopup)
 
         self.setFixedSize(thumbSize, thumbSize)
         self.setAlignment(Qt.AlignmentFlag.AlignCenter)
@@ -114,14 +115,16 @@ class FilePreview(QLabel):
     # ---------- hover ----------
 
     def enterEvent(self, event):
-        self._showPopup()
+        self._hoverTimer.start()
         super().enterEvent(event)
 
     def leaveEvent(self, event):
+        self._hoverTimer.stop()
         self._hidePopup()
         super().leaveEvent(event)
 
     def hideEvent(self, event):
+        self._hoverTimer.stop()
         self._hidePopup()
         super().hideEvent(event)
 

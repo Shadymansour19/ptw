@@ -30,7 +30,7 @@ class DocumentRequests:
             response = requests.get(
                 f'{SERVER_URL}/miwi',
                 auth=(loggedUser.getUsername(), loggedUser.getPassword()),
-                json={'filename': filename, 'department': department},
+                json={'filename': filename, 'department': department or loggedUser.getDepartment()},
                 verify=VERIFY, timeout=FILE_TIMEOUT
             )
             response.raise_for_status()
@@ -59,7 +59,7 @@ class DocumentRequests:
             response = requests.get(
                 f'{SERVER_URL}/miwis',
                 auth=(loggedUser.getUsername(), loggedUser.getPassword()),
-                json={'department': department},
+                json={'department': department or loggedUser.getDepartment()},
                 verify=VERIFY, timeout=TIMEOUT
             )
             response.raise_for_status()
@@ -123,3 +123,28 @@ class DocumentRequests:
 
         return None
 
+    @async_request
+    def deleteMIWI(loggedUser: User, filename: str, department: UserDepartments = None) -> str:
+        """Delete a MIWI PDF via DELETE /miwi, defaulting to the logged-in user's department.
+
+        Returns an error string, or None on success.
+        """
+        response = None
+        try:
+            response = requests.delete(
+                f'{SERVER_URL}/miwi',
+                auth=(loggedUser.getUsername(), loggedUser.getPassword()),
+                json={'filename': filename, 'department': department or loggedUser.getDepartment()},
+                verify=VERIFY, timeout=TIMEOUT
+            )
+            response.raise_for_status()
+            data = response.json()
+        except requests.exceptions.RequestException as e:
+            err = extractError(response, e)
+            return f"Failed to delete MIWI file\n{err}"
+
+        if not data.get("success"):
+            err = extractError(response)
+            return f"Failed to delete MIWI file\n{err}"
+
+        return None

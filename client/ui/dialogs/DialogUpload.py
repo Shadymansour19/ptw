@@ -1,11 +1,12 @@
 import os
 
-from PyQt6.QtCore import Qt, QRectF, pyqtSignal, pyqtSlot, QTimer
+from PyQt6.QtCore import Qt, QRectF, pyqtSignal, pyqtSlot, QTimer, QUrl
 from PyQt6.QtGui import QColor, QPainter, QPainterPath
 from PyQt6.QtWidgets import (
     QDialog, QFormLayout, QLabel, QScrollArea, QWidget, QVBoxLayout, QFrame, QApplication, 
     QPushButton, QHBoxLayout, QCheckBox, QLineEdit, QStyle, QStyleOption, QToolButton
 )
+from PyQt6.QtMultimedia import QSoundEffect
 from ui.widgets.ValidatedLineEdit import ValidatedLineEdit
 from ui.widgets.FilePreview import FilePreview
 from ui.widgets.DragAndDrop import DragAndDrop
@@ -87,6 +88,7 @@ class DialogUpload(QDialog):
             & ~Qt.WindowType.WindowMaximizeButtonHint
             & ~Qt.WindowType.WindowMinimizeButtonHint
         )
+        self.setMinimumWidth(800)
 
         if isinstance(localPaths, str):
             localPaths = [localPaths]
@@ -160,6 +162,14 @@ class DialogUpload(QDialog):
         container.setProperty('transparent', True)
         self.formLyt.setProperty('transparent', True)
         self._scroll.setProperty('transparent', True)
+
+        self._sndSuccess = QSoundEffect(self)
+        self._sndSuccess.setSource(QUrl.fromLocalFile(':/sounds/success.wav'))
+        self._sndSuccess.setVolume(0.4)
+        
+        self._sndError = QSoundEffect(self)
+        self._sndError.setSource(QUrl.fromLocalFile(':/sounds/error.wav'))
+        self._sndError.setVolume(0.4)
 
         lyt.addWidget(self._scroll, stretch=1000)
         lyt.addLayout(lytBtns)
@@ -361,6 +371,10 @@ class DialogUpload(QDialog):
             self._onUploadBatchDone()
 
     def _onUploadBatchDone(self):
+        if self._errors:
+            self._sndError.play()
+        else:
+            self._sndSuccess.play()
         self.btnFinish.setText(t('Finish'))
         self.btnCancel.setText(t('Close'))
         ThemeManager.instance().setWidgetIcon(self.btnCancel, 'cancel')

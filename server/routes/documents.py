@@ -121,3 +121,47 @@ def uploadMIWI():
     except Exception as e:
         log.error("POST /miwi failed for file='%s': %s", filename, e, exc_info=True)
         return jsonify({"success": False, "error": str(e)}), 500
+
+
+@documentsBp.route("/miwi", methods=["DELETE"])
+def deleteMIWI():
+    """Delete an existing MIWI PDF from a department folder.
+
+    DELETE, any authenticated user. Body carries ``filename`` (required)
+    and an optional ``department`` (defaults to the caller's department),
+    validated against ``paths.MIWI_DEPARTMENTS``; rejects path-traversal
+    attempts. Responds with ``{"success": True, "message": ...}``.
+    """
+    user = getVerifiedUser(request.authorization)
+    if user is None:
+        log.warning("DELETE /miwi unauthorized (ip=%s)", request.remote_addr)
+        return jsonify({"success": False, "error": "Unauthorized"}), 401
+
+    payload = request.get_json(silent=True) or {}
+    filename = payload.get('filename')
+    if not filename:
+        log.warning("DELETE /miwi: filename not provided (user='%s')", user.getUsername())
+        return jsonify({"success": False, "error": "Filename not provided"}), 400
+
+    department = payload.get('department') or user.getDepartment()
+    if department not in paths.MIWI_DEPARTMENTS:
+        log.warning("DELETE /miwi: invalid department='%s' (user='%s')", department, user.getUsername())
+        return jsonify({"success": False, "error": "Invalid or missing department"}), 400
+
+    try:
+        deptDir = os.path.join(paths.MIWI_DIR, department)
+        filepath = os.path.join(deptDir, filename)
+        if not os.path.abspath(filepath).startswith(os.path.abspath(deptDir) + os.sep):
+            log.warning("DELETE /miwi: path traversal attempt '%s' (user='%s')", filename, user.getUsername())
+            return jsonify({"success": False, "error": "Invalid filename"}), 400
+
+        if not os.path.isfile(filepath):
+            log.warning("DELETE /miwi: file not found '%s' department='%s' (user='%s')", filename, department, user.getUsername())
+            return jsonify({"success": False, "error": "File not found"}), 404
+
+        os.remove(filepath)
+        log.info("MIWI deleted: file='%s' department='%s' by='%s'", filename, department, user.getUsername())
+        return jsonify({"success": True, "message": "File deleted successfully"})
+    except Exception as e:
+        log.error("DELETE /miwi failed for file='%s': %s", filename, e, exc_info=True)
+        return jsonify({"success": False, "error": str(e)}), 500

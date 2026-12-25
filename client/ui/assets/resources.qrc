@@ -189,6 +189,15 @@
         <file alias="NotoNaskhArabic-Regular.ttf">fonts/NotoNaskhArabic/NotoNaskhArabic-Regular.ttf</file>
         <file alias="Satisfy-Regular.ttf">fonts/Satisfy/Satisfy-Regular.ttf</file>
     </qresource>
+    <qresource prefix="/sounds">
+        <file alias="add.wav">sounds/add.wav</file>
+        <file alias="alarm.wav">sounds/alarm.wav</file>
+        <file alias="delete.wav">sounds/delete.wav</file>
+        <file alias="error.wav">sounds/error.wav</file>
+        <file alias="notification.wav">sounds/notification.wav</file>
+        <file alias="success.wav">sounds/success.wav</file>
+        <file alias="sweep.wav">sounds/sweep.wav</file>
+    </qresource>
     <qresource prefix="/logos">
         <file alias="burullus-logo.png">logos/burullus-logo.png</file>
         <file alias="ptw-logo-bw.png">logos/ptw-logo-bw.png</file>
