@@ -5,12 +5,6 @@ QTextEdit, QLineEdit {
     border-radius: 10px;
 }
 
-QLineEdit[window='login'], QComboBox[window='login'] {
-    border-width: 1px; 
-    border-style: solid;
-    border-radius: 5px;
-    padding: 3px 4px;
-}
 
 QLineEdit[class='save-as-card-top'] {
     height: 44px;
@@ -35,4 +29,20 @@ QTextEdit[class='logsEditor'] {
     font-family: "Courier New";
     border: none; 
     border-radius: 0px; 
+}
+
+
+
+
+QWidget[class="login-form"] QLineEdit, QWidget[class="login-form"] QComboBox { 
+    border-radius: 16px; 
+    min-height: 32px; 
+    padding: 0 12px; 
+}
+
+QWidget[class="login-form"] QComboBox QLineEdit { 
+    border: none; 
+    background: transparent; 
+    padding: 0; 
+    min-height: 0; 
 }

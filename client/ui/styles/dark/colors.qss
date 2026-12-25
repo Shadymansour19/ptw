@@ -120,6 +120,18 @@ QPushButton[class='success']:enabled, QPushButton[class='primary']:enabled {
 background-color: '#154a09';
 }
 
+QPushButton[class='danger']:hover, QPushButton[class='error']:hover {
+background-color: '#571511';
+}
+
+QPushButton[class='warning']:hover, QPushButton[class='risk']:hover {
+background-color: '#7f4d1e';
+}
+
+QPushButton[class='success']:enabled:hover, QPushButton[class='primary']:enabled:hover {
+background-color: '#246815';
+}
+
 QRadioButton[class='in-group'] {
     border-color: #3a3f46;
 }
@@ -208,12 +220,6 @@ QStandardItem {
 background: '#28292d'; color: '#DCFFFFFF';
 }
 
-
-
-*[transparent='true'], *[class='transparent'] {
-background: 'transparent';
-background-color: 'transparent';
-}
 
 QWidget[class='card'] {
 background-color: '#96181825';
@@ -314,11 +320,11 @@ background: '#33FFFFFF';
 
 QPushButton[class='hyperlink'] {
 background: transparent;
-color: '#1447b8';
+color: '#6085d3';
 }
 
-QPushButton[class='hyperlink']:pressed {
-color: '#0c2866';
+QPushButton[class='hyperlink']:hover {
+color: '#5173bb';
 }
 
 
@@ -716,3 +722,21 @@ DragAndDrop[dragging="true"] {
     color: '#1f652d';
 }
 
+
+
+QWidget[class="login-card-slide"] {
+    qproperty-cardColor: "#0b2238";
+    qproperty-waveColor: "#163b5c";
+}
+
+QPushButton[class="contact"] { 
+    border-color: '#8fb3d1'; 
+}
+QPushButton[class="contact"]:hover { 
+    border-color: white; 
+}
+
+QLabel[class="gradient-name"] { 
+    qproperty-startColor: '#7bf3a7';
+    qproperty-endColor: '#0baff5';
+}

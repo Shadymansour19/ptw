@@ -39,3 +39,9 @@ QLabel[class="floating-err"] {
     color: #450A0A;
     font-weight: 500;
 }
+
+
+QLabel[class="gradient-name"] { 
+    font-family: "Kaushan Script", "Segoe Script"; 
+    font-size: 22px; 
+}

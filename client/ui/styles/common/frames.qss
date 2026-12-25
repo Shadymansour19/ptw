@@ -129,3 +129,10 @@ DragAndDrop {
     font-weight: bold; 
     font-family: "Helvetica";
 }
+
+
+*[transparent='true'], *[class='transparent'] {
+    background: transparent;
+    background-color: transparent;
+}
+

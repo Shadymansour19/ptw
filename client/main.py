@@ -12,7 +12,9 @@ import traceback
 from PyQt6.QtWidgets import QApplication, QDialog, QMessageBox
 from PyQt6.QtCore import QLocale
 from PyQt6.QtGui import QIcon
-from Login import LoginWindow
+from controllers.LoginController import LoginController
+from ui.windows.LoginWindow import LoginWindow
+# from Login import LoginWindow
 from ui.windows.MainWindow import MainWindow
 from ui.windows.GuestMainWindow import GuestMainWindow
 from ui.windows.UserMainWindow import UserMainWindow
@@ -200,6 +202,7 @@ app.setDesktopFileName("PTW")
 app.setWindowIcon(QIcon(':/logos/ptw-logo-icon.png'))
 
 loginWindow = LoginWindow()
-loginWindow.on_login_success.connect(on_login_success)
+loginController = LoginController(loginWindow)
+loginController.on_login_success.connect(on_login_success)
 loginWindow.show()
 app.exec()

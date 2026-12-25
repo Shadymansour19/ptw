@@ -20,6 +20,7 @@
         <file alias="light-database.svg">icons/light/database.svg</file>
         <file alias="light-desktop.svg">icons/light/desktop.svg</file>
         <file alias="light-download.svg">icons/light/download.svg</file>
+        <file alias="light-email.svg">icons/light/email.svg</file>
         <file alias="light-excel.svg">icons/light/excel.svg</file>
         <file alias="light-exclamation-triangle.svg">icons/light/exclamation-triangle.svg</file>
         <file alias="light-external-link.svg">icons/light/external-link.svg</file>
@@ -34,6 +35,7 @@
         <file alias="light-flask.svg">icons/light/flask.svg</file>
         <file alias="light-floppy-disk.svg">icons/light/floppy-disk.svg</file>
         <file alias="light-gas-pump.svg">icons/light/gas-pump.svg</file>
+        <file alias="light-github.svg">icons/light/github.svg</file>
         <file alias="light-history.svg">icons/light/history.svg</file>
         <file alias="light-home.svg">icons/light/home.svg</file>
         <file alias="light-hourglass-half.svg">icons/light/hourglass-half.svg</file>
@@ -42,6 +44,7 @@
         <file alias="light-keyboard.svg">icons/light/keyboard.svg</file>
         <file alias="light-language.svg">icons/light/language.svg</file>
         <file alias="light-link.svg">icons/light/link.svg</file>
+        <file alias="light-linkedin.svg">icons/light/linkedin.svg</file>
         <file alias="light-lock-open-variant-outline.svg">icons/light/lock-open-variant-outline.svg</file>
         <file alias="light-lock-open.svg">icons/light/lock-open.svg</file>
         <file alias="light-lock.svg">icons/light/lock.svg</file>
@@ -89,6 +92,7 @@
         <file alias="light-user-tie.svg">icons/light/user-tie.svg</file>
         <file alias="light-user.svg">icons/light/user.svg</file>
         <file alias="light-users-gear.svg">icons/light/users-gear.svg</file>
+        <file alias="light-whatsapp.svg">icons/light/whatsapp.svg</file>
         <file alias="light-wrench.svg">icons/light/wrench.svg</file>
         <file alias="light-zoom-in.svg">icons/light/zoom-in.svg</file>
         <file alias="light-zoom-out.svg">icons/light/zoom-out.svg</file>
@@ -111,6 +115,7 @@
         <file alias="dark-database.svg">icons/dark/database.svg</file>
         <file alias="dark-desktop.svg">icons/dark/desktop.svg</file>
         <file alias="dark-download.svg">icons/dark/download.svg</file>
+        <file alias="dark-email.svg">icons/dark/email.svg</file>
         <file alias="dark-excel.svg">icons/dark/excel.svg</file>
         <file alias="dark-exclamation-triangle.svg">icons/dark/exclamation-triangle.svg</file>
         <file alias="dark-external-link.svg">icons/dark/external-link.svg</file>
@@ -125,6 +130,7 @@
         <file alias="dark-flask.svg">icons/dark/flask.svg</file>
         <file alias="dark-floppy-disk.svg">icons/dark/floppy-disk.svg</file>
         <file alias="dark-gas-pump.svg">icons/dark/gas-pump.svg</file>
+        <file alias="dark-github.svg">icons/dark/github.svg</file>
         <file alias="dark-history.svg">icons/dark/history.svg</file>
         <file alias="dark-home.svg">icons/dark/home.svg</file>
         <file alias="dark-hourglass-half.svg">icons/dark/hourglass-half.svg</file>
@@ -133,6 +139,7 @@
         <file alias="dark-keyboard.svg">icons/dark/keyboard.svg</file>
         <file alias="dark-language.svg">icons/dark/language.svg</file>
         <file alias="dark-link.svg">icons/dark/link.svg</file>
+        <file alias="dark-linkedin.svg">icons/dark/linkedin.svg</file>
         <file alias="dark-lock-open-variant-outline.svg">icons/dark/lock-open-variant-outline.svg</file>
         <file alias="dark-lock-open.svg">icons/dark/lock-open.svg</file>
         <file alias="dark-lock.svg">icons/dark/lock.svg</file>
@@ -180,11 +187,13 @@
         <file alias="dark-user-tie.svg">icons/dark/user-tie.svg</file>
         <file alias="dark-user.svg">icons/dark/user.svg</file>
         <file alias="dark-users-gear.svg">icons/dark/users-gear.svg</file>
+        <file alias="dark-whatsapp.svg">icons/dark/whatsapp.svg</file>
         <file alias="dark-wrench.svg">icons/dark/wrench.svg</file>
         <file alias="dark-zoom-in.svg">icons/dark/zoom-in.svg</file>
         <file alias="dark-zoom-out.svg">icons/dark/zoom-out.svg</file>
     </qresource>
     <qresource prefix="/fonts">
+        <file alias="KaushanScript-Regular.ttf">fonts/Kaushan_Script/KaushanScript-Regular.ttf</file>
         <file alias="NotoNaskhArabic-Bold.ttf">fonts/NotoNaskhArabic/NotoNaskhArabic-Bold.ttf</file>
         <file alias="NotoNaskhArabic-Regular.ttf">fonts/NotoNaskhArabic/NotoNaskhArabic-Regular.ttf</file>
         <file alias="Satisfy-Regular.ttf">fonts/Satisfy/Satisfy-Regular.ttf</file>
@@ -200,6 +209,7 @@
     </qresource>
     <qresource prefix="/logos">
         <file alias="burullus-logo.png">logos/burullus-logo.png</file>
+        <file alias="ptw-artwork.png">logos/ptw-artwork.png</file>
         <file alias="ptw-logo-bw.png">logos/ptw-logo-bw.png</file>
         <file alias="ptw-logo-icon.png">logos/ptw-logo-icon.png</file>
         <file alias="ptw-logo.png">logos/ptw-logo.png</file>

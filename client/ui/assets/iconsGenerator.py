@@ -114,6 +114,11 @@ ICONS = {
 
     'rotate-left': 'fa6s.rotate-left',
     'rotate-right': 'fa6s.rotate-right',
+
+    'linkedin': 'fa6b.linkedin-in',
+    'github': 'fa6b.github', 
+    'whatsapp': 'fa6b.whatsapp', 
+    'email': 'fa6s.envelope', 
 }
 
 COLORS = {
