@@ -4,7 +4,7 @@ must_change_password flag is set - gates entry into the app until a new password
 from PyQt6.QtCore import Qt
 from PyQt6.QtWidgets import QDialog, QFormLayout, QLabel, QDialogButtonBox, QMessageBox
 
-from Login import PasswordLineEdit
+from ui.windows.LoginWindow import PasswordLineEdit
 from helper.i18n import t
 
 
