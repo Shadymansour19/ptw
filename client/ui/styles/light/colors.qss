@@ -743,3 +743,20 @@ QLabel[class="gradient-name"] {
     qproperty-startColor: '#1b8341';
     qproperty-endColor: '#1f324a';
 }
+
+QWidget[class="otp-input"] {
+    qproperty-accentColor: '#6fb1e4'; 
+    qproperty-errorColor: '#ed5c5c';
+    qproperty-successColor: '#22c55e'; 
+    qproperty-borderColor: '#6c8298';
+    qproperty-boxColor: '#0b2238'; 
+    qproperty-textColor: '#ffffff'; 
+}
+
+QWidget[class="check-mark"] { 
+    qproperty-checkColor: '#22c55e'; 
+}
+
+QLabel[class="login-error"] { 
+    color: '#ff8a8a'; 
+}

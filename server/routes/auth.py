@@ -6,7 +6,6 @@ import os
 import queue
 import threading
 from time import time, sleep
-from random import randint
 from flask import Blueprint, request, jsonify, Response, stream_with_context
 from flask_mail import Message
 
@@ -15,12 +14,50 @@ from core import app, mail, log, userDB
 from GlobalData import globalData
 from models.User import User, UserRoles
 from utils import objToDict
+import hashlib
+import hmac
+import secrets
+
 
 authBp = Blueprint("auth", __name__)
 
-resetCodes = {}
+
+resetCodes = {}     # username -> {"code", "sentAt", "attempts"}
+resetTokens = {}    # username -> (sha256 of token, issuedAt)
+resetRequests = {}  # username -> times of recent code requests
+_resetLock = threading.Lock()
+
 _RESET_CODE_TTL = 15 * 60
+_RESET_TOKEN_TTL = 10 * 60
+_RESET_MAX_ATTEMPTS = 5
+_RESET_COOLDOWN = 60
+_RESET_MAX_PER_HOUR = 5
 _RESET_CODE_PRUNE_INTERVAL = 5 * 60
+
+
+def _fields(*names):
+    """The named string fields of the JSON body, or None if any is missing."""
+    payload = request.get_json(silent=True)
+    if not isinstance(payload, dict):
+        return None
+    values = [payload.get(n) for n in names]
+    return values if all(isinstance(v, str) and v for v in values) else None
+
+
+def _fail(message, status=400):
+    return jsonify({"success": False, "error": message}), status
+
+
+def _hash(token):
+    return hashlib.sha256(token.encode()).hexdigest()
+
+
+def _sendCodeInBackground(username, email, code):
+    try:
+        _sendResetPasswordEmail(username, email, code)
+        log.info("Password reset code sent: username='%s'", username)
+    except Exception as e:
+        log.error("Failed to send reset email for username='%s': %s", username, e, exc_info=True)
 
 
 def getVerifiedUser(auth) -> User:
@@ -194,89 +231,99 @@ def _sendResetPasswordEmail(username, userEmail, code):
 
 @authBp.route("/reset-password-request", methods=["POST"])
 def requestResetPassword():
-    """POST /reset-password-request: no auth required. Body: {"username"}.
-    Looks up the user's registered email in globalData.allUsers, generates a
-    6-digit code, sends it synchronously via email, and stores it (with a
-    timestamp) in resetCodes keyed by username, valid for _RESET_CODE_TTL
-    seconds. Returns 401 if username is missing, 400 if the user or their
-    email can't be found, 500 if the email send fails, else 200."""
-    payload = request.get_json(silent=True) or {}
-    username = payload.get('username')
-    if not username:
-        log.warning("Password reset request missing username (ip=%s)", request.remote_addr)
-        return jsonify({"success": False, "error": "No username specified"}), 401
-    try:
-        userEmail = globalData.allUsers[username].getEmail()
-        if not userEmail:
-            raise Exception("No email associated to this user")
-    except Exception as e:
-        log.warning("Password reset: no email found for username='%s': %s", username, e)
-        return jsonify({"success": False, "error": f"Can't find a mail associated to username {username}"}), 400
+    """Body {"username"}. Same reply whether or not the account exists."""
+    fields = _fields('username')
+    if not fields:
+        return _fail("No username specified")
+    username, = fields
 
-    code = str(randint(0, 10**6 - 1)).zfill(6)
     try:
-        _sendResetPasswordEmail(username, userEmail, code)
-        log.info("Password reset code sent: username='%s' email='%s'", username, userEmail)
-    except Exception as e:
-        log.error("Failed to send password reset email for username='%s': %s", username, e, exc_info=True)
-        return jsonify({"success": False, "error": "Failed to send verification email"}), 500
+        email = globalData.allUsers[username].getEmail()
+    except Exception:
+        email = None
+    code = f"{secrets.randbelow(10**6):06d}"
 
-    resetCodes[username] = (code, time())
-    return jsonify({"success": True, "message": "Verification code sent to registered email address"})
+    with _resetLock:
+        now = time()
+        recent = [ts for ts in resetRequests.get(username, []) if now - ts < 3600]
+        if (recent and now - recent[-1] < _RESET_COOLDOWN) or len(recent) >= _RESET_MAX_PER_HOUR:
+            return _fail("Please wait before requesting another code", 429)
+        resetRequests[username] = recent + [now]
+        resetTokens.pop(username, None)
+        if email:
+            resetCodes[username] = {"code": code, "sentAt": now, "attempts": 0}
+
+    if email:
+        # Sent off-thread so the response time doesn't reveal whether the account exists.
+        threading.Thread(target=_sendCodeInBackground, args=(username, email, code), daemon=True).start()
+    else:
+        log.warning("Password reset requested with no email: username='%s' (ip=%s)", username, request.remote_addr)
+    return jsonify({"success": True, "message": "If the account exists, a code was sent to its email"})
+
+
+@authBp.route("/reset-password-verify", methods=["POST"])
+def verifyResetCode():
+    """Body {"username", "verification-code"}. Returns a single-use "reset-token"."""
+    fields = _fields('username', 'verification-code')
+    if not fields:
+        return _fail("Missing required fields")
+    username, code = fields
+
+    with _resetLock:
+        entry = resetCodes.get(username)
+        if not entry or time() - entry["sentAt"] > _RESET_CODE_TTL:
+            resetCodes.pop(username, None)
+            return _fail("Invalid or expired code")
+        if not hmac.compare_digest(code.encode(), entry["code"].encode()):
+            entry["attempts"] += 1
+            log.warning("Password reset: wrong code for username='%s' (ip=%s)", username, request.remote_addr)
+            if entry["attempts"] >= _RESET_MAX_ATTEMPTS:
+                resetCodes.pop(username, None)
+                return _fail("Too many wrong attempts. Request a new code")
+            return _fail("Invalid or expired code")
+        resetCodes.pop(username, None)
+        token = secrets.token_urlsafe(32)
+        resetTokens[username] = (_hash(token), time())
+    return jsonify({"success": True, "reset-token": token})
 
 
 @authBp.route("/reset-password", methods=["POST"])
 def resetPassword():
-    """POST /reset-password: no auth required. Body:
-    {"username", "new-password", "verification-code"}. Validates the code
-    against resetCodes (checking expiry against _RESET_CODE_TTL) before
-    updating the password and clearing the pending code. Returns 400 for
-    missing fields, an expired code, or a DB update failure; 404 if there's no
-    pending reset for the username; 400 for a wrong code; else 200."""
-    payload = request.get_json(silent=True) or {}
-    username = payload.get('username')
-    newPassword = payload.get('new-password')
-    verificationCode = payload.get('verification-code')
-    if not username or not newPassword or not verificationCode:
-        log.warning("Password reset: missing required fields (ip=%s)", request.remote_addr)
-        return jsonify({"success": False, "error": "Missing required fields"}), 400
-    if username not in resetCodes:
-        log.warning("Password reset: no pending reset for username='%s'", username)
-        return jsonify({"success": False, "error": "No reset password request found for this username"}), 404
-    code, timestamp = resetCodes[username]
-    if time() - timestamp > _RESET_CODE_TTL:
-        resetCodes.pop(username, None)
-        log.warning("Password reset: expired code used for username='%s'", username)
-        return jsonify({"success": False, "error": "Verification code expired"}), 400
-    if verificationCode != code:
-        log.warning("Password reset: invalid verification code for username='%s' (ip=%s)", username, request.remote_addr)
-        return jsonify({"success": False, "error": "Invalid verification code"}), 400
+    """Body {"username", "new-password", "reset-token"}."""
+    fields = _fields('username', 'new-password', 'reset-token')
+    if not fields:
+        return _fail("Missing required fields")
+    username, newPassword, token = fields
+
+    with _resetLock:
+        entry = resetTokens.get(username)
+        if (not entry or time() - entry[1] > _RESET_TOKEN_TTL
+                or not hmac.compare_digest(_hash(token), entry[0])):
+            return _fail("Reset session expired. Start again")
+        del resetTokens[username]   # claimed, so it can't be used twice
 
     try:
         userDB.updateUserPassword(username, newPassword)
-        resetCodes.pop(username, None)
-        log.info("Password reset successful: username='%s'", username)
-        return jsonify({"success": True, "message": "Password reset successfully"})
     except Exception as e:
         log.error("Password reset DB update failed for username='%s': %s", username, e, exc_info=True)
-        return jsonify({"success": False, "error": str(e)}), 400
+        with _resetLock:
+            resetTokens.setdefault(username, entry)
+        return _fail("Could not update the password", 500)
+    log.info("Password reset successful: username='%s'", username)
+    return jsonify({"success": True, "message": "Password reset successfully"})
 
 
 def _prune_reset_codes():
-    """Run forever on a background thread, deleting expired entries from
-    resetCodes every _RESET_CODE_PRUNE_INTERVAL seconds."""
     while True:
         sleep(_RESET_CODE_PRUNE_INTERVAL)
-        cutoff = time() - _RESET_CODE_TTL
-        expired = [u for u, (_, ts) in list(resetCodes.items()) if ts < cutoff]
-        for u in expired:
-            # pop(), not del - resetPassword() may delete this same key concurrently
-            # (a successful/expired reset) between the snapshot above and this loop;
-            # del would raise KeyError and kill this daemon thread, silently ending all
-            # future pruning for the rest of the process's life.
-            resetCodes.pop(u, None)
-        if expired:
-            log.debug("Pruned %d expired reset code(s)", len(expired))
+        with _resetLock:
+            now = time()
+            for user in [u for u, e in resetCodes.items() if now - e["sentAt"] > _RESET_CODE_TTL]:
+                del resetCodes[user]
+            for user in [u for u, e in resetTokens.items() if now - e[1] > _RESET_TOKEN_TTL]:
+                del resetTokens[user]
+            for user in [u for u, ts in resetRequests.items() if now - ts[-1] > 3600]:
+                del resetRequests[user]
 
 
 threading.Thread(target=_prune_reset_codes, daemon=True, name="reset-codes-pruner").start()

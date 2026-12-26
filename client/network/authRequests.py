@@ -42,51 +42,45 @@ class AuthRequests:
 
     @async_request
     def requestResetPassword(username: str):
-        """Trigger the password-reset email via POST /reset-password-request.
-
-        Sends the 6-digit verification code to the user's registered email.
-        Returns an error message string on failure, or ``None`` on success.
-        """
+        """POST /reset-password-request. Returns an error message, or None."""
         response = None
         try:
-            response = requests.post(
-                f'{SERVER_URL}/reset-password-request',
-                json={'username': username},
-                verify=VERIFY, timeout=TIMEOUT
-            )
-            response.raise_for_status()
+            response = requests.post(f'{SERVER_URL}/reset-password-request',
+                                     json={'username': username}, verify=VERIFY, timeout=TIMEOUT)
             data = response.json()
-        except requests.exceptions.RequestException as e:
-            err = extractError(response, e)
-            return f"Password reset request failed\n{err}\nPlease check your connection and try again."
-
-        if not data.get("success"):
-            err = extractError(response)
-            return data.get("message", f"Password reset request failed\n{err}")
+        except (requests.exceptions.RequestException, ValueError) as e:
+            return f"Password reset request failed\n{extractError(response, e)}"
+        if not response.ok or not data.get("success"):
+            return data.get("error") or "Password reset request failed"
         return None
 
     @async_request
-    def resetPassword(username: str, newPassword: str, verificationCode: str) -> str:
-        """Complete a password reset via POST /reset-password.
-
-        Submits the new password together with the emailed verification code.
-        Returns an error message string on failure, or ``None`` on success.
-        """
+    def verifyResetCode(username: str, code: str):
+        """POST /reset-password-verify. Returns (error message, reset token)."""
         response = None
         try:
-            response = requests.post(
-                f'{SERVER_URL}/reset-password',
-                json={'username': username, 'new-password': newPassword, 'verification-code': verificationCode},
-                verify=VERIFY, timeout=TIMEOUT
-            )
-            response.raise_for_status()
+            response = requests.post(f'{SERVER_URL}/reset-password-verify',
+                                     json={'username': username, 'verification-code': code},
+                                     verify=VERIFY, timeout=TIMEOUT)
             data = response.json()
-        except requests.exceptions.RequestException as e:
-            err = extractError(response, e)
-            return f"Password reset failed\n{err}\nPlease check your connection and try again."
+        except (requests.exceptions.RequestException, ValueError) as e:
+            return f"Code verification failed\n{extractError(response, e)}", None
+        if not response.ok or not data.get("success"):
+            return data.get("error") or "Code verification failed", None
+        return None, data.get("reset-token")
 
-        if not data.get("success"):
-            err = extractError(response)
-            return data.get("message", f"Password reset failed!\n{err}")
+    @async_request
+    def resetPassword(username: str, newPassword: str, token: str):
+        """POST /reset-password. Returns an error message, or None."""
+        response = None
+        try:
+            response = requests.post(f'{SERVER_URL}/reset-password',
+                                     json={'username': username, 'new-password': newPassword, 'reset-token': token},
+                                     verify=VERIFY, timeout=TIMEOUT)
+            data = response.json()
+        except (requests.exceptions.RequestException, ValueError) as e:
+            return f"Password reset failed\n{extractError(response, e)}"
+        if not response.ok or not data.get("success"):
+            return data.get("error") or "Password reset failed"
         return None
 

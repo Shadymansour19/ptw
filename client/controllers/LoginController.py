@@ -1,5 +1,5 @@
 """Login logic: remembered credentials, server requests, language and guest user.
-LoginController connects them to the window's signals. No widgets in here."""
+LoginController connects them to the pages. No widgets in here."""
 
 from PyQt6.QtCore import QObject, QSettings, QLocale, pyqtSignal
 from PyQt6.QtWidgets import QApplication
@@ -58,9 +58,14 @@ def requestResetCode(username, callback):
     ClientRequests.requestResetPassword(username, callback=callback)
 
 
-def resetPassword(username, newPassword, code, callback):
+def verifyResetCode(username, code, callback):
     from network.clientRequests import ClientRequests
-    ClientRequests.resetPassword(username, newPassword, code, callback=callback)
+    ClientRequests.verifyResetCode(username, code, callback=callback)
+
+
+def resetPassword(username, newPassword, token, callback):
+    from network.clientRequests import ClientRequests
+    ClientRequests.resetPassword(username, newPassword, token, callback=callback)
 
 
 def applyUserLanguage(user):
@@ -82,25 +87,26 @@ def makeGuestUser(name, department):
 
 
 class LoginController(QObject):
-    """Answers the login window's signals. It is a child of the window, so it lives as long."""
-
+    """Connects the login pages to the server and the stored credentials."""
     on_login_success = pyqtSignal(object)
 
     def __init__(self, window):
         super().__init__(window)
         self.window = window
-        window.loginRequested.connect(self._login)
-        window.usernameSelected.connect(self._fillPassword)
-        window.resetCodeRequested.connect(self._sendResetCode)
-        window.passwordResetRequested.connect(self._resetPassword)
-        window.guestRequested.connect(self._loginAsGuest)
+        login_, forgot, guest = window.loginPage, window.forgotPage, window.guestPage
+        login_.loginRequested.connect(self._login)
+        login_.usernameSelected.connect(self._fillPassword)
+        forgot.codeRequested.connect(self._requestCode)
+        forgot.codeSubmitted.connect(self._verifyCode)
+        forgot.passwordSubmitted.connect(self._resetPassword)
+        guest.submitted.connect(self._loginAsGuest)
         window.refreshRequested.connect(self.refresh)
-        window.setDepartments(departments())
+        guest.setDepartments(departments())
         self.refresh()
 
     def refresh(self):
         usernames = rememberedUsernames()
-        self.window.setRememberedUsers(usernames)
+        self.window.loginPage.setRememberedUsers(usernames)
         if usernames:
             self._fillPassword(usernames[0])
 
@@ -111,7 +117,7 @@ class LoginController(QObject):
                 password = retrieveLoginCredentials(username)
             except KeyringError:
                 pass
-        self.window.setPassword(password)
+        self.window.loginPage.setPassword(password)
 
     def _login(self, username, password, remember):
         def on_done(err, user):
@@ -130,20 +136,43 @@ class LoginController(QObject):
         self.window.setWaiting(True)
         login(username, password, on_done)
 
-    def _sendResetCode(self, username, callback):
-        requestResetCode(username, lambda err, _: callback(err))
+    def _resetCall(self, request, onSuccess, onError):
+        """Run one reset request, ignoring the reply if the user has moved on."""
+        page = self.window.forgotPage
+        generation = page.generation
 
-    def _resetPassword(self, username, newPassword, code):
-        def on_done(err, _):
+        def done(err, result=None):
+            # Accept an (error, value) pair however async_request hands it over.
+            if isinstance(err, tuple):
+                err, result = err
+            elif isinstance(result, tuple):
+                err, result = result
             self.window.setBusy(False)
+            if generation != page.generation:
+                return
             if err:
-                self.window.showError(err)
+                onError(err)
             else:
-                self.window.passwordResetSucceeded()
-                self.window.showSuccess(t("Your password has been reset successfully. You can now log in with your new password."))
+                onSuccess(result)
 
         self.window.setBusy(True)
-        resetPassword(username, newPassword, code, on_done)
-    
+        request(done)
+
+    def _requestCode(self, username):
+        page = self.window.forgotPage
+        self._resetCall(lambda done: requestResetCode(username, done),
+                        lambda _: page.codeSent(), page.codeRequestFailed)
+
+    def _verifyCode(self, username, code):
+        page = self.window.forgotPage
+        self._resetCall(lambda done: verifyResetCode(username, code, done),
+                        page.codeVerified, page.codeRejected)
+
+    def _resetPassword(self, username, newPassword, token):
+        page = self.window.forgotPage
+        self._resetCall(lambda done: resetPassword(username, newPassword, token, done),
+                        lambda _: page.passwordChanged(), page.passwordFailed)
+
     def _loginAsGuest(self, name, department):
+        self.window.showLogin()
         self.on_login_success.emit(makeGuestUser(name, department))
