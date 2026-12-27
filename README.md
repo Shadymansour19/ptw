@@ -344,7 +344,7 @@ MAIL_PASSWORD=your_app_password
 
 ```bash
 cd client
-pip install PyQt6 qtawesome requests keyring reportlab pillow qrcode pypdf openpyxl bcrypt pytesseract arabic-reshaper python-bidi python-dotenv
+pip install PyQt6 qtawesome requests keyring reportlab pillow qrcode pypdf openpyxl bcrypt pytesseract arabic-reshaper python-bidi python-dotenv requests_toolbelt PyQt6-Pdf
 python main.py
 ```
 
