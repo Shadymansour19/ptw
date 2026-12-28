@@ -100,6 +100,7 @@ def _creditSection():
         button.setIconSize(QSize(24, 24))
         button.setToolTip(tip)
         button.setCursor(Qt.CursorShape.PointingHandCursor)
+        button.setFocusPolicy(Qt.FocusPolicy.NoFocus)
         button.clicked.connect(lambda _, u=url: QDesktopServices.openUrl(QUrl(u)))
         iconRow.addWidget(button)
     iconRow.addStretch()
@@ -293,8 +294,8 @@ class LoginWindow(QMainWindow):
 
     def _focusSidePage(self):
         if not self.card.target:
-            return
-        if self.card.sideIndex == 1:
+            self.loginPage.boxUsername.setFocus()
+        elif self.card.sideIndex == 1:
             self.forgotPage.focusCurrent()
         else:
             self.guestPage.boxName.setFocus()
