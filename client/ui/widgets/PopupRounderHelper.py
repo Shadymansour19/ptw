@@ -5,7 +5,7 @@ from PyQt6.QtWidgets import QApplication, QWidget
 class PopupRounder(QObject):
     """Removes sharp rectangular corners and native OS shadows from popup widgets."""
 
-    TARGET_CLASSES = ("QTipLabel", "QMenu")
+    TARGET_CLASSES = ("QTipLabel", "QMenu", "QComboBoxPrivateContainer", "QCalendarPopup")
 
     def __init__(self, target_classes: tuple[str, ...] | None = None, parent: QObject | None = None):
         super().__init__(parent)
@@ -20,6 +20,8 @@ class PopupRounder(QObject):
     @staticmethod
     def make_roundable(widget: QWidget) -> None:
         """Direct method call to make any specific popup widget support transparent rounded corners."""
+        if widget.windowFlags() & Qt.WindowType.NoDropShadowWindowHint:
+            return
         widget.setAttribute(Qt.WidgetAttribute.WA_TranslucentBackground, True)
         widget.setWindowFlags(
             widget.windowFlags()
