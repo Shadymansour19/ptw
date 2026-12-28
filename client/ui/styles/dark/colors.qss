@@ -757,3 +757,10 @@ QWidget[class="check-mark"] {
 QLabel[class="login-error"] { 
     color: '#ff8a8a'; 
 }
+
+
+SkeletonOverlay {
+    qproperty-baseColor: '#3c3c3c';
+    qproperty-hiColor: '#555555';
+    qproperty-coverColor: '#2b2b2b';   /* match your dialog background */
+}

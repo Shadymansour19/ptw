@@ -1,9 +1,10 @@
 from functools import partial
 
-from PyQt6.QtCore import Qt, QTimer, QEvent, QPoint, QRect, QVariantAnimation
+from PyQt6.QtCore import Qt, QTimer, QEvent, QPoint, QRect, QVariantAnimation, pyqtProperty
 from PyQt6.QtGui import QPainter, QColor, QLinearGradient, QBrush
 from PyQt6.QtWidgets import (QWidget, QLineEdit, QComboBox, QTextEdit, QPlainTextEdit,
                              QAbstractItemView, QTableView, QHeaderView)
+from ui.ThemeManager import ThemeManager
 
 
 class _Band:
@@ -21,6 +22,18 @@ class SkeletonOverlay(QWidget):
     FALLBACK_ROW_H = 34
     STEP_BUCKET = 8          # tops within this many px reveal together
 
+    def _colorProp(attr):
+        def get(self):
+            return getattr(self, attr, None) or QColor()
+        def set_(self, color):
+            setattr(self, attr, color)
+            self.update()
+        return pyqtProperty(QColor, get, set_)
+
+    baseColor = _colorProp("_base")
+    hiColor = _colorProp("_hi")
+    coverColor = _colorProp("_cover")
+
     def __init__(self, host: QWidget, targets=set(), extraTargets=set()):
         super().__init__(host)
         self._host = host
@@ -36,6 +49,7 @@ class SkeletonOverlay(QWidget):
         self._per = 0.0
         self._fade = 120.0
         self.phase = 0.0
+        self._base = self._hi = self._cover = None
         self.timer = QTimer(self, interval=33)
         self.timer.timeout.connect(self._tick)
         host.installEventFilter(self)
@@ -253,10 +267,10 @@ class SkeletonOverlay(QWidget):
         p = QPainter(self)
         p.setRenderHint(QPainter.RenderHint.Antialiasing)
 
-        bg = self._host.palette().window().color()
-        dark = bg.lightness() < 128
-        base = QColor(60, 60, 60) if dark else QColor(225, 225, 225)
-        hi = QColor(85, 85, 85) if dark else QColor(245, 245, 245)
+        bg = self._cover or self._host.palette().window().color()
+        dark = (ThemeManager.instance().resolve_current_theme() == ThemeManager.Types.DARK)
+        base = self._base or QColor("#3c3c3c" if dark else "#e1e1e1")
+        hi = self._hi or QColor("#555555" if dark else "#f5f5f5")
 
         w = self.width()
         x = self.phase * w * 2 - w * 0.5

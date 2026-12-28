@@ -10,7 +10,7 @@ actions.
 
 import copy
 from datetime import datetime
-from PyQt6.QtCore import Qt, QDir, QFileInfo
+from PyQt6.QtCore import Qt, QDir, QFileInfo, QTimer
 from PyQt6.QtWidgets import (QDialog, QVBoxLayout, QHBoxLayout, QFormLayout,
                               QGridLayout, QWidget, QLineEdit, QComboBox,
                               QTextEdit, QPushButton, QCheckBox, QRadioButton, QButtonGroup,
@@ -242,7 +242,7 @@ class DialogPTW(TabbedDialog):
         self.boxPTWId.setText(str(ptw.id) if ptw.id else '')
         self.btnType.setSelectedOption(str(ptw.type))
         self.boxDate.setText(datetime.now().strftime("%d/%m/%Y %H:%M:%S") if new else str(ptw.request_date))
-        self.boxDepartment.setText(self.loggedUser.department if new else str(ptw.department) if self.loggedUser.department else '')
+        self.boxDepartment.setText(self.loggedUser.department if new else str(ptw.department) if ptw.department else '')
         self._requestorUsername = self.loggedUser.getUsername() if new else ptw.requestor
         self.boxRequestor.setText(DialogPTW.displayNameForUsername(self._requestorUsername))
         self.boxPerforming.setText(DialogPTW.displayNameForUsername(ptw.getPerforming()))
@@ -431,7 +431,7 @@ class DialogPTW(TabbedDialog):
         self.ptwTypeChanged()
 
         self._refreshOverlay = RefreshOverlay(self)
-        self._skeleton.stop()
+        QTimer.singleShot(0, self._skeleton.stop)
 
     def _makeReadOnlyField(self, text: str) -> QLineEdit:
         """Build a read-only QLineEdit showing `text`, cursor reset to the start."""

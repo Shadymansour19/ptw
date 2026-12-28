@@ -70,6 +70,12 @@ class ThemeManager:
         else:
             return ThemeManager.Types.LIGHT
 
+    def resolve_current_theme(self) -> ThemeManager.Types:
+        if self.current_theme == ThemeManager.Types.SYSTEM:
+            return self.resolve_system_theme()
+        else:
+            return self.current_theme
+    
     def load_theme(self, theme=Types.SYSTEM):
         try:
             theme = ThemeManager.Types(theme)
@@ -113,10 +119,8 @@ class ThemeManager:
         self.settings.setValue("theme", self.current_theme)                     # last logged in user theme
 
     def toggle_theme(self):
-        if self.current_theme == ThemeManager.Types.SYSTEM:
-            new_theme = ThemeManager.Types.DARK if ThemeManager.resolve_system_theme() == ThemeManager.Types.LIGHT else ThemeManager.Types.LIGHT
-        else:
-            new_theme = ThemeManager.Types.DARK if self.current_theme == ThemeManager.Types.LIGHT else ThemeManager.Types.LIGHT
+        theme = self.resolve_current_theme()
+        new_theme = ThemeManager.Types.DARK if theme == ThemeManager.Types.LIGHT else ThemeManager.Types.LIGHT
         self.load_theme(new_theme)
         self.save_as_default_theme()
 
@@ -149,10 +153,7 @@ class ThemeManager:
         self._watcher.fileChanged.connect(lambda _: self._timer.start())
 
     def getGeneralColorCode(self, color: str):
-        theme = self.current_theme
-        if theme == ThemeManager.Types.SYSTEM:
-            theme = ThemeManager.resolve_system_theme()
-        return ThemeManager.GENERAL_COLORS[theme][color]
+        return ThemeManager.GENERAL_COLORS[self.resolve_current_theme()][color]
     
     def getThemedIcon(self, iconName: str):
         return ThemeManager.getIcon(self.current_theme, iconName)
