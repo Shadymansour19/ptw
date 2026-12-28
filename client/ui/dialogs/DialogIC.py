@@ -426,11 +426,11 @@ class DialogIC(TabbedDialog):
 
         psic = self.tabPsic.getData()
         self.ic.is_psic = psic['is_psic']
-        self.ic.psic_reasons = psic['reasons']
-        self.ic.psic_moc_number = psic['moc_number']
-        self.ic.psic_system_description = psic['system_description']
-        self.ic.psic_isolation_method = psic['isolation_method']
-        self.ic.psic_control_measures = psic['control_measures']
+        self.ic.psic_reasons = psic['psic_reasons']
+        self.ic.psic_moc_number = psic['psic_moc_number']
+        self.ic.psic_system_description = psic['psic_system_description']
+        self.ic.psic_isolation_method = psic['psic_isolation_method']
+        self.ic.psic_control_measures = psic['psic_control_measures']
 
         if self.new:
             self.ic.requestor_department = self.loggedUser.getDepartment()
